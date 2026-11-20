@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-20",
+  "base_commit": "d825d22",
+  "path": "manuscripts/volume-1/10-chapter.md",
+  "before_sha256": "c45eb5df051c8e041619245cd80bc0a587c9a97757ac01741f04dde378356adb",
+  "after_sha256": "d7873323e1d71c2d6463f65c15f5cb7f918bc6c87a30e1cdec44d66e81070b56",
+  "change": "Whitespace only: separate retained HTML provenance comments from Markdown figures.",
+  "before": {
+    "pandoc_markdown": {
+      "Image": 3,
+      "Figure": 0
+    },
+    "commonmark": {
+      "Image": 1
+    },
+    "gfm": {
+      "Image": 1
+    }
+  },
+  "after": {
+    "pandoc_markdown": {
+      "Image": 3,
+      "Figure": 2
+    },
+    "commonmark": {
+      "Image": 3
+    },
+    "gfm": {
+      "Image": 3
+    }
+  },
+  "note": "Counts include the chapter-arrow image. Original SVG and source-note audits remain historical records of the adoption commit."
+}

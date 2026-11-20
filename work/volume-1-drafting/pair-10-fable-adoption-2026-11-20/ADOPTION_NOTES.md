@@ -37,3 +37,7 @@ All five SVGs are installed under canonical `manuscripts/volume-1/assets/10-chap
 ## Validation and boundaries
 
 Canonical headings, native footnotes, assets, comments and closings checked. Four active manifest hashes updated. See `VALIDATION.json` for structural/Pandoc checks and `provenance.json` for source/output hashes. No bibliography-system migration, publisher configuration, push or deployment. The incoming source tree remains untouched.
+
+## Follow-up: Markdown figure placement, 20 November 2026
+
+Sam reported that Chapter 10’s diagrams were not visible. The assets and links existed, but comments sharing their lines hid them from CommonMark/GFM and prevented Pandoc captioned-figure recognition. Separated the comments and figure blocks with blank lines; no artwork or prose changes. See `FIGURE_PLACEMENT_FOLLOWUP.json` for before/after parser counts and hashes. This supplements the earlier asset/note validation with the missing figure-placement check.

@@ -30,7 +30,7 @@ Every chapter is paired with an interlude: chapters run the Carbon rail of human
 - **Carbon (chapters).** In Volume I, physics up through information, the domains in which human life and civilization took shape.
 - **Silicon (interludes).** In Volume I, the material up through intelligence: the man-made counterpart at each rung. An interlude gives a mirror perspective on its chapter, and a reader may skip it.
 - **Where the rails meet.** Ceremonially at rung 11, where human information becomes the same data fed to language models.
-- **Confluences.** The rails were already crossing on the way up, sharing activities, dependencies and consequences. The book names these crossings only in retrospect, in Coda I. Earlier pieces may describe a leak without naming it. Rung 9's human-facing interface is a deliberate leak; rung 10's cloud leaks into the planet's water, power and land; rung 11 crosses at the level of information itself.
+- **Confluences.** The rails cross throughout the climb, sharing activities, dependencies and consequences; these leakages are not restricted to rungs 9 and 10 or to closing sections. The book names the pattern retrospectively in Coda I, which may choose a few examples rather than inventory them all. Rung 9 makes the crossing a deliberate feature through UI/UX; rung 10 leans into existential dependencies shared with humans, including water, power and quiet; rung 11 makes the informational crossing structural, where Carbon's information and Silicon's data meet. Earlier pieces can describe the crossings without announcing the later reveal.
 - **Silicon's own counterparts.** Within the Silicon rail, machine-to-machine interfaces (formats, protocols, APIs) play the part ideology plays on the Carbon rail.
 - **Companions.** In Volume I, Maggie (magnesium, the human side) and Alex (aluminum, the computing side) close each interlude with a short mirrored exchange.
 
@@ -224,7 +224,7 @@ Both dates are chosen to echo the earlier 3/11 and 9/11.
 
 - Mainstream material goes in a main section placed before Alice and Bob. Alice and Bob are speculative only.
 - Technical writing is mechanism-first. Researchers are named in footnotes, and in the prose only when the name entices or the person is an interlocutor.
-- Power, water and land belong to the Carbon rail (Chapter 10). A Silicon piece may touch them only as a segue at its close.
+- Keep each Silicon counterpart intelligible on its own terms, while allowing leakage into Carbon wherever the mechanism or personal story earns it. Power, water, land and quiet can enter the cloud interlude through these shared dependencies; they need not be confined to its close or replace its cloud-infrastructure substance.
 - A later piece builds on an earlier treatment instead of explaining it again (see *Threads carried forward*).
 - Withheld words stay withheld until their place (see *Withheld words and reveals*).
 - Compared systems are named System Alpha and System Beta.
@@ -238,3 +238,5 @@ Both dates are chosen to echo the earlier 3/11 and 9/11.
 - **Wording of the four questions.** The phrasing above is a working paraphrase and should be checked against canon.
 - **Appendices.** Whether the book carries the A–Z ladder, a confluence map and the design principles as appendices.
 - **The 3/11 and 9/11 echo.** How explicitly the text draws it.
+
+<!-- Author clarification recorded 2026-11-20: leakages run throughout the spine; rungs 9, 10 and 11 have distinctive roles, not exclusive permission. The current working copy now develops the verbatim intake snapshot; the original remains in Fable. -->

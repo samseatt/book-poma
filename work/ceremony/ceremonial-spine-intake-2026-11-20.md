@@ -23,3 +23,7 @@ Existing context: [A–Z appendix candidate](../appendix-candidates/the-ladder-o
 - **Withheld reveals:** preserve the deliberate retrospective naming in the Codas and the sparse earlier leakage. Ordinary words such as “folder” do not breach the ceremony. No new reveal or A–Z lettering was inserted into rung 10.
 
 **Remaining:** reconcile the detailed A–Z/Gate mapping and any appendix treatment with Sam; keep the working document current as those decisions emerge. Nothing here adopts its remaining open questions as settled manuscript instructions. No Open, Coda, index, Gate calendar or V3 manuscript was changed in this intake.
+
+## Author follow-up — 20 November 2026
+
+The working copy now incorporates Sam’s clarification that leakages may occur throughout the spine and within an artifact, rather than only in rungs 9–10 or at the close. Rung 9 is an explicit human-interface feature, rung 10 shares existential resources and burdens, and rung 11 is a structural informational confluence. Coda I may select examples. The initial hash above identifies the verbatim intake, not this subsequently developed working copy. Sam will revisit M’s Gate placement; no remapping was performed here.
