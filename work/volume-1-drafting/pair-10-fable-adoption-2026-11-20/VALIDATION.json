@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-20",
+  "manuscript_checks": [
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md",
+      "sha256": "c45eb5df051c8e041619245cd80bc0a587c9a97757ac01741f04dde378356adb",
+      "defined_notes": 63,
+      "note_references": 63,
+      "parsed_notes": 63,
+      "html_note_backlinks": 63,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-interlude.md",
+      "sha256": "9bcf509c47fcafe11e7af2ff47606c944a763017a84cfe3c16450c158bce0e0f",
+      "defined_notes": 52,
+      "note_references": 52,
+      "parsed_notes": 52,
+      "html_note_backlinks": 52,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/back-matter/epilogue.md",
+      "sha256": "9d4170fc734a1bab151f62a3268c0d1008473cc7450b4f003b7a184556d9b1f6",
+      "defined_notes": 7,
+      "note_references": 7,
+      "parsed_notes": 7,
+      "html_note_backlinks": 7,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/overture.md",
+      "sha256": "22c98fa53dad3d42e45d3e0569df110460f6fd500d3bc7eedcf9ca794bf021cc",
+      "defined_notes": 1,
+      "note_references": 1,
+      "parsed_notes": 1,
+      "html_note_backlinks": 1,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [],
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "additional_checks": {
+    "footnotes": "All 115 rung-10 notes resolve; no unused definitions or bookwide collisions.",
+    "figures": "All five SVGs parse, render and match independent reconstruction; two are byte-identical to incoming assets.",
+    "preservation": "All incoming and prior canonical comments retained; incoming final paragraphs retained; Epilogue current references and closing retained.",
+    "numerical": "Daisyworld dt halving maximum difference below 0.000003 C; serving goodput bounded by throughput; overload clearly nonstationary.",
+    "diff_check": "Passed before staging.",
+    "publishing": "No publication, publisher configuration change or push."
+  },
+  "warning_disposition": "Inherited source-definition order is legal and preserved; Pandoc assigns reading-order note numbers and all backlinks resolve."
+}

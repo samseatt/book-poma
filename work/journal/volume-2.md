@@ -75,3 +75,7 @@ Several wording/claim issues are held for the unit adoption passes or checked be
 ## V2-013 — Overture II Fable adoption
 
 **15 November 2026.** Adopted the author's leaner São Paulo opening, including the more coherent Paulista dinner / Berrini return chronology and the deliberately broader “Years.” Personal details remain memoir; all incoming comments, image and closing are preserved. Added the verified Camus essay citation and made the explicit page-break request functional with the approved native shortcode. Two older comic phrases are retained only in the [recovery notes](../overture-drafting/overtures-ii-iii-adoption-2026-11-15/ADOPTION_NOTES.md). No additional literary rewrite or publishing action.
+
+## V2-014 — Overture II: author's personal edit retained
+
+**20 November 2026 — author-authorized review and commit.** Kept the new smoke-detector/IMS-bearing comparison and “or annoyed” exactly apart from “dead battery” → “dying battery”: the chirp needs remaining power. The scene remains personal reflection, not a technical diagnosis or a newly invented recollection. No wider polish. The author's incoming diff is preserved in the [rung 10 adoption record](../volume-1-drafting/pair-10-fable-adoption-2026-11-20/overture-author-edit.diff); active hash refreshed.

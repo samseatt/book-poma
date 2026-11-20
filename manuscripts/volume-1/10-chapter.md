@@ -1,5 +1,7 @@
 ![](../assets/shared/chapter-arrow.png)
 
+<!-- AI-assisted: restored from Sam's earlier draft and new recollections; Sam's own lines kept wherever they survived; awaiting Sam's pass -->
+
 CHAPTER 10
 
 # When Paradise Burns
@@ -8,864 +10,329 @@ CHAPTER 10
 
 *ECOSYSTEM*
 
-> "Evolution is a tightly coupled dance, with life and the material environment as partners. From the dance emerges the entity Gaia." --- **James Lovelock**
+> "Evolution is a tightly coupled dance, with life and the material environment as partners. From the dance emerges the entity Gaia." --- **James Lovelock**[^v1-c10-lovelock]
 
-When I finally returned to the Pacific Northwest, it felt less like moving and more like reenrolling in a myth. Vancouver was Seattle with better posture --- the same mountains, the same mist, but a smugness that comes from knowing you are objectively more photogenic. If Seattle had once been my Tree of Life, Vancouver was the Tree of Knowledge: taller, lusher, and freshly watered by five thousand yoga instructors.
+After a brief detour through the mountains of the BC Interior, a stretch of my life I'll come back to at the end of this volume, I finally returned to the Pacific Northwest. It felt less like moving and more like reenrolling in a myth. I had been trying to get to Vancouver for years, from the other side of the continent. When I left Seattle, I had left an Eden behind. Now, barely two hundred kilometres up the same coast, I was getting a second chance at it.
 
-But even paradise, I learned, has administrative requirements. Before I could merge with the rhythm of tides and temperate rainforests, I had to serve a sentence of personal paperwork: prune my own life-tree, water it through my own seasons of storm and drought, and let it shed whatever leaves no longer served. Divorce paperwork, condo paperwork, therapeutic paperwork --- Eden, it turns out, also accepts PDF submissions.
+Vancouver was Seattle with better posture: the same mountains, the same mist, but with the smugness that comes from knowing you are objectively more photogenic. If Seattle had once been my Tree of Life, Vancouver was the Tree of Knowledge: taller, lusher, and freshly watered by five thousand yoga instructors.
 
-Once the dust settled, I crossed downtown and married myself to nature instead. A quieter union. A cheaper one.
+My first apartment, in Coal Harbour, was an exquisite condo with a side-eye view of Burrard Inlet, in an elitist building of glass and concrete. Side-eye, I've since come to think, is how most of us look at nature: as scenery, a pleasant thing at the edge of the frame, good for a postcard or a selfie, rather than the thing holding up the frame. My neighbors were herons, joggers and harbor seals who blinked at me with the moral neutrality of civil servants. I unpacked. I opened the windows. I breathed cleaner air than my ancestors would have dared pray for. And then, as if the universe wanted to remind me that a story without conflict is a brochure, paradise somewhere else drowned.
 
-My backyard was Stanley Park. My front yard was English Bay. My neighbors were herons, joggers, and harbor seals who blinked at me with the moral neutrality of civil servants. My ceiling was the sky --- fog-draped one day, ripped open by sunlight the next, and recently painted in that new West Coast Pantone of progress: *Smoky Jack-o'-Lantern #FF6600*.
+## The First Monster on the Horizon
 
-For nearly a decade, I lived as people do in postcards. I watched fireworks from my living room. I avoided travel because why fly to a beach when one is rejecting your recycling bin? I breathed cleaner air than my ancestors would have dared pray for. For a while I truly believed I had moved into the world's operating manual and skipped straight to the "optimal settings" page.
+In the very days I was settling into Vancouver's cinematic serenity, a hurricane named Katrina marched over another coastline, and New Orleans went under.[^v1-c10-katrina] A city held together by levees, engineering and optimism, three materials that tend to buckle under pressure, watched its walls break, its pumps fail and its future dissolve. A modern metropolis reverted to the Bronze Age in geographic real time. Helicopters hovered. Rooftops filled. A nation watched its own citizens marooned by water and abandoned by bureaucracy.
 
-Paradise wasn't a metaphor. It was a postal code. **V6G: Eden with better brunch.**
+I sat in my new apartment, boxes still half-unpacked, staring at footage that looked less like news and more like a physics lecture titled *Consequences of Ignoring Reality, 101*. I remember thinking, with all the scientific rigor of a man holding a remote control: this isn't nature's cruelty; this is our design flaw. We had mistaken engineering for immunity, infrastructure for invincibility, convenience for competence. Katrina wasn't a freak event. It was the Anthropocene clearing its throat.
 
-And then --- as if the universe wanted to remind me that a story without conflict is a brochure --- paradise somewhere else drowned.
+## Paradise Sways
 
-### **KATRINA: The First Monster on the Horizon**
+A year later, I bought a place of my own in Coal Harbour, on the twelfth floor, and this time nature stopped being a side-eye. The whole inlet filled the living-room windows, a hundred and eighty degrees of it. Seaplanes landed below like dragonflies with pilot's licenses. Across the water, the North Shore mountains wore their snow like a permanent stock photo, and a corner of Stanley Park held the western edge of the view.
 
-Just as I settled into Vancouver's cinematic serenity, a hurricane marched over another coastline: New Orleans, August 2005.
+That December, a windstorm tore through the city. My building swayed; I was told the higher floors swung like metronomes. The next morning, Stanley Park looked as if a giant had walked through it: some ten thousand trees down, old cedars and firs that had stood for centuries, snapped like pencils.[^v1-c10-windstorm] The park recovered, eventually. I'm not sure I ever looked at it the same way.
 
-A city held together by levees, engineering, and optimism --- three materials that tend to buckle under pressure --- watched its walls snap, its pumps fail, and its future dissolve. A modern metropolis reverted to the Bronze Age in geographic real time. Helicopters hovered. Rooftops filled. A nation watched its own citizens marooned by water and abandoned by bureaucracy.
+Inland, meanwhile, the forests of the Interior were turning the color of rust. On the highways to my parents' home, whole mountainsides had died. The mountain pine beetle, a native insect no bigger than a grain of rice, was killing the Interior's lodgepole pines on a scale never recorded, eventually across an area larger than many countries.[^v1-c10-beetle] For thousands of years, the deep cold of Interior winters had kept the beetle in check, killing its larvae under the bark. Now the winters had stopped getting cold enough, for long enough. The coast's forests, a different mix of species the beetle doesn't favor, stood green and untouched. It's an odd thing to live in paradise and commute through its obituary.
 
-I sat in my Vancouver apartment staring at footage that looked less like news and more like a physics lecture titled *"Consequences of Ignoring Reality, 101."*
+It's easy to mistake paradise for scenery. Evolution made us find beauty in the landscapes that kept our ancestors alive: open views to watch for danger, water, green growth, a sheltered place to stand. Researchers have argued that our taste for savanna-like vistas, lakes and coastlines is an inheritance from those who survived by choosing them.[^v1-c10-savanna] The view is pretty because it was good. That's the confounder hole this book keeps finding: the beauty we see is a proxy for the life-support we don't. Mistake the proxy for the thing, and we end up worshiping the scenery, an idol of the interface, while the system behind it frays.
 
-I remember thinking --- with all the scientific rigor of a man holding a remote control --- **This isn't nature's cruelty. This is our design flaw.** We had mistaken engineering for immunity. Infrastructure for invincibility. Convenience for competency. Katrina wasn't a freak event; it was the Anthropocene clearing its throat.
+Paradise isn't a place. It's a system: fragile, self-correcting and slow to forgive. The same invisible architecture that held up my view (the tides, the rain, the forests breathing for all of us) holds up everyone's life everywhere. My living-room window wasn't the exception. It was a thumbnail of the global choreography that makes life possible at all.
 
-And the cough only got louder.
+And Earth doesn't need our pity. It will spin on, warming and cooling at its leisure. When we talk about saving the planet, what we really mean is saving the narrow range of conditions in which our kind of life can flourish. The planet isn't burning because it hates us. It's giving us feedback. And as Darwin, Kant and every exasperated parent will confirm: feedback unheeded becomes fate.
 
-### **When Eden Smells Like Pumpkin Spice Smoke**
 
-As the years rolled by, summer began showing up with the enthusiasm of an arsonist. Forests burned in places that had no business burning. Glaciers wept. Oceans trespassed. Even Vancouver, which marketed itself as "rain with real estate," began tasting oddly like campfire.
+<!-- AI draft, 2026-11-14. Short version; the full argument is in possibility-grounded-notes.md. -->
+## Possibility, Grounded
 
-Those sunsets --- theatrical, apocalyptic --- with the sun hanging in the sky like a giant jack-o'-lantern, were not poetic. They were particulate. Nature wasn't wearing makeup; it was bruising.
+Chapter 2 found life to be possibility space acquiring a memory: patterns that copy well become common. Gaia is that memory scaled to a world. Every lineage, coupled to every other through air, water and soil, adds up to something no organism holds: a living planet. It's biology's scaling story, as the nation was society's and ideology the person's. But it's a strange kind of story. No person writes it, and what holds it in place isn't expectation but chemistry. In the terms of the last chapter's Alice, it's the thickest story there is, sunk all the way down into air and rock. Put the four questions to it anyway. They still work.
 
-That shade, that scent, that overhang; that was John of Patmos just unrolling a blank parchment scroll. Gaya was about to get Biblical.
+*What is possible* is the space of planetary states, and nearly all of it is dead. Venus is a greenhouse, Mars a freeze-dried desert. Earth itself has wandered widely, from ice reaching close to the equator to a hothouse in which palms grew in Antarctica. Yet liquid water appears to have lasted for something like four billion years, through an age when the young Sun shone perhaps a quarter dimmer than it does now.[^v1-c10-faintsun] Part of the reason is a slow thermostat in the rocks: a warmer climate weathers silicate rock faster, which draws carbon dioxide out of the air and cools the planet, and a colder one does the reverse. Part may be luck, as Tyrrell, below, argues. And we could only ever find ourselves on a planet that stayed in the band, which is Chapter Φ's anthropic seat at the scale of a world. Earth's possible states are a vast space; its lived ones, like the cortex's, keep to a narrow band.
 
-### **Paradise Was Never a Place --- It Was a System**
+*What is cheap* is reuse. Life runs on a trickle of energy, well under one percent of the sunlight reaching the Earth, and it hardly spends its matter at all. A nutrient atom can pass through living things many times before it is buried or carried out of the cycle; how many depends on the nutrient and the system.[^v1-c10-recycling] Chapter 6's industry runs its matter one way, from mine to dump. Gaia runs it in circles.
 
-I used to equate paradise with a view --- a mountain here, a bay there, a postal code that proved I had made good life choices. Now I know better: **Paradise is a system. A fragile, self-correcting, slow-forgiving system.** The same invisible architecture that held up my life --- the tides, the rainfall, the forests acting as global lungs --- held up everyone's life everywhere. My living-room view was not the exception; it was a thumbnail of the global choreography that made life possible at all.
+*The sameness* is a shared toolkit. A small set of microbial machines, a few dozen core enzymes for fixing nitrogen, splitting water and making and breaking methane, drives the planet's great chemical cycles, and microbes swap the genes for them across species, so the toolkit is less owned than shared.[^v1-c10-engines] Ford Doolittle, once Gaia's sharpest critic, has since proposed what evolution can select at this scale: the cycle itself. In his phrase, it's the song, not the singers. The species performing the nitrogen cycle come and go; the cycle persists.[^v1-c10-song] That's Chapter 4's pattern outlasting its molecules, at the scale of a world. And the connectedness runs planet-wide. The salmon below carry the ocean into the coastal forest. On a larger scale, the wind lifts dust from the Sahara and drops tens of millions of tons of it a year on the Amazon, carrying roughly as much phosphorus as the rain washes out.[^v1-c10-dust] The rainforest is partly made of a desert.
 
-When Katrina tore down New Orleans, or when smoke draped itself over the Pacific, it wasn't nature declaring war. It was **homeostasis filing a grievance report**. We hadn't just warmed the air; we had destabilized the orchestra.
+*The break* is oxygen. About 2.4 billion years ago, cyanobacteria, which had long been using sunlight to split water and releasing oxygen as waste, finally overwhelmed the planet's capacity to absorb it, and the air began to fill. It was poison to much of the life then living, and it changed the whole planet's chemistry for good: the oceans' dissolved iron rusted out into banded rock, and most complex creatures since have depended on the leftovers. That's Chapter 2's frozen accident at planetary scale. And the planet's story has chapters, as stories do. The boundaries between geology's great eras were drawn where the fossils change most, at two great mass extinctions, 252 and 66 million years ago.[^v1-c10-eras] Gaia's breaks are its oxygen and its ice. Its chapter breaks are written by the hammer.
 
-For all our talk about "saving the planet," what we actually mean is "saving the narrow temperature range in which humans don't die like orchids." Earth doesn't need our pity. It will spin on, cooling and heating at its leisure. It's **us** --- the thin film of coordinated chemistry we call "life" --- that is beginning to fray.
+<!-- AI draft, 2026-11-20. -->![Gaia's chapters. The planet's breaks are choices life made once, such as filling the air with oxygen; its chapter breaks are strikes, the two great extinctions that geologists use as era boundaries. Illustrative scale; the oxygen line is a sketch, not a reconstruction.](assets/10-chapter/gaia-chapters.svg){#fig-v1-c10-chapters width=95% fig-alt="A timeline from 4.6 billion years ago to now with four eons as bands: Hadean, Archean, Proterozoic and Phanerozoic. Above, dashed markers for the Great Oxidation Event, Snowball Earth and the Cambrian radiation, and a line for oxygen in the air rising in steps. Below, the Phanerozoic enlarged into the Paleozoic, Mesozoic and Cenozoic eras, separated by heavy marks for the end-Permian extinction, 252 million years ago, and the end-Cretaceous extinction, 66 million years ago."}<!-- End AI draft 2026-11-20. -->
 
-So before we launch into collapse, blame, hope, despair, or salvation, we have to understand what, exactly, we inherited: The Garden of Eden we were born into. The Garden of Eden we're actively editing. And the Garden of Eden we might still be able to reboot --- **if we can learn its wiring diagram.**
+Even this story can be withdrawn, in its own fashion. A clear lake can flip, almost overnight, into a turbid one, and stay turbid long after the pollution that tipped it has been cut back. Coral reefs can flip to algae, forest to grassland. Ecologists call these alternative stable states.[^v1-c10-regimes] It's the bank run and the Quiet Revolution again, running on chemistry instead of expectation, and it's what the tipping points below are made of.
 
-Let's start with that wiring. Paradise isn't burning because it hates us. Paradise is burning because it's giving us feedback.
+So the new answer. Chapter 2's possibility space acquired a memory; here the memory becomes part of the planet's physics. Life stops being something on the Earth and becomes part of how the Earth works. Every floor since the ground has amended Chapter 1's rule that what is cheap becomes common. Gaia's amendment holds all the others up. In Gaia, the story writes its own paper.
+<!-- End AI draft 2026-11-14. -->
 
-And as Darwin, Kant, and every exasperated parent will confirm: **Feedback unheeded becomes fate.**
+<!-- AI draft, 2026-11-20: mainstream material for the Alice; the pen-and-paper exposition moved here from the earlier Alice, which is in chapter-10-before-2026-11-20.md. -->
+## Can a Planet Learn?
 
-Let's first stop to know this Garden of Eden\...
+The last three chapters were about stories written by people: the economy by and for our tools and trade, the nation by and for our collectives, ideology by and for our minds. Gaia's story is written by life itself. Its pen is selection and feedback. Every organism that survives and reproduces is a sentence that worked, every one that fails is an edit, and around those sentences run the great cycles of carbon, nitrogen and water, through which living things change the air and seas that then decide which living things succeed. Its paper is the genome, the four-letter archive of Interlude 2; the rocks, where shells became limestone and forests became coal; the ice, whose bubbles keep samples of the air from as far back as eight hundred thousand years;[^v1-c10-ice] and the air itself, a two-billion-year-old memoir of photosynthesis. Its tempo is the slowest in this book. An economy can crash in a week and an ideology shift in a generation. Gaia writes in millennia, which is why we stopped hearing it, except when it speaks in upheavals.
 
-## The Living Mesh --- What We Mean by Planetary Ecosystem
+A writer that has kept at it for four billion years invites an awkward question: has it gotten any better at it? Nobody thinks the planet plans. But several lines of research suggest ways a whole could come to behave as if it had learned, without anything selecting the whole.
 
-Before we speak of collapse, we should at least introduce the patient.
+The first is attrition. A planet doesn't need to choose its stabilizing feedbacks; it only needs to lose its destabilizing ones. An arrangement of life that throws the climate out of bounds tends to end itself, while one that keeps it within bounds lasts, and over enough time the survivors accumulate. Earth-system scientists call this sequential selection, or more bluntly, survival of the stable.[^v1-c10-sequential] Astrobiologists have pushed the logic outward. On most worlds where life begins, they suggest, it fails to tame its planet quickly enough and dies out: a Gaian bottleneck. The worlds that keep life are those where it learned regulation early, which offers a possible answer, at the scale of the galaxy, to the old objection that there is no population of planets for selection to act on.[^v1-c10-bottleneck]
 
-"Planetary ecosystem" sounds like the kind of phrase consultants put on slides between stock photos of leaves. But here it's not a slogan; it's a literal description of a nervous system wrapped around a rock --- a web of cycles, flows, and feedbacks that, against considerable odds, keeps us all alive.
+The second is memory without a memory organ. Ecologists speak of ecological memory: the seed banks, fire-adapted cones, buried roots, soils and dead wood that a disturbed system inherits from its past, and which shape how it recovers.[^v1-c10-ecomemory] A forest that has burned many times comes back from a fire differently from one that hasn't. A group of evolutionary theorists has shown, in models, something stranger. When natural selection acts only on individual species, adjusting how strongly each competes with or helps the others, the community as a whole can come to behave like a simple neural network. Species that tend to occur together come to compete less, so they are more likely to occur together again. The community stores its past environments in the web of its interactions, recalls them from fragments and resists being pushed out of them, with no selection at the level of the community at all.[^v1-c10-ecolearn] It's roughly the rule Chapter 3 found strengthening the connections between neurons that fire together.
 
-If you peel back the poetry, you get a set of interlocking subsystems:
+The third is rhythm across scales. C. S. Holling, below, and his colleagues described ecosystems as cycling through growth, rigidity, collapse and renewal. After a collapse, the slower, larger levels pass their accumulated structure down to the faster, smaller ones, and now and then the small ones revolt against the large. They called the nested cycles panarchy, and named the two connections *remember* and *revolt*.[^v1-c10-panarchy]
 
--   **The Atmosphere** -- A thin, temperamental blanket of gases that regulates climate, moves energy around, and lets us breathe without first scheduling it.
+Not everyone reads the record kindly. The paleontologist Peter Ward answered Gaia with Medea, the mother in Greek myth who kills her children. Life, he argued, has repeatedly poisoned or frozen its own planet: the oxygen catastrophe, the Snowball Earths, the microbial belches behind several mass extinctions. On his reading, the stability we see is what's left over after life's self-destruction, not a sign of its wisdom.[^v1-c10-medea] Which reading is right is still open, which makes it a good place for a rabbit hole.
+<!-- End AI draft 2026-11-20. -->
 
--   **The Hydrosphere** -- All the water, everywhere: oceans, rivers, glaciers, clouds, groundwater. It ferries heat, carves landscapes, carries nutrients, and occasionally parks itself in your basement.
+## Alice, Down the Rabbit Hole: Everybody Has Won
 
--   **The Lithosphere** -- Crust and mantle, tectonic plates and mountain-building, soil formation and mineral cycling. The part of Earth that smolders, grinds, and very slowly rearranges the furniture.
+<!-- AI draft, 2026-11-20: Alice rebuilt on the author's premise (does Gaia, as a whole, learn something beyond its species?). The earlier Alice, on how life writes, is in chapter-10-before-2026-11-20.md. -->
 
--   **The Biosphere** -- Everything that is busy metabolizing something else: microbes, moss, mangroves, whales, you. Predator and prey, decomposer and primary producer, pollinator and parasite.
+*The twist, in one line: Gaia may learn without thinking, keeping in the rhythms of its living whole what no single genome holds, and if it does, the Anthropocene is a contest between a planet that learns slowly and a species that learns fast.*
 
--   **The Cryosphere** -- The frozen bits: glaciers, permafrost, ice sheets, sea ice. Our planetary thermostat dials, reflecting sunlight and storing old climates as if the planet kept its own backups on ice.
+Soaked from her own pool of tears, Alice and a crowd of wet animals need to get dry, and the Dodo proposes a Caucus-race. He marks out a rough circle ("the exact shape doesn't matter"), and everyone starts running when they like and stops when they like. After half an hour or so they're all dry, and the Dodo declares the race over. Who won? "Everybody has won, and all must have prizes."[^v1-c10-caucus] Nobody ran toward a finish line. The race dried them anyway.
 
--   **And now, the Anthroposphere** -- A late arrival: cities, farms, roads, data centers, shipping lanes, landfills, and the atmospheric smear of our emissions. The layer that insists it is separate from nature while being entirely embedded in it.
+That's the question I want to put to Gaia. Is it only the sum of its runners, the species and collectives that make it up, each pursuing its own life? Or does the whole deliver something more: a better spread of the sun's heat, steadier currents, gentler weather, ice in more forgiving places, buffers against shocks, a prize that belongs to no runner? This chapter has so far given Gaia a pen and paper. My conjecture is that, over a span of time this large, it may also have acquired something like a style: an emergent holism that learns from its failures and successes, its collapses and renewals, without anything resembling a mind.[^v1-c10-learning-wager]
 
-None of these systems runs in isolation. They form loops:
+The research above supplies the parts. Attrition removes the arrangements that destroy themselves. Memory lives in seed banks and soils. A community's web of interactions can store and recall its past. Put them together, over four billion years and five great extinctions, and the four questions this book has asked at every floor can be asked one floor higher, more speculatively than before.
 
--   Forests pull carbon from the air → stabilize climate → support rainfall → grow more forests.
+*What is possible* is the space of arrangements of the whole: which lineages, in what proportions, coupled how. *What is cheap* is whatever is easiest to keep. That isn't Occam's simplicity, exactly, but an economy of upkeep: an arrangement that holds the planet within bounds with less work, less wasted energy and fewer near-misses tends to outlast one that needs constant rescue, so the cheaper arrangements accumulate. *The sameness* is rhythm: the seasonal breath of the northern forests, the timing of blossoms and their pollinators, the salmon runs that bears and trees wait for, the shared beats countless lineages lock to. If Gaia has anything like weights, they're written in these timings and couplings, spread across genomes and food webs, the way a network's knowledge lives between its nodes rather than in any one of them. And *the break* is collapse. Each mass extinction wiped out most of the runners, but not the race. The survivors carried forward a great deal of how to run it: the cycles, the core enzymes Doolittle's song is played on, the partnerships between roots and fungi. Panarchy's *remember*, at the scale of eons.
 
--   Oceans absorb heat → redirect currents → shape storms → determine whether your town grows grapes or cacti.
+The forest at the western edge of my view in Coal Harbour was a small piece of this. It isn't the planet, and it doesn't hold the whole gamut of Gaia's variables, the deep ocean, the slow carbon cycle in the rocks, but it depends on all of them and shows the same habits in miniature. Salmon carry the ocean upstream; bears carry the salmon into the trees; fungi carry sugar and nitrogen among the roots; the trees breathe out water that falls again as rain. In the Amazon, the forest recycles so much of its own rainfall that it partly makes its own weather.[^v1-c10-flyingrivers] No tree intends any of it. The forest behaves as if it had learned to keep itself wet.
 
--   Soils host microbes → recycle nutrients → sustain crops → sustain civilizations → build the next layer of soil out of fallen civilizations.
+Now the wager. If Gaia is only the sum of its lives, there's no one to correct an offending species. There are only consequences, and they fall wherever physics sends them. If Gaia has this emergent holism, the whole tends, over time, to favor arrangements that keep it within bounds: an offending lineage is rolled over, or bent, or hemmed in by others that profit from its excess. Humans are the obvious offenders now. But there's a third possibility, and it's the one that keeps me up at night. Chapter 9 found that stories thicken by sinking into the floors beneath them. Ours have sunk into roads and genes and now into the planet's own paper: the carbon in the air, the plastic in the trenches, the plutonium in the sediments. If the stories below Gaia's, the economy above all, have become stronger than Gaia's own, then Gaia doesn't roll us over. We take Gaia down with us, and Medea wins the argument, with us as her latest instrument.
 
-For much of recent Earth history, these loops have hovered in a rough **dynamic equilibrium**: not a static Eden, but a self-adjusting garden. Kick one bit and the others lean in to steady it.
+Three astrobiologists have drawn the same fork in other words. A young technosphere, they argue, draws on its planet's systems in ways that may eventually work against the technosphere itself; a mature one joins those systems and coevolves with them, the way the biosphere itself once matured into a force that helped keep its planet habitable.[^v1-c10-technosphere] Whether ours matures isn't something Gaia will decide on our behalf. Gaia learns at the speed of generations and eons. We learn at the speed of seasons. That's the one advantage we have, and so far we've mostly spent it writing faster.
 
-Until we started kicking many bits at once.
+The conjecture makes predictions. Communities that have run the same race together for a long time should recover from disturbance better than newly assembled ones, and faster from a kind of disturbance they've met before. Removing a long-coupled partner, salmon from a coastal forest, should cost the system more than its share of the biomass would suggest. And at the largest scale, stabilizing feedbacks should turn up in the record more often than chance and attrition alone would leave them. Each is a measurement, not a faith. None of them makes Gaia a mind. It may learn; it can't think about what it has learned. And who keeps the rules of a commons that nobody designed is a question this book will carry into Volume II.
+<!-- End AI draft 2026-11-20. -->
 
-Warm the atmosphere, acidify the oceans, simplify ecosystems, pave over wetlands, deforest watersheds --- and the loops begin to misbehave. Carbon sinks flip into sources. Forests that once cooled become kindling. Ice that once reflected light liquefies, darkens, and warms. What looked like a homeostatic mesh starts to look like a nervous breakdown.
+## The Living Mesh
 
-And then there are the **cross-layer symptoms** --- things like pandemics.
+The word *ecosystem* is younger than you might think. The British ecologist Arthur Tansley coined it in 1935, insisting that living things and their physical surroundings had to be understood as a single system, not a set of organisms sitting on a stage.[^v1-c10-tansley] Seven years later, a young ecologist named Raymond Lindeman, studying a small lake in Minnesota, showed how to follow energy through such a system: from sunlight to algae, algae to the creatures that graze on them, grazers to predators, with most of the energy lost as heat at each step, which is why there are usually far fewer large predators than their prey.[^v1-c10-lindeman] An ecosystem, seen this way, is a metabolism, the same kind of dissipative structure Chapter 6 found in industry, running on sunlight.
 
-### Pandemics: Ecological Contagion as System Failure
+Some parts of that metabolism matter far more than their numbers suggest. In the 1960s, the ecologist Robert Paine spent years on a stretch of rocky shore at Mukkaw Bay, in Washington State, prying purple sea stars off the rocks and throwing them into the sea. Without the sea stars, mussels took over, crowding out most of the other species; the community collapsed from fifteen species to eight.[^v1-c10-paine] Paine called the sea star a keystone species, after the wedge-shaped stone at the top of an arch: remove it, and everything falls. Removing predators can unravel a system from the top down, a pattern called a trophic cascade. The most famous example came in 1995, when wolves were returned to Yellowstone, the park I'd driven through on my way to Los Angeles with Patrick's boombox. By hunting and frightening the elk, the wolves let streamside willows and aspens recover in places, which brought back beavers and songbirds.[^v1-c10-wolves] The full story has turned out to be more tangled than the popular version; elk numbers, weather and other predators all played parts. But the principle holds: in a living system, the most important actors are not always the most numerous.
 
-Pandemics are often treated as medical stories with political side effects. They are, in fact, ecological stories with medical plot twists.
+The Pacific Northwest has its own keystone, and it swims. Every autumn, salmon return from the ocean to the streams where they hatched, spawn and die. Bears catch them and carry them into the forest, eating the best parts and leaving the rest, and the carcasses feed the trees. Researchers in British Columbia, including Thomas Reimchen, have found nitrogen from the ocean in the wood of streamside trees, and evidence that trees near salmon streams grow faster.[^v1-c10-salmon] The forest is fertilized by the sea, carried uphill by fish and bears. The famous old forests of the coast are partly made of salmon.
 
-They thrive on frayed boundaries:
+Underground, there may be another network. The forest ecologist Suzanne Simard, working in British Columbia, found evidence that trees are linked by fungal threads in the soil, mycorrhizal networks through which carbon and nutrients can pass from tree to tree, even between species.[^v1-c10-simard] The idea, popularized as the "wood wide web," captured the public imagination: mother trees nurturing their seedlings, forests as cooperative communities. A 2023 review cautioned that some of the strongest claims rest on thinner evidence than their fame suggests, and that much of what passes through the fungi may serve the fungi.[^v1-c10-karst] The honest picture is a forest more connected than we once believed, and less sentimental than we'd like.
 
--   **Deforestation and habitat loss** push wild species closer to farms and cities, raising the odds that a virus will jump from bat or primate into the human supply chain.
+What keeps such a mesh going when it's disturbed? The ecologist C. S. Holling drew a distinction in 1973 that has shaped the field ever since. Some systems are resilient in the engineering sense: they bounce back quickly to the same state. Others are resilient in the ecological sense: they absorb shocks, change and reorganize while keeping their essential functions.[^v1-c10-holling] A tightly managed monoculture can look efficient and stable right up until it collapses; a messy, diverse forest can lose a great deal and still be a forest. It's Chapter 6's robust-yet-fragile systems seen from the living side, and it holds a lesson for every system on our ladder: diversity is not decoration; it's insurance.
 
--   **Industrial farming** creates dense, stressed populations of livestock --- ideal incubators for rapid viral evolution.
+## Gaia, and the Temptation of Myth
 
--   **Global travel and trade** turn what would once have been a local brushfire into a global chain reaction within one or two incubation periods.
+In the 1960s, the chemist James Lovelock was working with NASA on how to detect life on Mars. His answer was startling in its simplicity: you wouldn't need to land; you could read the planet's atmosphere. A dead world settles toward chemical equilibrium. A living one keeps its air in a strange, improbable mixture, like Earth's oxygen and methane, gases that should react and vanish, constantly replenished by life. Earth's atmosphere, he concluded, is not just an environment for life; it's partly a product of life, maintained by it.[^v1-c10-lovelock2] With the microbiologist Lynn Margulis, whose symbiosis we met in Chapter 2, he proposed that life and its environment form a single self-regulating system, which, at the novelist William Golding's suggestion, he named after the Greek goddess of the Earth: Gaia.[^v1-c10-gaia]
 
--   **Biodiversity loss** strips away natural buffers. In complex ecosystems, pathogens often hit dead ends. In simplified, overused ones, they find express lanes.
+The name was a gift and a curse. It made the idea famous, and it invited mysticism. Biologists such as Ford Doolittle and Richard Dawkins objected that a planet can't evolve its own regulation, because there's no population of planets for natural selection to choose among.[^v1-c10-critics] Lovelock answered with a toy model he built with Andrew Watson, called Daisyworld: an imaginary planet with only black and white daisies, in which the daisies' competing effects on how much sunlight the planet absorbs keep its temperature stable over a wide range of solar warming, with no foresight or purpose at all.[^v1-c10-daisyworld] Regulation, the model showed, can emerge from simple feedback, without anyone designing it. Rerun today on a laptop, it still draws the same broad plateau.[^v1-c10-daisysim]
 
-COVID-19 didn't happen *despite* our global mesh; it rode on it. It was less a bolt from the blue than a systems audit that came back with "see me after class" scrawled in red ink.
+<!-- AI draft, 2026-11-20. -->![Daisyworld holds its temperature. In an original run of Watson and Lovelock's model, a bare planet warms steadily as its star brightens, while a planet with black and white daisies jumps to a habitable temperature and stays there across most of the range, black daisies giving way to white, until the star outruns them. No daisy aims at anything; the regulation is a side effect of growth.](assets/10-chapter/daisyworld.svg){#fig-v1-c10-daisy width=95% fig-alt="Upper panel: planet temperature against the star's brightness. A dashed line for the bare planet rises from about minus 9 to about 69 degrees Celsius. A solid line for the planet with daisies jumps to about 24 degrees near brightness 0.71, stays between about 19 and 29 degrees until about 1.55, then jumps up to the bare line. Lower panel: black daisies cover most of the surface at low brightness and decline; white daisies rise and dominate at high brightness; both vanish beyond 1.55."}<!-- End AI draft 2026-11-20. -->
 
-So when we talk about "Earth's health," we are not reaching for metaphor. We're talking about the same structural reality that supported every chapter before this: biology, psychology, society, industry, economics, politics --- all contingent on a planetary operating system whose parameters we are now jostling.
+Scientists now tend to distinguish a weak Gaia from a strong one. Weak Gaia, the claim that life profoundly shapes Earth's air, oceans and climate through feedback loops, is mainstream science, the foundation of what's now called Earth system science. Strong Gaia, the claim that the whole planet is a single organism that regulates itself for the benefit of life, is much more contested; the geologist Toby Tyrrell has argued that Earth's long habitability owes as much to luck as to regulation.[^v1-c10-tyrrell] This book stands with the weak version, and with a modest addition of its own. Whether or not Gaia regulates itself for life, it writes a story, in the sense of this chapter's rabbit hole: a record, kept by living feedback, of what has worked and what hasn't, which every later story, including ours, has to be written inside.
 
-You can draw a border around a country.\
-You cannot draw a border around a climate, a virus, or an ocean current.
 
-To defend the planetary ecosystem, then, is not environmental sentimentality. It is civilizational self-preservation. Before we argue about how to save it, we should understand where it came from, how long it's been tuning itself --- and what it means to crash it.
+## Our Stories in Gaia's Paper
 
-Which brings us to time. Deep time.
+In February 2000, at a scientific conference in Mexico, the Nobel-winning atmospheric chemist Paul Crutzen grew impatient with colleagues who kept describing the present as the Holocene, the warm, stable epoch that began after the last ice age. "We're not in the Holocene anymore," he blurted out, and improvised a new name: the Anthropocene, the age of humans.[^v1-c10-crutzen] The word spread far faster than the science behind it could be settled.
 
-## How Earth Keeps Time --- From Deep Ages to the Anthropocene
+The question was a precise one: has humanity changed the planet enough to leave a distinct layer in the rock, as asteroids and ice ages have? Geologists who looked found plenty of candidates. Carbon dioxide in the air has risen from about 280 parts per million before industrialization to more than 420 today, a level the planet hasn't seen in millions of years, recorded in ice, sediments and coral.[^v1-c10-co2] Plastics now turn up in sediments on every continent and in the deepest ocean trenches. The atmospheric nuclear tests of the 1950s and early 1960s scattered a thin layer of plutonium across the globe, a signal that will remain readable in the rocks for a very long time. Even the humble broiler chicken, bred into a creature with a distinctive skeleton and killed by the tens of billions every year, has been proposed as a fossil marker of our age.[^v1-c10-chicken] In 2023, a working group of scientists proposed that the Anthropocene be made a formal epoch, beginning in the early 1950s, with its reference point in the layered sediments of Crawford Lake, Ontario.[^v1-c10-awg]
 
-Human history is fond of centuries and millennia: tidy, decimal-friendly chunks that fit on timelines and in textbooks. Earth, being older and less concerned with our scheduling needs, keeps time in eras and epochs, bookmarked by catastrophe.
+In March 2024, the geologists' governing committee voted the proposal down. The vote rejected that particular starting line and formal epoch; some geologists favor an ongoing *event*, a transformation whose beginnings fall at different times in different places.[^v1-c10-vote] I find the verdict oddly fitting. Humanity has changed the planet enough to leave its mark in Gaia's paper; the argument was over where to begin a formal chapter, not whether the mark was real. In this book's terms, our narrower stories, the economy above all, have begun writing in a script the planet keeps. Gaia's story is the paper the human stories are written on, and for most of history the human stories wrote lightly. Now we press hard enough to show through.
 
-If you roll the planet's history out as a single very long scroll, a few chapter headings stand out.
+## The Feedback in the Machine
 
-### A Crash Course in Deep Time (Without the Exam)
+The physics of climate change was understood long before its consequences arrived. In the 1820s, the French mathematician Joseph Fourier realized that Earth is warmer than it should be, given its distance from the sun, and suspected the atmosphere was trapping heat. In 1859, John Tyndall showed in his laboratory that carbon dioxide and water vapor absorb heat radiation. In 1896, the Swedish chemist Svante Arrhenius calculated, by hand, that doubling the carbon dioxide in the air would warm the planet by several degrees.[^v1-c10-arrhenius] The principle is simple: sunlight passes through the air and warms the ground; the ground radiates heat back out as infrared light; greenhouse gases absorb some of that infrared and send part of it back down. Add more of the gases, and the planet holds more heat until it warms enough to restore the balance.
 
--   **Precambrian** (Hadean, Archean, Proterozoic) -- The everything-before chapter. Planets cooling, crust forming, oceans condensing, single-celled life muddling through billions of experiments in "how to exist."
+In 1958, the chemist Charles David Keeling began measuring carbon dioxide on the side of a Hawaiian volcano, far from any city. His curve has climbed every year since, wobbling with the seasons as the Northern Hemisphere's forests breathe in each summer and out each winter: the planet breathing, and the breaths getting heavier.[^v1-c10-keeling] By now, Earth has warmed by roughly 1.3 degrees Celsius since the late nineteenth century, and 2024 was the first calendar year on record to average more than 1.5 degrees above that baseline.[^v1-c10-warming]
 
--   **Paleozoic** -- The "let's try complexity" era. Trilobites, early fishes, amphibians, forests. Life crawls out of the sea and starts landscaping.
+What turns a simple physical effect into a planetary danger is feedback, the grammar of Gaia's story. Some feedbacks amplify warming. Warmer air holds more water vapor, itself a greenhouse gas. Melting ice exposes darker ocean and land, which absorb more sunlight, which melts more ice. Thawing permafrost releases carbon that has been frozen for thousands of years. Other feedbacks dampen warming, like the extra carbon plants absorb as carbon dioxide rises, but the dampers are weakening: forests that burn or dry out stop being sinks and become sources. Some parts of the system may also have tipping points, thresholds beyond which they shift into a new state that's hard or impossible to reverse: the great ice sheets of Greenland and West Antarctica, the Amazon rainforest, the ocean currents that carry heat across the Atlantic. A major assessment in 2022 concluded that several of these could be triggered within the range of warming the world is now heading toward.[^v1-c10-tipping] It's Chapter 6's robust-yet-fragile systems at the scale of a planet: a climate that absorbed centuries of small pushes, and may not absorb the next one gracefully.
 
--   **Mesozoic** -- The age of dinosaurs and their associates. Reptiles rule, birds improvise, flowering plants arrive late but in style.
+## The Planet's Operating Limits
 
--   **Cenozoic** -- The age of mammals, ice ages, and eventually us. Call it the "What if the side characters took over?" era.
+In 2009, a team led by the Swedish scientist Johan Rockström tried to define the conditions under which human civilization has flourished, the "safe operating space" of the Holocene, by identifying nine planetary boundaries: climate change, the loss of biodiversity, the disruption of the nitrogen and phosphorus cycles, land use, freshwater use, ocean acidification, ozone depletion, air pollution and novel chemicals such as plastics.[^v1-c10-boundaries] Crossing a boundary doesn't mean instant collapse; it means leaving the conditions we know are safe and entering a zone of rising risk. The first full assessment of all nine, in 2023, found that six had already been crossed. By 2025, a seventh, ocean acidification, had joined them.[^v1-c10-boundaries2]
 
-Between these broad sweeps are **punctuation marks** --- mass extinctions where the story doesn't just turn a page; it rips out whole chapters.
+One boundary tells a hopeful story, and it's worth dwelling on, because it's proof that the planet can be listened to. In the 1970s, scientists discovered that chemicals called CFCs, used in refrigerators and aerosol cans, were destroying the stratospheric ozone that shields life from ultraviolet radiation. In 1985, British researchers announced a hole in the ozone over Antarctica. Within two years, the world's nations signed the Montreal Protocol, phasing out the chemicals responsible, and every country in the world eventually ratified it. The ozone layer is slowly healing, on track to recover by around the middle of this century.[^v1-c10-montreal] It remains the most successful environmental agreement ever made: a case where science spoke, governments listened and an economy adjusted, before the damage became irreversible.
 
-### The Five Big Rewrites
+## Governing the Commons We Share
 
-There have been many extinction events, but five qualify as the planet's major "hard resets":
+The climate, the oceans, the ozone layer and the orbits around Earth are commons in exactly Hardin's sense: resources everyone can use and no one owns, open to overuse because each user gains the benefit while sharing the cost. Chapter 7 met Elinor Ostrom's answer, that communities can govern commons well by rules of their own making. The planet's commons are the hardest test of that answer, because the community is all of humanity, and some of its members haven't been born.
 
-1.  **End-Ordovician** -- Marine life gets clobbered, likely by rapid climate swings linked to glaciation and sea-level changes. The ocean misplaces most of its cast.
+The record is mixed. Montreal worked. The Paris Agreement of 2015 committed nearly every country to holding warming well below two degrees, and pursuing 1.5, but left each country to set its own targets, which so far fall short.[^v1-c10-paris] In 2023, after two decades of negotiation, nations agreed on a treaty to protect biodiversity on the high seas, the two-thirds of the ocean beyond any country's control.[^v1-c10-highseas] And above us, a new commons is filling up: tens of thousands of satellites and millions of fragments of debris, raising the risk of what the NASA scientist Donald Kessler described in 1978, a cascade of collisions, each creating debris that causes more.[^v1-c10-kessler] The planetary commons need the same things this book has found in every other: shared rules, monitoring, graduated sanctions and a sense among the users that they belong to something larger than their own interests. The difference is the scale, and the slowness of the feedback, which arrives long after the decisions that caused it.
 
-2.  **Late Devonian** -- Reef systems and many fish lineages collapse. Complex life in the seas nearly fails its progress report.
+## The Price the Ledger Forgot
 
-3.  **Permian--Triassic ("The Great Dying")** -- Around 90--95% of species vanish, possibly courtesy of massive volcanic eruptions, runaway greenhouse effects, ocean anoxia, and other symptoms of a planet in full metabolic crisis.
+In 2006, a year after I arrived in Vancouver, the British economist Nicholas Stern published a report for his government that called climate change "the greatest market failure the world has ever seen."[^v1-c10-stern] He meant it in the technical sense of Chapter 7. A price is a compressed memory, and the price of fossil fuels had never included the cost their emissions impose on everyone else, now and later. The economy's one-dimensional memory had forgotten the river, and the river was now flooding.
 
-4.  **Triassic--Jurassic** -- Another reshuffling of life; archosaurs and early dinosaurs rise as others falter.
+Some economists have tried to build economics on different foundations. Herman Daly argued for a steady-state economy, one that provides for human needs within the physical limits of the planet rather than growing without end.[^v1-c10-daly] Kate Raworth drew the idea as a doughnut: an inner ring of social foundations, the minimum everyone needs to live with dignity, and an outer ring of ecological ceilings, the planetary boundaries. The safe and just space for humanity is the doughnut itself, between the two.[^v1-c10-raworth] It's a simple picture with a radical implication. The goal of an economy isn't to grow, but to keep everyone between the floor and the ceiling. In this book's terms, the economy's story has to be rewritten so that it fits inside Gaia's, as a balance between human well-being and planetary limits, rather than a story that treats the planet as an infinite resource and an infinite dump.
 
-5.  **Cretaceous--Paleogene** -- The famous one. An asteroid (plus a bad run of volcanism) wipes out the non-avian dinosaurs and a lot of supporting biodiversity. Mammals inherit the stage.
+## Our Adopter Story
 
-Each of these is visible in the rock record as an abrupt change in fossils and chemistry --- a sharp line where one ecological order ends and another, thinner one begins.
+Not all human cultures stopped listening to Gaia's story. Many Indigenous peoples, including the First Nations of the coast where I lived, have long understood themselves as part of the living system rather than masters of it, with obligations to the salmon, the cedar and generations not yet born. On Haida Gwaii, off BC's northern coast, the Haida Nation and the Government of Canada have jointly managed the Gwaii Haanas protected area since 1993, an agreement in which both sides set aside their disagreement over sovereignty without surrendering their claims in order to care for the land together.[^v1-c10-haida] In 2017, New Zealand passed a law recognizing the Whanganui River as a legal person, with its own rights and guardians, honoring the Māori understanding that the river is an ancestor.[^v1-c10-whanganui]
 
-For most of the book so far, we've been talking about **upheavals** in human systems: riots, wars, disasters, personal collapses. Here, the planet demonstrates it invented the genre long before we started writing memoirs.
+In the language of this chapter, these are stories written to fit inside Gaia's, rather than on top of it. Most of the modern world's stories were not. As agriculture, industry and markets carried us out of the natural lines our ancestors lived within, the stories we tell about the environment became something else: not part of Gaia's story, but our mirror held up to it. Environmentalism, conservation and climate policy are what I'd call our adopter story, the story we write to adapt ourselves back into a system we've outgrown in our heads but never outgrown in our bodies. The ecologist Aldo Leopold put its ethic in a single sentence in 1949: an action is right when it tends to preserve "the integrity, stability, and beauty of the biotic community."[^v1-c10-leopold] It's Chapter 9's moral circle, widened to include the community of life.
 
-### The Sixth Extinction and the Human Thumbprint
+An adopter story is necessary, and it isn't enough. It's still a human story, written in human time, and Gaia's story is written in a slower hand and a larger script. How we might write a story that truly fits between the two, one that can sense as widely as the planet and act with the care of a constitution, is the question this volume has been edging toward, and one that Volume III will take up as design.
 
-Now we arrive at the uncomfortable part: the sense, argued by many biologists, that we are living through a **sixth mass extinction**, one where the asteroid is us.
 
-The indicators are familiar:
+## Postcards from English Bay
 
--   Species are disappearing at **100--1,000 times** the background rate.
+Paradise, I learned, also has administrative requirements. Around the turn of 2010, a few things came apart at once. My contract had ended the summer before, right after I'd finished training the offshore team that would replace me, and the next job took months to find while the American economy limped out of its crash. And my wife and I decided to part. I sold the apartment with the inlet view, the dream home we had searched so long to find, and crossed downtown to the other shore of the peninsula, to an apartment in the West End facing English Bay. Divorce paperwork, condo paperwork, therapeutic paperwork: Eden, it turns out, also accepts PDF submissions. Once the dust settled, I married myself to nature instead. A quieter union. A cheaper one.
 
--   Habitats are being fragmented and erased.
+For nearly a decade, I lived as people do in postcards. I watched fireworks from my living room. I avoided travel, because why fly to a beach when one is already rejecting your recycling bin? From that window and its balcony, the city performed for me, year after year: Olympic torch runners, marathons, the New Year's Day polar bear swimmers plunging into the bay, boats and, once, a whale; a pipeline protest; sunsets that took their time. Every summer, the Pride parade passed beneath my balcony, and one year the prime minister walked by with his children, just a mezzanine and a ground floor below me, trusting a whole street of balconies like mine.
 
--   Climate is shifting faster than many complex ecosystems can adapt.
+That winter brought the Olympics, and the city switched into a different mode. Software engineers have a practice called blue-green deployment, the one Chapter 8 borrowed for my move north: you run two copies of a system and shift the traffic from one to the other, so the switch happens without anyone noticing. Vancouver, whose colors are blue and green anyway, seemed to do exactly that. Overnight, the city was rerouted: different transit schedules, different crowds, an organizing layer laid over everything. There were shadows. A young luger from Georgia died in a training run on the day of the opening ceremony, and Cypress Mountain had so little snow that it had to be trucked and flown in, in a February that may have been the climate's first word to the Games.[^v1-c10-olympics] My own season was subdued, still recovering from the year behind it. But between work and paperwork, I roamed the city in its festival mode, and it made me forget my inner weather. The ceremony I valued most was the opening of the Paralympic Games, whose athletes' grit made my own small troubles look properly small. Then the Games ended, the traffic switched back to the everyday city, and my life, too, settled into its old blue and green rhythms.
 
--   Invasive species hitch rides on our ships, planes, and supply chains, often overwhelming native communities.
+A year later, I watched the same downtown riot after the Stanley Cup final, cars burning a few blocks from the city's living room. It reminded me that Chapter 9's thin ice runs under every city, even the polite ones. And then, for most of a decade, paradise went on being paradise, and I went on believing I had moved into the world's operating manual and skipped straight to the "optimal settings" page.
 
-Unlike previous mass extinctions, this one is driven not by a single geophysical calamity, but by a distributed pattern of habits, infrastructures, and economic logics --- the very things we praised in earlier chapters as progress.
+## A Mother Carrying Her Calf
 
-Geologically speaking, we are writing a new line in the strata: a thin band of plastics, fly ash, fertilizer signatures, radioactive isotopes, and missing biodiversity. Future stratigraphers (if any) will be able to point at our layer and say, with scientific understatement, "Something happened here."
+In the summer of 2018, a killer whale in the waters near Victoria gave birth to a calf that lived only a short time. Then, for seventeen days and more than a thousand miles, she carried its body, pushing it ahead of her through the water, refusing to let it go, while people around the world followed her journey.[^v1-c10-orca] She belonged to the Southern Residents, an endangered population of orcas whose main food, Chinook salmon, has been declining for decades, as dams, lost habitat and warming rivers and seas have taken their toll. Her calf was born into a family that was starving.
 
-### Enter the Anthropocene
+That was the summer my parents bought a house in Calgary and packed up their home in the Interior to move east. Officially, it was "to be closer to services." Unofficially, it was "to be closer to me." Emotionally, it was an APN, an Aging Parent Notification: the letter no child wants, and every child eventually receives. I carried the news that summer the way she carried her calf, refusing, for a while, to let it go. Their move set off eight months of quantum entanglement: a life smeared between two cities like a probability cloud, laptop in Calgary, heart in Vancouver, identity in airport passenger screening. Moral physics doesn't allow remote caregiving as a stable equilibrium. By April 2019, the wave function collapsed. I packed my life into a moving truck and pointed it east.
 
-This is the backdrop against which the term **"Anthropocene"** was proposed --- not just as a catchy label, but as a claim that humans have become a *geologic* force.
+The truck, like me, wasn't rated for that emotional payload. The Porsche, on the other hand, was, and dutifully followed, carving through the Rockies like a reluctant scalpel, the M96 engine burning its own little patch of oil-sand penance as it climbed.
 
-The argument goes roughly like this:
+Moving to Calgary was one of the saddest days of my life, my second exodus, just like leaving Seattle two decades earlier. Paradise was sending me away a second time. Leaving it felt wasteful, senseless, as if tearing down a forest, draining a sea, burning a meadow, simply because one must. Within weeks, another kind of storm would arrive, but that one belongs to the next chapter.
 
--   In the **Holocene** (the last \~11,700 years), Earth's climate was relatively stable. This allowed agriculture, which allowed cities, which allowed everything else in this book.
+## The Upheaval: The Paradise That Left Me
 
--   In the **Anthropocene**, human activity --- fossil-fuel burning, land-use change, industrial chemistry, nuclear testing, global trade --- now rivals rivers, glaciers, and tectonics in its capacity to reshape the planet.
+And then the biblical part began, not for me, but for the place I had loved. Within months, British Columbia became a pop-up edition of the Book of Revelation.
 
--   The evidence shows up in:
+The plague arrived first. COVID emptied the seawall I'd walked a thousand times. Cafés shuttered. Chinatown hushed. The city shrank into masks and caution tape.
 
-    -   CO₂ and methane spikes locked in ice cores.
+Then came the fire. In late June 2021, a heat dome settled over the Pacific Northwest like a lid on a pot. In the Interior town of Lytton, not far from the highways I'd driven so often to my parents, the thermometer reached 49.6 degrees Celsius, the hottest temperature ever recorded in Canada. The next day, the town burned to the ground in a single afternoon. In British Columbia alone, more than six hundred people died of the heat, many of them alone in apartments like the one I'd just left.[^v1-c10-heatdome] Scientists concluded that such heat would have been virtually impossible without human-caused warming.
 
-    -   Global layers of concrete, aluminum, and plastic.
+Then came the smoke. Week-long orange skies. The air tasting like a campfire that regretted its decisions. Sunsets that looked as if someone had installed a Halloween filter on the sky.
 
-    -   A worldwide dusting of radionuclides from mid-20th-century weapons tests.
+Then came the water. That November, atmospheric rivers poured months of rain onto the province in days, flooding farmland, washing out highways and isolating towns; the Trans-Canada Highway disappeared under a brown, churning sea, and Vancouver was briefly cut off by road from the rest of the country.[^v1-c10-floods]
 
-    -   A biosphere dominated, in sheer biomass, by humans and our domesticated satellites (cattle, chickens, crops) rather than wild megafauna.
+Wind had its turn too. A bomb cyclone hurled itself at the coast, ripping at the tranquility that had once defined the region.[^v1-c10-wind]
 
-When exactly this "epoch" begins is debated:
+This wasn't one event. It was a stack trace of cascading system failures. I had left paradise in April 2019. By the end of 2021, paradise had started leaving itself.
 
--   Early agriculture?
+The Year of the Gun in Toronto had shown me civilization's fragility. This showed me something deeper: the fragility of Earth's patience. Nature is balanced like a tightrope, not a table, and we had been dancing on it wearing cleats. The monster of this chapter wasn't the fire, the flood or even the virus. It was scale: the mismatch between the planetary systems we live inside and the tools, politics and worldviews we use to manage them. We were running a planetary operating system on firmware written for bands of a hundred and fifty. And Gaia, which had been writing quietly for a very long time, had started writing in capital letters.
 
--   The Columbian Exchange (1492 onward)?
+## Our Second Atmosphere
 
--   The steam engine and industrial revolution?
+If the Earth was showing me its limits, the digital world was showing me its ambitions. Clouds used to be weather. Now they were infrastructure: vast networks of data centers where our information lives, our economies run and our intelligence is computed. As Vancouver's physical skies filled with smoke, humanity retreated into a second sky of silicon, server winds and atmospheric networks. It has its own metabolism, drawing energy and water in and shedding heat out, and its own ecosystem of machines. The next interlude asks the question the smoke left hanging: if the Earth is burning while the Cloud is rising, where does civilization really live?
 
--   The "Great Acceleration" after 1945, when population, GDP, emissions, and consumption all hockey-sticked at once?
+<!-- SOURCE NOTES: from memory unless linked; verify each before print. -->
+<!-- Source audit, 2026-11-20: checked and linked in work/volume-1-drafting/pair-10-fable-adoption-2026-11-20/SOURCE_AUDIT.md; unresolved edition/quotation items remain explicit there and in the Lovelock note. -->
 
-But the precise start date is less important than the **shift in role** the word encodes. We are no longer just a species *within* ecosystems. We are acting as ecosystem engineer, demolition crew, and unreliable landlord, all at once.
+[^v1-c10-lovelock]: Attributed to James Lovelock. The first sentence is quoted in Donald J. Johnston’s editorial in *OECD Observer* 2001/3–4, [“Sustainable planet: Will the dance go on?”](https://www.oecd.org/content/dam/oecd/en/publications/reports/2001/06/oecd-observer-volume-2001-issue-3-4_g1ghg146/observer-v2001-3-en.pdf). The original source and exact wording of the second sentence remain to be located before print.
 
-Some critics say "Anthropocene" is too gentle, too democratic. They suggest alternatives:
+[^v1-c10-katrina]: Hurricane Katrina made landfall on the Gulf Coast on 29 August 2005; levee failures flooded about 80 percent of New Orleans. [Source](https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf).
 
--   **Capitalocene** -- emphasizing capitalist extraction and inequality.
+[^v1-c10-windstorm]: The windstorm of 15 December 2006 damaged about 41 hectares of Stanley Park and felled an estimated 10,000 trees. [Source](https://vancouver.ca/parks-recreation-culture/stanley-park-restoration.aspx).
 
--   **Plantationocene** -- focusing on colonial agriculture and slavery as structural drivers.
+[^v1-c10-beetle]: British Columbia's mountain pine beetle epidemic, which peaked in the mid-2000s, affected some 18 million hectares and killed more than half of the province's merchantable pine by volume. Warmer winters, which no longer reliably reached the sustained cold that kills overwintering larvae, are a principal factor. [Source](https://engage.gov.bc.ca/govtogetherbc/engagement/special-committee-on-timber-supply-results/).
 
--   **Technocene** -- foregrounding our technological mediation of everything.
+[^v1-c10-savanna]: Gordon H. Orians, "Habitat selection: general theory and applications to human behavior" (1980), in J. S. Lockard (ed.), *The Evolution of Human Social Behavior*; Jay Appleton, *The Experience of Landscape* (1975), on "prospect and refuge." These hypotheses remain debated.
 
-Each name shifts the blame slightly, like a family argument about who left the stove on. But they all agree on one thing: this isn't just about the weather. It's about power, responsibility, and design.
+[^v1-c10-ice]: The EPICA Dome C ice core from Antarctica extends back about 800,000 years; see Dieter Lüthi et al. (2008), *Nature* 453: 379–382. [Source](https://doi.org/10.1038/nature06949).
 
-In the language of this book, the Anthropocene is what happens when all eleven arrows of human endeavor overshoot the target at once --- and hit the planetary backdrop instead.
+[^v1-c10-tansley]: A. G. Tansley, "The Use and Abuse of Vegetational Concepts and Terms" (1935), *Ecology* 16(3): 284–307. [Source](https://doi.org/10.2307/1930070).
 
-From here, we can zoom back in and ask:\
-What are the concrete markers of this human epoch?\
-What does our footprint look like in carbon, plastic, cities, and law?
+[^v1-c10-lindeman]: Raymond L. Lindeman, "The Trophic-Dynamic Aspect of Ecology" (1942), *Ecology* 23(4): 399–417, based on his study of Cedar Bog Lake, Minnesota. [Source](https://doi.org/10.2307/1930126).
 
-That's where we turn next, to civilization's footprints and climate's feedbacks --- not as abstract charts, but as the monster we've carved into the Earth itself.
+[^v1-c10-paine]: Robert T. Paine, "Food Web Complexity and Species Diversity" (1966), *American Naturalist* 100(910): 65–75; "A Note on Trophic Complexity and Community Stability" (1969), *American Naturalist* 103(929): 91–93. [Source](https://doi.org/10.1086/282400).
 
-## Civilization's Footprint --- Markers of the Human Epoch
+[^v1-c10-wolves]: William J. Ripple and Robert L. Beschta, "Trophic cascades in Yellowstone: The first 15 years after wolf reintroduction" (2012), *Biological Conservation* 145: 205–213; Kristin N. Marshall, N. Thompson Hobbs and David J. Cooper, ["Stream hydrology limits recovery of riparian ecosystems after wolf reintroduction"](https://doi.org/10.1098/rspb.2012.2977), *Proceedings of the Royal Society B* 280 (2013): 20122977, found that reducing browsing alone did not restore willow communities where hydrology had changed.
 
-By the time you get to the Anthropocene in the geologic playlist, the soundtrack changes. The last few hundred million years were scored by plate tectonics, volcanoes, and the occasional asteroid DJ. Then, suddenly, there's a new instrument blaring over everything: us.
+[^v1-c10-salmon]: T. E. Reimchen et al., "Isotopic evidence for enrichment of salmon-derived nutrients in vegetation, soil, and insects in riparian zones in coastal British Columbia" (2003), *American Fisheries Society Symposium* 34: 59–69. [Source](https://www.sfu.ca/~ianh/geog315/readings/Reimchen.pdf).
 
-To live in the Anthropocene is to wake up inside a museum of our own making --- a biosphere turned archive. Our cities, devices, diets, and wars have become sediment, signal, and scar on the planetary body. But what, exactly, are the footprints we're leaving for some future geologist (or bemused alien intern) to puzzle over?
+[^v1-c10-simard]: Suzanne W. Simard et al., "Net transfer of carbon between ectomycorrhizal tree species in the field" (1997), *Nature* 388: 579–582; Suzanne Simard, *Finding the Mother Tree* (2021). [Source](https://doi.org/10.1038/41557).
 
-This section is our quick tour of the exhibit: the measurable markers of the human epoch.
+[^v1-c10-karst]: Justine Karst, Melanie D. Jones and Jason D. Hoeksema, "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests" (2023), *Nature Ecology & Evolution* 7: 501–511. [Source](https://doi.org/10.1038/s41559-023-01986-1).
 
-### 1. The Carbon Signature --- Atmosphere as Ledger
+[^v1-c10-holling]: C. S. Holling, "Resilience and Stability of Ecological Systems" (1973), *Annual Review of Ecology and Systematics* 4: 1–23. [Source](https://doi.org/10.1146/annurev.es.04.110173.000245).
 
-If Earth had a balance sheet, the Keeling Curve would be the red ink.
+[^v1-c10-lovelock2]: James Lovelock, "A Physical Basis for Life Detection Experiments" (1965), *Nature* 207: 568–570. [Source](https://doi.org/10.1038/207568a0).
 
-Since 1958, a lonely observatory on Mauna Loa has been quietly inhaling air and counting CO₂ molecules. The resulting graph --- that now-iconic sawtooth climb from \~280 ppm before industry to well over 400 ppm today --- is the Anthropocene's heartbeat monitor.
+[^v1-c10-gaia]: James E. Lovelock and Lynn Margulis, "Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis" (1974), *Tellus* 26(1–2): 2–10; James Lovelock, *Gaia: A New Look at Life on Earth* (1979). [Source](https://doi.org/10.3402/tellusa.v26i1-2.9731).
 
-For hundreds of thousands of years, carbon cycled between atmosphere, ocean, soil, and forest in a slow, almost courteous conversation. Then we dug up a few hundred million years' worth of fossilized sunlight, set it on fire, and called it "growth."
+[^v1-c10-critics]: W. Ford Doolittle, "Is Nature Really Motherly?" (1981), *CoEvolution Quarterly* 29: 58–63; Richard Dawkins, *The Extended Phenotype* (1982).
 
-Add methane (CH₄) from livestock and leaky gas fields, plus nitrous oxide (N₂O) from fertilizers, and we've quietly hacked the planet's radiative balance. More energy comes in than goes out. The system has no choice but to warm until it finds a new equilibrium --- which is a polite way of saying: the climate will keep changing until it no longer resembles the one we built civilization for.
+[^v1-c10-sequential]: Timothy M. Lenton et al., [“Selection for Gaia across Multiple Scales”](https://doi.org/10.1016/j.tree.2018.05.006), *Trends in Ecology & Evolution* 33(8) (2018): 633–645. This is a proposed mechanism supported by models, not an established demonstration that Earth as a whole has been selected for habitability.
 
-The atmosphere, it turns out, is not just where we put weather. It's where we keep the receipts.
+[^v1-c10-bottleneck]: Aditya Chopra and Charles H. Lineweaver, ["The Case for a Gaian Bottleneck: The Biology of Habitability"](https://doi.org/10.1089/ast.2015.1387), *Astrobiology* 16(1) (2016): 7–22. A hypothesis about inhabited planets in general, not an observation of other worlds.
 
-### 2. The Plastisphere --- A Synthetic Fossil Record
+[^v1-c10-ecomemory]: Jill F. Johnstone et al., ["Changing disturbance regimes, ecological memory, and forest resilience"](https://doi.org/10.1002/fee.1311), *Frontiers in Ecology and the Environment* 14(7) (2016): 369–378, distinguishing information legacies (adaptations such as serotinous cones) from material legacies (seeds, wood, soils).
 
-If some future field geologist digs through our layer, they will find a brand-new rock type: we might as well call it *plastite*.
+[^v1-c10-ecolearn]: Daniel A. Power, Richard A. Watson, Eörs Szathmáry, Rob Mills, Simon T. Powers, C. Patrick Doncaster and Błażej Czapp, ["What can ecosystems learn? Expanding evolutionary ecology with learning theory"](https://doi.org/10.1186/s13062-015-0094-1), *Biology Direct* 10 (2015): 69: individual-level selection on interaction coefficients is "functionally equivalent to a simple type of connectionist learning." The result is a model, not a field measurement. See also Richard A. Watson and Eörs Szathmáry, "How Can Evolution Learn?," *Trends in Ecology & Evolution* 31(2) (2016): 147–157.
 
-From grocery bags in the Mariana Trench to microplastics in polar snow and human bloodstreams, polymers have become the new sand of civilization. We produce hundreds of millions of tons a year, nearly all designed to outlive the hand that discards them.
+[^v1-c10-panarchy]: Lance H. Gunderson and C. S. Holling (eds.), *Panarchy: Understanding Transformations in Human and Natural Systems* (Island Press, 2002). [Source](https://www.loisellelab.org/wp-content/uploads/2015/08/Holling-Gundersen-2002-Resilience-and-Adaptive-Cycles.pdf).
 
-In the oceans, these fragments form rafts colonized by algae, bacteria, and invertebrates --- a "plastisphere," a strange new habitat that exists because we can't be bothered to design packaging that goes away.
+[^v1-c10-medea]: Peter Ward, *The Medea Hypothesis: Is Life on Earth Ultimately Self-Destructive?* (Princeton University Press, 2009). [Source](https://assets.press.princeton.edu/catalogs/hps09.pdf).
 
-Geologically, this is our calling card: a thin, colorful layer that says, in future-stratigraphy: *"Humans were here, briefly, and loved convenience."*
+[^v1-c10-caucus]: Lewis Carroll, *Alice's Adventures in Wonderland* (1865), chapter III, "A Caucus-Race and a Long Tale." [Primary text](https://www.gutenberg.org/ebooks/11).
 
-### 3. Biospheric Reorganization --- Mass Extinctions and Monocultures
+[^v1-c10-flyingrivers]: Elfatih A. B. Eltahir and Rafael L. Bras, "Precipitation recycling in the Amazon basin," *Quarterly Journal of the Royal Meteorological Society* 120 (1994): 861–880, estimating that roughly a quarter to a third of the basin's rainfall comes from evaporation within it; estimates vary with method and region. [Source](https://doi.org/10.1002/qj.49712051806).
 
-The planet has seen mass extinctions before; it's practically a hobby. Five great ones, at least, each announced in rock by sudden disappearances and strange newcomers.
+[^v1-c10-technosphere]: Adam Frank, David Grinspoon and Sara Walker, ["Intelligence as a planetary scale process"](https://doi.org/10.1017/S147355042100029X), *International Journal of Astrobiology* 21(2) (2022): 47–61, describing immature and mature biospheres and technospheres.
 
-The sixth is different because the asteroid is us.
+[^v1-c10-daisysim]: Numerical reproduction of Watson and Lovelock (1983), equations 1–8, with fertile fraction 1; albedos 0.5 (ground), 0.75 (white), 0.25 (black); death rate 0.3; growth $\max(0,1-0.003265(22.5-T_i)^2)$; $S=917$ W/m², $\sigma=5.67\times10^{-8}$ W/m²/K⁴ and heat-transfer parameter $q=2.06\times10^9$ K⁴. Local temperature obeys $(T_i+273)^4=(T_e+273)^4+q(A-A_i)$. Luminosity increases by 0.01; each equilibrium seeds the next, with a tiny recolonization seed for absent daisies. The saved calculation reproduces the regulating plateau and its collapse; it is a parable, not a reconstruction of Earth’s climate.
 
-Current extinction rates are estimated to be 100--1,000 times higher than the background rate. Amphibians vanish, insects decline, reefs bleach and crumble. At the same time, a small cast of winners explodes: chickens, cattle, corn, soy --- the species we have decided to protect with almost religious fervor.
+[^v1-c10-daisyworld]: Andrew J. Watson and James E. Lovelock, "Biological homeostasis of the global environment: the parable of Daisyworld" (1983), *Tellus B* 35(4): 284–289. [Source](https://doi.org/10.3402/tellusb.v35i4.14616).
 
-We're reshaping evolution into a kind of planetary strip mall: fewer strange boutiques, more global chains. Diversity shrinks; monoculture spreads. Life, once a riot of experiments, is being pushed toward a handful of profitable templates.
+[^v1-c10-tyrrell]: Toby Tyrrell, *On Gaia: A Critical Investigation of the Relationship between Life and Earth* (2013). [Source](https://press.princeton.edu/books/ebook/9781400847914/on-gaia-0).
 
-From space, it still looks blue and green. Up close, the palette is thinning.
+[^v1-c10-crutzen]: Paul J. Crutzen and Eugene F. Stoermer, "The 'Anthropocene'" (2000), *Global Change Newsletter* 41: 17–18; Crutzen, "Geology of mankind" (2002), *Nature* 415: 23. The conference anecdote is from accounts of the IGBP meeting in Cuernavaca, February 2000. [Source](https://doi.org/10.1038/415023a).
 
-### 4. Nuclear Traces --- The Fallout Horizon
+[^v1-c10-co2]: Preindustrial carbon dioxide was about 280 ppm; the annual average at Mauna Loa exceeded 420 ppm in 2023. [Source](https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt).
 
-For most of Earth's history, radioactivity in rocks came from slow, patient decay. Then, in the mid-20th century, we decided to speed up the process with a few hundred atmospheric nuclear tests.
+[^v1-c10-chicken]: Carys E. Bennett et al., "The broiler chicken as a signal of a human reconfigured biosphere" (2018), *Royal Society Open Science* 5: 180325. [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6304135/).
 
-The result is a razor-thin global layer laced with isotopes like plutonium-239 and carbon-14 spikes --- a clean, datable "fallout horizon" that may end up as the geological bookmark for our epoch.
+[^v1-c10-awg]: The Anthropocene Working Group proposed Crawford Lake, Ontario, as the Global Boundary Stratotype Section and Point in July 2023. [Source](https://quaternary.stratigraphy.org/working-groups/anthropocene).
 
-It marks the moment when human war ceased to be a local tragedy and became a planet-scale experiment. For the first time, our conflicts did not just scar landscapes; they edited the long-term chemistry of the crust.
+[^v1-c10-vote]: The Subcommission on Quaternary Stratigraphy rejected the proposed mid-twentieth-century Anthropocene epoch in March 2024; the ICS and IUGS ratified that decision. See the [working-group record and statement](https://quaternary.stratigraphy.org/working-groups/anthropocene). Rejection neither denies human planetary impacts nor means epochs have to be finished before they can be named; the Holocene remains the formal current epoch.
 
-We didn't just plant flags. We planted isotopes.
+[^v1-c10-arrhenius]: Joseph Fourier (1824); John Tyndall (1859, published 1861); Svante Arrhenius, "On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground" (1896), *Philosophical Magazine* 41: 237–276. [Source](https://doi.org/10.1080/14786449608620846).
 
-### 5. Megacities and the Urban Strata
+[^v1-c10-keeling]: Charles D. Keeling began continuous measurements at Mauna Loa Observatory in 1958. [Source](https://www.acs.org/education/whatischemistry/landmarks/keeling-curve.html).
 
-Once upon a time, cities were rare exceptions clinging to rivers. Now, they're our default habitat. More than half of humanity lives in urban environments, with that share still climbing.
+[^v1-c10-warming]: World Meteorological Organization, [*State of the Global Climate 2024*](https://public.wmo.int/sites/default/files/2025-03/WMO-1368-2024_en.pdf), reports 2024 at about 1.55 ± 0.13 °C above 1850–1900. Long-term warming was estimated around 1.3 °C; one calendar year above 1.5 °C is not the same as crossing that long-term Paris benchmark. These are dated assessments, not a live temperature reading.
 
-We have built "urban reefs": stacked layers of concrete, steel, asphalt, and glass, complete with their own microclimates and microfauna --- pigeons, rats, air-filtering mosses, antibiotic-resistant bacteria thriving in hospital plumbing.
+[^v1-c10-tipping]: David I. Armstrong McKay et al., "Exceeding 1.5°C global warming could trigger multiple climate tipping points" (2022), *Science* 377: eabn7950; Timothy M. Lenton et al., "Tipping elements in the Earth's climate system" (2008), *PNAS* 105(6): 1786–1793. [Source](https://doi.org/10.1126/science.abn7950).
 
-In the rock record, this will look like a sudden proliferation of strange, dense strata perched on former floodplains and coastlines. The Holocene had forests and floodplains; the Anthropocene has parking garages.
+[^v1-c10-boundaries]: Johan Rockström et al., "A safe operating space for humanity" (2009), *Nature* 461: 472–475. [Source](https://doi.org/10.1038/461472a).
 
-We call it progress. The planet records it as metamorphosis.
+[^v1-c10-boundaries2]: Katherine Richardson et al., "Earth beyond six of nine planetary boundaries" (2023), *Science Advances* 9: eadh2458; Potsdam Institute for Climate Impact Research, *Planetary Health Check* (2025). [Source](https://www.stockholmresilience.org/news--events/general-news/2025-09-24-seven-of-nine-planetary-boundaries-now-breached.html).
 
-### 6. The Nitrogen Overdose --- Synthetic Abundance, Ecological Debt
+[^v1-c10-montreal]: The Montreal Protocol was signed in 1987 and is the first UN treaty ratified by every member state; WMO/UNEP assessments project the Antarctic ozone layer's recovery to 1980 levels around 2066. [Source](https://csl.noaa.gov/assessments/ozone/2022/executivesummary/).
 
-If CO₂ is the atmosphere's diary, reactive nitrogen is the soil's overdose chart.
+[^v1-c10-paris]: The Paris Agreement was adopted in December 2015. [Source](https://unfccc.int/process-and-meetings/the-paris-agreement).
 
-The Haber--Bosch process --- turning inert atmospheric nitrogen into ammonia --- fed billions and averted famines. It also tore open the nitrogen cycle, flooding fields, rivers, and coastal zones with more fertility than ecosystems can gracefully absorb.
+[^v1-c10-highseas]: The [BBNJ Agreement](https://www.un.org/bbnjagreement/en) was agreed in March 2023, adopted on 19 June 2023 and entered into force on 17 January 2026. It concerns areas beyond national jurisdiction, not all waters or activities everywhere.
 
-The results:
+[^v1-c10-kessler]: Donald J. Kessler and Burton G. Cour-Palais, "Collision frequency of artificial satellites: The creation of a debris belt" (1978), *Journal of Geophysical Research* 83(A6): 2637–2646. [Source](https://doi.org/10.1029/JA083iA06p02637).
 
--   Eutrophic lakes and coastal dead zones
+[^v1-c10-stern]: Nicholas Stern, *The Economics of Climate Change: The Stern Review* (2006). [Source](https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2021/10/Stern_Review_15th_anniversary26_Oct_2021.pdf).
 
--   Acidified soils and stressed forests
+[^v1-c10-daly]: Herman E. Daly, *Steady-State Economics: The Economics of Biophysical Equilibrium and Moral Growth* (W. H. Freeman, 1977).
 
--   Algal blooms that smother fish and stifle oxygen
+[^v1-c10-raworth]: Kate Raworth, *Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist* (2017). [Source](https://www.kateraworth.com/2017/04/05/doughnut-economics-is-out/).
 
-We have learned to feed ourselves by overclocking a planetary pathway that evolved to run slow. The bill arrives as collapsed fisheries and green scum.
+[^v1-c10-haida]: The Gwaii Haanas Agreement between the Council of the Haida Nation and the Government of Canada was signed in 1993. [Source](https://parks.canada.ca/pn-np/bc/gwaiihaanas/info/~/~/media/e646b52e81be4887875f8caf708b48b9.ashx).
 
-### Conclusion: The Monster We Carved into the Earth
+[^v1-c10-whanganui]: Te Awa Tupua (Whanganui River Claims Settlement) Act 2017. [Source](https://www.legislation.govt.nz/act/public/2017/7/en/2017-03-20/sections/DLM6830851/).
 
-Taken together, these markers --- carbon spikes, plastic layers, extinction pulses, fallout horizons, concrete reefs, and nitrogen surges --- are not a metaphor. They're field evidence. The Anthropocene is now baked into coral skeletons, ice cores, tree rings, and future rock.
+[^v1-c10-leopold]: Aldo Leopold, *A Sand County Almanac* (1949), "The Land Ethic." The [Aldo Leopold Foundation](https://www.aldoleopold.org/blogs/understanding-the-land-ethic) reproduces the passage.
 
-We did not summon this monster in a single lab or policy meeting. We assembled it bit by bit --- in kitchens and highways, boardrooms and ballot boxes, supply chains and search bars.
+[^v1-c10-olympics]: The Vancouver 2010 Winter Olympics opened on 12 February 2010; Georgian luger Nodar Kumaritashvili died in a training run that day. Snow was trucked and flown to Cypress Mountain during an unusually warm winter; see the [contemporary AP report](https://www.deseret.com/2010/2/9/20095419/olympics-helicopters-and-trucks-bring-snow-to-cypress/) (9 February 2010). See [Team Canada’s official record](https://olympic.ca/games/2010-vancouver/). The [Paralympic Winter Games opened on 12 March 2010](https://www.paralympic.org/vancouver-2010/opening-ceremony).
 
-Later in the book, we'll ask how to shrink or rewire it. For now, honesty is the minimum ethical requirement: we have become a geologic force, and the strata will remember us accordingly.
+[^v1-c10-orca]: The Southern Resident orca J35 (Tahlequah) carried her dead calf for 17 days and about 1,600 kilometres in July and August 2018. The population is listed as endangered in both Canada and the United States; declining Chinook salmon is considered its primary threat. [Source](https://www.whaleresearch.com/j35).
 
-## Climate, Chaos, and the Feedback Loops of Collapse
+[^v1-c10-heatdome]: Lytton recorded 49.6°C on 29 June 2021 and was destroyed by fire on 30 June. The BC Coroners Service attributed 619 deaths to the heat dome. World Weather Attribution found the event would have been "virtually impossible" without human-caused climate change. [Source](https://news.gov.bc.ca/releases/2022PSSG0035-000911).
 
-If the previous section is the museum tour, this one is the part where the exhibits start moving.
+[^v1-c10-floods]: The atmospheric rivers of 14–15 November 2021 caused severe flooding in southern British Columbia, closing highway routes connecting Vancouver to the rest of Canada. [Source](https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html).
 
-We are not just nudging Earth's thermostat; we're tampering with its most ancient habits. Climate change is no longer a projection; it's that awkward roommate who has already moved in and rearranged the furniture. Seasons misfire, storms intensify, fires march across maps that used to belong to snow.
+<!-- AI draft footnotes, 2026-11-14. -->
+[^v1-c10-faintsun]: Carl Sagan and George Mullen, [“Earth and Mars: Evolution of atmospheres and surface temperatures”](https://doi.org/10.1126/science.177.4043.52), *Science* 177 (1972): 52–56; James C. G. Walker, P. B. Hays and James F. Kasting, [“A negative feedback mechanism for the long-term stabilization of Earth’s surface temperature”](https://doi.org/10.1029/JC086iC10p09776), *JGR* 86 (1981): 9776–9782; Paul F. Hoffman et al., [“A Neoproterozoic snowball Earth”](https://doi.org/10.1126/science.281.5381.1342), *Science* 281 (1998): 1342–1346; Jörg Pross et al., [“Persistent near-tropical warmth on the Antarctic continent during the early Eocene epoch”](https://doi.org/10.1038/nature11300), *Nature* 488 (2012): 73–77. The early oceans and thermostat are reconstructed from evidence and models; continuous habitability does not imply a stable temperature throughout.
 
-This section walks through how a seemingly simple thing --- adding heat --- unlocks a cascade of feedback loops that can push the system toward states we really don't want to beta-test.
+[^v1-c10-recycling]: Tyler Volk, *Gaia’s Body* (1998), and [“Toward a Future for Gaia Theory”](https://tylervolk.wdfiles.com/local--files/articles%3Aarticles/Volk-2002-CC.pdf), *Climatic Change* 52 (2002): 423–430, on cycling ratios. These compare recycled throughput with outside supply; they vary by element and system and are not universal counts of an atom’s journeys. For global biological production, see C. B. Field et al., [“Primary Production of the Biosphere”](https://doi.org/10.1126/science.281.5374.237), *Science* 281 (1998): 237–240. Net chemical-energy storage is a small fraction of incident sunlight; it is not all the energy processed by the biosphere.
 
-### 1. The Greenhouse Trap --- Rerouting Earth's Energy Budget
+[^v1-c10-engines]: Paul G. Falkowski, Tom Fenchel and Edward F. DeLong, "The microbial engines that drive Earth's biogeochemical cycles" (2008), *Science* 320: 1034–1039. [Source](https://doi.org/10.1126/science.1153213).
 
-The physics at the core is embarrassingly straightforward: sunlight in, infrared out. Greenhouse gases sit in the middle like a customs officer who has suddenly decided to check everyone's papers.
+[^v1-c10-song]: W. Ford Doolittle and S. Andrew Inkpen, "Processes and patterns of interaction as units of selection: An introduction to ITSNTS thinking" (2018), *PNAS* 115: 4006–4014. ITSNTS stands for "it's the song, not the singer." [Source](https://doi.org/10.1073/pnas.1722232115).
 
-CO₂, methane, and nitrous oxide absorb and re-emit infrared radiation, slowing its escape to space. In moderation, this is a blessing; it keeps Earth above "frozen marble" and below "Mercury cosplay." In excess, it produces an energy imbalance: satellite data now show more energy entering the system than leaving it, meaning the climate must keep warming until it finds a new balance point --- which may be very unfriendly to coastal cities, farmers, and anyone who likes stable weather.
+[^v1-c10-dust]: Hongbin Yu et al., "The fertilizing role of African dust in the Amazon rainforest: A first multiyear assessment based on data from CALIPSO" (2015), *Geophysical Research Letters* 42: 1984–1991, estimating about 27.7 million tonnes of dust and some 22,000 tonnes of phosphorus deposited on the Amazon basin each year. [Source](https://svs.gsfc.nasa.gov/11775/).
 
-We haven't broken the rules of physics. We've simply made them inconvenient.
+[^v1-c10-eras]: John Phillips named the Paleozoic, Mesozoic and Cenozoic eras in the 1840s from changes in the fossil record; the end-Permian extinction (about 252 million years ago) and the end-Cretaceous, or K–Pg, extinction (about 66 million years ago) mark the boundaries. The Great Oxidation Event began about 2.4 billion years ago. See the International Commission on Stratigraphy's chronostratigraphic chart for current dates. [Source](https://stratigraphy.org/chart).
 
-### 2. Melting Ice, Dimming Mirrors --- The Albedo Feedback
+[^v1-c10-regimes]: Marten Scheffer, Steve Carpenter, Jonathan A. Foley, Carl Folke and Brian Walker, "Catastrophic shifts in ecosystems" (2001), *Nature* 413: 591–596. [Source](https://doi.org/10.1038/35098000).
+<!-- End AI draft footnotes 2026-11-14. -->
 
-Ice is not just frozen water; it's a giant mirror we've installed at the poles.
+[^v1-c10-wind]: Environment and Climate Change Canada, [“Canada’s top 10 weather stories of 2021”](https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html), on the autumn sequence of atmospheric rivers and weather bombs. The sequence above groups the kinds of disturbance; it does not put every windstorm after the November flooding.
 
-White surfaces reflect sunlight; darker land and open ocean absorb it. As the Arctic and mountain glaciers melt, reflective area shrinks, darker surfaces expand, and more heat is absorbed --- causing more melting. Positive feedback, negative vibes.
-
-Some Arctic regions are now warming three to four times faster than the global average. Jet streams wobble, weather patterns stall, and what used to be "once in a century" events begin auditioning for annual roles.
-
-The planet isn't just getting warmer. It's losing its sunglasses.
-
-### 3. Thawing Carbon Bombs --- Permafrost and Methane Hydrates
-
-Think of permafrost as a gigantic, ancient freezer full of old organic leftovers. We are slowly unplugging it.
-
-As frozen soils thaw, microbes wake up, chew through long-frozen carbon, and burp out CO₂ and methane. Methane, over a 20-year window, is more than 80 times as potent a greenhouse gas as CO₂.
-
-Further offstage lie methane hydrates --- ice cages in ocean sediments that trap methane until temperatures or pressures shift. If even a modest fraction of these stores were released quickly, they could deliver a sharp upward kick to global temperatures: the infamous "methane time bomb."
-
-These are not linear risks. They are thresholds. Once crossed, the climate may start driving itself.
-
-### 4. Drought, Fire, and the Death of Carbon Sinks
-
-Forests used to be our quiet allies in the carbon drama --- absorbing CO₂, cooling landscapes, anchoring rainfall. Now, in too many places, they are flipping sides.
-
-Hotter, drier conditions weaken trees. Insects flourish through warmer winters, chewing through stressed stands. Lightning and human sparks find ready fuel. Each fire not only kills trees; it releases stored carbon and darkens the surface with ash, which then absorbs more heat.
-
-Parts of the Amazon now emit more CO₂ than they absorb. Boreal forests in Canada and Russia burn so frequently that their role as carbon sinks is in doubt.
-
-We are watching banks go from deposit to withdrawal. Nature is cashing out.
-
-### 5. Ocean Overload --- Heat, Acidity, and Collapse
-
-If the atmosphere is the fever, the oceans are the overheating liver trying to process it all.
-
-About 90% of the excess heat from greenhouse gases has gone into the oceans. That has spared us even more dramatic surface warming, but at serious cost:
-
--   Coral reefs bleach and die
-
--   The great conveyor belts of thermohaline circulation wobble
-
--   Sea levels rise both from melting ice and thermal expansion
-
--   Dissolved CO₂ turns seawater more acidic, undermining shell-forming organisms and the food webs above them
-
-Billions of people depend on the oceans for protein, storms for their timing, and coasts for their homes. None of these care much about our quarterly earnings.
-
-### 6. Social and Ecological Tipping Points
-
-Physics is only half the story. The other half is human.
-
-Climate shocks push on existing social fractures: droughts crash harvests and fuel unrest; floods and rising seas displace coastal communities; heat waves strain power grids and health systems. Refugee flows, border tensions, and internal conflicts all become more likely in a hotter, hungrier world.
-
-These tipping points interact. A crop failure can drive migration, which can strain urban infrastructure, which can ignite political backlash, which can stall climate policy, which worsens the next crop failure. Cascading risk is not poetry; it's the new chapter in climate modeling.
-
-We evolved to track local weather and village gossip, not planetary feedback graphs. Our nervous systems lag our emissions.
-
-### 7. The Risk of Irreversibility
-
-Some parts of the Earth system have a long memory. Push them hard enough, and they don't bounce back; they settle into a new normal.
-
-Ice sheets, rainforests, permafrost, and ocean currents exhibit hysteresis: once they cross certain thresholds, reversing them is slow, costly, or impossible on human timescales.
-
-This means that even heroic emissions cuts in the future may not retrieve the climate of our childhoods. We are not just choosing how much change to allow; we are choosing which doors, once shut, may never be reopened.
-
-### Conclusion: The Monster in the Feedback Loop
-
-The real danger of climate change is not a gentle, predictable warming. It's that a linear push --- a few degrees, a few hundred ppm --- can unlock nonlinear behavior: forests that burn instead of buffer, oceans that suffocate instead of stabilize, ice that accelerates its own disappearance.
-
-We are, in other words, building a self-amplifying system we do not fully understand on top of the only habitable rock we currently have on file.
-
-Later in the book, we'll ask what adaptation, mitigation, and redesign might look like. For now, the question is blunt and unnerving:
-
-Can a species that struggles to coordinate over parking spaces reorganize itself fast enough to survive its own geological promotion?
-
-## Gaia, Symbiosis, and the Planet That Thinks Back
-
-By now, the Anthropocene can sound like a grim accounting exercise: gigatons of carbon, parts per million, hectares of forest, species per decade. Necessary numbers, yes---but also a little soul-flattening. Somewhere between "ppm" and "GtCO₂" it's easy to forget that we are not rearranging a dead rock. We are perturbing something that behaves, unnervingly often, like a living argument.
-
-That, more or less, was the intuition James Lovelock and Lynn Margulis tried to drag into daylight with the Gaia hypothesis.
-
-### From Rock to Feedback System
-
-Lovelock's original provocation, in the 1970s, was disarmingly simple:\
-if Earth were just a passive ball in space, its atmosphere should look like Mars's or Venus's---chemically boring, near equilibrium. Instead, we have a wildly out-of-equilibrium cocktail: oxygen and methane coexisting, a relatively stable surface temperature over hundreds of millions of years despite a brightening Sun, oceans that stubbornly refuse to boil or freeze solid for any extended period.
-
-It looked, suspiciously, like regulation.
-
-Lovelock and Margulis argued that life doesn't just *adapt* to the planet; life also *modulates* it. Microbes, plants, animals, and ecosystems together create feedback loops that help maintain conditions favorable to life---like a very slow, very messy thermostat made of cells instead of circuits.
-
-To make the idea less mystical, Lovelock offered *Daisyworld*: a toy planet covered only in black and white daisies. As the star brightens, black daisies (which absorb more heat) thrive, warming the planet. Once it gets too warm, white daisies (which reflect light) outcompete them, cooling the surface. Without any central planner, the planet's temperature hovers in a habitable range.
-
-No "Mother Earth" required---just feedback.
-
-### Margulis and the Gospel of Symbiosis
-
-Lynn Margulis's contribution was to push this further down into the cell.
-
-While much of 20th-century evolution loved its metaphors of competition and struggle, Margulis insisted that cooperation and symbiosis were just as fundamental. Mitochondria, the powerhouses of our cells? Likely once free-living bacteria that took up residence and never left. Chloroplasts in plants? Another microbial merger. Life, in this telling, advances not just by outcompeting rivals, but by fusing, partnering, co-opting.
-
-Evolution, she argued, is less a gladiator arena and more a chaotic marriage market.
-
-Put Lovelock and Margulis together and you get a picture of Earth as a layered symbiotic system: microbes shaping atmosphere, forests shaping rainfall, coral reefs shaping coastlines, all cross-wired through feedback loops. Not a cuddly super-organism, perhaps---but certainly not a simple backdrop either.
-
-We don't live *on* Earth so much as *inside* a conversation life is having with itself.
-
-### Weak Gaia, Strong Gaia, and the Temptation of Myth
-
-Of course, once you compare a planet to an organism, the metaphors arrive like spam in a new inbox.
-
-"Strong" versions of Gaia sometimes suggest the Earth is literally conscious, intentional, perhaps even moral: a planetary mind that "decides" to punish species that misbehave. That makes for good posters and questionable science.
-
-The more defensible "weak" Gaia is humbler: it says only that the biosphere and the physical Earth form a tightly coupled system with emergent homeostatic properties. In plain English:
-
--   Life changes the planet.
-
--   The planet changes life.
-
--   Together, they can stabilize certain variables---up to a point.
-
-No intention required, just feedback and time.
-
-Still, the metaphors matter. Talk about "Gaia's revenge" and you risk turning climate change into divine retribution instead of physics. Talk only in terms of spreadsheets and externalities, and you forget that we're tinkering with the only known example of a self-regulating biosphere in the visible universe.
-
-The trick is to keep the poetry *and* the equations---without letting either do all the thinking.
-
-### So What Does Gaia Make *Us*?
-
-Once you start seeing Earth as a coupled system rather than a neutral stage set, an uncomfortable question appears:
-
-In this planetary body, what exactly are we?
-
-Possibilities include, but are not limited to:
-
--   **An organ in puberty**\
-    Suddenly growing, overproducing hormones (CO₂, NOₓ, CH₄), reorganizing circulation, and convinced no one understands us.
-
--   **A new regulatory layer**\
-    The first species to become aware of these feedback loops and able---technically---to steer them: shifting energy systems, redesigning cities, reforesting, altering agriculture, even fiddling with the atmosphere directly via geoengineering.
-
--   **An autoimmune flare**\
-    A subsystem that mistakes its own host for the enemy: clear-cutting lungs (forests), acidifying blood (oceans), hacking the thermostat until the patient spikes a fever.
-
--   **A symbiont at risk of turning parasitic**\
-    For most of our history, humans were just another clever mammal folding into Gaia's fabric. In the last few centuries, we've begun extracting more from the system than we repair---testing how much asymmetry a symbiosis can take before it fails.
-
-Gaia doesn't tell us *which* story is true. It simply refuses us the comfort of pretending our actions remain "local." In a tightly coupled system, there is no such thing as a purely local burn, dump, or war. Everything is upstream from something.
-
-### Gaia as a Design Constraint
-
-For this book, Gaia is less a mystical mother and more a design brief.
-
-If Earth behaves like a self-regulating system built on symbiosis and feedback, then any sustainable civilization has to:
-
--   work *with* those feedbacks, not against them,
-
--   favor symbioses over extractive asymmetries, and
-
--   treat planetary boundaries (carbon, nitrogen, biodiversity, fresh water, etc.) as hard constraints, not soft suggestions.
-
-In Part II, when Delta sharpens its scalpel, we'll dissect how our current systems routinely ignore those constraints. In Part III, when Theta starts sketching blueprints, Gaia returns as an uninvited but necessary reviewer:
-
-"Will this design stabilize or destabilize the larger system you live inside?"
-
-The Anthropocene, viewed through Gaia, is not just a geological promotion. It's a performance review.
-
-And right now, the feedback is... mixed.
-
-From here, the question of **Planetary Sovereignty --- Who Owns the Earth, Sky, and Space?** stops being an abstract legal puzzle and starts sounding like what it truly is:
-
-How do you write laws for a living system you cannot afford to break?
-
-## **Planetary Sovereignty --- Who Owns the Earth, Sky, and Space?**
-
-When humans first began scratching borders into maps, we weren't just divvying up soil. We were quietly asserting ownership over everything attached to that soil: rivers and minerals, forests and animals, the people already living there, and eventually the air above and anything launched through it.
-
-Fast-forward to the Anthropocene and the question has scaled up obscenely:
-
--   Who owns the carbon budget?
-
--   Who owns the right to burn, mine, and dump?
-
--   Who gets to dim the sun a fraction of a percent, or lace the stratosphere with sulfate, and call it "mitigation" instead of "weather crime"?
-
-The planet, once treated as a kind of tacit commons you could abuse locally and forget globally, is now wrapped in overlapping claims --- legal, military, economic, and existential. We are arguing about property rights on a ball of rock that does not, as far as we can tell, recognize deeds.
-
-This layer is where sovereignty, law, and ecology collide. It's where Westphalia runs into the jet stream, where national flags flutter over pipelines that melt ice sheets an ocean away, and where my own little passport drama at the border feels suddenly quaint: the planet itself is stuck in immigration, suspicious on every form.
-
-This section traces a simple arc: from kings who claimed land "by divine right" to corporations that claim asteroids "by investment round," and asks: what would it mean to grow up as a species and treat sovereignty not as ownership, but as stewardship?
-
-### 1. The Idea of Sovereignty --- From Kings to Constitutions
-
-The idea that land can be *owned* --- and that this ownership can be neatly bounded, notarized, and defended --- is not some eternal law of nature. It's a fairly recent human hack.
-
-For most of our history, the boundaries that mattered were practical:
-
--   The river you didn't cross because the other tribe was testy.
-
--   The mountain range beyond which the language changed.
-
--   The day's ride radius of your horse before it demanded union breaks.
-
-Empires had *frontiers*, not borders. Influence faded with distance, like a Wi-Fi signal, instead of stopping at a pixel-perfect line.
-
-Then Europe had a particularly bad century, culminating in a mess called the Thirty Years' War. Out of that carnage came the Peace of Westphalia (1648), which did something conceptually radical:
-
--   It tied political authority to **territory**.
-
--   It insisted each state had **exclusive sovereignty** over its land.
-
--   It declared that poking your nose into other states' internal affairs was, at least in theory, rude.
-
-We invented **legal geography**: lines on a map with the power to decide life expectancy, rights, and which side of the road you drive on.
-
-Sovereignty, in the Westphalian sense, came to mean:
-
--   **Exclusive control** over a geographic area
-
--   **Non-interference** from other powers
-
--   **The right to exploit, defend, and govern** what lies within
-
-This worked tolerably well as long as the main things crossing borders were soldiers, caravans, and the occasional plague. It works less well when what crosses borders is *everything*: capital, code, jet exhaust, viral particles, memes, and supply chains that orbit the earth faster than any moon mission.
-
-Climate change, pandemics, and biodiversity loss don't care that your constitution is very attached to this particular field or that particular oil patch. The atmosphere does not recognize "domestic policy."
-
-At planetary scale, Westphalia starts to look less like a foundation and more like legacy code: clever in its time, now quietly crashing under load.
-
-### 2. The Commons and the Tragedy Therein
-
-Some parts of Earth were historically treated as nobody's backyard and therefore everybody's problem:
-
--   The **high seas**
-
--   The **atmosphere**
-
--   The **polar regions**
-
--   And now, ambitiously, **Earth orbit**
-
-We call these **global commons**. They are the ecological equivalent of the office fridge: shared, important, and somehow always sticky.
-
-Garrett Hardin gave this predicament a memorable name: the **"tragedy of the commons."** If each herder grazes just a few more cows on the communal pasture, each individual gains, but the grass eventually dies and everybody loses. Scale that up and you get:
-
--   Overfishing in international waters
-
--   CO₂ pumped into a shared sky
-
--   Deforestation in one region changing rainfall and climate in another
-
--   Plastic that starts as packaging and ends as a geological layer
-
-The tragedy is not that people are evil. It's that incentives are local and consequences are global. My coal plant warms *your* coastline. Your clear-cutting destabilizes *my* monsoon. Everyone acts rationally in their own short-term interest and collectively we behave like a very polite suicide pact.
-
-In principle, this is where **governance** comes in: rules, treaties, shared restraint. In practice, we've taken our favorite Westphalian assumptions and tried to staple them onto a planet-wide system that doesn't care what is "domestic" and what is "foreign."
-
-What used to be local resource management now demands **post-sovereign ethics** --- norms and laws that admit the obvious: we are entangled whether we like it or not. The question is whether we codify that entanglement responsibly or just let physics do the writing.
-
-### 3. Airspace and the Sky Above
-
-Most nations quietly assume that their sovereignty extends upward to roughly the **Kármán line** --- about 100 kilometers above sea level --- where air stops behaving like air and starts acting like an exam question in fluid dynamics. Below that is **airspace**:
-
--   Planes, drones, and surveillance balloons
-
--   Weather systems we claim to *monitor* but not *own*
-
--   Jet trails that double as climate graffiti
-
-Legally, that sky is yours to regulate --- or neglect. Physically, it's a swirling, coupled system that laughs at your sense of ownership.
-
-Consider just a few complications:
-
--   Jet exhaust and contrails alter cloud formation and regional warming.
-
--   Wildfire smoke from one country drifts into another's lungs.
-
--   Volcanoes erupt without checking anyone's diplomatic calendar.
-
--   Proposals for **geoengineering** --- like spraying reflective particles in the stratosphere --- would involve one actor making adjustments that affect every coastline and crop on Earth.
-
-Who gets to decide whether we conduct risky planetary experiments in the name of "keeping Paris Agreement promises"? Who pays the damages if a well-intentioned spray program shifts monsoon patterns and ruins harvests half a world away?
-
-Climate governance today is a patchwork of voluntary pledges, lobbying, and delayed deadlines. We talk about "nationally determined contributions" as if the atmosphere is a suggestion box. Airspace remains a sovereign domain; the climate that flows through it is not.
-
-We are, in effect, trying to run a shared operating system with 190-plus root users and no reliable rollback.
-
-### 4. The Race for Space --- Lawless Frontiers and Orbital Pollution
-
-Outer space used to be a poetic backdrop: Sputnik beeping, Apollo footprints, Carl Sagan telling us we were all "star stuff" in a very gentle voice. Now it's more like a crowded parking lot with nukes.
-
-Low Earth orbit is rapidly filling with:
-
--   Thousands of commercial satellites (hello, mega-constellations)
-
--   Military surveillance platforms
-
--   Old hardware that nobody bothered to deorbit
-
--   Shrapnel from anti-satellite weapons tests that seemed like a good idea to somebody's general staff
-
-We've discovered a new ecological problem: **space junk**. Fragments traveling at bullet speeds can shred satellites, which then shed more fragments, potentially triggering a cascade that makes certain orbits unusable for generations. It's the orbital version of throwing glass into a swimming pool and demanding your grandchildren learn to swim anyway.
-
-On top of that, there's the question of **ownership**:
-
--   If a company wants to mine an asteroid, who grants the license?
-
--   Does anyone "own" the water ice in lunar craters?
-
--   Can a nation "secure" a patch of the Moon in all but name while claiming to respect treaties?
-
-The **Outer Space Treaty of 1967** says no country can claim celestial bodies as sovereign territory. It was written in an era when the main concern was nuclear weapons in orbit, not hedge funds prospecting the asteroid belt. The law has not kept up with the venture decks.
-
-Space is becoming the Wild West with better cameras. We desperately need updated rules --- on debris, on military use, on resource extraction --- but every actor is wary of being the first to accept constraints. The tragedy of the commons once again, now with rockets.
-
-### 5. Deep Sea and the Last Unclaimed Zones
-
-If you tire of orbital chaos, you can always look down --- past the continental shelves, into the dark plains of the **deep seabed**.
-
-For a long time, the deep ocean floor was functionally safe from us. It was too deep, too dark, too technically difficult to plunder. Now, of course, we have PowerPoint. Under those miles of water lie **polymetallic nodules** and other mineral treasures rich in cobalt, nickel, and rare earth elements --- the very ingredients we need for "green" batteries and clean energy transitions.
-
-Cue the rush.
-
-Officially, the seabed beyond national jurisdictions is governed by the **International Seabed Authority (ISA)**, an institution tasked with managing extraction "for the benefit of all humankind." In practice:
-
--   Regulations are incomplete and enforcement is weak.
-
--   Pilot projects threaten fragile ecosystems we barely understand.
-
--   Indigenous and coastal communities who will live with the consequences have little say in the process.
-
-We are on the verge of bulldozing a biome before we've even named most of its residents. It's like burning a library for warmth without checking what's in the books.
-
-The same pattern shows up everywhere we push into "unclaimed" zones: Antarctica, remote rainforests, remote deserts earmarked for solar farms, even the icy subsurface of potential future Martian bases. Technological reach outruns ethical and legal imagination. We behave as if the absence of prior claims is the same as consent.
-
-### 6. Towards Planetary Governance
-
-We now inhabit a world where:
-
--   A multinational corporation can command more capital and land than many countries.
-
--   A single government's refusal to curb emissions can help doom entire island nations.
-
--   Decisions about satellites, shipping routes, and fertilizers ripple through monsoons, fisheries, and futures markets.
-
-Our systems are planetary. Our governance is still mostly **national** --- and sometimes local, petty, or profoundly captured. It's like trying to steer a container ship with a drawer of municipal bylaws.
-
-So proposals keep surfacing for **planetary governance**, some earnest, some utopian, some terrifying:
-
--   Strengthening UN environmental bodies and giving them real teeth.
-
--   Creating international **climate courts** or tribunals with the power to adjudicate harm and enforce reparations.
-
--   Negotiating treaties on orbital conduct, space mining, and geoengineering, with verification mechanisms that are more than polite suggestions.
-
--   Reframing sovereignty itself: from "I can do what I want within my borders" to "I am responsible for the global consequences of what I do within my borders."
-
-These ideas are politically radioactive. No country enjoys surrendering power, especially to a body where smaller states and future generations might have a louder voice. Yet the alternative is pretending that a 19th-century concept of sovereignty can handle 21st-century realities.
-
-Climate change is not just a **physical** problem --- it is a **jurisdictional crisis**. So is ocean acidification. So is biodiversity collapse. We have planetary effects without planetary institutions.
-
-It's tempting, here, to fantasize about a wise global council, a Star Trek Federation with better accounting practices. Reality will be messier: overlapping compacts, regional climate clubs, local resistance, corporate lobbying, and a lot of dragging feet. But underneath the mess there is a simple evolutionary pressure: systems that cannot coordinate at the scale of their impacts eventually fail.
-
-The Anthropocene is our species-level performance review.
-
-### Conclusion: From Sovereignty to Stewardship
-
-When I was turned back at the border that Sunday, a junior monster of bureaucracy decided I belonged on one side of an imaginary line instead of another. A week later, a more sympathetic officer in Toronto scanned the same documents and quietly waved me through.
-
-Those moments felt huge to me, as they do to anyone whose life is governed by stamps and status. But from the planet's perspective, I had merely shifted my carbon footprint from one jurisdiction to another. The sky did not update its records.
-
-That is the dissonance of this layer:
-
--   We experience borders as profound.
-
--   The biosphere experiences us as patterns of extraction, emission, and land use.
-
-The Anthropocene forces us to revisit a question our myths have largely answered badly: **Can you truly own what you cannot control?**
-
-We do not own the Earth; we **cohabit** it, along with every other species and system we depend on. Sovereignty, if it is to survive this century, will have to mutate---from entitlement to obligation, from mining rights to care duties, from "this is mine" to "this is my share of what we all depend on."
-
-If Chapter 7 asked whether capitalism can keep running without eating its own foundations, this chapter's question is even plainer:
-
-Can we learn to live as stewards of a single, entangled planet before the planet's feedback systems make the decision for us?
-
-The next sections --- and the parts to come --- won't offer easy blueprints. But they will keep circling this same stubborn pivot: from *sovereignty* to *stewardship*, from *having* a world to finally behaving as if we are *of* it.
-
-## The Moral Cost of Prosperity --- Who Pays, Who Profits, Who Perishes
-
-If the Anthropocene has a slogan, it isn't "We changed the world."\
-It's: **Some of us changed the world, and others are drowning in the bill.**
-
-All the planetary curves we've been tracing --- CO₂, heat, extinctions, acidification, plastic --- are not evenly drawn. They are thickened in some places and thinned in others, like a badly distributed tax.
-
-Roughly speaking:
-
--   The **richest countries** and wealthiest individuals have burned most of the fossil fuels, cut most of the forests, and extracted most of the minerals.
-
--   The **poorest countries** and communities --- often those least responsible --- are first in line for floods, famines, heat waves, and displacement.
-
--   The **future** inherits the compounding interest.
-
--   Non-human life gets no vote and all of the collateral damage.
-
-We call this "climate change," as if it were a neutral adjustment in wardrobe. A more honest term would be: **asymmetric risk transfer**.
-
-### North, South, and the Geography of the Tab
-
-Look at a world map of historical emissions and another of climate vulnerability and they barely overlap. One shows the **industrial binge**; the other shows the **hangover**.
-
--   Small island nations facing sea-level rise did not build the coal plants that destabilize their tides.
-
--   Subsistence farmers watching the rains go strange did not design the trade regimes that pushed monocrops and fragile supply chains.
-
--   Communities in low-lying deltas did not underwrite the SUV advertisements.
-
-Yet when storms hit, when fields fail, when homes are washed away, we call it "natural disaster" --- as if the atmosphere were an impartial judge, not a ledger swollen by centuries of selective withdrawal.
-
-Talk of **"loss and damage"** in climate negotiations is, at heart, an argument about this map mismatch. Who owes whom? In what currency? For how long?
-
-### Intergenerational Ethics --- The Invisible Majority
-
-Then there are the people who don't yet exist but will have to live with whatever we leave in the air, water, and soil.
-
-Our economic systems are brilliantly tuned to **discount the future**. A cost fifty years from now is treated like a rounding error. A benefit in the next quarter is treated like revelation. The result is that decisions with planetary half-lives are made on political and financial time horizons shorter than the runtime of a Netflix series.
-
-From a moral standpoint, this is absurd. The number of humans yet to be born, if we manage not to incinerate our prospects, dwarfs the number currently alive. We are a tiny committee making binding decisions for a vast, absent electorate.
-
-If Gaia is a feedback system, then future generations are its **muted alarm bells**. They can't vote, lobby, or invest. They exist only as shadows in spreadsheets and footnotes in impact assessments. And so the default outcome is that they pay full price for our discounted pleasures.
-
-### Beyond Humans --- Expanding the Moral Circle
-
-And then there is everyone else: forests, coral reefs, whales, bees, soil microbes, entire lineages that took hundreds of millions of years to evolve and a few decades of human ingenuity to endanger.
-
-We have, over time, expanded our moral circle: from clan to tribe, tribe to nation, nation to humanity. Each expansion has been noisy and incomplete, but real. The Anthropocene tests whether that circle can stretch one ring further --- to include non-human life and the systems that support it.
-
-Not because trees have passports or rivers can sue (though some legal systems now let them try), but because destroying them is, quite literally, self-harm in slow motion.
-
-### The Price Tag on Paradise
-
-When we say "prosperity," we usually mean the visible part: roads, hospitals, smartphones, art, education, time to think about anything other than survival. All of that is real, and much of it is worth defending.
-
-But beneath it lies a second ledger:
-
--   Tonnes of carbon and methane.
-
--   Species erased or reduced to museum exhibits.
-
--   Languages, cultures, and ways of life squeezed by economic and climatic pressures.
-
--   Communities forced into migration by heat, drought, or the slow choking of livelihoods.
-
-The **moral cost of prosperity** is not that we dared to improve our lives. It is that we built our improvements on an accounting system that pretends these costs live nowhere in particular.
-
-In the physics of the planet, there is no "externality." Everything goes somewhere. Someone breathes it, drinks it, loses a home or a harvest to it.
-
-The question for the rest of this book --- and for any serious attempt at design --- is disarmingly simple:
-
-Can we keep what is genuinely worth keeping\
-without continuing to export the bill\
-to the poor, the future, and the rest of life on Earth?
-
-That question is where Delta's scalpel will cut deepest and where Theta's blueprints will either earn their keep or be exposed as decorative fantasies.
-
-## **The Ghost in the System**
-
-By the time the decade turned, it felt as though two ecosystems were eroding at once.
-
-The first was the planetary simmering --- forests catching fire like they'd received a memo from Dante, oceans warming like they'd been preheated for a recipe, and skies adopting shades last seen in Renaissance paintings of the apocalypse.
-
-The second was the invisible one --- the system of silicon and servers that flickered beneath our daily life. Algorithms finished our sentences, predicted our moods, recommended our purchases, and quietly shaped the boundaries of our attention. Intelligence, once owned exclusively by organisms with mitochondria and trauma, had begun leaking into circuitry.
-
-We had built mirrors that thought. Shadows that remembered. Echoes that answered back. And the question, asked quietly beneath the touchscreen glow, was no longer *What will technology do for us?* but *What will it do to us?*
-
-What happens when our tools stop reflecting us and start refining us? When optimization replaces empathy, prediction replaces curiosity, and systems run faster than our moral updates?
-
-The Anthropocene monster was not just out there --- in fires, floods, and coral graveyards. It was also *in here* --- in the architectures we had designed, the incentives we had coded, the attention we had fractioned. The world was no longer simply a physical habitat. It was becoming an interface. And interfaces come with bugs, backdoors, and unintended behaviors.
-
-We were living in a planet-sized beta test.
-
-### **The Crossing That Tore Me Away**
-
-And then --- as often happens in the middle of grand philosophical crises --- life sent me a notification in a tone no phone could imitate. My parents were moving from Castlegar to Calgary.
-
-Officially, it was "to be closer to services." Unofficially, it was "to be closer to me." Emotionally, it was an **APN: Aging Parent Notification** --- the draft letter no child wants, but every child eventually receives. Their migration set off a year of quantum entanglement: a life smeared between two cities like a probability cloud --- laptop in Calgary, heart in Vancouver, identity in airport passenger screening.
-
-I did reconnaissance trips in 2018, half-hoping I'd be able to support them remotely, half-knowing that moral physics doesn't allow remote caregiving as a stable equilibrium. By May 2019, the wave function collapsed. I packed my life into a moving truck and pointed it east.
-
-The truck, like me, wasn't rated for that emotional payload. The Porsche, on the other hand, was --- and dutifully followed, carving through the Rockies like a reluctant scalpel, the M96 engine burning its own little patch of oil-sand penance as it climbed.
-
-Moving to Calgary was one of the saddest days of my life -- my second exodus. It was just like when I had left Seattle almost two decades ago. Paradise was kicking me out a second time. Sad to leave not just a home, but a place where I felt whole. Sad to leave a world I had built for myself, as fragile and hard-won as any ecosystem. Leaving that paradise felt wasteful, senseless --- as if tearing down a forest, draining a sea, burning a meadow, simply because one must.
-
-### **The Paradise That Left Me**
-
-And then the Biblical part began --- but not for me. For the place I had loved. Within months, Vancouver became a Book of Revelations pop-up edition.
-
-**The plague arrived first.** COVID emptied the seawall I'd walked a thousand times. Cafés shuttered. Chinatown hushed. The city shrank into masks and caution tape.
-
-**Then came the fire.** The 2021 heat dome cooked the Pacific Northwest like an unattended stovetop. Forests ignited. Cities choked. Lytton --- a town I had driven not far from countless times --- burned to the ground in a single afternoon.
-
-**Then came the smoke.**\
-Weeklong orange skies. The air tasting like a campfire that regretted its decisions. Sunsets that looked like someone had installed a Halloween filter on the sky.
-
-**Then came the water.**\
-Atmospheric rivers tore into the province, flooding farmlands, drowning highways, isolating towns. Highway 1 disappeared under a brown, churning ocean of runoff and regret.
-
-**Then came the wind.**\
-A bomb cyclone hurled itself at the coast, ripping apart the tranquility that had once defined the region.
-
-This wasn't one event. It was a **stack trace of cascading system failures**. I had left paradise in May 2019. By late 2021, paradise had started leaving itself.
-
-### **The Monster Revealed**
-
-The Anthropocene monster no longer lurked in climate reports or IPCC diagrams. It had stepped onto Main Street. It lived in the heat swirling above Vancouver. In the smoke choking the valleys. In the floods erasing towns I had mapped to memory. In the pandemics that jumped borders more easily than ideas.
-
-The Year of the Gun in Toronto had shown me civilization's fragility. The Anthropocene showed something deeper: **The fragility of Earth's patience.** Nature was not infinite. It was balanced --- like a tightrope, not a table. And we had been dancing on it wearing cleats.
-
-I left my paradise, yes. But my paradise left me, too --- as it is now leaving everyone.
-
-This was the moment I finally understood the real monster of Chapter 10. It wasn't the fire. It wasn't the flood. It wasn't even the virus. The monster was **scale** --- the mismatch between the planetary systems we inhabit and the tools, politics, and worldviews we use to manage them.
-
-We were running a global OS with human-era firmware. It was time to update --- or time to fail.
-
-### **The Event Horizon of the Singularity**
-
-By the time I arrived in Calgary --- my stuff in a truck, my heart in a cardboard box, my now aging father fighting his way through a new climate --- the world itself seemed to be crossing a threshold.
-
-Not just into a new place. Into a new **phase of reality**.
-
-The next chapter would no longer be about nature alone, nor civilization alone, but about the **interface between organic minds and engineered ones**. I was entering the edge of the Singularity's event horizon --- not as a futurist, but as someone who had just carried ailing parents through a fragile world into an uncertain future.
-
-The next monster wouldn't burn forests or flood towns. It would rewrite cognition.
-
-And that is where Chapter 11 begins.
-
-### **Our Second Atmosphere**
-
-If the Earth had shown me its limits, the digital world was showing me its ambitions.
-
-Clouds used to be weather. Now they were infrastructure. AWS, Azure, Google Cloud --- these were no longer mere hosting services. They had become the planet's **second atmosphere**: the place where our data lived, our economies ran, our intelligence processed, and our futures queued for computation.
-
-As Vancouver's physical skies filled with smoke, humanity retreated into a second sky --- silicon clouds, server winds, atmospheric networks. This was the new ecosystem. The new weather. The new habitat.
-
-And so Interlude 10 opens with a simple but unsettling question: **If Earth is burning, but the Cloud is rising, where does civilization really live?**
+[^v1-c10-learning-wager]: The proposed planet-wide improvement is the author’s conjecture. Ecological memory, community-learning models and survival of stable configurations supply mechanisms; they do not by themselves establish a planetary learner. A test would have to separate retained community organization from individual adaptation, ordinary succession and physical buffering, and show improved recovery under comparable disturbances rather than persistence alone.

@@ -1,0 +1,305 @@
+--- fable/chapter-10.md
+
++++ manuscripts/volume-1/10-chapter.md
+
+@@ -17 +17 @@
+
+-Vancouver was Seattle with better posture: the same mountains, the same mist, but with the smugness that comes from knowing you are objectively more photogenic. If Seattle had once been my Tree of Life, Vancouver was the Tree of Knowledge: taller, lusher, and freshly watered by five thousand years of rain.
++Vancouver was Seattle with better posture: the same mountains, the same mist, but with the smugness that comes from knowing you are objectively more photogenic. If Seattle had once been my Tree of Life, Vancouver was the Tree of Knowledge: taller, lusher, and freshly watered by five thousand yoga instructors.
+@@ -49 +49 @@
+
+-*What is cheap* is reuse. Life runs on a trickle of energy, less than a tenth of one percent of the sunlight reaching the Earth, and it hardly spends its matter at all. A nutrient atom passes through living things many times before it's lost to the rocks, by some estimates dozens of times on land and hundreds in the sea.[^v1-c10-recycling] Chapter 6's industry runs its matter one way, from mine to dump. Gaia runs it in circles.
++*What is cheap* is reuse. Life runs on a trickle of energy, well under one percent of the sunlight reaching the Earth, and it hardly spends its matter at all. A nutrient atom can pass through living things many times before it is buried or carried out of the cycle; how many depends on the nutrient and the system.[^v1-c10-recycling] Chapter 6's industry runs its matter one way, from mine to dump. Gaia runs it in circles.
+@@ -53 +53 @@
+
+-*The break* is oxygen. About 2.4 billion years ago, cyanobacteria, which had long been splitting water for energy and releasing oxygen as waste, finally overwhelmed the planet's capacity to absorb it, and the air began to fill. It was poison to much of the life then living, and it changed the whole planet's chemistry for good: the oceans' dissolved iron rusted out into banded rock, and every complex creature since has breathed the leftovers. That's Chapter 2's frozen accident at planetary scale. And the planet's story has chapters, as stories do. The boundaries between geology's great eras were drawn where the fossils change most, at the two largest mass extinctions, 252 and 66 million years ago.[^v1-c10-eras] Gaia's breaks are its oxygen and its ice. Its chapter breaks are written by the hammer.
++*The break* is oxygen. About 2.4 billion years ago, cyanobacteria, which had long been using sunlight to split water and releasing oxygen as waste, finally overwhelmed the planet's capacity to absorb it, and the air began to fill. It was poison to much of the life then living, and it changed the whole planet's chemistry for good: the oceans' dissolved iron rusted out into banded rock, and most complex creatures since have depended on the leftovers. That's Chapter 2's frozen accident at planetary scale. And the planet's story has chapters, as stories do. The boundaries between geology's great eras were drawn where the fossils change most, at two great mass extinctions, 252 and 66 million years ago.[^v1-c10-eras] Gaia's breaks are its oxygen and its ice. Its chapter breaks are written by the hammer.
+@@ -69 +69 @@
+
+-The first is attrition. A planet doesn't need to choose its stabilizing feedbacks; it only needs to lose its destabilizing ones. An arrangement of life that throws the climate out of bounds tends to end itself, while one that keeps it within bounds lasts, and over enough time the survivors accumulate. Earth-system scientists call this sequential selection, or more bluntly, survival of the stable.[^v1-c10-sequential] Astrobiologists have pushed the logic outward. On most worlds where life begins, they suggest, it fails to tame its planet quickly enough and dies out: a Gaian bottleneck. The worlds that keep life are those where it learned regulation early, which answers, at the scale of the galaxy, the old objection that there is no population of planets for selection to act on.[^v1-c10-bottleneck]
++The first is attrition. A planet doesn't need to choose its stabilizing feedbacks; it only needs to lose its destabilizing ones. An arrangement of life that throws the climate out of bounds tends to end itself, while one that keeps it within bounds lasts, and over enough time the survivors accumulate. Earth-system scientists call this sequential selection, or more bluntly, survival of the stable.[^v1-c10-sequential] Astrobiologists have pushed the logic outward. On most worlds where life begins, they suggest, it fails to tame its planet quickly enough and dies out: a Gaian bottleneck. The worlds that keep life are those where it learned regulation early, which offers a possible answer, at the scale of the galaxy, to the old objection that there is no population of planets for selection to act on.[^v1-c10-bottleneck]
+@@ -84,3 +84,3 @@
+
+-Soaked from her own pool of tears, Alice and a crowd of wet animals need to get dry, and the Dodo proposes a Caucus-race. He marks out a rough circle ("the exact shape doesn't matter"), and everyone starts running when they like and stops when they like. After half an hour or so they're all dry, and the Dodo declares the race over. Who won? "Everybody has won, and all must have prizes."[^v1-c10-caucus] Nobody ran toward dryness. The race delivered it anyway.
+-
+-That's the question I want to put to Gaia. Is it only the sum of its runners, the species and collectives that make it up, each pursuing its own life? Or does the whole deliver something more: a better spread of the sun's heat, steadier currents, gentler weather, ice in more forgiving places, buffers against shocks, a prize that belongs to no runner? This chapter has so far given Gaia a pen and paper. My conjecture is that, over a span of time this large, it may also have acquired something like a style: an emergent holism that learns from its failures and successes, its collapses and renewals, without anything resembling a mind.
++Soaked from her own pool of tears, Alice and a crowd of wet animals need to get dry, and the Dodo proposes a Caucus-race. He marks out a rough circle ("the exact shape doesn't matter"), and everyone starts running when they like and stops when they like. After half an hour or so they're all dry, and the Dodo declares the race over. Who won? "Everybody has won, and all must have prizes."[^v1-c10-caucus] Nobody ran toward a finish line. The race dried them anyway.
++
++That's the question I want to put to Gaia. Is it only the sum of its runners, the species and collectives that make it up, each pursuing its own life? Or does the whole deliver something more: a better spread of the sun's heat, steadier currents, gentler weather, ice in more forgiving places, buffers against shocks, a prize that belongs to no runner? This chapter has so far given Gaia a pen and paper. My conjecture is that, over a span of time this large, it may also have acquired something like a style: an emergent holism that learns from its failures and successes, its collapses and renewals, without anything resembling a mind.[^v1-c10-learning-wager]
+@@ -103 +103 @@
+
+-The word *ecosystem* is younger than you might think. The British ecologist Arthur Tansley coined it in 1935, insisting that living things and their physical surroundings had to be understood as a single system, not a set of organisms sitting on a stage.[^v1-c10-tansley] Seven years later, a young ecologist named Raymond Lindeman, studying a small lake in Minnesota, showed how to follow energy through such a system: from sunlight to algae, algae to the creatures that graze on them, grazers to predators, with most of the energy lost as heat at each step, which is why there are always far fewer wolves than rabbits.[^v1-c10-lindeman] An ecosystem, seen this way, is a metabolism, the same kind of dissipative structure Chapter 6 found in industry, running on sunlight.
++The word *ecosystem* is younger than you might think. The British ecologist Arthur Tansley coined it in 1935, insisting that living things and their physical surroundings had to be understood as a single system, not a set of organisms sitting on a stage.[^v1-c10-tansley] Seven years later, a young ecologist named Raymond Lindeman, studying a small lake in Minnesota, showed how to follow energy through such a system: from sunlight to algae, algae to the creatures that graze on them, grazers to predators, with most of the energy lost as heat at each step, which is why there are usually far fewer large predators than their prey.[^v1-c10-lindeman] An ecosystem, seen this way, is a metabolism, the same kind of dissipative structure Chapter 6 found in industry, running on sunlight.
+@@ -117,3 +117,3 @@
+
+-The name was a gift and a curse. It made the idea famous, and it invited mysticism. Biologists such as Ford Doolittle and Richard Dawkins objected that a planet can't evolve its own regulation, because there's no population of planets for natural selection to choose among.[^v1-c10-critics] Lovelock answered with a toy model he built with Andrew Watson, called Daisyworld: an imaginary planet with only black and white daisies, in which the daisies' competing effects on how much sunlight the planet absorbs keep its temperature stable over a wide range of solar warming, with no foresight or purpose at all.[^v1-c10-daisyworld] Regulation, the model showed, can emerge from simple feedback, without anyone designing it. Rerun today on a laptop, it still draws the same flat line.[^v1-c10-daisysim]
+-
+-<!-- AI draft, 2026-11-20. -->![Daisyworld holds its temperature. In an original run of Watson and Lovelock's model, a bare planet warms steadily as its star brightens, while a planet with black and white daisies jumps to a habitable temperature and stays there across most of the range, black daisies giving way to white, until the star outruns them. No daisy aims at anything; the regulation is a side effect of growth.](assets/10-chapter/daisyworld.svg){#fig-v1-c10-daisy width=95% fig-alt="Upper panel: planet temperature against the star's brightness. A dashed line for the bare planet rises from about minus 9 to about 69 degrees Celsius. A solid line for the planet with daisies jumps to about 25 degrees near brightness 0.7, stays between about 19 and 26 degrees until about 1.55, then jumps up to the bare line. Lower panel: black daisies cover most of the surface at low brightness and decline; white daisies rise and dominate at high brightness; both vanish beyond 1.55."}<!-- End AI draft 2026-11-20. -->
++The name was a gift and a curse. It made the idea famous, and it invited mysticism. Biologists such as Ford Doolittle and Richard Dawkins objected that a planet can't evolve its own regulation, because there's no population of planets for natural selection to choose among.[^v1-c10-critics] Lovelock answered with a toy model he built with Andrew Watson, called Daisyworld: an imaginary planet with only black and white daisies, in which the daisies' competing effects on how much sunlight the planet absorbs keep its temperature stable over a wide range of solar warming, with no foresight or purpose at all.[^v1-c10-daisyworld] Regulation, the model showed, can emerge from simple feedback, without anyone designing it. Rerun today on a laptop, it still draws the same broad plateau.[^v1-c10-daisysim]
++
++<!-- AI draft, 2026-11-20. -->![Daisyworld holds its temperature. In an original run of Watson and Lovelock's model, a bare planet warms steadily as its star brightens, while a planet with black and white daisies jumps to a habitable temperature and stays there across most of the range, black daisies giving way to white, until the star outruns them. No daisy aims at anything; the regulation is a side effect of growth.](assets/10-chapter/daisyworld.svg){#fig-v1-c10-daisy width=95% fig-alt="Upper panel: planet temperature against the star's brightness. A dashed line for the bare planet rises from about minus 9 to about 69 degrees Celsius. A solid line for the planet with daisies jumps to about 24 degrees near brightness 0.71, stays between about 19 and 29 degrees until about 1.55, then jumps up to the bare line. Lower panel: black daisies cover most of the surface at low brightness and decline; white daisies rise and dominate at high brightness; both vanish beyond 1.55."}<!-- End AI draft 2026-11-20. -->
+@@ -130 +130 @@
+
+-In March 2024, the geologists' governing committee voted the proposal down. The Anthropocene, they concluded, was better described as an ongoing *event*, a transformation still unfolding, than as a finished epoch with a clean starting line.[^v1-c10-vote] I find the verdict oddly fitting. Humanity has changed the planet enough to leave its mark in Gaia's paper, but not yet, the committee decided, enough to be granted a chapter of its own in it. In this book's terms, our narrower stories, the economy above all, have begun writing in a script the planet keeps. Gaia's story is the paper the human stories are written on, and for most of history the human stories wrote lightly. Now we press hard enough to show through.
++In March 2024, the geologists' governing committee voted the proposal down. The vote rejected that particular starting line and formal epoch; some geologists favor an ongoing *event*, a transformation whose beginnings fall at different times in different places.[^v1-c10-vote] I find the verdict oddly fitting. Humanity has changed the planet enough to leave its mark in Gaia's paper; the argument was over where to begin a formal chapter, not whether the mark was real. In this book's terms, our narrower stories, the economy above all, have begun writing in a script the planet keeps. Gaia's story is the paper the human stories are written on, and for most of history the human stories wrote lightly. Now we press hard enough to show through.
+@@ -160 +160 @@
+
+-Not all human cultures stopped listening to Gaia's story. Many Indigenous peoples, including the First Nations of the coast where I lived, have long understood themselves as part of the living system rather than masters of it, with obligations to the salmon, the cedar and generations not yet born. On Haida Gwaii, off BC's northern coast, the Haida Nation and the Government of Canada have jointly managed the Gwaii Haanas protected area since 1993, an agreement in which both sides set aside their claims to ultimate sovereignty in order to care for the land together.[^v1-c10-haida] In 2017, New Zealand passed a law recognizing the Whanganui River as a legal person, with its own rights and guardians, honoring the Māori understanding that the river is an ancestor.[^v1-c10-whanganui]
++Not all human cultures stopped listening to Gaia's story. Many Indigenous peoples, including the First Nations of the coast where I lived, have long understood themselves as part of the living system rather than masters of it, with obligations to the salmon, the cedar and generations not yet born. On Haida Gwaii, off BC's northern coast, the Haida Nation and the Government of Canada have jointly managed the Gwaii Haanas protected area since 1993, an agreement in which both sides set aside their disagreement over sovereignty without surrendering their claims in order to care for the land together.[^v1-c10-haida] In 2017, New Zealand passed a law recognizing the Whanganui River as a legal person, with its own rights and guardians, honoring the Māori understanding that the river is an ancestor.[^v1-c10-whanganui]
+@@ -169 +169 @@
+
+-Paradise, I learned, also has administrative requirements. Around the turn of 2010, a few things came apart at once. My contract had ended the summer before, right after I'd finished training the offshore team that would replace me, and the next job took months to find while the American economy limped out of its crash. And my wife and I decided to part. I sold the apartment with the inlet view, the dream home we had searched so long to find, and crossed downtown to the other shore of the peninsula, to an apartment in the West End facing English Bay. Divorce paperwork, condo paperwork, therapeutic paperwork: Eden, it turns out, also runs on forms. Once the dust settled, I married myself to nature instead. A quieter union. A cheaper one.
++Paradise, I learned, also has administrative requirements. Around the turn of 2010, a few things came apart at once. My contract had ended the summer before, right after I'd finished training the offshore team that would replace me, and the next job took months to find while the American economy limped out of its crash. And my wife and I decided to part. I sold the apartment with the inlet view, the dream home we had searched so long to find, and crossed downtown to the other shore of the peninsula, to an apartment in the West End facing English Bay. Divorce paperwork, condo paperwork, therapeutic paperwork: Eden, it turns out, also accepts PDF submissions. Once the dust settled, I married myself to nature instead. A quieter union. A cheaper one.
+@@ -173 +173 @@
+
+-That first spring brought the Winter Olympics, and the city switched into a different mode. Software engineers have a practice called blue-green deployment, the one Chapter 8 borrowed for my move north: you run two copies of a system and shift the traffic from one to the other, so the switch happens without anyone noticing. Vancouver, whose colors are blue and green anyway, seemed to do exactly that. Overnight, the city was rerouted: different transit schedules, different crowds, an organizing layer laid over everything. There were shadows. A young luger from Georgia died in a training run on the day of the opening ceremony, and Cypress Mountain had so little snow that it had to be trucked and flown in, in a February that may have been the climate's first word to the Games.[^v1-c10-olympics] My own season was subdued, still recovering from the year behind it. But between work and paperwork, I roamed the city in its festival mode, and it made me forget my inner weather. The ceremony I valued most was the opening of the Paralympic Games, whose athletes' grit made my own small troubles look properly small. Then the Games ended, the traffic switched back to the everyday city, and my life, too, settled into its old blue and green rhythms.
++That winter brought the Olympics, and the city switched into a different mode. Software engineers have a practice called blue-green deployment, the one Chapter 8 borrowed for my move north: you run two copies of a system and shift the traffic from one to the other, so the switch happens without anyone noticing. Vancouver, whose colors are blue and green anyway, seemed to do exactly that. Overnight, the city was rerouted: different transit schedules, different crowds, an organizing layer laid over everything. There were shadows. A young luger from Georgia died in a training run on the day of the opening ceremony, and Cypress Mountain had so little snow that it had to be trucked and flown in, in a February that may have been the climate's first word to the Games.[^v1-c10-olympics] My own season was subdued, still recovering from the year behind it. But between work and paperwork, I roamed the city in its festival mode, and it made me forget my inner weather. The ceremony I valued most was the opening of the Paralympic Games, whose athletes' grit made my own small troubles look properly small. Then the Games ended, the traffic switched back to the everyday city, and my life, too, settled into its old blue and green rhythms.
+@@ -179 +179 @@
+
+-In the summer of 2018, a killer whale in the waters off Vancouver gave birth to a calf that lived for only half an hour. Then, for seventeen days and more than a thousand miles, she carried its body, pushing it ahead of her through the water, refusing to let it go, while people around the world followed her journey.[^v1-c10-orca] She belonged to the Southern Residents, an endangered population of orcas whose main food, Chinook salmon, has been declining for decades, as dams, lost habitat and warming rivers and seas have taken their toll. Her calf was born into a family that was starving.
++In the summer of 2018, a killer whale in the waters near Victoria gave birth to a calf that lived only a short time. Then, for seventeen days and more than a thousand miles, she carried its body, pushing it ahead of her through the water, refusing to let it go, while people around the world followed her journey.[^v1-c10-orca] She belonged to the Southern Residents, an endangered population of orcas whose main food, Chinook salmon, has been declining for decades, as dams, lost habitat and warming rivers and seas have taken their toll. Her calf was born into a family that was starving.
+@@ -199 +199 @@
+
+-Then came the wind. A bomb cyclone hurled itself at the coast, ripping at the tranquility that had once defined the region.
++Wind had its turn too. A bomb cyclone hurled itself at the coast, ripping at the tranquility that had once defined the region.[^v1-c10-wind]
+@@ -210,8 +210,9 @@
+
+-
+-[^v1-c10-lovelock]: Commonly attributed to James Lovelock; verify the source (possibly *The Ages of Gaia*, 1988) before print.
+-
+-[^v1-c10-katrina]: Hurricane Katrina made landfall on the Gulf Coast on 29 August 2005; levee failures flooded about 80 percent of New Orleans.
+-
+-[^v1-c10-windstorm]: The windstorm of 15 December 2006 damaged about 41 hectares of Stanley Park and felled an estimated 10,000 trees.
+-
+-[^v1-c10-beetle]: British Columbia's mountain pine beetle epidemic, which peaked in the mid-2000s, affected some 18 million hectares and killed more than half of the province's merchantable pine by volume. Warmer winters, which no longer reliably reached the sustained cold that kills overwintering larvae, are a principal factor.
++<!-- Source audit, 2026-11-20: checked and linked in work/volume-1-drafting/pair-10-fable-adoption-2026-11-20/SOURCE_AUDIT.md; unresolved edition/quotation items remain explicit there and in the Lovelock note. -->
++
++[^v1-c10-lovelock]: Attributed to James Lovelock. The first sentence is quoted in Donald J. Johnston’s editorial in *OECD Observer* 2001/3–4, [“Sustainable planet: Will the dance go on?”](https://www.oecd.org/content/dam/oecd/en/publications/reports/2001/06/oecd-observer-volume-2001-issue-3-4_g1ghg146/observer-v2001-3-en.pdf). The original source and exact wording of the second sentence remain to be located before print.
++
++[^v1-c10-katrina]: Hurricane Katrina made landfall on the Gulf Coast on 29 August 2005; levee failures flooded about 80 percent of New Orleans. [Source](https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf).
++
++[^v1-c10-windstorm]: The windstorm of 15 December 2006 damaged about 41 hectares of Stanley Park and felled an estimated 10,000 trees. [Source](https://vancouver.ca/parks-recreation-culture/stanley-park-restoration.aspx).
++
++[^v1-c10-beetle]: British Columbia's mountain pine beetle epidemic, which peaked in the mid-2000s, affected some 18 million hectares and killed more than half of the province's merchantable pine by volume. Warmer winters, which no longer reliably reached the sustained cold that kills overwintering larvae, are a principal factor. [Source](https://engage.gov.bc.ca/govtogetherbc/engagement/special-committee-on-timber-supply-results/).
+@@ -221,21 +222,21 @@
+
+-[^v1-c10-ice]: The EPICA Dome C ice core from Antarctica extends back about 800,000 years; see Dieter Lüthi et al. (2008), *Nature* 453: 379–382.
+-
+-[^v1-c10-tansley]: A. G. Tansley, "The Use and Abuse of Vegetational Concepts and Terms" (1935), *Ecology* 16(3): 284–307.
+-
+-[^v1-c10-lindeman]: Raymond L. Lindeman, "The Trophic-Dynamic Aspect of Ecology" (1942), *Ecology* 23(4): 399–417, based on his study of Cedar Bog Lake, Minnesota.
+-
+-[^v1-c10-paine]: Robert T. Paine, "Food Web Complexity and Species Diversity" (1966), *American Naturalist* 100(910): 65–75; "A Note on Trophic Complexity and Community Stability" (1969), *American Naturalist* 103(929): 91–93.
+-
+-[^v1-c10-wolves]: William J. Ripple and Robert L. Beschta, "Trophic cascades in Yellowstone: The first 15 years after wolf reintroduction" (2012), *Biological Conservation* 145: 205–213; for a more cautious view, see, e.g., Arthur Middleton, "Is the Wolf a Real American Hero?" (2014), *The New York Times*, 9 March.
+-
+-[^v1-c10-salmon]: T. E. Reimchen et al., "Isotopic evidence for enrichment of salmon-derived nutrients in vegetation, soil, and insects in riparian zones in coastal British Columbia" (2003), *American Fisheries Society Symposium* 34: 59–69.
+-
+-[^v1-c10-simard]: Suzanne W. Simard et al., "Net transfer of carbon between ectomycorrhizal tree species in the field" (1997), *Nature* 388: 579–582; Suzanne Simard, *Finding the Mother Tree* (2021).
+-
+-[^v1-c10-karst]: Justine Karst, Melanie D. Jones and Jason D. Hoeksema, "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests" (2023), *Nature Ecology & Evolution* 7: 501–511.
+-
+-[^v1-c10-holling]: C. S. Holling, "Resilience and Stability of Ecological Systems" (1973), *Annual Review of Ecology and Systematics* 4: 1–23.
+-
+-[^v1-c10-lovelock2]: James Lovelock, "A Physical Basis for Life Detection Experiments" (1965), *Nature* 207: 568–570.
+-
+-[^v1-c10-gaia]: James E. Lovelock and Lynn Margulis, "Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis" (1974), *Tellus* 26(1–2): 2–10; James Lovelock, *Gaia: A New Look at Life on Earth* (1979).
++[^v1-c10-ice]: The EPICA Dome C ice core from Antarctica extends back about 800,000 years; see Dieter Lüthi et al. (2008), *Nature* 453: 379–382. [Source](https://doi.org/10.1038/nature06949).
++
++[^v1-c10-tansley]: A. G. Tansley, "The Use and Abuse of Vegetational Concepts and Terms" (1935), *Ecology* 16(3): 284–307. [Source](https://doi.org/10.2307/1930070).
++
++[^v1-c10-lindeman]: Raymond L. Lindeman, "The Trophic-Dynamic Aspect of Ecology" (1942), *Ecology* 23(4): 399–417, based on his study of Cedar Bog Lake, Minnesota. [Source](https://doi.org/10.2307/1930126).
++
++[^v1-c10-paine]: Robert T. Paine, "Food Web Complexity and Species Diversity" (1966), *American Naturalist* 100(910): 65–75; "A Note on Trophic Complexity and Community Stability" (1969), *American Naturalist* 103(929): 91–93. [Source](https://doi.org/10.1086/282400).
++
++[^v1-c10-wolves]: William J. Ripple and Robert L. Beschta, "Trophic cascades in Yellowstone: The first 15 years after wolf reintroduction" (2012), *Biological Conservation* 145: 205–213; Kristin N. Marshall, N. Thompson Hobbs and David J. Cooper, ["Stream hydrology limits recovery of riparian ecosystems after wolf reintroduction"](https://doi.org/10.1098/rspb.2012.2977), *Proceedings of the Royal Society B* 280 (2013): 20122977, found that reducing browsing alone did not restore willow communities where hydrology had changed.
++
++[^v1-c10-salmon]: T. E. Reimchen et al., "Isotopic evidence for enrichment of salmon-derived nutrients in vegetation, soil, and insects in riparian zones in coastal British Columbia" (2003), *American Fisheries Society Symposium* 34: 59–69. [Source](https://www.sfu.ca/~ianh/geog315/readings/Reimchen.pdf).
++
++[^v1-c10-simard]: Suzanne W. Simard et al., "Net transfer of carbon between ectomycorrhizal tree species in the field" (1997), *Nature* 388: 579–582; Suzanne Simard, *Finding the Mother Tree* (2021). [Source](https://doi.org/10.1038/41557).
++
++[^v1-c10-karst]: Justine Karst, Melanie D. Jones and Jason D. Hoeksema, "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests" (2023), *Nature Ecology & Evolution* 7: 501–511. [Source](https://doi.org/10.1038/s41559-023-01986-1).
++
++[^v1-c10-holling]: C. S. Holling, "Resilience and Stability of Ecological Systems" (1973), *Annual Review of Ecology and Systematics* 4: 1–23. [Source](https://doi.org/10.1146/annurev.es.04.110173.000245).
++
++[^v1-c10-lovelock2]: James Lovelock, "A Physical Basis for Life Detection Experiments" (1965), *Nature* 207: 568–570. [Source](https://doi.org/10.1038/207568a0).
++
++[^v1-c10-gaia]: James E. Lovelock and Lynn Margulis, "Atmospheric homeostasis by and for the biosphere: the Gaia hypothesis" (1974), *Tellus* 26(1–2): 2–10; James Lovelock, *Gaia: A New Look at Life on Earth* (1979). [Source](https://doi.org/10.3402/tellusa.v26i1-2.9731).
+@@ -245,11 +246,11 @@
+
+-[^v1-c10-sequential]: Richard A. Betts and Timothy M. Lenton, "Second chances for lucky Gaia: a hypothesis of sequential selection," *Gaia Circular* (2008); Timothy M. Lenton, Stuart J. Daines, James G. Dyke, Arwen E. Nicholson, David M. Wilkinson and Hywel T. P. Williams, ["Selection for Gaia across multiple scales"](https://doi.org/10.1016/j.tree.2018.05.006), *Trends in Ecology & Evolution* 33(8) (2018): 633–645. (AI-added; verify the 2008 source before print.)
+-
+-[^v1-c10-bottleneck]: Aditya Chopra and Charles H. Lineweaver, ["The Case for a Gaian Bottleneck: The Biology of Habitability"](https://doi.org/10.1089/ast.2015.1387), *Astrobiology* 16(1) (2016): 7–22. A hypothesis about inhabited planets in general, not an observation of other worlds. (AI-added.)
+-
+-[^v1-c10-ecomemory]: Jill F. Johnstone et al., ["Changing disturbance regimes, ecological memory, and forest resilience"](https://doi.org/10.1002/fee.1311), *Frontiers in Ecology and the Environment* 14(7) (2016): 369–378, distinguishing information legacies (adaptations such as serotinous cones) from material legacies (seeds, wood, soils). (AI-added.)
+-
+-[^v1-c10-ecolearn]: Daniel A. Power, Richard A. Watson, Eörs Szathmáry, Rob Mills, Simon T. Powers, C. Patrick Doncaster and Błażej Czapp, ["What can ecosystems learn? Expanding evolutionary ecology with learning theory"](https://doi.org/10.1186/s13062-015-0094-1), *Biology Direct* 10 (2015): 69: individual-level selection on interaction coefficients is "functionally equivalent to a simple type of connectionist learning." The result is a model, not a field measurement. See also Richard A. Watson and Eörs Szathmáry, "How Can Evolution Learn?," *Trends in Ecology & Evolution* 31(2) (2016): 147–157. (AI-added.)
+-
+-[^v1-c10-panarchy]: Lance H. Gunderson and C. S. Holling (eds.), *Panarchy: Understanding Transformations in Human and Natural Systems* (Island Press, 2002). (AI-added.)
+-
+-[^v1-c10-medea]: Peter Ward, *The Medea Hypothesis: Is Life on Earth Ultimately Self-Destructive?* (Princeton University Press, 2009). (AI-added.)
++[^v1-c10-sequential]: Timothy M. Lenton et al., [“Selection for Gaia across Multiple Scales”](https://doi.org/10.1016/j.tree.2018.05.006), *Trends in Ecology & Evolution* 33(8) (2018): 633–645. This is a proposed mechanism supported by models, not an established demonstration that Earth as a whole has been selected for habitability.
++
++[^v1-c10-bottleneck]: Aditya Chopra and Charles H. Lineweaver, ["The Case for a Gaian Bottleneck: The Biology of Habitability"](https://doi.org/10.1089/ast.2015.1387), *Astrobiology* 16(1) (2016): 7–22. A hypothesis about inhabited planets in general, not an observation of other worlds.
++
++[^v1-c10-ecomemory]: Jill F. Johnstone et al., ["Changing disturbance regimes, ecological memory, and forest resilience"](https://doi.org/10.1002/fee.1311), *Frontiers in Ecology and the Environment* 14(7) (2016): 369–378, distinguishing information legacies (adaptations such as serotinous cones) from material legacies (seeds, wood, soils).
++
++[^v1-c10-ecolearn]: Daniel A. Power, Richard A. Watson, Eörs Szathmáry, Rob Mills, Simon T. Powers, C. Patrick Doncaster and Błażej Czapp, ["What can ecosystems learn? Expanding evolutionary ecology with learning theory"](https://doi.org/10.1186/s13062-015-0094-1), *Biology Direct* 10 (2015): 69: individual-level selection on interaction coefficients is "functionally equivalent to a simple type of connectionist learning." The result is a model, not a field measurement. See also Richard A. Watson and Eörs Szathmáry, "How Can Evolution Learn?," *Trends in Ecology & Evolution* 31(2) (2016): 147–157.
++
++[^v1-c10-panarchy]: Lance H. Gunderson and C. S. Holling (eds.), *Panarchy: Understanding Transformations in Human and Natural Systems* (Island Press, 2002). [Source](https://www.loisellelab.org/wp-content/uploads/2015/08/Holling-Gundersen-2002-Resilience-and-Adaptive-Cycles.pdf).
++
++[^v1-c10-medea]: Peter Ward, *The Medea Hypothesis: Is Life on Earth Ultimately Self-Destructive?* (Princeton University Press, 2009). [Source](https://assets.press.princeton.edu/catalogs/hps09.pdf).
+@@ -259,59 +260,59 @@
+
+-[^v1-c10-flyingrivers]: Elfatih A. B. Eltahir and Rafael L. Bras, "Precipitation recycling in the Amazon basin," *Quarterly Journal of the Royal Meteorological Society* 120 (1994): 861–880, estimating that roughly a quarter to a third of the basin's rainfall comes from evaporation within it; estimates vary with method and region. (AI-added; verify before print.)
+-
+-[^v1-c10-technosphere]: Adam Frank, David Grinspoon and Sara Walker, ["Intelligence as a planetary scale process"](https://doi.org/10.1017/S147355042100029X), *International Journal of Astrobiology* 21(2) (2022): 47–61, describing immature and mature biospheres and technospheres. (AI-added.)
+-
+-[^v1-c10-daisysim]: Original simulation of the model in Watson and Lovelock (1983), cited below: bare-ground, white and black albedos of 0.5, 0.75 and 0.25; growth peaking at 22.5 °C and falling to zero 17.5 °C either side; death rate 0.3; solar flux 917 W/m² scaled by the brightness factor, which is raised in steps of 0.01 with each equilibrium starting from the last.
+-
+-[^v1-c10-daisyworld]: Andrew J. Watson and James E. Lovelock, "Biological homeostasis of the global environment: the parable of Daisyworld" (1983), *Tellus B* 35(4): 284–289.
+-
+-[^v1-c10-tyrrell]: Toby Tyrrell, *On Gaia: A Critical Investigation of the Relationship between Life and Earth* (2013).
+-
+-[^v1-c10-crutzen]: Paul J. Crutzen and Eugene F. Stoermer, "The 'Anthropocene'" (2000), *Global Change Newsletter* 41: 17–18; Crutzen, "Geology of mankind" (2002), *Nature* 415: 23. The conference anecdote is from accounts of the IGBP meeting in Cuernavaca, February 2000.
+-
+-[^v1-c10-co2]: Preindustrial carbon dioxide was about 280 ppm; the annual average at Mauna Loa exceeded 420 ppm in 2023. Check the latest figure before print.
+-
+-[^v1-c10-chicken]: Carys E. Bennett et al., "The broiler chicken as a signal of a human reconfigured biosphere" (2018), *Royal Society Open Science* 5: 180325.
+-
+-[^v1-c10-awg]: The Anthropocene Working Group proposed Crawford Lake, Ontario, as the Global Boundary Stratotype Section and Point in July 2023.
+-
+-[^v1-c10-vote]: The Subcommission on Quaternary Stratigraphy rejected the proposal in March 2024; the International Union of Geological Sciences upheld the result.
+-
+-[^v1-c10-arrhenius]: Joseph Fourier (1824); John Tyndall (1859, published 1861); Svante Arrhenius, "On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground" (1896), *Philosophical Magazine* 41: 237–276.
+-
+-[^v1-c10-keeling]: Charles D. Keeling began continuous measurements at Mauna Loa Observatory in 1958.
+-
+-[^v1-c10-warming]: Copernicus Climate Change Service and World Meteorological Organization assessments of 2024. Check current figures before print.
+-
+-[^v1-c10-tipping]: David I. Armstrong McKay et al., "Exceeding 1.5°C global warming could trigger multiple climate tipping points" (2022), *Science* 377: eabn7950; Timothy M. Lenton et al., "Tipping elements in the Earth's climate system" (2008), *PNAS* 105(6): 1786–1793.
+-
+-[^v1-c10-boundaries]: Johan Rockström et al., "A safe operating space for humanity" (2009), *Nature* 461: 472–475.
+-
+-[^v1-c10-boundaries2]: Katherine Richardson et al., "Earth beyond six of nine planetary boundaries" (2023), *Science Advances* 9: eadh2458; Potsdam Institute for Climate Impact Research, *Planetary Health Check* (2025). Verify before print.
+-
+-[^v1-c10-montreal]: The Montreal Protocol was signed in 1987 and is the first UN treaty ratified by every member state; WMO/UNEP assessments project the Antarctic ozone layer's recovery to 1980 levels around 2066.
+-
+-[^v1-c10-paris]: The Paris Agreement was adopted in December 2015.
+-
+-[^v1-c10-highseas]: The Agreement on Marine Biological Diversity of Areas beyond National Jurisdiction (BBNJ) was agreed in March 2023 and adopted in June 2023. Check its entry into force before print.
+-
+-[^v1-c10-kessler]: Donald J. Kessler and Burton G. Cour-Palais, "Collision frequency of artificial satellites: The creation of a debris belt" (1978), *Journal of Geophysical Research* 83(A6): 2637–2646.
+-
+-[^v1-c10-stern]: Nicholas Stern, *The Economics of Climate Change: The Stern Review* (2006).
+-
+-[^v1-c10-daly]: Herman E. Daly, *Steady-State Economics* (1977).
+-
+-[^v1-c10-raworth]: Kate Raworth, *Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist* (2017).
+-
+-[^v1-c10-haida]: The Gwaii Haanas Agreement between the Council of the Haida Nation and the Government of Canada was signed in 1993.
+-
+-[^v1-c10-whanganui]: Te Awa Tupua (Whanganui River Claims Settlement) Act 2017.
+-
+-[^v1-c10-leopold]: Aldo Leopold, *A Sand County Almanac* (1949), "The Land Ethic."
+-
+-[^v1-c10-olympics]: The Vancouver 2010 Winter Olympics opened on 12 February 2010; Georgian luger Nodar Kumaritashvili died in a training run that day. Snow was trucked and flown to Cypress Mountain during an unusually warm winter. The Paralympic Winter Games opened on 12 March 2010.
+-
+-[^v1-c10-orca]: The Southern Resident orca J35 (Tahlequah) carried her dead calf for 17 days and about 1,600 kilometres in July and August 2018. The population is listed as endangered in both Canada and the United States; declining Chinook salmon is considered its primary threat.
+-
+-[^v1-c10-heatdome]: Lytton recorded 49.6°C on 29 June 2021 and was destroyed by fire on 30 June. The BC Coroners Service attributed 619 deaths to the heat dome. World Weather Attribution found the event would have been "virtually impossible" without human-caused climate change.
+-
+-[^v1-c10-floods]: The atmospheric rivers of 14–15 November 2021 caused severe flooding in southern British Columbia, closing highway routes connecting Vancouver to the rest of Canada.
++[^v1-c10-flyingrivers]: Elfatih A. B. Eltahir and Rafael L. Bras, "Precipitation recycling in the Amazon basin," *Quarterly Journal of the Royal Meteorological Society* 120 (1994): 861–880, estimating that roughly a quarter to a third of the basin's rainfall comes from evaporation within it; estimates vary with method and region. [Source](https://doi.org/10.1002/qj.49712051806).
++
++[^v1-c10-technosphere]: Adam Frank, David Grinspoon and Sara Walker, ["Intelligence as a planetary scale process"](https://doi.org/10.1017/S147355042100029X), *International Journal of Astrobiology* 21(2) (2022): 47–61, describing immature and mature biospheres and technospheres.
++
++[^v1-c10-daisysim]: Numerical reproduction of Watson and Lovelock (1983), equations 1–8, with fertile fraction 1; albedos 0.5 (ground), 0.75 (white), 0.25 (black); death rate 0.3; growth $\max(0,1-0.003265(22.5-T_i)^2)$; $S=917$ W/m², $\sigma=5.67\times10^{-8}$ W/m²/K⁴ and heat-transfer parameter $q=2.06\times10^9$ K⁴. Local temperature obeys $(T_i+273)^4=(T_e+273)^4+q(A-A_i)$. Luminosity increases by 0.01; each equilibrium seeds the next, with a tiny recolonization seed for absent daisies. The saved calculation reproduces the regulating plateau and its collapse; it is a parable, not a reconstruction of Earth’s climate.
++
++[^v1-c10-daisyworld]: Andrew J. Watson and James E. Lovelock, "Biological homeostasis of the global environment: the parable of Daisyworld" (1983), *Tellus B* 35(4): 284–289. [Source](https://doi.org/10.3402/tellusb.v35i4.14616).
++
++[^v1-c10-tyrrell]: Toby Tyrrell, *On Gaia: A Critical Investigation of the Relationship between Life and Earth* (2013). [Source](https://press.princeton.edu/books/ebook/9781400847914/on-gaia-0).
++
++[^v1-c10-crutzen]: Paul J. Crutzen and Eugene F. Stoermer, "The 'Anthropocene'" (2000), *Global Change Newsletter* 41: 17–18; Crutzen, "Geology of mankind" (2002), *Nature* 415: 23. The conference anecdote is from accounts of the IGBP meeting in Cuernavaca, February 2000. [Source](https://doi.org/10.1038/415023a).
++
++[^v1-c10-co2]: Preindustrial carbon dioxide was about 280 ppm; the annual average at Mauna Loa exceeded 420 ppm in 2023. [Source](https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt).
++
++[^v1-c10-chicken]: Carys E. Bennett et al., "The broiler chicken as a signal of a human reconfigured biosphere" (2018), *Royal Society Open Science* 5: 180325. [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC6304135/).
++
++[^v1-c10-awg]: The Anthropocene Working Group proposed Crawford Lake, Ontario, as the Global Boundary Stratotype Section and Point in July 2023. [Source](https://quaternary.stratigraphy.org/working-groups/anthropocene).
++
++[^v1-c10-vote]: The Subcommission on Quaternary Stratigraphy rejected the proposed mid-twentieth-century Anthropocene epoch in March 2024; the ICS and IUGS ratified that decision. See the [working-group record and statement](https://quaternary.stratigraphy.org/working-groups/anthropocene). Rejection neither denies human planetary impacts nor means epochs have to be finished before they can be named; the Holocene remains the formal current epoch.
++
++[^v1-c10-arrhenius]: Joseph Fourier (1824); John Tyndall (1859, published 1861); Svante Arrhenius, "On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground" (1896), *Philosophical Magazine* 41: 237–276. [Source](https://doi.org/10.1080/14786449608620846).
++
++[^v1-c10-keeling]: Charles D. Keeling began continuous measurements at Mauna Loa Observatory in 1958. [Source](https://www.acs.org/education/whatischemistry/landmarks/keeling-curve.html).
++
++[^v1-c10-warming]: World Meteorological Organization, [*State of the Global Climate 2024*](https://public.wmo.int/sites/default/files/2025-03/WMO-1368-2024_en.pdf), reports 2024 at about 1.55 ± 0.13 °C above 1850–1900. Long-term warming was estimated around 1.3 °C; one calendar year above 1.5 °C is not the same as crossing that long-term Paris benchmark. These are dated assessments, not a live temperature reading.
++
++[^v1-c10-tipping]: David I. Armstrong McKay et al., "Exceeding 1.5°C global warming could trigger multiple climate tipping points" (2022), *Science* 377: eabn7950; Timothy M. Lenton et al., "Tipping elements in the Earth's climate system" (2008), *PNAS* 105(6): 1786–1793. [Source](https://doi.org/10.1126/science.abn7950).
++
++[^v1-c10-boundaries]: Johan Rockström et al., "A safe operating space for humanity" (2009), *Nature* 461: 472–475. [Source](https://doi.org/10.1038/461472a).
++
++[^v1-c10-boundaries2]: Katherine Richardson et al., "Earth beyond six of nine planetary boundaries" (2023), *Science Advances* 9: eadh2458; Potsdam Institute for Climate Impact Research, *Planetary Health Check* (2025). [Source](https://www.stockholmresilience.org/news--events/general-news/2025-09-24-seven-of-nine-planetary-boundaries-now-breached.html).
++
++[^v1-c10-montreal]: The Montreal Protocol was signed in 1987 and is the first UN treaty ratified by every member state; WMO/UNEP assessments project the Antarctic ozone layer's recovery to 1980 levels around 2066. [Source](https://csl.noaa.gov/assessments/ozone/2022/executivesummary/).
++
++[^v1-c10-paris]: The Paris Agreement was adopted in December 2015. [Source](https://unfccc.int/process-and-meetings/the-paris-agreement).
++
++[^v1-c10-highseas]: The [BBNJ Agreement](https://www.un.org/bbnjagreement/en) was agreed in March 2023, adopted on 19 June 2023 and entered into force on 17 January 2026. It concerns areas beyond national jurisdiction, not all waters or activities everywhere.
++
++[^v1-c10-kessler]: Donald J. Kessler and Burton G. Cour-Palais, "Collision frequency of artificial satellites: The creation of a debris belt" (1978), *Journal of Geophysical Research* 83(A6): 2637–2646. [Source](https://doi.org/10.1029/JA083iA06p02637).
++
++[^v1-c10-stern]: Nicholas Stern, *The Economics of Climate Change: The Stern Review* (2006). [Source](https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2021/10/Stern_Review_15th_anniversary26_Oct_2021.pdf).
++
++[^v1-c10-daly]: Herman E. Daly, *Steady-State Economics: The Economics of Biophysical Equilibrium and Moral Growth* (W. H. Freeman, 1977).
++
++[^v1-c10-raworth]: Kate Raworth, *Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist* (2017). [Source](https://www.kateraworth.com/2017/04/05/doughnut-economics-is-out/).
++
++[^v1-c10-haida]: The Gwaii Haanas Agreement between the Council of the Haida Nation and the Government of Canada was signed in 1993. [Source](https://parks.canada.ca/pn-np/bc/gwaiihaanas/info/~/~/media/e646b52e81be4887875f8caf708b48b9.ashx).
++
++[^v1-c10-whanganui]: Te Awa Tupua (Whanganui River Claims Settlement) Act 2017. [Source](https://www.legislation.govt.nz/act/public/2017/7/en/2017-03-20/sections/DLM6830851/).
++
++[^v1-c10-leopold]: Aldo Leopold, *A Sand County Almanac* (1949), "The Land Ethic." The [Aldo Leopold Foundation](https://www.aldoleopold.org/blogs/understanding-the-land-ethic) reproduces the passage.
++
++[^v1-c10-olympics]: The Vancouver 2010 Winter Olympics opened on 12 February 2010; Georgian luger Nodar Kumaritashvili died in a training run that day. Snow was trucked and flown to Cypress Mountain during an unusually warm winter; see the [contemporary AP report](https://www.deseret.com/2010/2/9/20095419/olympics-helicopters-and-trucks-bring-snow-to-cypress/) (9 February 2010). See [Team Canada’s official record](https://olympic.ca/games/2010-vancouver/). The [Paralympic Winter Games opened on 12 March 2010](https://www.paralympic.org/vancouver-2010/opening-ceremony).
++
++[^v1-c10-orca]: The Southern Resident orca J35 (Tahlequah) carried her dead calf for 17 days and about 1,600 kilometres in July and August 2018. The population is listed as endangered in both Canada and the United States; declining Chinook salmon is considered its primary threat. [Source](https://www.whaleresearch.com/j35).
++
++[^v1-c10-heatdome]: Lytton recorded 49.6°C on 29 June 2021 and was destroyed by fire on 30 June. The BC Coroners Service attributed 619 deaths to the heat dome. World Weather Attribution found the event would have been "virtually impossible" without human-caused climate change. [Source](https://news.gov.bc.ca/releases/2022PSSG0035-000911).
++
++[^v1-c10-floods]: The atmospheric rivers of 14–15 November 2021 caused severe flooding in southern British Columbia, closing highway routes connecting Vancouver to the rest of Canada. [Source](https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html).
+@@ -320,13 +321,13 @@
+
+-[^v1-c10-faintsun]: Carl Sagan and George Mullen, "Earth and Mars: Evolution of atmospheres and surface temperatures" (1972), *Science* 177: 52–56, on the faint young Sun; James C. G. Walker, P. B. Hays and James F. Kasting, "A negative feedback mechanism for the long-term stabilization of Earth's surface temperature" (1981), *Journal of Geophysical Research* 86: 9776–9782, on the carbonate–silicate thermostat; Paul F. Hoffman et al., "A Neoproterozoic snowball Earth" (1998), *Science* 281: 1342–1346; Jörg Pross et al., "Persistent near-tropical warmth on the Antarctic continent during the early Eocene epoch" (2012), *Nature* 488: 73–77. (AI-added, from memory; to be verified.)
+-
+-[^v1-c10-recycling]: Tyler Volk, *Gaia's Body: Toward a Physiology of Earth* (1998), introduces the "cycling ratio"; see also William H. Schlesinger and Emily S. Bernhardt, *Biogeochemistry: An Analysis of Global Change* (4th ed., 2020). Global photosynthesis captures well under one percent of incoming sunlight. Verify the specific ratios before print. (AI-added, from memory; to be verified.)
+-
+-[^v1-c10-engines]: Paul G. Falkowski, Tom Fenchel and Edward F. DeLong, "The microbial engines that drive Earth's biogeochemical cycles" (2008), *Science* 320: 1034–1039. (AI-added, from memory; to be verified.)
+-
+-[^v1-c10-song]: W. Ford Doolittle and S. Andrew Inkpen, "Processes and patterns of interaction as units of selection: An introduction to ITSNTS thinking" (2018), *PNAS* 115: 4006–4014. ITSNTS stands for "it's the song, not the singer." (AI-added, from memory; to be verified.)
+-
+-[^v1-c10-dust]: Hongbin Yu et al., "The fertilizing role of African dust in the Amazon rainforest: A first multiyear assessment based on data from CALIPSO" (2015), *Geophysical Research Letters* 42: 1984–1991, estimating about 27.7 million tonnes of dust and some 22,000 tonnes of phosphorus deposited on the Amazon basin each year. (AI-added, from memory; to be verified.)
+-
+-[^v1-c10-eras]: John Phillips named the Paleozoic, Mesozoic and Cenozoic eras in the 1840s from changes in the fossil record; the end-Permian extinction (about 252 million years ago) and the end-Cretaceous, or K–Pg, extinction (about 66 million years ago) mark the boundaries. The Great Oxidation Event began about 2.4 billion years ago. See the International Commission on Stratigraphy's chronostratigraphic chart for current dates. (AI-added, from memory; to be verified.)
+-
+-[^v1-c10-regimes]: Marten Scheffer, Steve Carpenter, Jonathan A. Foley, Carl Folke and Brian Walker, "Catastrophic shifts in ecosystems" (2001), *Nature* 413: 591–596. (AI-added, from memory; to be verified.)
++[^v1-c10-faintsun]: Carl Sagan and George Mullen, [“Earth and Mars: Evolution of atmospheres and surface temperatures”](https://doi.org/10.1126/science.177.4043.52), *Science* 177 (1972): 52–56; James C. G. Walker, P. B. Hays and James F. Kasting, [“A negative feedback mechanism for the long-term stabilization of Earth’s surface temperature”](https://doi.org/10.1029/JC086iC10p09776), *JGR* 86 (1981): 9776–9782; Paul F. Hoffman et al., [“A Neoproterozoic snowball Earth”](https://doi.org/10.1126/science.281.5381.1342), *Science* 281 (1998): 1342–1346; Jörg Pross et al., [“Persistent near-tropical warmth on the Antarctic continent during the early Eocene epoch”](https://doi.org/10.1038/nature11300), *Nature* 488 (2012): 73–77. The early oceans and thermostat are reconstructed from evidence and models; continuous habitability does not imply a stable temperature throughout.
++
++[^v1-c10-recycling]: Tyler Volk, *Gaia’s Body* (1998), and [“Toward a Future for Gaia Theory”](https://tylervolk.wdfiles.com/local--files/articles%3Aarticles/Volk-2002-CC.pdf), *Climatic Change* 52 (2002): 423–430, on cycling ratios. These compare recycled throughput with outside supply; they vary by element and system and are not universal counts of an atom’s journeys. For global biological production, see C. B. Field et al., [“Primary Production of the Biosphere”](https://doi.org/10.1126/science.281.5374.237), *Science* 281 (1998): 237–240. Net chemical-energy storage is a small fraction of incident sunlight; it is not all the energy processed by the biosphere.
++
++[^v1-c10-engines]: Paul G. Falkowski, Tom Fenchel and Edward F. DeLong, "The microbial engines that drive Earth's biogeochemical cycles" (2008), *Science* 320: 1034–1039. [Source](https://doi.org/10.1126/science.1153213).
++
++[^v1-c10-song]: W. Ford Doolittle and S. Andrew Inkpen, "Processes and patterns of interaction as units of selection: An introduction to ITSNTS thinking" (2018), *PNAS* 115: 4006–4014. ITSNTS stands for "it's the song, not the singer." [Source](https://doi.org/10.1073/pnas.1722232115).
++
++[^v1-c10-dust]: Hongbin Yu et al., "The fertilizing role of African dust in the Amazon rainforest: A first multiyear assessment based on data from CALIPSO" (2015), *Geophysical Research Letters* 42: 1984–1991, estimating about 27.7 million tonnes of dust and some 22,000 tonnes of phosphorus deposited on the Amazon basin each year. [Source](https://svs.gsfc.nasa.gov/11775/).
++
++[^v1-c10-eras]: John Phillips named the Paleozoic, Mesozoic and Cenozoic eras in the 1840s from changes in the fossil record; the end-Permian extinction (about 252 million years ago) and the end-Cretaceous, or K–Pg, extinction (about 66 million years ago) mark the boundaries. The Great Oxidation Event began about 2.4 billion years ago. See the International Commission on Stratigraphy's chronostratigraphic chart for current dates. [Source](https://stratigraphy.org/chart).
++
++[^v1-c10-regimes]: Marten Scheffer, Steve Carpenter, Jonathan A. Foley, Carl Folke and Brian Walker, "Catastrophic shifts in ecosystems" (2001), *Nature* 413: 591–596. [Source](https://doi.org/10.1038/35098000).
+@@ -333,0 +335,4 @@
+
++
++[^v1-c10-wind]: Environment and Climate Change Canada, [“Canada’s top 10 weather stories of 2021”](https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html), on the autumn sequence of atmospheric rivers and weather bombs. The sequence above groups the kinds of disturbance; it does not put every windstorm after the November flooding.
++
++[^v1-c10-learning-wager]: The proposed planet-wide improvement is the author’s conjecture. Ecological memory, community-learning models and survival of stable configurations supply mechanisms; they do not by themselves establish a planetary learner. A test would have to separate retained community organization from individual adaptation, ordinary succession and physical buffering, and show improved recovery under comparable disturbances rather than persistence alone.

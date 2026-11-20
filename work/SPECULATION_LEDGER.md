@@ -543,3 +543,31 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 **Useful next work:** compare equally capable task systems with static prompts, central monitoring and local governors. Count missed hazards and inappropriate actions as well as interruptions, latency, human attention and coordination work. Include predictable unauthorized acts, unseen hazards, correlated failures, ambiguous consent and changing tasks. Measure topology and neighbor count before making scaling claims. Test whether independently observed consequences help without turning observation into intrusive surveillance.
 
 **Disposition:** retain the speculative Bob and its closing. The figure is labeled as a conjecture and adds an explicit permission override. The separate toy feed is a reproducible illustration of assumed reinforcement, not proof of Bob or empirical evidence about people. See [source audit](volume-1-drafting/pair-09-fable-adoption-2026-11-19/SOURCE_AUDIT.md).
+
+## S034 — Can Gaia retain a learned style across ecological replacement?
+
+**Recorded:** 20 November 2026, Chapter 10 Fable adoption. **Status:** retained planet-scale conjecture and research invitation. Related: S032 (stories retained in substrates).
+
+**The offer:** selection, community interactions and material legacies might accumulate a mode of planetary regulation that outlasts its constituent organisms, improves responses to disturbances and deserves a limited sense of learning without thought. Alice's Caucus-race supplies the joint-outcome image, not evidence for planetary goals.
+
+**Supported footing:** ecological memory distinguishes material and informational legacies; community models connect changes in interaction strengths to learning; sequential selection and Gaian-bottleneck proposals explore persistence of stabilizing arrangements. Daisyworld demonstrates feedback under specified albedo/growth assumptions. Microbial biogeochemistry and precipitation recycling establish mechanisms of life–environment coupling.
+
+**Why still speculative:** none of these alone demonstrates a planet that learns, a common reward, monotonic improvement or preferential habitability for humans. Stability can preserve an undesirable regime; life can destabilize its surroundings. Earth's survival and our presence condition the sample. Improved response may be ordinary succession, within-species adaptation or physical buffering rather than retained community-level learning. Planetary homeostasis does not require reproduction of whole planets, but that does not settle the selection question.
+
+**Useful next work:** define a perturbation, a measurable response, what carries memory and what would count as transfer across species replacement. Compare preserved and scrambled interaction networks under the same physical and species-level rules; test on disturbances not used to select the network. Include harmful stable states, failure and loss of habitability. Distinguish climate buffering from optimization of a preferred climate.
+
+**Disposition:** preserve the chapter's expansive offer and later counterarguments; add one source-note boundary. The Daisyworld reconstruction is an illustration, not a validation of Alice. See [rung 10 source audit](volume-1-drafting/pair-10-fable-adoption-2026-11-20/SOURCE_AUDIT.md).
+
+## S035 — Can learned knowledge settle into reusable, self-correcting infrastructure?
+
+**Recorded:** 20 November 2026, Interlude 10 Fable adoption. **Status:** open architectural wager, not a demonstrated general replacement for model training. Related: S027 (persistent obligations), S031 (coordination cost), S033 (emergent governors).
+
+**The offer:** let learned relationships become a durable, traversable organization that later learners and agents can use without repeatedly extracting everything from raw data. Knowledge could constrain and repair neighboring knowledge; the cloud becomes an ecology of such structures. Bob's nameless wood asks how relations might remain when labels disappear.
+
+**Supported footing:** vector retrieval, content addressing, database cracking, learned indexes, knowledge graphs, complementary learning systems, grokking, pruning/retraining and distillation provide distinct components or analogies. Continued training and model reuse already exist. The proposed synthesis has not established a priority claim merely by assembling them in this prose.
+
+**Why still speculative:** consistency is not truth. A systematic falsehood can support its neighbors, and a real discovery may conflict with accepted structure. Static organization is not free agency: checking and repair require computation, external evidence and authority. Generalization cannot be inferred from compression alone. Learned features are neither automatically stable propositions nor a complete semantic inventory; the cited lottery-ticket work resets and retrains subnetworks rather than simply extracting finished miniature intelligences.
+
+**Useful next work:** compare equivalent task systems with ordinary retrieval, continued training/distillation, explicit knowledge structures and the proposed settled representation. Measure reuse, correction propagation, cost and out-of-distribution behavior. Seed mutually consistent errors, novel truths, contradictory evidence, deletion requests and changing meanings. Make evidence provenance and reopening possible; do not let a self-correcting structure become a self-sealing one.
+
+**Disposition:** retain Bob and its ending; distinguish established scaffolding from the offer and place the consistency/truth problem in a footnote. [Rung 10 adoption](volume-1-drafting/pair-10-fable-adoption-2026-11-20/ADOPTION_NOTES.md) records the related cloud/learning repairs.

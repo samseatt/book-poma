@@ -1,0 +1,34 @@
+{
+  "head": "22cdaab02819ede02dffe2ce65e41b43c9346668",
+  "inputs": {
+    "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md": "017b195f66f9317507ab81997f4ed120252ed6ce158dd4fc5f833a6e7824ab17",
+    "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-interlude.md": "2ed57181712b6c873eab58f415a196d576dd2eea3d682bd930910a60826c1226",
+    "/Users/samseatt/projects/book-poma/manuscripts/back-matter/epilogue.md": "18cc28dc72f46bbad869acaf776f3f40330d3df5dca6273c7ad0e969507c268f",
+    "/Users/samseatt/projects/book-poma/manuscripts/volume-2/overture.md": "9845abf743a0bc42617c6272f1681d044bf9823e1c3adf2bf21fbeb4ecd82e67",
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-10.md": "565aa858921563b26df385fd38f483a7a76fe8d5d7f931113d78d4f74fc8c682",
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-10.md": "926e6aff4d66a50a9c4c90c1b54da0a8ea189f4184b5115641d2a99eda088f65",
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/epilogue.md": "c09fb8bc3c1bc7916bd191b6680a78b819f80d2e53b92c41efac984cdd53faa0",
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/The Ceremonial Spine of The Path of Many Arrows.md": "e9e1ed8c2e96f7ee2aea53af52a2a5ddbe40b8c8c2e6f5660ef1373d63defae8"
+  },
+  "assessment_date": "2026-11-20",
+  "output_sha256": {
+    "manuscripts/volume-2/overture.md": "22c98fa53dad3d42e45d3e0569df110460f6fd500d3bc7eedcf9ca794bf021cc",
+    "manuscripts/back-matter/epilogue.md": "9d4170fc734a1bab151f62a3268c0d1008473cc7450b4f003b7a184556d9b1f6",
+    "manuscripts/volume-1/10-chapter.md": "c45eb5df051c8e041619245cd80bc0a587c9a97757ac01741f04dde378356adb",
+    "manuscripts/volume-1/10-interlude.md": "9bcf509c47fcafe11e7af2ff47606c944a763017a84cfe3c16450c158bce0e0f",
+    "manuscripts/volume-1/assets/10-interlude/hnsw.svg": "f082a4db30434cd18a10ee74b11a4678fa562d1503cbc5711379f62adb0cd9ec",
+    "manuscripts/volume-1/assets/10-interlude/service-map.svg": "7564280e0dd6c0ac2caf360eba57119884dd94441e153729378740d69a3f8f4d",
+    "manuscripts/volume-1/assets/10-interlude/goodput.svg": "1499d0ef945397dadbdf179f3bba2cffc0d6eec52d518675235bfeea0c683762",
+    "manuscripts/volume-1/assets/10-chapter/daisyworld.svg": "535090efa14f7a9f62de5c5079bc738b22756d3fc40c0d49724dc9db9171ad09",
+    "manuscripts/volume-1/assets/10-chapter/gaia-chapters.svg": "f4a00eec3bc75f84b347cea01922faf11d63ea4c47099788e26560567ebb8eac",
+    "work/ceremony/The Ceremonial Spine of The Path of Many Arrows.md": "e9e1ed8c2e96f7ee2aea53af52a2a5ddbe40b8c8c2e6f5660ef1373d63defae8",
+    "work/ceremony/ceremonial-spine-intake-2026-11-20.md": "19f3083b93b97106baa630c07a3f733c578838ed9b9fb5cbfab6f14372878e12"
+  },
+  "incoming_figure_sha256": {
+    "10-interlude/hnsw.svg": "dfd51c01978e3f26fb2ac1f3eb29e020f8caabb307620c3f8972b084ad7ce197",
+    "10-interlude/service-map.svg": "7564280e0dd6c0ac2caf360eba57119884dd94441e153729378740d69a3f8f4d",
+    "10-interlude/goodput.svg": "b6d938f1e3507f08b47f8816c518c3a340d099f9638a9762704d18ca29845a6c",
+    "10-chapter/daisyworld.svg": "5015c6b42c34fa47e4fe7ce6f49501b6602edca3f48f6f51cf294e04bddb9af9",
+    "10-chapter/gaia-chapters.svg": "f4a00eec3bc75f84b347cea01922faf11d63ea4c47099788e26560567ebb8eac"
+  }
+}

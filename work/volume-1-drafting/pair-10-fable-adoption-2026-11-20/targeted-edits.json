@@ -1,0 +1,372 @@
+[
+  {
+    "kind": "Recovery",
+    "before": "five thousand years of rain",
+    "after": "five thousand yoga instructors"
+  },
+  {
+    "kind": "Recovery",
+    "before": "Eden, it turns out, also runs on forms.",
+    "after": "Eden, it turns out, also accepts PDF submissions."
+  },
+  {
+    "kind": "B",
+    "before": "less than a tenth of one percent of the sunlight reaching the Earth",
+    "after": "well under one percent of the sunlight reaching the Earth"
+  },
+  {
+    "kind": "B",
+    "before": "A nutrient atom passes through living things many times before it's lost to the rocks, by some estimates dozens of times on land and hundreds in the sea.",
+    "after": "A nutrient atom can pass through living things many times before it is buried or carried out of the cycle; how many depends on the nutrient and the system."
+  },
+  {
+    "kind": "A",
+    "before": "splitting water for energy",
+    "after": "using sunlight to split water"
+  },
+  {
+    "kind": "B",
+    "before": "every complex creature since has breathed the leftovers",
+    "after": "most complex creatures since have depended on the leftovers"
+  },
+  {
+    "kind": "A",
+    "before": "the two largest mass extinctions",
+    "after": "two great mass extinctions"
+  },
+  {
+    "kind": "B",
+    "before": "which answers, at the scale of the galaxy, the old objection",
+    "after": "which offers a possible answer, at the scale of the galaxy, to the old objection"
+  },
+  {
+    "kind": "A",
+    "before": "Nobody ran toward dryness. The race delivered it anyway.",
+    "after": "Nobody ran toward a finish line. The race dried them anyway."
+  },
+  {
+    "kind": "B",
+    "before": "it still draws the same flat line",
+    "after": "it still draws the same broad plateau"
+  },
+  {
+    "kind": "A",
+    "before": "The Anthropocene, they concluded, was better described as an ongoing *event*, a transformation still unfolding, than as a finished epoch with a clean starting line.",
+    "after": "The vote rejected that particular starting line and formal epoch; some geologists favor an ongoing *event*, a transformation whose beginnings fall at different times in different places."
+  },
+  {
+    "kind": "A",
+    "before": "Humanity has changed the planet enough to leave its mark in Gaia's paper, but not yet, the committee decided, enough to be granted a chapter of its own in it.",
+    "after": "Humanity has changed the planet enough to leave its mark in Gaia's paper; the argument was over where to begin a formal chapter, not whether the mark was real."
+  },
+  {
+    "kind": "A",
+    "before": "both sides set aside their claims to ultimate sovereignty",
+    "after": "both sides set aside their disagreement over sovereignty without surrendering their claims"
+  },
+  {
+    "kind": "A",
+    "before": "That first spring brought the Winter Olympics",
+    "after": "That winter brought the Olympics"
+  },
+  {
+    "kind": "A",
+    "before": "in the waters off Vancouver gave birth to a calf that lived for only half an hour",
+    "after": "in the waters near Victoria gave birth to a calf that lived only a short time"
+  },
+  {
+    "kind": "B",
+    "before": "always far fewer wolves than rabbits",
+    "after": "usually far fewer large predators than their prey"
+  },
+  {
+    "kind": "Recovery",
+    "before": "To me, each data-center project was like programming a city.",
+    "after": "To me, this construction piece was just a vast distraction packed inside Isidor Rabi's tiny muon: 'Who ordered that?'[^v1-i10-rabi]\n\nEach data-center project was like programming a city."
+  },
+  {
+    "kind": "A",
+    "before": "its first web service for developers, a queuing service called SQS",
+    "after": "a queuing web service for developers called SQS"
+  },
+  {
+    "kind": "A",
+    "before": "aws ec2 run-instances --count 1",
+    "after": "aws ec2 run-instances --image-id \"$AMI_ID\" --instance-type t3.micro --count 1"
+  },
+  {
+    "kind": "B",
+    "before": "And a machine appeared somewhere on Earth,",
+    "after": "With an account configured and a machine image chosen, a machine appeared somewhere on Earth,"
+  },
+  {
+    "kind": "B",
+    "before": "Your uptime became Jeff Bezos's problem",
+    "after": "More of your uptime became Jeff Bezos's problem"
+  },
+  {
+    "kind": "A",
+    "before": "on a few hundred enormous buildings full of machines",
+    "after": "in data centers around the world"
+  },
+  {
+    "kind": "B",
+    "before": "the physical substrate on which the whole silicon ladder now lives",
+    "after": "the shared infrastructure on which more of the silicon ladder now lives"
+  },
+  {
+    "kind": "B",
+    "before": "*availability zones* (separate buildings with independent power and cooling), so that a fire or flood in one doesn't take down a service",
+    "after": "*availability zones* (each one or more data centers with separate power and cooling), so that a service spread across zones can survive a local disaster"
+  },
+  {
+    "kind": "A",
+    "before": "The largest providers have since moved much of that juggling off the main processor, onto dedicated cards in each server, and shrunk the slices into *microVMs* that start in a fraction of a second, light enough to launch one for a single function call.",
+    "after": "AWS's Nitro System moves much of that juggling off the main processor, onto dedicated hardware. Its separate Firecracker technology builds *microVMs* that start in a fraction of a second, light enough for function workloads."
+  },
+  {
+    "kind": "B",
+    "before": "lighter than a virtual machine and identical wherever it goes, so that \"it works on my machine\" finally means \"it works everywhere.\"",
+    "after": "lighter than a virtual machine and consistent across compatible hosts, so that \"it works on my machine\" has a better chance of meaning \"it works on yours.\""
+  },
+  {
+    "kind": "B",
+    "before": "turns into running infrastructure, the same way, every time",
+    "after": "reconciles with the running infrastructure, making changes repeatable and reviewable"
+  },
+  {
+    "kind": "B",
+    "before": "And replicas, identical copies of a service, let any one copy fail without anyone noticing.",
+    "after": "And replicas, multiple copies of a service, let work continue when one copy fails."
+  },
+  {
+    "kind": "B",
+    "before": "Someone starts a fourth by hand, and the controller removes one.",
+    "after": "Someone adds a fourth copy to the group it manages, and the controller removes one."
+  },
+  {
+    "kind": "B",
+    "before": "data stored in a region lives under that region's laws",
+    "after": "data stored in a region comes under that region's laws, though other jurisdictions may still reach it"
+  },
+  {
+    "kind": "B",
+    "before": "each addressed by name, written once and read many times",
+    "after": "each addressed by name and read or replaced as a whole object"
+  },
+  {
+    "kind": "B",
+    "before": "The trick isn't simple copying. Each object is cut into pieces",
+    "after": "Such stores combine redundancy techniques. With *erasure coding*, an object is cut into pieces"
+  },
+  {
+    "kind": "B",
+    "before": "computed from them, *erasure coding*, so that",
+    "after": "computed from them, so that"
+  },
+  {
+    "kind": "B",
+    "before": "An auditor can rewind the table to that snapshot months later.",
+    "after": "An auditor can rewind the table to that snapshot months later, provided its files have been retained."
+  },
+  {
+    "kind": "B",
+    "before": "works for thousands of documents and fails for billions",
+    "after": "works for thousands of documents and becomes expensive for billions"
+  },
+  {
+    "kind": "B",
+    "before": "The most widely used method, HNSW",
+    "after": "One widely used method, HNSW"
+  },
+  {
+    "kind": "B",
+    "before": "and repeats, finishing among the dense, short links at the bottom.",
+    "after": "and repeats. At the bottom it explores several promising candidates among the dense, short links, rather than trusting a single greedy path."
+  },
+  {
+    "kind": "B",
+    "before": "three different things, kept in three different places",
+    "after": "three different things, even when kept in the same system"
+  },
+  {
+    "kind": "B",
+    "before": "a structure nobody had to design",
+    "after": "an arrangement nobody had to assign paragraph by paragraph"
+  },
+  {
+    "kind": "B",
+    "before": "a job that wants four thousand chips can't start with three thousand nine hundred",
+    "after": "a fixed-size job that wants four thousand chips can't start with three thousand nine hundred"
+  },
+  {
+    "kind": "A",
+    "before": "so that a failed node can be swapped in",
+    "after": "so that a replacement node can be swapped in"
+  },
+  {
+    "kind": "B",
+    "before": "placed in the same building or row",
+    "after": "placed in a well-connected part of the cluster"
+  },
+  {
+    "kind": "B",
+    "before": "Google's chips show the arrangement most clearly, because Google rents them only inside its own cloud.",
+    "after": "Google's Cloud TPUs show the arrangement clearly."
+  },
+  {
+    "kind": "A",
+    "before": "and the recent generations are wired through optical switches, mirrors that redirect beams of light to change which chips connect to which",
+    "after": "and in the TPU v4 supercomputer, optical switches redirect beams of light to change how blocks of chips connect"
+  },
+  {
+    "kind": "A",
+    "before": "Amazon's Trainium for training and Inferentia for serving",
+    "after": "Amazon's Trainium for training and inference and Inferentia for serving"
+  },
+  {
+    "kind": "B",
+    "before": "The large laboratories do all three, often with several providers at once.",
+    "after": "A company can combine these relationships, often with several providers at once."
+  },
+  {
+    "kind": "B",
+    "before": "and every deployment can be undone.",
+    "after": "with a rollback path planned for each release."
+  },
+  {
+    "kind": "B",
+    "before": "without showing its answers to anyone.",
+    "after": "without showing its answers to users or allowing its tool calls to change the live world."
+  },
+  {
+    "kind": "B",
+    "before": "Tokens a model reads cost less than tokens it writes, because",
+    "after": "Tokens a model reads are usually priced below tokens it writes, in part because"
+  },
+  {
+    "kind": "B",
+    "before": "Amazon Bedrock, Azure AI Foundry and Google's Vertex AI",
+    "after": "Amazon Bedrock, Microsoft's Foundry and Google's Vertex AI"
+  },
+  {
+    "kind": "B",
+    "before": "every one of them occupying memory for its cache.",
+    "after": "with memory needed for the conversations actively being decoded."
+  },
+  {
+    "kind": "B",
+    "before": "resume exactly where the failed one stopped",
+    "after": "resume from the recorded progress"
+  },
+  {
+    "kind": "B",
+    "before": "so that a retried payment is paid once.",
+    "after": "so that a retried payment is paid once when the receiving service honors that key."
+  },
+  {
+    "kind": "A",
+    "before": "because the pattern is kept elsewhere",
+    "after": "because its organization can persist as its parts turn over"
+  },
+  {
+    "kind": "B",
+    "before": "run it on sensors, gateways and machines in the field",
+    "after": "run it on capable devices, gateways and machines in the field"
+  },
+  {
+    "kind": "B",
+    "before": "Training a large model still requires the enormous concentrated power of the cloud",
+    "after": "Training a large model still requires enormous concentrated clusters, whether privately owned or rented from a cloud"
+  },
+  {
+    "kind": "B",
+    "before": "The cloud survives the failures it was built to expect, and has to be taught each new one.",
+    "after": "The cloud survives many failures it was built to expect, and remains vulnerable outside those assumptions."
+  },
+  {
+    "kind": "B",
+    "before": "without overwriting what it already holds",
+    "after": "while limiting interference with what it already holds"
+  },
+  {
+    "kind": "A",
+    "before": "Others found that a large trained network usually contains a much smaller one that does nearly the same job, if you know which connections to keep,",
+    "after": "In the lottery-ticket experiments, pruning a trained network revealed smaller subnetworks that could match its accuracy after being reset to their original initial weights and trained again,"
+  },
+  {
+    "kind": "A",
+    "before": "with no labels and no instructions, simply by letting each input pull its nearest neighbors toward it.",
+    "after": "without category labels: each input moves the best-matching unit and its neighbors on the grid toward that input. The update rule is supplied; the arrangement is learned."
+  },
+  {
+    "kind": "B",
+    "before": "Then, for the next model, we do it all again, rereading the whole library.",
+    "after": "For many new base models, we do it all again, rereading a vast library. Continued training and distillation already reuse some of the work; my question is whether the knowledge itself could become reusable infrastructure."
+  },
+  {
+    "kind": "B",
+    "before": "conspicuous, the way a transplanted organ meets an immune system.",
+    "after": "conspicuous, the way a transplanted organ meets an immune system.[^v1-i10-settling]"
+  },
+  {
+    "kind": "A",
+    "before": "erasing a bit costs at least a tiny, definite amount of energy, and copies multiply the bill, every replica, every erasure-coded piece, every cached duplicate.",
+    "after": "irreversibly erasing an unknown bit releases at least $k_B T\\ln 2$ of heat in the ideal limit. Copying does not carry that same unavoidable bound, but real copies still cost storage and work: every replica, every erasure-coded piece, every cached duplicate."
+  },
+  {
+    "kind": "B",
+    "before": "and most of what a data center consumes goes to the scaffolding",
+    "after": "and much of what a data center consumes goes to the scaffolding"
+  },
+  {
+    "kind": "A",
+    "before": "and the grid operator has said it won't connect new ones in the Dublin area until 2028",
+    "after": "and grid constraints have forced new connections through increasingly demanding conditions"
+  },
+  {
+    "kind": "A",
+    "before": "Chapter 10's upheaval had chased me off the coast.",
+    "after": "Chapter 10's upheaval had followed me inland."
+  },
+  {
+    "kind": "Adopt",
+    "before": "He reaches the farm with toil and trouble.[^epilogue-goethe] Goethe's next line tells us what he carries in. I'll leave it unwritten here, not because it isn't true of Goethe's ride, but because it isn't yet true of ours. We haven't reached the farm. Nobody has. The ride is still going on, through the same forest, and what arrives at the gate, a living child, a dead one, an empty saddle or a horse with no rider at all, is still being decided, by how we hold what we're carrying and where we choose to build the farm. If this book has an argument, it's that the farm doesn't have to be at the end of the road. It can be carved out of the forest while we ride.",
+    "after": "He reaches the farm with toil and trouble.[^epilogue-goethe] *Not* is the trouble, and it's a very old word: it grew from the same Germanic root as English *need* and as *Nyd*, the rune that stood over Coda II, and it has never quite separated need from distress (the frightened boy on the plane in the Prologue felt both long before he had a word for either).[^epilogue-need] The rune promised that need can become a help and a salvation to the children of men, if they heed it in time. Goethe's father heeded it at a gallop. His next line tells us whether that was in time. I'll leave it unwritten here, not because it isn't true of Goethe's ride, but because it isn't yet true of ours. We haven't reached the farm. Nobody has. The ride is still going on, through the same forest, and what arrives at the gate, a living child, a dead one, an empty saddle or a horse with no rider at all, is still being decided, by how we hold what we're carrying and where we choose to build the farm. If this book has an argument, it's that the farm doesn't have to be at the end of the road. It can be carved out of the forest while we ride."
+  },
+  {
+    "kind": "A",
+    "before": "only a dead battery",
+    "after": "only a dying battery"
+  },
+  {
+    "kind": "B",
+    "before": "Then came the wind. A bomb cyclone hurled itself at the coast, ripping at the tranquility that had once defined the region.",
+    "after": "Wind had its turn too. A bomb cyclone hurled itself at the coast, ripping at the tranquility that had once defined the region.[^v1-c10-wind]"
+  },
+  {
+    "kind": "B",
+    "before": "an emergent holism that learns from its failures and successes, its collapses and renewals, without anything resembling a mind.",
+    "after": "an emergent holism that learns from its failures and successes, its collapses and renewals, without anything resembling a mind.[^v1-c10-learning-wager]"
+  },
+  {
+    "kind": "B",
+    "before": "A dashed throughput line rises to about 6.4 and then dips slightly.",
+    "after": "A dashed throughput line rises and plateaus near 6.6."
+  },
+  {
+    "kind": "B",
+    "before": "where two short arrows reach the point nearest the star, labeled nearest found.",
+    "after": "where a short improving hop reaches the highlighted point, labeled best found."
+  },
+  {
+    "kind": "B",
+    "before": "and continues until no neighbor is closer, finishing among the short links of the full bottom layer.",
+    "after": "and continues into the full bottom layer, where a wider candidate search can follow several promising short-link routes."
+  },
+  {
+    "kind": "B",
+    "before": "A service receiving fifty requests a second,",
+    "after": "In symbols, $L=\\lambda W$: average work in flight equals arrival rate times average time in the system. A service receiving fifty requests a second,"
+  }
+]

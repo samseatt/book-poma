@@ -1,0 +1,17 @@
+{
+  "daisy_dt_halving_max_temperature_difference": 2.3985798520698154e-06,
+  "daisy_living_range": [
+    0.71,
+    1.55
+  ],
+  "serving_peak": {
+    "arrival_rate": 5.0,
+    "throughput": 4.9093333333333335,
+    "goodput": 4.9093333333333335,
+    "mean_completed_latency": 10.190880384017774,
+    "mean_inflight": 49.92326755562288,
+    "queue_at_end": 0,
+    "arrivals": 8880
+  },
+  "serving_max_throughput": 6.605333333333333
+}

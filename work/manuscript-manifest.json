@@ -420,7 +420,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md",
-        "sha256": "02aff74f72a9a3d11d19011eb6b737341f35d9b26e73501f21124dfd6c4b9e49"
+        "sha256": "c45eb5df051c8e041619245cd80bc0a587c9a97757ac01741f04dde378356adb"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 10c - When Paradise Burns — The Anthropocene Monster.docx",
       "source_sha256_at_inventory": "9daead9582c0922d2bf33f310278c34dc73e27263e9eddc4a57e435f7bb446de",
@@ -449,7 +449,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-interlude.md",
-        "sha256": "e4c130654eee1147d9f4b0dab8d2b5f3f9fa57ec8fcc743efbabdc7c53a4c8af"
+        "sha256": "9bcf509c47fcafe11e7af2ff47606c944a763017a84cfe3c16450c158bce0e0f"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 10i - Cloud Atlas, Rewired - Our Second Atmosphere.docx",
       "source_sha256_at_inventory": "47002bae86102120ae88ed83ccaf3c96a62c21d593ee22d87a2bbe0f0cbd9fef",
@@ -1351,7 +1351,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/overture.md",
-        "sha256": "35f962b16adf25470bfd555d0166ea89a4f8f3ba9f5b9ce9fff7cc9862f06100"
+        "sha256": "22c98fa53dad3d42e45d3e0569df110460f6fd500d3bc7eedcf9ca794bf021cc"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 -o Overture v2.docx",
       "source_sha256_at_inventory": "ebcb80c9c3c3b1d9e3696bf958a48c571d50765b9cca88c15083719d945f69b4",
@@ -4164,7 +4164,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/back-matter/epilogue.md",
-        "sha256": "18cc28dc72f46bbad869acaf776f3f40330d3df5dca6273c7ad0e969507c268f"
+        "sha256": "9d4170fc734a1bab151f62a3268c0d1008473cc7450b4f003b7a184556d9b1f6"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/8 Epilogue.docx",
       "source_sha256_at_inventory": "de415eb939b66e133a9fa3b1bd46bce938b51b1a3d869eba36cb6892ae45b2a9",

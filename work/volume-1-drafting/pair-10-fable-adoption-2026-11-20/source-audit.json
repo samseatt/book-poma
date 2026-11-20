@@ -1,0 +1,1152 @@
+[
+  {
+    "note": "v1-c10-lovelock",
+    "manuscript": "10-chapter.md",
+    "status": "Open quotation provenance",
+    "review": "OECD editorial confirms the first sentence's attribution; original source and the exact second sentence are not located. Not cleared as a verbatim primary quotation.",
+    "urls": [
+      "https://www.oecd.org/content/dam/oecd/en/publications/reports/2001/06/oecd-observer-volume-2001-issue-3-4_g1ghg146/observer-v2001-3-en.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-katrina",
+    "manuscript": "10-chapter.md",
+    "status": "Checked public record",
+    "review": "NHC Katrina report, flooding discussion: about 80% of New Orleans; August 29 landfall.",
+    "urls": [
+      "https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-windstorm",
+    "manuscript": "10-chapter.md",
+    "status": "Checked public record",
+    "review": "City restoration page gives 41 hectares; park reports give roughly 10,000 trees. December storm retained; totals vary with subsequent winter storms and damage category.",
+    "urls": [
+      "https://vancouver.ca/parks-recreation-culture/stanley-park-restoration.aspx"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-beetle",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official summary",
+    "review": "BC epidemic extent and merchantable-pine volume; cold winters are one factor, not the sole cause.",
+    "urls": [
+      "https://engage.gov.bc.ca/govtogetherbc/engagement/special-committee-on-timber-supply-results/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-savanna",
+    "manuscript": "10-chapter.md",
+    "status": "Bibliographic/interpretive",
+    "review": "Orians chapter and Appleton book identified; evolutionary landscape-preference hypotheses remain debated. Full original chapters not reread; no invented page locator.",
+    "urls": [],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-ice",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper metadata/result",
+    "review": "Lüthi et al., Nature 453, 800,000-year atmospheric record; does not claim today's longest core is still only this old.",
+    "urls": [
+      "https://doi.org/10.1038/nature06949"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-tansley",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/metadata",
+    "review": "Ecology 16(3), 284–307; organism–environment system concept and 1935 attribution.",
+    "urls": [
+      "https://doi.org/10.2307/1930070"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-lindeman",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/metadata",
+    "review": "Ecology 23(4), Cedar Bog Lake; trophic energy transfer. Population-number comparison qualified rather than made a universal rule.",
+    "urls": [
+      "https://doi.org/10.2307/1930126"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-paine",
+    "manuscript": "10-chapter.md",
+    "status": "Checked papers/metadata",
+    "review": "1966 removal experiment and 1969 keystone discussion; first DOI resolves 1966 paper. Not all ecological systems collapse after a single species loss.",
+    "urls": [
+      "https://doi.org/10.1086/282400"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-wolves",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary study",
+    "review": "Ripple/Beschta synthesis retained; Marshall et al.'s decade-long experiment supplies the hydrology limitation, replacing a newspaper interpretation as the cautionary source.",
+    "urls": [
+      "https://doi.org/10.1098/rspb.2012.2977"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-salmon",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary study",
+    "review": "Reimchen et al. isotope evidence; coastal nutrient enrichment, not a universal fraction of forest mass.",
+    "urls": [
+      "https://www.sfu.ca/~ianh/geog315/readings/Reimchen.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-simard",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary study",
+    "review": "Nature 1997 field carbon transfer; 2021 book is additional author context, not independent evidence of intentional tree communication.",
+    "urls": [
+      "https://doi.org/10.1038/41557"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-karst",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/abstract",
+    "review": "2023 critical review supports the caution about overinterpreted networks. The argument is not that all fungal transfer is unreal.",
+    "urls": [
+      "https://doi.org/10.1038/s41559-023-01986-1"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-holling",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/metadata",
+    "review": "1973 distinction between persistence/resilience and local stability.",
+    "urls": [
+      "https://doi.org/10.1146/annurev.es.04.110173.000245"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-lovelock2",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/metadata",
+    "review": "1965 atmospheric disequilibrium argument for remote life detection; not proof of purpose in Gaia.",
+    "urls": [
+      "https://doi.org/10.1038/207568a0"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-gaia",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/metadata",
+    "review": "Lovelock/Margulis 1974 and Lovelock 1979 book; retain the distinction between coupling/regulation and stronger planetary claims.",
+    "urls": [
+      "https://doi.org/10.3402/tellusa.v26i1-2.9731"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-critics",
+    "manuscript": "10-chapter.md",
+    "status": "Bibliographic/interpretive",
+    "review": "Doolittle 1981, issue 29, pp.58–63 corroborated in scholarly references; Dawkins 1982 title confirmed. Originals not fully reread. Reproductive-selection objection is historical framing, not a settled refutation of every Gaia model.",
+    "urls": [],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-sequential",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/abstract",
+    "review": "Lenton et al. 2018, 633–645 is real and explicitly proposes cross-scale selection. Removed unlocated Betts/Lenton 2008 “Second chances for lucky Gaia.”",
+    "urls": [
+      "https://doi.org/10.1016/j.tree.2018.05.006"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-bottleneck",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary proposal",
+    "review": "Chopra/Lineweaver 2016, 7–22; astrobiological proposal, not observed populations of inhabited planets.",
+    "urls": [
+      "https://doi.org/10.1089/ast.2015.1387"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-ecomemory",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/abstract",
+    "review": "Johnstone et al. 2016 distinguishes material and informational legacies.",
+    "urls": [
+      "https://doi.org/10.1002/fee.1311"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-ecolearn",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/model scope",
+    "review": "Power et al. 2015 community interaction model; not empirical proof of whole-Earth learning.",
+    "urls": [
+      "https://doi.org/10.1186/s13062-015-0094-1"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-panarchy",
+    "manuscript": "10-chapter.md",
+    "status": "Checked bibliographic/source chapter",
+    "review": "2002 edited volume and resilience/adaptive-cycle chapter; conceptual framework, not universal succession timetable.",
+    "urls": [
+      "https://www.loisellelab.org/wp-content/uploads/2015/08/Holling-Gundersen-2002-Resilience-and-Adaptive-Cycles.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-medea",
+    "manuscript": "10-chapter.md",
+    "status": "Checked publisher metadata/synopsis",
+    "review": "Ward 2009 counterhypothesis retained; whole book not reread.",
+    "urls": [
+      "https://assets.press.princeton.edu/catalogs/hps09.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-caucus",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary text",
+    "review": "Wonderland chapter III: race is proposed to get dry; repaired the contrary sentence, preserving the collective-outcome image.",
+    "urls": [
+      "https://www.gutenberg.org/ebooks/11"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-flyingrivers",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary paper",
+    "review": "Eltahir/Bras 1994 estimate is model/region dependent. Evaporation/transpiration recycling distinguished from a single universal percentage.",
+    "urls": [
+      "https://doi.org/10.1002/qj.49712051806"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-technosphere",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary proposal",
+    "review": "Frank/Grinspoon/Walker 2022 planetary intelligence framework; conceptual stages, not established proof of a mature planetary mind.",
+    "urls": [
+      "https://doi.org/10.1017/S147355042100029X"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-daisysim",
+    "manuscript": "10-chapter.md",
+    "status": "Reproduced locally",
+    "review": "Equations, constants, seeding and integration in saved code; dt-halving check and CSVs. Caption updated to actual run.",
+    "urls": [],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-daisyworld",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary paper",
+    "review": "Watson/Lovelock 1983 equations 1–8 and original scan; regulation is a consequence of specified rules.",
+    "urls": [
+      "https://doi.org/10.3402/tellusb.v35i4.14616"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-tyrrell",
+    "manuscript": "10-chapter.md",
+    "status": "Checked publisher metadata/synopsis",
+    "review": "Tyrrell 2013 provides critical Gaia treatment; no claim of full-book rereading.",
+    "urls": [
+      "https://press.princeton.edu/books/ebook/9781400847914/on-gaia-0"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-crutzen",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/metadata",
+    "review": "2000 newsletter and 2002 Nature essay; conference story is an attributed recollection, not a dated transcript.",
+    "urls": [
+      "https://doi.org/10.1038/415023a"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-co2",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official series",
+    "review": "NOAA Mauna Loa annual data, 2023 above 420 ppm. This is an annual station value, not a claim that every global series crossed then.",
+    "urls": [
+      "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-chicken",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary paper",
+    "review": "Bennett et al. 2018 broiler remains as biosphere/stratigraphic signal.",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6304135/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-awg",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official record",
+    "review": "Crawford Lake proposal July 2023, subsequently rejected as a formal boundary proposal.",
+    "urls": [
+      "https://quaternary.stratigraphy.org/working-groups/anthropocene"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-vote",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official decision",
+    "review": "March 2024 SQS/ICS/IUGS rejection; repaired “finished epoch” reasoning and inference that impacts were judged insufficient.",
+    "urls": [
+      "https://quaternary.stratigraphy.org/working-groups/anthropocene"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-arrhenius",
+    "manuscript": "10-chapter.md",
+    "status": "Checked historical paper/metadata",
+    "review": "1896 greenhouse calculation; Fourier/Tyndall dates are historical context, not credit for one person discovering the whole mechanism.",
+    "urls": [
+      "https://doi.org/10.1080/14786449608620846"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-keeling",
+    "manuscript": "10-chapter.md",
+    "status": "Checked institutional history",
+    "review": "Continuous Mauna Loa program begins 1958; seasonal cycle/long-term rise distinction retained.",
+    "urls": [
+      "https://www.acs.org/education/whatischemistry/landmarks/keeling-curve.html"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-warming",
+    "manuscript": "10-chapter.md",
+    "status": "Checked assessment",
+    "review": "WMO 2024 report: annual 1.55 ±0.13°C versus approximately 1.3°C long-term warming; one year is not the Paris long-term threshold.",
+    "urls": [
+      "https://public.wmo.int/sites/default/files/2025-03/WMO-1368-2024_en.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-tipping",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/abstract",
+    "review": "Armstrong McKay 2022 and Lenton 2008; conditional risk ranges, not a guaranteed single trigger temperature.",
+    "urls": [
+      "https://doi.org/10.1126/science.abn7950"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-boundaries",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary framework",
+    "review": "Rockström et al. 2009; risk framework with proposed boundaries, not nine immutable constants of physics.",
+    "urls": [
+      "https://doi.org/10.1038/461472a"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-boundaries2",
+    "manuscript": "10-chapter.md",
+    "status": "Checked 2023 paper/2025 institutional update",
+    "review": "Six in 2023; seven in the 2025 assessment including ocean acidification. Dated assessments, not timeless counts.",
+    "urls": [
+      "https://www.stockholmresilience.org/news--events/general-news/2025-09-24-seven-of-nine-planetary-boundaries-now-breached.html"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-montreal",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official assessment",
+    "review": "1987 treaty and WMO/UNEP 2022 recovery projections, Antarctic around 2066 conditional on continued compliance.",
+    "urls": [
+      "https://csl.noaa.gov/assessments/ozone/2022/executivesummary/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-paris",
+    "manuscript": "10-chapter.md",
+    "status": "Checked treaty record",
+    "review": "Adoption December 2015; treaty goal is not an outcome already achieved.",
+    "urls": [
+      "https://unfccc.int/process-and-meetings/the-paris-agreement"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-highseas",
+    "manuscript": "10-chapter.md",
+    "status": "Checked UN treaty record",
+    "review": "Agreed March/adopted June 2023, entry into force January 17, 2026; areas beyond national jurisdiction.",
+    "urls": [
+      "https://www.un.org/bbnjagreement/en"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-kessler",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary paper/metadata",
+    "review": "1978 collision/debris feedback, not an assertion that all current orbits are unusable.",
+    "urls": [
+      "https://doi.org/10.1029/JA083iA06p02637"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-stern",
+    "manuscript": "10-chapter.md",
+    "status": "Checked author/institutional source",
+    "review": "Stern's LSE anniversary slides reproduce the review's market-failure description and point to p.xviii.",
+    "urls": [
+      "https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2021/10/Stern_Review_15th_anniversary26_Oct_2021.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-daly",
+    "manuscript": "10-chapter.md",
+    "status": "Bibliographic check",
+    "review": "1977 Freeman edition confirmed; full book not reread. No exact quotation or invented page supplied.",
+    "urls": [],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-raworth",
+    "manuscript": "10-chapter.md",
+    "status": "Checked author source",
+    "review": "2017 book/date and framework confirmed on author's site; no claim that policy outcomes are thereby proven.",
+    "urls": [
+      "https://www.kateraworth.com/2017/04/05/doughnut-economics-is-out/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-haida",
+    "manuscript": "10-chapter.md",
+    "status": "Checked agreement text",
+    "review": "1993 parties maintain differing jurisdiction/ownership positions while cooperating. Repaired surrender-of-sovereignty implication.",
+    "urls": [
+      "https://parks.canada.ca/pn-np/bc/gwaiihaanas/info/~/~/media/e646b52e81be4887875f8caf708b48b9.ashx"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-whanganui",
+    "manuscript": "10-chapter.md",
+    "status": "Checked legislation",
+    "review": "2017 Te Awa Tupua Act: legal personality/representation, not a claim of literal human identity.",
+    "urls": [
+      "https://www.legislation.govt.nz/act/public/2017/7/en/2017-03-20/sections/DLM6830851/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-leopold",
+    "manuscript": "10-chapter.md",
+    "status": "Checked quotation",
+    "review": "Foundation reproduces Land Ethic passage; brief excerpt matches. 1949 collection identified.",
+    "urls": [
+      "https://www.aldoleopold.org/blogs/understanding-the-land-ethic"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-olympics",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official dates/contemporary report",
+    "review": "Olympics February 12; death before opening; Paralympics March 12. AP eyewitness reporting documents trucks/helicopters at Cypress.",
+    "urls": [
+      "https://www.deseret.com/2010/2/9/20095419/olympics-helicopters-and-trucks-bring-snow-to-cypress/",
+      "https://olympic.ca/games/2010-vancouver/",
+      "https://www.paralympic.org/vancouver-2010/opening-ceremony"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-orca",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary observer record",
+    "review": "Center for Whale Research J35 account; near Victoria, July/August 2018, 17days. Exact half-hour lifespan removed.",
+    "urls": [
+      "https://www.whaleresearch.com/j35"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-heatdome",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official attribution/report",
+    "review": "BC Coroners 619 heat-related deaths, Lytton record/fire chronology; climate attribution is a probabilistic counterfactual, not proof of cause of one ignition.",
+    "urls": [
+      "https://news.gov.bc.ca/releases/2022PSSG0035-000911"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-floods",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official weather record",
+    "review": "November14–15,2021 atmospheric rivers and highway disruption; not a claim that all physical access to Vancouver ceased.",
+    "urls": [
+      "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-faintsun",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary papers",
+    "review": "Sagan/Mullen 1972 faint young Sun and Walker/Hays/Kasting 1981 weathering feedback; these mechanisms do not alone prove Gaia selection.",
+    "urls": [
+      "https://doi.org/10.1126/science.177.4043.52",
+      "https://doi.org/10.1029/JC086iC10p09776",
+      "https://doi.org/10.1126/science.281.5381.1342",
+      "https://doi.org/10.1038/nature11300"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-recycling",
+    "manuscript": "10-chapter.md",
+    "status": "Checked mechanism; numerical claim repaired",
+    "review": "Volk's cycling ratios vary by element/system; unverified universal dozens/hundreds atom counts removed. Field 1998 NPP supports well-under-1% order of magnitude, not all biospheric energy pathways.",
+    "urls": [
+      "https://tylervolk.wdfiles.com/local--files/articles%3Aarticles/Volk-2002-CC.pdf",
+      "https://doi.org/10.1126/science.281.5374.237"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-engines",
+    "manuscript": "10-chapter.md",
+    "status": "Checked paper/abstract",
+    "review": "Falkowski/Fenchel/DeLong 2008 on microbial biogeochemical engines.",
+    "urls": [
+      "https://doi.org/10.1126/science.1153213"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-song",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary paper",
+    "review": "Doolittle/Inkpen 2018 ITSNTS is a proposed process-selection framework.",
+    "urls": [
+      "https://doi.org/10.1073/pnas.1722232115"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-dust",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary result/agency summary",
+    "review": "Yu et al.2015 CALIPSO estimate for 2007–13; annual averages and uncertainties, not exact unchanging deliveries.",
+    "urls": [
+      "https://svs.gsfc.nasa.gov/11775/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-eras",
+    "manuscript": "10-chapter.md",
+    "status": "Checked stratigraphic convention",
+    "review": "Rounded era/extinction dates; “two largest” repaired. Great Oxidation Event approximately2.4Ga, not one instantaneous switch.",
+    "urls": [
+      "https://stratigraphy.org/chart"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-regimes",
+    "manuscript": "10-chapter.md",
+    "status": "Checked primary synthesis",
+    "review": "Scheffer et al.2001 alternative regimes/catastrophic shifts; consistency or persistence does not mean benefit.",
+    "urls": [
+      "https://doi.org/10.1038/35098000"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-wind",
+    "manuscript": "10-chapter.md",
+    "status": "Checked official weather record",
+    "review": "ECCC 2021 autumn wind/atmospheric-river sequence; prose groups types without inventing a precise order.",
+    "urls": [
+      "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-c10-learning-wager",
+    "manuscript": "10-chapter.md",
+    "status": "Authorial conjecture",
+    "review": "S034: testable direction distinguished from its ecological/model scaffolding; no proof of a planetary learner claimed.",
+    "urls": [],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-aws",
+    "manuscript": "10-interlude.md",
+    "status": "Checked product chronology",
+    "review": "Gmail April1,2004; SQS beta November 2004; S3 March14,2006; EC2 beta August25,2006. SQS is not Amazon's first web service of any kind.",
+    "urls": [
+      "https://d1.awsstatic.com/events/Summits/reinvent2022/SVS401-R_Best-practices-for-advanced-serverless-developers.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-virtual",
+    "manuscript": "10-interlude.md",
+    "status": "Checked technical history",
+    "review": "IBM roots; VMware Workstation 1999 versus ESX 2001; Xen 2003 paper. Distinct products/dates preserved.",
+    "urls": [
+      "https://www.vmware.com/docs/x86-virt-esx-perf",
+      "https://doi.org/10.1145/945445.945462"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-docker",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official history",
+    "review": "2013 release; containers require compatible host/kernel/platform rather than universal portability.",
+    "urls": [
+      "https://www.docker.com/blog/docker-nine-years-young/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-k8s",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official history",
+    "review": "Kubernetes June 2014; Lambda November 2014. Not a claim that no earlier orchestration/serverless systems existed.",
+    "urls": [
+      "https://kubernetes.io/blog/2024/06/06/10-years-of-kubernetes/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-iac",
+    "manuscript": "10-interlude.md",
+    "status": "Checked launch/documentation",
+    "review": "Terraform 2014; reconciliation/repeatability, not identical outcomes regardless of external state.",
+    "urls": [
+      "https://www.hashicorp.com/en/blog/terraform-announcement"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-mapreduce",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper/history",
+    "review": "Dean/Ghemawat OSDI 2004; Hadoop 2006 origin and Spark later memory-oriented processing. Spark still uses disks/network as necessary.",
+    "urls": [
+      "https://research.google/pubs/mapreduce-simplified-data-processing-on-large-clusters/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-fog",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper",
+    "review": "Bonomi et al.2012 Cisco terminology and architecture.",
+    "urls": [
+      "https://doi.org/10.1145/2342509.2342513"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-greengrass",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official launch",
+    "review": "Announced 2016/GA 2017; capable edge devices rather than every tiny sensor running the whole runtime.",
+    "urls": [
+      "https://press.aboutamazon.com/2017/6/amazon-web-services-makes-aws-greengrass-available-to-all-customers"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-s3",
+    "manuscript": "10-interlude.md",
+    "status": "Checked provider incident report",
+    "review": "2017 US-EAST-1 incident and dependency effects; no inference that all cloud regions failed.",
+    "urls": [
+      "https://aws.amazon.com/message/41926/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-crowdstrike",
+    "manuscript": "10-interlude.md",
+    "status": "Checked incident estimate",
+    "review": "Microsoft July 20, 2024 estimate8.5million Windows devices; not all devices or servers worldwide.",
+    "urls": [
+      "https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-chaos",
+    "manuscript": "10-interlude.md",
+    "status": "Checked project/history",
+    "review": "Simian Army 2011 and open-source Chaos Monkey 2012. Designed failure injection is not proof against every unknown failure.",
+    "urls": [
+      "https://github.com/Netflix/SimianArmy"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-iea",
+    "manuscript": "10-interlude.md",
+    "status": "Checked dated assessment",
+    "review": "IEA April 2025:415TWh 2024,945TWh2030basecase; forecast distinguished from measurement.",
+    "urls": [
+      "https://www.iea.org/reports/energy-and-ai"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-jevons",
+    "manuscript": "10-interlude.md",
+    "status": "Inherited bibliographic anchor",
+    "review": "1865 book retained; chapter7 owns fuller treatment. Application to computing is interpretive, not an exact rebound elasticity or universal law.",
+    "urls": [],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-nitro",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary technical documentation/paper",
+    "review": "Nitro offload 2017 and Firecracker microVM 2018 distinguished; USENIX 2020 description.",
+    "urls": [
+      "https://www.usenix.org/conference/nsdi20/presentation/agache"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-controllers",
+    "manuscript": "10-interlude.md",
+    "status": "Checked current documentation",
+    "review": "Kubernetes controller/thermostat; count applies to managed replicas, not arbitrary unrelated processes.",
+    "urls": [
+      "https://kubernetes.io/docs/concepts/architecture/controller/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-borg",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper",
+    "review": "EuroSys 2015 cluster-management architecture and reconciliation lineage.",
+    "urls": [
+      "https://research.google/pubs/large-scale-cluster-management-at-google-with-borg/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-sovereignty",
+    "manuscript": "10-interlude.md",
+    "status": "Checked legal text",
+    "review": "18USC2713 and GDPRChapterV; region selection does not eliminate other jurisdiction. Not legal advice to an operator.",
+    "urls": [
+      "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title18-section2713&num=0&edition=prelim",
+      "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-iam",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official documentation/principle",
+    "review": "Provider hierarchy and least privilege; machine identities/short-lived credentials. No absolute security guarantee.",
+    "urls": [
+      "https://www.cs.virginia.edu/~evans/cs551/saltzer/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-s3design",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official FAQ",
+    "review": "Eleven-nines design durability; most classes span multipleAZs; strong consistency since 2020. Erasure coding explained generally, not reverse-engineered proprietary layout for every object.",
+    "urls": [
+      "https://aws.amazon.com/s3/faqs/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-lakehouse",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper/project metadata",
+    "review": "CIDR 2021 architecture; Delta 2019 and Iceberg 2020 project dates. Not every data lake is already a transactional lakehouse.",
+    "urls": [
+      "https://www.cidrdb.org/cidr2021/papers/cidr2021_paper17.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-iceberg",
+    "manuscript": "10-interlude.md",
+    "status": "Checked specification/maintenance",
+    "review": "Atomic catalog metadata change, immutable snapshots/reused manifests. Rewinding requires retained files and snapshots.",
+    "urls": [
+      "https://iceberg.apache.org/spec/",
+      "https://iceberg.apache.org/docs/1.10.0/maintenance/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-tiering",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official launch/docs",
+    "review": "S3 Intelligent-Tiering November 2018; observed access patterns govern tier movement.",
+    "urls": [
+      "https://aws.amazon.com/s3/storage-classes/intelligent-tiering/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-cracking",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary papers",
+    "review": "CIDR 2007 pp68–78 and SIGMOD 2018 learned indexes; explicit mechanisms, not evidence that a database comprehends meaning.",
+    "urls": [
+      "https://www.cidrdb.org/cidr2007/papers/cidr07p07.pdf",
+      "https://doi.org/10.1145/3183713.3196909"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-content",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official technical account",
+    "review": "Git objects/content hashing; collision resistance assumed, not a mathematical guarantee that different data can never collide.",
+    "urls": [
+      "https://git-scm.com/book/en/v2/Git-Internals-Git-Objects"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-hnsw",
+    "manuscript": "10-interlude.md",
+    "status": "Checked original paper",
+    "review": "2016preprint/2020TPAMI; upper greedy routing, bottom candidate frontier. Diagram route and label corrected.",
+    "urls": [
+      "https://arxiv.org/abs/1603.09320"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-hybrid",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper/project",
+    "review": "RRF SIGIR 2009; BM25 and pgvector context. Hybrid scores are engineering choices, not interchangeable calibrated probabilities.",
+    "urls": [
+      "https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-kbsync",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official docs",
+    "review": "Incremental Bedrock source/index sync; deletion from retrieval does not erase all downstream records or trained weights.",
+    "urls": [
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/kb-data-source-sync-ingest.html"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-placement",
+    "manuscript": "10-interlude.md",
+    "status": "Checked provider docs",
+    "review": "Topology-aware capacity and fixed-size admission. Elastic jobs use different rules; physical proximity is not sufficient by itself.",
+    "urls": [
+      "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-ocs",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary architecture paper",
+    "review": "TPUv4 ISCA 2023 optical circuit switching between chip blocks. No exclusive-all-future-TPU rental assertion retained.",
+    "urls": [
+      "https://arxiv.org/abs/2304.01433"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-multislice",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official docs",
+    "review": "ICI within slice/DCN between, XLA communication generation. Parallelism layout still chosen/configured; network locality matters.",
+    "urls": [
+      "https://docs.cloud.google.com/tpu/docs/multislice-introduction"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-labs",
+    "manuscript": "10-interlude.md",
+    "status": "Checked dated primary announcements",
+    "review": "Anthropic October 23, 2025 TPU plan and diversified chips; OpenAI/AWS November 3, 2025$38bn deal. Announced capacity is not installed inventory.",
+    "urls": [
+      "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+      "https://openai.com/index/aws-and-openai-partnership/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-goodput",
+    "manuscript": "10-interlude.md",
+    "status": "Checked provider definition",
+    "review": "Training scheduling/runtime/program goodput; distinct from servingSLO goodput later in the text.",
+    "urls": [
+      "https://cloud.google.com/blog/products/ai-machine-learning/goodput-metric-as-measure-of-ml-productivity"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-mlops",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official architecture guidance",
+    "review": "Pipeline, metadata, registry and release mechanisms; rollback planned, not guaranteed reversal of external side effects.",
+    "urls": [
+      "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-pricing",
+    "manuscript": "10-interlude.md",
+    "status": "Checked dated official examples",
+    "review": "Prompt-cache discounts and batch practices illustrate routing choices. Pricing varies byprovider/model and is not a law derived from prefill/decode.",
+    "urls": [
+      "https://openai.com/index/api-prompt-caching/",
+      "https://www.anthropic.com/news/prompt-caching"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-bedrock",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official releases",
+    "review": "Bedrock GASeptember 28, 2023; Microsoft Foundry naming November 18, 2025; VertexAI catalog. No claim that all endpoints share identical quotas.",
+    "urls": [
+      "https://aws.amazon.com/about-aws/whats-new/2023/09/amazon-bedrock-generally-available/",
+      "https://azure.microsoft.com/en-us/blog/microsoft-foundry-scale-innovation-on-a-modular-interoperable-and-secure-agent-stack/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-little",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper/derivation",
+    "review": "Little 1961 L=lambdaW under stable long-run conditions. Queued requests need not all hold an active decodeKVcache.",
+    "urls": [
+      "https://doi.org/10.1287/opre.9.3.383"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-servegoodput",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper",
+    "review": "DistServe OSDI 2024 distinguishes timing-compliant completions from raw throughput.",
+    "urls": [
+      "https://arxiv.org/abs/2401.09670"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-servesim",
+    "manuscript": "10-interlude.md",
+    "status": "Reproduced locally",
+    "review": "Saved code/seed/parameters/CSV; illustrative service curve, not a provider benchmark. Overload points have growing queues.",
+    "urls": [],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-durable",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official docs/history",
+    "review": "Recorded workflow recovery plus receiver cooperation for idempotency; external effects can remain ambiguous after failure.",
+    "urls": [
+      "https://aws.amazon.com/blogs/aws/new-aws-step-functions-build-distributed-applications-using-visual-workflows/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-pcc",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary design document",
+    "review": "AppleJune 2024 design claims/verification architecture. An architecture description is not a blanket independent security certification.",
+    "urls": [
+      "https://security.apple.com/blog/private-cloud-compute/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-cls",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper/abstract",
+    "review": "1995 complementary learning systems; replay supports consolidation, not an assurance that no memory is overwritten.",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/7624455/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-grok",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper",
+    "review": "2022 small algorithmic datasets; generalization after overfitting, not every neural model necessarily doing this.",
+    "urls": [
+      "https://arxiv.org/abs/2201.02177"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-lottery",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary experiments",
+    "review": "Subnetworks reset/retrained at original initialization. Distillation is a separate trained-student process; not guaranteed ready-made smaller intelligence.",
+    "urls": [
+      "https://arxiv.org/abs/1803.03635",
+      "https://arxiv.org/abs/1503.02531"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-features",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary research report",
+    "review": "AnthropicMay 2024 sparse-autoencoder features from Sonnet; interpretability result, not proof that every extracted feature is a clean concept.",
+    "urls": [
+      "https://transformer-circuits.pub/2024/scaling-monosemanticity/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-som",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary paper/algorithm",
+    "review": "Kohonen 1982; winning unit and grid neighbors updated under supplied rules. Arrangement learned without category labels.",
+    "urls": [
+      "https://doi.org/10.1007/BF00337288"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-bitter",
+    "manuscript": "10-interlude.md",
+    "status": "Inherited essay; access follow-up",
+    "review": "Author URL returned502 during final fetch. Known 2019 essay/date retained; no new quotation or novel source-dependent claim added. Re-fetch original for final source packet.",
+    "urls": [
+      "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-marcus",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary proposal",
+    "review": "2020 arXiv 2002.06177 four-step argument; a research position, not demonstration of one inevitable architecture.",
+    "urls": [
+      "https://arxiv.org/abs/2002.06177"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-wood",
+    "manuscript": "10-interlude.md",
+    "status": "Checked primary text",
+    "review": "Looking-Glass chapterIII nameless wood and fawn; literary analogy supports the question, not a technical result.",
+    "urls": [
+      "https://www.gutenberg.org/ebooks/12"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-ireland",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official statistics/policy",
+    "review": "CSO 2024 metered electricity22%data / 18% urban homes; CRUDecember 2025 conditions replace an obsolete blanket until 2028 sentence.",
+    "urls": [
+      "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2024/keyfindings/",
+      "https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-alberta",
+    "manuscript": "10-interlude.md",
+    "status": "Checked official announcement",
+    "review": "December 2024 provincial ambition and GreenviewDecember9WonderValley proposal; planned 7.5 GW, not operational capacity.",
+    "urls": [
+      "https://www.alberta.ca/system/files/ai-data-centre-strategy-fact-sheet.pdf",
+      "https://mdgreenview.ab.ca/media-release-worlds-largest-ai-data-centre-industrial-park-wonder-valley-coming-to-the-greenview-industrial-gateway/"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-rabi",
+    "manuscript": "10-interlude.md",
+    "status": "Qualified traditional attribution",
+    "review": "Bernstein/Cooper 2013 opening footnote explicitly notes uncertain quotation provenance; retain familiar aside without inventing original date/occasion.",
+    "urls": [
+      "https://lss.fnal.gov/archive/2013/pub/fermilab-pub-13-259-ppd.pdf"
+    ],
+    "accessed": "2026-11-20"
+  },
+  {
+    "note": "v1-i10-settling",
+    "manuscript": "10-interlude.md",
+    "status": "Authorial conjecture",
+    "review": "S035: coherent falsehoods can self-support; independent evidence/reopening required. Existing retrieval/distillation/graphs acknowledged without claiming Bob is already proven.",
+    "urls": [],
+    "accessed": "2026-11-20"
+  }
+]

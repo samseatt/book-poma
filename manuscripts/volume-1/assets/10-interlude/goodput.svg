@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="392" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+<!-- Derived from Fable asset 10-interlude/goodput.svg; SHA-256 b6d938f1e3507f08b47f8816c518c3a340d099f9638a9762704d18ca29845a6c. Codex checked/revised 2026-11-20; signed original retained in adoption source-assets. -->
+<title id="title">Busy is not the same as useful</title>
+<desc id="desc">An original toy simulation of a model server that batches conversations together. The horizontal axis is offered load, in requests per second, from 0.5 to 10. The vertical axis is completed requests per second. Throughput, all completed requests, rises with load and levels off at about 6.6. Goodput, requests completed within their promises of a first token within two seconds and an average of no more than 65 milliseconds between tokens, rises with throughput up to about 5 requests per second, then collapses to zero by about 6.5, because larger batches slow every conversation's tokens. A note gives the concurrency at the peak by Little's law: about 50 conversations in flight.</desc>
+<rect width="1000" height="560" fill="white"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717;text-anchor:middle}.title{font-size:28px;font-weight:700}.head{font-size:20px;font-weight:700}.label{font-size:18px}.small{font-size:16px;fill:#444}.tick{font-size:15px;fill:#444}.axis{stroke:#222;stroke-width:2;fill:none}.grid{stroke:#e4e4e4;stroke-width:1}</style>
+<text class="title" x="500" y="40">Busy is not the same as useful</text>
+<line class="grid" x1="130" y1="460.0" x2="880" y2="460.0"/><text class="tick" x="120" y="465.0" style="text-anchor:end">0</text>
+<line class="grid" x1="130" y1="354.3" x2="880" y2="354.3"/><text class="tick" x="120" y="359.3" style="text-anchor:end">2</text>
+<line class="grid" x1="130" y1="248.6" x2="880" y2="248.6"/><text class="tick" x="120" y="253.6" style="text-anchor:end">4</text>
+<line class="grid" x1="130" y1="142.9" x2="880" y2="142.9"/><text class="tick" x="120" y="147.9" style="text-anchor:end">6</text>
+<text class="tick" x="130.0" y="484">0</text>
+<text class="tick" x="280.0" y="484">2</text>
+<text class="tick" x="430.0" y="484">4</text>
+<text class="tick" x="580.0" y="484">6</text>
+<text class="tick" x="730.0" y="484">8</text>
+<text class="tick" x="880.0" y="484">10</text>
+<path class="axis" d="M130 84 L130 460 L880 460"/>
+<text class="small" x="505.0" y="512">requests arriving per second</text>
+<text class="small" transform="translate(78,275.0) rotate(-90)">requests completed per second</text>
+<path d="M130.0 460.0 L167.5 433.2 L205.0 407.5 L242.5 379.8 L280.0 355.6 L317.5 327.9 L355.0 306.7 L392.5 273.7 L430.0 250.9 L467.5 221.2 L505.0 200.5 L542.5 165.7 L580.0 141.7 L617.5 118.4 L655.0 111.1 L692.5 111.1 L730.0 111.2 L767.5 111.5 L805.0 111.2 L842.5 111.0 L880.0 110.9" stroke="#888" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M130.0 460.0 L167.5 433.2 L205.0 407.5 L242.5 379.8 L280.0 355.6 L317.5 327.9 L355.0 306.7 L392.5 273.7 L430.0 250.9 L467.5 221.2 L505.0 200.5 L542.5 247.6 L580.0 408.5 L617.5 460.0 L655.0 460.0 L692.5 460.0 L730.0 460.0 L767.5 460.0 L805.0 460.0 L842.5 460.0 L880.0 460.0" stroke="#111" stroke-width="3.4" fill="none"/>
+<text class="label" x="865.0" y="97.9" style="text-anchor:end;fill:#555">throughput: everything finished</text>
+<text class="label" x="655.0" y="446.0" style="text-anchor:start">goodput: finished on time</text>
+<circle cx="505.0" cy="200.5" r="6" fill="#111"/>
+<text class="small" x="491.0" y="165.9" style="text-anchor:end;fill:#171717">peak: about 50 conversations in flight</text>
+<text class="small" x="491.0" y="185.9" style="text-anchor:end;fill:#171717">(5 per second × about 10 seconds each)</text>
+<text class="small" x="500" y="545">Toy model: 200-token answers; promises of a first token within 2 s and ≤ 65 ms between tokens.</text>
+</svg>

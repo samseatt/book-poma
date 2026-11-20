@@ -32,7 +32,7 @@ He would later remember almost nothing of the elevator, and little of the hallwa
 
 Of what Princess said, he would keep nothing but the tone: a firm sentence, then a sharper one. Sleep deprivation, stress and drink make poor archivists. The words dissolved into his own defensive reading of them, and he never asked her to repeat them.
 
-What he did keep was his own answer. He reached for the cheapest weapon he had, dismissal: a label that reduced her to a nuisance. (Think "Frankly, my dear," minus the eloquence, and minus any excuse.)
+What he did keep was his own answer. He reached for the cheapest weapon he had, dismissal: a label that reduced her to a nuisance. (Think "Frankly, my dear," minus the eloquence, and minus any excuse.) It didn’t even carry the heat of real anger—just that flat, mechanical cadence a smoke detector uses when there’s no fire, only a dying battery. Like a Porsche’s IMS bearing letting out its dry little clatter: technically a cry for help from a drained machine, though to the listener it lands like a thirty-grand punch in the gut.
 
 The sentence landed, and the air changed.
 
@@ -42,7 +42,7 @@ The sentence landed, and the air changed.
 
 That man was me.
 
-What frightened me afterward wasn't the argument, or even the birthday gone flat. It was how familiar the sentence felt. I had done this before, in another era and another city, and the grooves had evidently been waiting under the floorboards the whole time. The moment the system got tired enough, they took control again. Years are a long interval for a human heart and an embarrassingly short one for a pattern. Time alone had refactored nothing.
+What frightened me afterward wasn't the argument, or even the birthday gone flat. It was how familiar the sentence felt. I had done this before, in another era and another city, and the grooves had evidently been waiting under the floorboards the whole time. The moment the system got tired or annoyed enough, they took control again. Years are a long interval for a human heart and an embarrassingly short one for a pattern. Time alone had refactored nothing.
 
 Psychologists call it chronic PTSD; I call it phantom rails. With the "in charge" part of my brain dark and shuttered, I had the reflexes of a haunted reptile, and I couldn't pull myself off the tracks.
 
