@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-20",
+  "base_commit": "9fdc1c8d7f983063089a99ac3f4056b05d62ca07",
+  "incoming_spine_sha256": "473bfede20f8821de3ad8e25380fae718698ce93be5aa5af28fc570d83911b8f",
+  "manuscripts": [
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md",
+      "sha256": "0aa1258b2d36aa3860a901b7f7a97f60ed388c6af48667b11695811903cdaa8a",
+      "defined_notes": 63,
+      "note_references": 63,
+      "parsed_notes": 63,
+      "html_note_backlinks": 63,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-interlude.md",
+      "sha256": "474bd0550841b755fb647e6d50758f95833e9d6b77272520e9e66f47e8cdfaf7",
+      "defined_notes": 52,
+      "note_references": 52,
+      "parsed_notes": 52,
+      "html_note_backlinks": 52,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/front-matter/index.md",
+      "sha256": "24ed4aee9db583ba10d61f0e6c0ec9c22e73ef2f3e14eb2de4350d99184e9375",
+      "defined_notes": 0,
+      "note_references": 0,
+      "parsed_notes": 0,
+      "html_note_backlinks": 0,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [],
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "preservation": {
+    "10-chapter.md": {
+      "prior_comments_preserved": 15,
+      "image_markup_unchanged": true,
+      "closing_line_unchanged": true,
+      "pandoc_figures": 2
+    },
+    "10-interlude.md": {
+      "prior_comments_preserved": 28,
+      "image_markup_unchanged": true,
+      "closing_line_unchanged": true,
+      "pandoc_figures": 3
+    }
+  },
+  "checks": {
+    "incoming_source_unchanged": true,
+    "publication_infrastructure_unchanged": true,
+    "all_three_active_hashes_match": true,
+    "all_115_footnotes_resolve": true,
+    "git_diff_check_passed": true
+  },
+  "changes": [
+    {
+      "class": "B",
+      "item": "Olympic chronology anchor clarified without changing the scene."
+    },
+    {
+      "class": "C — author-supplied optional wording",
+      "item": "Removed repeated Little’s-law definition; equation and example retained."
+    },
+    {
+      "class": "C — delegated editorial placement",
+      "item": "Prologue before Introduction; descriptive map after Introduction recorded for Publisher; premature confluence label removed from I10 entry."
+    },
+    {
+      "class": "B",
+      "item": "Both Lovelock epigraph sentences verified in the August 17, 2000 Salon interview; attribution resolved."
+    },
+    {
+      "class": "author-supplied working-document correction",
+      "item": "Updated A–Z/Gate mapping, including M at Gate IV; retained later leakage instructions."
+    },
+    {
+      "class": "A",
+      "item": "One blank line separates I10 service-map image from following comment; Pandoc now recognizes all three captioned figures."
+    }
+  ],
+  "verified_epigraph_source": {
+    "interviewee": "James Lovelock",
+    "interviewer": "Lawrence E. Joseph",
+    "title": "James Lovelock, Gaia’s grand old man",
+    "published": "2000-08-17",
+    "url": "https://www.salon.com/2000/08/17/lovelock/",
+    "locator": "Answer to the question about his continuing vision of Gaia in Homage to Gaia.",
+    "result": "Both epigraph sentences occur consecutively; canonical epigraph unchanged."
+  }
+}

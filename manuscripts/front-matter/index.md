@@ -1,12 +1,13 @@
 <!-- Current-plan descriptive index refreshed 2026-11-17. Source audit and pending-draft distinctions: work/front-matter-drafting/index-refresh-2026-11-17/source-audit.json. Updating this index does not adopt unmerged unit text. -->
-
-## Introduction --- The Arrow You Hold
-
-Introduces the book's three movements: experiencing emergence, reflecting on its failures, and projecting ways to contribute to a different future. Personal history, scientific explanation and open inquiry share the same aircraft, though not always the same window.
+<!-- Editorial placement, 2026-11-20: Prologue / Overture I opens the narrative, followed by the Introduction and then this descriptive whole-book map. Each volume also retains conventional generated contents. Publisher layout implementation is recorded in work/journal/publisher.md, P-015. -->
 
 ## Prologue / Overture I --- The Fokker and the Flicker
 
 A frightened child on a plane clings to a basket when the rest of his familiar world has disappeared. This remembered displacement plants the book's questions of reality, continuity and the things we carry when our explanations fail.
+
+## Introduction --- The Arrow You Hold
+
+Introduces the book's three movements: experiencing emergence, reflecting on its failures, and projecting ways to contribute to a different future. Personal history, scientific explanation and open inquiry share the same aircraft, though not always the same window.
 
 # Part I --- Φ: The First Archers --- The Monsters We Met, the Castles We Built
 
@@ -98,7 +99,7 @@ ECOSYSTEM. Fire and ecological interdependence place the human story inside plan
 
 **Interlude 10. Cloud Atlas, Rewired --- Our Second Atmosphere**
 
-CLOUD. Virtualization, distributed services and edge computing form Silicon's ecosystem of interdependent services. Its demands for hardware, power, water and maintenance mark a confluence with the planetary ecosystem.
+CLOUD. Virtualization, distributed services and edge computing form Silicon's ecosystem of interdependent services. Its demands for hardware, power, water and maintenance mark where it meets the planetary ecosystem.
 
 ## Chapter 11. The Final Crossing --- Nomads in a Purgatory of Code
 

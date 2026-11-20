@@ -2,12 +2,14 @@
   {
     "note": "v1-c10-lovelock",
     "manuscript": "10-chapter.md",
-    "status": "Open quotation provenance",
-    "review": "OECD editorial confirms the first sentence's attribution; original source and the exact second sentence are not located. Not cleared as a verbatim primary quotation.",
+    "status": "Checked primary interview",
+    "review": "Both epigraph sentences occur consecutively in Lovelock’s own answer about his continuing vision of Gaia. Lawrence E. Joseph, Salon, August 17, 2000. Resolves the earlier partial OECD attribution.",
     "urls": [
-      "https://www.oecd.org/content/dam/oecd/en/publications/reports/2001/06/oecd-observer-volume-2001-issue-3-4_g1ghg146/observer-v2001-3-en.pdf"
+      "https://www.salon.com/2000/08/17/lovelock/",
+      "https://www.jameslovelock.org/articles/"
     ],
-    "accessed": "2026-11-20"
+    "accessed": "2026-11-20",
+    "previous_status": "Open quotation provenance; only first sentence found attributed in OECD 2001 at initial audit."
   },
   {
     "note": "v1-c10-katrina",

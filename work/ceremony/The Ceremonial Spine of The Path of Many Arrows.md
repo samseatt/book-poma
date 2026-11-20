@@ -97,15 +97,15 @@ An ordinary use of a withheld word, such as a mail folder, is not a leak.
 
 ## The A–Z Ladder of Becoming
 
-Under the volumes runs a single alphabet, the Ladder of Becoming. Each letter is a level of organization, and the three volumes climb it in order. The reader is never shown the alphabet as a scheme until it is revealed (see *Withheld words and reveals*).
+Under the volumes runs a single alphabet, the Ladder of Becoming. Each rung names a kind of thing a system can *do* that systems on the rungs below can't, and a rung is recognized by behavior, not by substrate. The three volumes climb it in order. The reader is never shown the alphabet as a scheme until it is revealed (see *Withheld words and reveals*). The source of truth for rung names, signatures and Gate dates is the companion document *The Ladder of Becoming: Systems A to Z*; this section only records how the ceremony uses it.
 
 | Letters | Where | What the letters hold |
 | --- | --- | --- |
-| A–I | Volume I | The climb of matter, life and civilization, up to the point where human information and machine intelligence meet |
-| J | Volume II | **Fit applied from outside.** Order imposed on a domain by rules, models or design, the way a model's fit to a domain's rules is imposed today. At its limit, a closed-form solution is pure J. |
-| K | Volume II | **Fit earned from within.** System-level understanding, where knowledge organizes itself and the order is earned rather than applied. |
-| L–W | Volume III | The twelve Gates, from Gate Zero to Gate XI |
-| X–Z | Beyond the book | Left open, pointed at but not entered |
+| A–I | Volume I | Atomic, Biological, Cognitive, Distributed, Economic, Federative, Gaian, Humanistic, Informational: roughly Volume I's domains, with a few differences of order. D covers person and society as multi-agent coordination, and the ladder places Gaia (G) before values (H), where the book puts the ecosystem after ideology. |
+| J | Volume II | **Justice: fit applied from outside.** Information brought into right proportion (fidelity, consistency, calibration, proportion). Alignment training is J imposed on a system that can't yet supply it; at its limit, a closed-form solution is pure J. |
+| K | Volume II | **Knowledge: fit earned from within.** A system that produces fitted information itself, by conjecture, test and revision, so the order is earned rather than applied. |
+| L–W | Volume III | The twelve Velocity Gates, from Gate Zero to Gate XI, with M placed out of alphabetical order (below) |
+| X–Z | Beyond the book | Xenologic, Yogi, Zenith: named so the grammar has an ending, pointed at but not entered |
 
 ### Volume II: J then K
 
@@ -113,20 +113,22 @@ Volume II moves through J, which works like a diagnosis, and then K. In the cere
 
 ### Volume III: the Gates
 
-| Gate | Letter |
-| --- | --- |
-| Gate Zero | L |
-| Gate I | M |
-| Gate II | N |
-| Gate III | O |
-| Gate IV | P |
-| Gate V | Q |
-| Gate VI | R |
-| Gate VII | S |
-| Gate VIII | T |
-| Gate IX | U |
-| Gate X | V |
-| Gate XI | W |
+The Gates are not in alphabetical order. **M (Machinic) comes at Gate IV, after P, on purpose.** Carbon reached embodiment first, since bodies came long before minds, but silicon reaches it late: what's easy for a toddler proved hard for machines (Moravec's paradox). So silicon goes from language (L) to learning (N), a self (O) and protocols (P) before it has reliable bodies (M).
+
+| Gate | Date | Letter | Rung |
+| --- | --- | --- | --- |
+| Gate Zero | September 2026 | L | Linguistic |
+| Gate I | March 2029 | N | Noetic |
+| Gate II | September 2031 | O | Ontogenic |
+| Gate III | March 2034 | P | Protocolic |
+| Gate IV | September 2036 | **M** | Machinic (after P on purpose) |
+| Gate V | March 2039 | Q | Quantum |
+| Gate VI | September 2041 | R | Recursive |
+| Gate VII | March 2044 | S | Singularity (a year before Kurzweil's 2045) |
+| Gate VIII | September 2046 | T | Teleologic |
+| Gate IX | March 2049 | U | Universal |
+| Gate X | September 2051 | V | Virtuosic |
+| Gate XI | March 2054 | W | Weaver |
 
 ## The Neusphere as a layered hole
 
@@ -204,7 +206,7 @@ The story's dates are symbolic, and they all fall in 2026.
 - **Volume I** ends in the haze of March 11, 2026.
 - **Volume II** takes place on or just after March 11, 2026.
 - **Coda II** runs to early September 2026.
-- **Gate Zero**, the first Gate of Volume III (letter L), opens on September 11, 2026. Gates I to XI (M to W) follow.
+- **Gate Zero**, the first Gate of Volume III (letter L), opens on September 11, 2026. The Gates then fall every two and a half years, alternating March 11 and September 11, through Gate XI (W) in March 2054. M arrives at Gate IV, not Gate I.
 
 &#91;embedded content: story chronology · three volumes and Coda II, Gate Zero marked\]
 

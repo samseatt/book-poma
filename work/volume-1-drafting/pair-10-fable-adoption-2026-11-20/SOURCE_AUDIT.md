@@ -4,7 +4,6 @@ Access/review date: **20 November 2026**. Source notes remain native manuscript 
 
 ## Remaining source obligations
 
-- **Lovelock epigraph:** first sentence found attributed in OECD2001; original source and exact second sentence untraced. Retained with explicit note; do not call this fully verified.
 - **Book-level locators:** Orians/Appleton, Doolittle1981/Dawkins, Daly, Ward and Tyrrell are identified at the stated level; full source passages/edition-specific locators remain publication work where noted. No invented page numbers.
 - **Sutton:** original essay site returned502 on final access; retained known bibliographic anchor, with re-fetch pending.
 - **Rabi:** traditional quotation attribution is qualified, not falsely cleared as a documented original occasion.
@@ -14,11 +13,15 @@ Access/review date: **20 November 2026**. Source notes remain native manuscript 
 
 Removed the unlocated incoming citation “R. A. Betts and T. M. Lenton, ‘Second chances for lucky Gaia,’ Tellus B60 (2008):241–245”; retained Lenton et al.2018 on selection across scales. Replaced the Yellowstone newspaper caveat with Marshall et al.2013 primary experimental evidence. Daisyworld and serving figures have saved code/results; they are not field data. Main text preserves the wagers while source notes state their limits.
 
+## Lovelock follow-up — 20 November 2026
+
+The earlier open quotation item is resolved. Both epigraph sentences occur consecutively in Lovelock’s own answer in Lawrence E. Joseph’s [Salon interview of August 17, 2000](https://www.salon.com/2000/08/17/lovelock/), in response to the question about his continuing vision of Gaia in *Homage to Gaia*. Lovelock’s [official articles page](https://www.jameslovelock.org/articles/) also identifies that interview and repeats the passage. The canonical wording is unchanged; the source note now cites the interview. This verifies the attribution and wording, not every scientific assertion elsewhere in the interview.
+
 ## Chapter10
 
 | Note | Review status and locator | Evidence links |
 | --- | --- | --- |
-| `v1-c10-lovelock` | **Open quotation provenance.** OECD editorial confirms the first sentence's attribution; original source and the exact second sentence are not located. Not cleared as a verbatim primary quotation. | [source1](https://www.oecd.org/content/dam/oecd/en/publications/reports/2001/06/oecd-observer-volume-2001-issue-3-4_g1ghg146/observer-v2001-3-en.pdf) |
+| `v1-c10-lovelock` | **Checked primary interview.** Both epigraph sentences match the consecutive sentences in Lovelock’s answer on his continuing vision of Gaia. Lawrence E. Joseph, Salon, August 17, 2000. Resolves the earlier partial OECD attribution. | [interview](https://www.salon.com/2000/08/17/lovelock/), [official articles page](https://www.jameslovelock.org/articles/) |
 | `v1-c10-katrina` | **Checked public record.** NHC Katrina report, flooding discussion: about 80% of New Orleans; August 29 landfall. | [source1](https://www.nhc.noaa.gov/data/tcr/AL122005_Katrina.pdf) |
 | `v1-c10-windstorm` | **Checked public record.** City restoration page gives 41 hectares; park reports give roughly 10,000 trees. December storm retained; totals vary with subsequent winter storms and damage category. | [source1](https://vancouver.ca/parks-recreation-culture/stanley-park-restoration.aspx) |
 | `v1-c10-beetle` | **Checked official summary.** BC epidemic extent and merchantable-pine volume; cold winters are one factor, not the sole cause. | [source1](https://engage.gov.bc.ca/govtogetherbc/engagement/special-committee-on-timber-supply-results/) |
