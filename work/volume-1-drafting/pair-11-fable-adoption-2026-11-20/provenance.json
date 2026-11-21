@@ -1,0 +1,35 @@
+{
+  "checked": "2026-11-20/21",
+  "canonical_baseline": "3f7f53f2c7dc8c2d1c6eec0b92cf03bc8edd8b4c",
+  "sources": {
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-11.md": "ee27c547e3d52aeb79bd82d385aa58f5429cfba5af797a2d3df540c9c4d0fbbf",
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-11.md": "c56f040139d2a3203ce98907bd0b8cff4046d9879228315f0cf2c1fd1a4f1e1f"
+  },
+  "canonical_before": {
+    "manuscripts/volume-1/11-chapter.md": "5020cbf1f9093dbabc7378f8938a82625260fa9203d229719b3f9df1ee11d4d6",
+    "manuscripts/volume-1/11-interlude.md": "9d868abf9fc4575b1eb27576afeac16a4813a5622062bdcf04796cbe91adbcd9"
+  },
+  "canonical_after": {
+    "manuscripts/volume-1/11-chapter.md": "b48b9ee219b1fd43aebb1abdca418417f4a4d29b3c198563bfa46e5577d8fa79",
+    "manuscripts/volume-1/11-interlude.md": "73ca6bf65616e8318f89d85b37af327758e2b6fba29cd189cdf63f67125f873c"
+  },
+  "figures": {
+    "11-chapter/information-budget.svg": {
+      "incoming": "985f38db3798bf676ca3399000a11a27cfc92211e4392e3d392c2f2647e44811",
+      "canonical": "2ca574ddbdec928a3ee8c6c7472bc1bc03bda45f5363a7d86ee38db7bbc43ae9"
+    },
+    "11-interlude/context-closes-doors.svg": {
+      "incoming": "16e0f8488c10c2cd0ff94288735cbab5788dfd169e6c0e2499e04971a044eb22",
+      "canonical": "0531558cb49be729c950f34a3da073c686af2df1d50f7dedb057d11a1fb654ba"
+    },
+    "11-interlude/agent-graph.svg": {
+      "incoming": "808b1c6d96ecb74a87b903dfa6a4c3da99e3fa28efadb4a4e101b545a2028b5f",
+      "canonical": "ff3d5cb8d741fbdac3ebcee1f664854c5b90ece90bfbdadfc516af8b6652a764"
+    },
+    "11-interlude/transformer-block.svg": {
+      "incoming": "cd5ba070c12c8af0d95c55500b785bd8229d00ae9521fe26040318a7c73ec79b",
+      "canonical": "92e6e02734d37edcb5c5df31bb1ddc9dade798a8039f4895dcb8ed54c9f9df2c"
+    }
+  },
+  "notes": "Incoming marker dates preserved, including 2026-11-21. Coda I was already adopted in 3f7f53f and is not touched by this merge."
+}

@@ -1,0 +1,998 @@
+[
+  {
+    "kind": "A",
+    "reason": "Quote checked in revised text, chapter V, p.96; first edition is 1950.",
+    "before": "*The Human Use of Human Beings* (1950)[^v1-c11-jung]",
+    "after": "*The Human Use of Human Beings* (1954 revision)[^v1-c11-jung]"
+  },
+  {
+    "kind": "B",
+    "reason": "US spelling.",
+    "before": "## Factory Theatre, Seinfeld Edition",
+    "after": "## Factory Theater, Seinfeld Edition"
+  },
+  {
+    "kind": "B",
+    "reason": "Restore the canon joke as its own beat after Hello, Newman; keep incoming recovery comment.",
+    "before": "-->We called it care. Mostly for legal reasons. My mother",
+    "after": "-->\n\nWe called it care. Mostly for legal reasons.\n\nMy mother"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Each bit halves the possibilities that remain; learn that a coin landed heads",
+    "after": "With equally likely alternatives, each bit halves the possibilities that remain; learn that a fair coin landed heads"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Turn the formula around and it is Shannon's.",
+    "after": "Turn the formula around and it has Shannon's form, under that recipe-weighted prior."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "if it is never to contradict itself, must follow the rules of probability.",
+    "after": "under his assumptions about representing and combining plausibility, must follow the rules of probability."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Consistency leaves only one option, as it did for the forces in Chapter 1.",
+    "after": "Within those assumptions, consistency leaves only one option, as it did for the forces in Chapter 1."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "for the states of anything warm",
+    "after": "for states in thermal equilibrium"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "where the correspondence with probability holds",
+    "after": "where a positive statistical weight can play the role of probability"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "and its logarithm is the number of yes-or-no questions",
+    "after": "and its base-two logarithm is the number of yes-or-no questions"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "the entropy of the steam tables and the missing information of the telephone engineers are the same quantity",
+    "after": "the entropy of the steam tables can be derived from the missing-information measure of the telephone engineers, with the physical constraints supplied"
+  },
+  {
+    "kind": "A",
+    "reason": "Penington paper is single-author, not a team paper.",
+    "before": "two teams of theorists, one including Geoff Penington and another including Ahmed Almheiri and colleagues",
+    "after": "independent work by Geoff Penington and by Ahmed Almheiri and colleagues"
+  },
+  {
+    "kind": "A",
+    "reason": "Large black holes need not have highest average density.",
+    "before": "black holes, the densest objects there are, also turned out to be the most information-rich",
+    "after": "black holes also turned out to set the entropy ceiling at a given horizon area"
+  },
+  {
+    "kind": "B",
+    "reason": "Capacity cannot establish actual incompressible contents; preserve recipe/address wager, separately supported below.",
+    "before": "Apply the same limit to the whole visible universe and you get a ceiling of something like $10^{122}$ bits.[^v1-c11-bits] Chapter 1 guessed that the laws need a few thousand. If both numbers are roughly right, then the universe is nearly all address: a very short recipe and an enormously long account of what happened.",
+    "after": "Our cosmic event horizon has an entropy equivalent to something like $10^{122}$ bits.[^v1-c11-bits] Chapter 1 guessed that the laws need a few thousand. These are different quantities, but the contrast is what tempts my reading: a very short recipe and an enormously long possible address. The records below give that reading something more than an empty ceiling to lean on."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Juan Maldacena found a precise mathematical example, in which",
+    "after": "Juan Maldacena proposed a precise duality, supported by many subsequent checks, in which"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "not a slogan but a theorem.",
+    "after": "more than a slogan: a physical account of how spacetime is built."
+  },
+  {
+    "kind": "B",
+    "reason": "Quantum possibility includes dynamics and state amplitudes, not ignorance alone.",
+    "before": "*What is possible*, in quantum physics, has an unusually exact meaning: it's whatever nothing has yet recorded.",
+    "after": "*What is possible*, read through this chapter's lens, is what the quantum state and the records still leave open."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "the adding stops, and the alternatives go on as separate histories that can no longer interfere. Why we find ourselves in just one of them is the part physics still argues over",
+    "after": "interference becomes inaccessible if we ignore the record. With records scattered widely enough, the alternatives behave like separate histories. What that means for the one outcome we find is the part physics still argues over"
+  },
+  {
+    "kind": "A",
+    "reason": "Hilbert dimension doubles per qubit, not per arbitrary particle.",
+    "before": "doubling with every particle added",
+    "after": "doubling with every two-state system added"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "a region can hold no more than its surface can tally, about $10^{69}$ bits for every square meter.",
+    "after": "a gravitational horizon tallies about $10^{69}$ bits for every square meter.[^v1-c11-bits]"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Most of the universe's information, as far as anyone can count it, sits on the horizons",
+    "after": "Most of the observable universe's estimated entropy, translated into bits, sits on the horizons"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "The ceiling on the whole is written on the inside of our own horizon, the distance beyond which light leaving now will never reach us.",
+    "after": "A separate account belongs to our cosmic event horizon, the boundary beyond which signals sent toward us now will never arrive."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "The dashed bar is the capacity set by our cosmic horizon, a bound rather than contents.",
+    "after": "The dashed bar is our cosmic event horizon's entropy scale, a capacity rather than a count of its contents; that horizon encloses a smaller region than the observable universe."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "erasing it, before it spreads, lets the interference reappear",
+    "after": "measuring the partner in a way that erases the path distinction lets the interference reappear"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "its future can be worked out from its own present, and nothing is gained by peeking at the details underneath.",
+    "after": "its future can be predicted from its own history, and peeking at the details underneath adds nothing to that prediction."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "and in a precise way. Gödel",
+    "after": "through an analogy with a precise theorem. Gödel"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "if it is consistent, it can't prove so from the inside.",
+    "after": "a consistent, effectively axiomatized theory strong enough for arithmetic can't prove its own consistency in the usual formal sense.[^v1-c11-godel]"
+  },
+  {
+    "kind": "B",
+    "reason": "Keep ontology wager explicitly separate from theorem.",
+    "before": "Every world's final audit is done outside it",
+    "after": "My extension is that every world's final audit is done outside it"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "A large language model is a world built on information and nothing else: what people wrote, pressed into a grid of numbers",
+    "after": "A large language model is a world built from records: what people wrote, and increasingly what cameras and microphones captured, pressed into a grid of numbers"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "but its floor is text, and text is a record of the world kept by others",
+    "after": "but much of its floor is still text, a record of the world kept by others"
+  },
+  {
+    "kind": "A",
+    "reason": "Humans and other reflecting organisms are parts of Gaia.",
+    "before": "though no part of it reflects on anything",
+    "after": "without requiring the whole to reflect on anything"
+  },
+  {
+    "kind": "B",
+    "reason": "Physical agents can have consequences, sensors and assigned objectives; preserve the proposed connection to viability, not blanket disembodiment.",
+    "before": "but nothing that happens in the world happens to it. Gaia bears every consequence and says nothing. One learns without a mind. The other reasons without stakes. Each is a hosted world holding half of what a steward of the planet would need, and the two halves have never met.",
+    "after": "but a fluent answer does not, by itself, give it a stake in whether a patient recovers or a river survives. Gaia bears those consequences and says nothing. One may learn without a collective mind. The other can reason without sharing the stakes. Each seems to hold half of what a steward of the planet would need; joining the two is the unfinished work."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Error correction has a threshold: below a critical error rate, repair wins and can be made as reliable as you like; above it, errors compound faster than they're caught.",
+    "after": "Fault-tolerant computation has threshold results: under specified noise assumptions, errors below a critical rate can be suppressed as far as needed by adding enough protection; above it, that guarantee is lost.[^v1-c11-threshold]"
+  },
+  {
+    "kind": "A",
+    "reason": "Optical telegraphy/signals predate electric telegraph.",
+    "before": "The telegraph separated information from transport for the first time",
+    "after": "The electrical telegraph separated a message from the journey of its physical carrier on a new scale"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "as the system can disturb it.",
+    "after": "as the disturbances it must distinguish require; buffering and filtering can reduce that demand."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "every good regulator of a system must be a model of that system.",
+    "after": "every good regulator of a system must be a model of that system, under the theorem's conditions."
+  },
+  {
+    "kind": "A",
+    "reason": "Open-loop control has no feedback; protect author epistemological use.",
+    "before": "A self-correcting mechanism is exactly an open loop, built into an institution.",
+    "after": "A self-correcting mechanism keeps the loop open to the world, built into an institution. In control theory it is closed feedback; what stays open here is the door to contrary evidence."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "We offload a skill, and the skill fades.",
+    "after": "We can offload a skill until the skill fades."
+  },
+  {
+    "kind": "A",
+    "reason": "Vinge already used technological-singularity framing in 1983.",
+    "before": "In 1993, the mathematician and science-fiction writer Vernor Vinge gave that moment its enduring name",
+    "after": "In 1993, the mathematician and science-fiction writer Vernor Vinge popularized its enduring name"
+  },
+  {
+    "kind": "A",
+    "reason": "Free fall has zero proper acceleration; retain mythical inside/outside horizon.",
+    "before": "Those falling in see only acceleration; those watching from afar see only stillness.",
+    "after": "Those falling freely may feel nothing special at the crossing; those watching from afar see them slow and fade."
+  },
+  {
+    "kind": "B",
+    "reason": "Keep reader/writer image without claiming encoder cannot generate tokens or established understanding.",
+    "before": "BERT didn't generate; it understood.",
+    "after": "BERT's job wasn't to improvise the next sentence; it was to reconstruct missing words. The ambition was understanding."
+  },
+  {
+    "kind": "A",
+    "reason": "Do not put press paraphrase in OpenAI quotation marks.",
+    "before": "warning that it might be \"too dangerous\": too good at generating convincing text that could be used to deceive.",
+    "after": "citing the danger of generating convincing text that could be used to deceive."
+  },
+  {
+    "kind": "A",
+    "reason": "Unsupported universal historical first.",
+    "before": "It was the first time an AI lab had held back a model for fear of what people might do with it.",
+    "after": "A model release had become a public argument about what people might do with it."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "nearly everything today's AI learns from was written by people",
+    "after": "much of what today's language models learn from was written by people"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "because it's the most efficient way to see.",
+    "after": "because that hierarchy helped it recognize what it saw."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "one tracks grammar, another who \"she\" refers to, another the topic.",
+    "after": "some can track grammar, who \"she\" refers to, or the topic, though the jobs need not divide so neatly."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "that the intelligence of the finished system lives as much in the arrangement as in any model inside it",
+    "after": "that the intelligence of the finished system depends as much on the arrangement as on any model inside it"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "nobody building such a thing starts by training a foundation model",
+    "after": "a builder need not start by training a foundation model"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Adapting it no longer means retraining it.",
+    "after": "Adapting it need not mean retraining all its weights."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Configured with a checkpointer, the framework",
+    "after": "Configured with a durable checkpointer, the framework"
+  },
+  {
+    "kind": "A",
+    "reason": "Late draw is not by itself artifact mechanism; hemolysis is. Example is hypothetical, not a clinical instruction.",
+    "before": "If the potassium is high but the sample was drawn hours late, or the new result disagrees with last week's,",
+    "after": "If the potassium is unexpectedly high and the lab has flagged a hemolyzed sample, or the new result disagrees with last week's,"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "after a few tries it stops and records the question as open rather than inventing an answer. Only then does it revise the picture it presents.",
+    "after": "after a few tries it records the question as open and carries the uncertainty forward rather than inventing an answer. It then revises the picture it presents."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "one research group, measuring tasks by how long they take skilled people, found the length of tasks agents could complete doubling roughly every seven months.",
+    "after": "in its 2025 study of mainly software tasks, one research group found the human-work duration of tasks agents could finish with 50 percent reliability doubling roughly every seven months."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "introduced its new Muse line without releasing the weights.",
+    "after": "introduced Muse Spark without releasing its weights, then released Muse Spark Open that October."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "they can't tell a right answer reached for the right reason from a right answer reached by luck or by a shortcut that will fail tomorrow.",
+    "after": "a score alone can't tell a right answer reached for the right reason from a right answer reached by luck or by a shortcut that will fail tomorrow. Carefully varied tests can expose some shortcuts; they still don't show the whole computation."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Seeing inside is how we'd find out.",
+    "after": "Seeing inside gives us another way to find out."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "in nine tenths of this volume's text, and then guesses on the remaining tenth",
+    "after": "in roughly nine tenths of a saved snapshot of Chapters and Interludes 1–10, and then guesses on the held-out blocks"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "gets worse on the held-out tenth.",
+    "after": "gets worse on the held-out text."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Original estimate; code and results are kept with the source audit.",
+    "after": "Original reproducible illustration; code, results and the exact source snapshot are kept with the source audit."
+  },
+  {
+    "kind": "A",
+    "reason": "Training frequency aids recall but repeated misinformation need not be true; retain witnesses bridge.",
+    "before": "What is copied many times becomes reliable; what is copied once stays a rumor.",
+    "after": "What is copied many times becomes easier to retrieve; whether it deserves belief still depends on the witnesses."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision repair",
+    "before": "Nothing in the space a language model has learned can be hungry, harmed or extinct.",
+    "after": "Describing hunger, harm or extinction does not give the model the stakes of the beings it describes."
+  },
+  {
+    "kind": "A",
+    "reason": "Use optimization theorem actually cited; not universal equality on every possible world.",
+    "before": "averaged over every possible world with each counted equally, no learner does better than any other, blind guessing included.",
+    "after": "averaged uniformly over all objective functions in a finite search problem, no non-revisiting search procedure beats another."
+  },
+  {
+    "kind": "B",
+    "reason": "These predictions are not unique discriminators; preserve research offer.",
+    "before": "Three would tell it apart.",
+    "after": "Three sharper tests would press the wager further, though other theories could predict them too."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-jung",
+    "before": "Norbert Wiener, *The Human Use of Human Beings: Cybernetics and Society* (1950; revised 1954), chapter 5. Verify the wording against the edition used.",
+    "after": "Norbert Wiener, *The Human Use of Human Beings: Cybernetics and Society*, revised edition (1954), chapter V, “Organization as the Message,” p. 96; checked in the [1989 Free Association Books reprint](https://library.agnescameron.info/cybernetics/The%20Human%20Use%20of%20Human%20Beings%2C%20Norbert%20Wiener%20%281950%29.pdf#page=122). The book first appeared in 1950."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-eht",
+    "before": "Event Horizon Telescope Collaboration, \"First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole\" (2019), *Astrophysical Journal Letters* 875: L1. The observations were made in April 2017 by eight stations, and the data, too large to send over the internet, traveled on hard drives. The South Pole Telescope took part in the campaign but couldn't see M87, which lies below its horizon.",
+    "after": "Event Horizon Telescope Collaboration, [“First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole”](https://doi.org/10.3847/2041-8213/ab0ec7) (2019), *Astrophysical Journal Letters* 875: L1. The image was released on 10 April 2019 from April 2017 observations. Eight stations participated in the campaign; seven could observe M87. The South Pole station could not see this northern source. Data traveled on hard drives; the South Pole winter delay belongs to the campaign’s other target, Sagittarius A*, not this image."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-jaynes",
+    "before": "Thomas Bayes, \"An Essay towards Solving a Problem in the Doctrine of Chances\" (1763); E. T. Jaynes, *Probability Theory: The Logic of Science* (2003).",
+    "after": "Thomas Bayes, \"[An Essay towards Solving a Problem in the Doctrine of Chances](https://www2.isye.gatech.edu/isyebayes/bank/Bayesessay.pdf)\" (1763); E. T. Jaynes, *Probability Theory: The Logic of Science* (2003)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-rovelli",
+    "before": "Carlo Rovelli, \"Relational Quantum Mechanics\" (1996), *International Journal of Theoretical Physics* 35: 1637–1678; see also *Helgoland* (2020).",
+    "after": "Carlo Rovelli, \"[Relational Quantum Mechanics](https://arxiv.org/abs/quant-ph/9609002)\" (1996), *International Journal of Theoretical Physics* 35: 1637–1678; see also *Helgoland* (2020)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-qbism",
+    "before": "Christopher A. Fuchs, N. David Mermin and Rüdiger Schack, \"An introduction to QBism with an application to the locality of quantum mechanics\" (2014), *American Journal of Physics* 82: 749–754.",
+    "after": "Christopher A. Fuchs, N. David Mermin and Rüdiger Schack, \"[An introduction to QBism with an application to the locality of quantum mechanics](https://arxiv.org/abs/1311.5253)\" (2014), *American Journal of Physics* 82: 749–754."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-wilson",
+    "before": "Kenneth G. Wilson, \"Renormalization Group and Critical Phenomena\" (1971), *Physical Review B* 4: 3174; Nobel Prize in Physics 1982.",
+    "after": "Kenneth G. Wilson, \"[Renormalization Group and Critical Phenomena](https://doi.org/10.1103/PhysRevB.4.3174)\" (1971), *Physical Review B* 4: 3174; Nobel Prize in Physics 1982."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-regulator",
+    "before": "Alan Turing, \"On Computable Numbers, with an Application to the Entscheidungsproblem\" (1936), *Proceedings of the London Mathematical Society* 42: 230–265; Roger C. Conant and W. Ross Ashby, \"Every good regulator of a system must be a model of that system\" (1970), *International Journal of Systems Science* 1(2): 89–97.",
+    "after": "Alan Turing, \"[On Computable Numbers, with an Application to the Entscheidungsproblem](https://doi.org/10.1112/plms/s2-42.1.230)\" (1936), *Proceedings of the London Mathematical Society* 42: 230–265; Roger C. Conant and W. Ross Ashby, \"[Every good regulator of a system must be a model of that system](https://doi.org/10.1080/00207727008920220)\" (1970), *International Journal of Systems Science* 1(2): 89–97. The good-regulator result assumes optimal success and simplicity under a specified system model; “model” need not be a conscious image or a complete simulation."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-bekenstein",
+    "before": "Jacob D. Bekenstein, \"Black Holes and Entropy\" (1973), *Physical Review D* 7: 2333; \"Universal upper bound on the entropy-to-energy ratio for bounded systems\" (1981), *Physical Review D* 23: 287.",
+    "after": "Jacob D. Bekenstein, \"[Black Holes and Entropy](https://doi.org/10.1103/PhysRevD.7.2333)\" (1973), *Physical Review D* 7: 2333; \"[Universal upper bound on the entropy-to-energy ratio for bounded systems](https://doi.org/10.1103/PhysRevD.23.287)\" (1981), *Physical Review D* 23: 287."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-hawking",
+    "before": "Jacob D. Bekenstein, \"Black Holes and Entropy\" (1973); S. W. Hawking, \"Particle creation by black holes\" (1975), *Communications in Mathematical Physics* 43: 199–220; \"Breakdown of predictability in gravitational collapse\" (1976), *Physical Review D* 14: 2460.",
+    "after": "Jacob D. Bekenstein, \"[Black Holes and Entropy](https://doi.org/10.1103/PhysRevD.7.2333)\" (1973); S. W. Hawking, \"[Particle creation by black holes](https://doi.org/10.1007/BF02345020)\" (1975), *Communications in Mathematical Physics* 43: 199–220; \"[Breakdown of predictability in gravitational collapse](https://doi.org/10.1103/PhysRevD.14.2460)\" (1976), *Physical Review D* 14: 2460."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-page",
+    "before": "Geoff Penington, \"Entanglement wedge reconstruction and the information paradox\" (2019), arXiv:1905.08255; Ahmed Almheiri, Netta Engelhardt, Donald Marolf and Henry Maxfield, \"The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole\" (2019), arXiv:1905.08762; Don N. Page, \"Information in black hole radiation\" (1993), *Physical Review Letters* 71: 3743.",
+    "after": "Geoff Penington, \"[Entanglement wedge reconstruction and the information paradox](https://arxiv.org/abs/1905.08255)\" (2019), arXiv:1905.08255; Ahmed Almheiri, Netta Engelhardt, Donald Marolf and Henry Maxfield, \"[The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole](https://arxiv.org/abs/1905.08762)\" (2019), arXiv:1905.08762; Don N. Page, \"[Information in black hole radiation](https://doi.org/10.1103/PhysRevLett.71.3743)\" (1993), *Physical Review Letters* 71: 3743."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-holographic",
+    "before": "Gerard 't Hooft, \"Dimensional reduction in quantum gravity\" (1993), arXiv:gr-qc/9310026; Leonard Susskind, \"The World as a Hologram\" (1995), *Journal of Mathematical Physics* 36: 6377; Juan Maldacena, \"The Large N Limit of Superconformal Field Theories and Supergravity\" (1997), arXiv:hep-th/9711200.",
+    "after": "Gerard 't Hooft, \"[Dimensional reduction in quantum gravity](https://arxiv.org/abs/gr-qc/9310026)\" (1993), arXiv:gr-qc/9310026; Leonard Susskind, \"[The World as a Hologram](https://arxiv.org/abs/hep-th/9409089)\" (1995), *Journal of Mathematical Physics* 36: 6377; Juan Maldacena, \"[The Large N Limit of Superconformal Field Theories and Supergravity](https://arxiv.org/abs/hep-th/9711200)\" (1997), arXiv:hep-th/9711200."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-constructor",
+    "before": "David Deutsch and Chiara Marletto, \"Constructor theory of information\" (2015), *Proceedings of the Royal Society A* 471: 20140540.",
+    "after": "David Deutsch and Chiara Marletto, \"[Constructor theory of information](https://arxiv.org/abs/1405.5563)\" (2015), *Proceedings of the Royal Society A* 471: 20140540."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-writing",
+    "before": "Proto-cuneiform tablets from Uruk date to roughly 3300–3200 BCE.",
+    "after": "Proto-cuneiform tablets from Uruk date to roughly 3300–3200 BCE. See Christopher Woods, ed., [*Visible Language: Inventions of Writing in the Ancient Middle East and Beyond*](https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oimp32.pdf) (Oriental Institute, 2010), and the Metropolitan Museum’s [early administrative tablet](https://www.metmuseum.org/art/collection/search/327385)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-ashby",
+    "before": "W. Ross Ashby, *An Introduction to Cybernetics* (1956), chapter 11.",
+    "after": "W. Ross Ashby, *[An Introduction to Cybernetics](https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf)* (1956), chapter 11."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-infodemic",
+    "before": "WHO Director-General Tedros Adhanom Ghebreyesus, remarks at the Munich Security Conference, 15 February 2020.",
+    "after": "WHO Director-General Tedros Adhanom Ghebreyesus, [remarks at the Munich Security Conference](https://www.who.int/news-room/speeches/item/munich-security-conference), 15 February 2020."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-falsenews",
+    "before": "Soroush Vosoughi, Deb Roy and Sinan Aral, \"The spread of true and false news online\" (2018), *Science* 359: 1146–1151.",
+    "after": "Soroush Vosoughi, Deb Roy and Sinan Aral, \"[The spread of true and false news online](https://doi.org/10.1126/science.aap9559)\" (2018), *Science* 359: 1146–1151."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-extended",
+    "before": "Andy Clark and David Chalmers, \"The Extended Mind\" (1998), *Analysis* 58(1): 7–19.",
+    "after": "Andy Clark and David Chalmers, \"[The Extended Mind](https://consc.net/papers/extended.html)\" (1998), *Analysis* 58(1): 7–19."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-offload",
+    "before": "Betsy Sparrow, Jenny Liu and Daniel M. Wegner, \"Google Effects on Memory\" (2011), *Science* 333: 776–778; Louisa Dahmani and Véronique D. Bohbot, \"Habitual use of GPS negatively impacts spatial memory during self-guided navigation\" (2020), *Scientific Reports* 10: 6310.",
+    "after": "Betsy Sparrow, Jenny Liu and Daniel M. Wegner, \"[Google Effects on Memory](https://doi.org/10.1126/science.1207745)\" (2011), *Science* 333: 776–778; Louisa Dahmani and Véronique D. Bohbot, \"[Habitual use of GPS negatively impacts spatial memory during self-guided navigation](https://doi.org/10.1038/s41598-020-62877-0)\" (2020), *Scientific Reports* 10: 6310. The GPS study included 50 drivers cross-sectionally and 13 in a three-year follow-up; association and a small longitudinal sample do not establish that every use of external memory inevitably causes lasting decline."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-engelbart",
+    "before": "Douglas C. Engelbart, *Augmenting Human Intellect: A Conceptual Framework* (1962), SRI report.",
+    "after": "Douglas C. Engelbart, *[Augmenting Human Intellect: A Conceptual Framework](https://www.dougengelbart.org/content/view/138/)* (1962), SRI report."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-ch11",
+    "before": "Chapter 11 of the U.S. Bankruptcy Code (11 U.S.C. §§ 1101–1174) governs reorganization; Chapter 7 governs liquidation.",
+    "after": "U.S. Courts, [“Chapter 11—Bankruptcy Basics”](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics). Chapter 11 ordinarily provides reorganization; Chapter 7 provides liquidation. The chapter uses that contrast as its organizing metaphor, not a claim that every Chapter 11 case succeeds or avoids liquidation."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-cox",
+    "before": "R. T. Cox, “Probability, Frequency and Reasonable Expectation,” *American Journal of Physics* 14 (1946): 1–13. Cox's theorem rests on specific assumptions about how plausibilities are represented and combined; within them, the rules of probability are the unique consistent calculus.",
+    "after": "R. T. Cox, “[Probability, Frequency and Reasonable Expectation](https://doi.org/10.1119/1.1990764),” *American Journal of Physics* 14 (1946): 1–13. Cox's theorem rests on specific assumptions about how plausibilities are represented and combined; within them, the rules of probability are the unique consistent calculus."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-jaynes57",
+    "before": "E. T. Jaynes, “Information Theory and Statistical Mechanics,” *Physical Review* 106 (1957): 620–630. The identification of thermodynamic entropy with missing information is standard in statistical mechanics, though how much weight to give the “observer” remains debated. The three relations in the text hold for relative probabilities: Shannon's for any distribution, Boltzmann's for a system in thermal equilibrium, and the action form only in the Euclidean (imaginary-time) path integral, where it is a formal correspondence. The link to Chapter 1's recipe weighting is the Solomonoff–Levin prior; see Ray J. Solomonoff, “A Formal Theory of Inductive Inference,” *Information and Control* 7 (1964).",
+    "after": "E. T. Jaynes, “[Information Theory and Statistical Mechanics](https://doi.org/10.1103/PhysRev.106.620),” *Physical Review* 106 (1957): 620–630. The identification of thermodynamic entropy with missing information is standard in statistical mechanics, though how much weight to give the “observer” remains debated. The three relations in the text hold for relative probabilities: Shannon's for any distribution, Boltzmann's for a system in thermal equilibrium, and the action form only in the Euclidean (imaginary-time) path integral, where it is a formal correspondence. The link to Chapter 1's recipe weighting is the Solomonoff–Levin prior; see Ray J. Solomonoff, “[A Formal Theory of Inductive Inference](https://raysolomonoff.com/publications/1964pt1.pdf),” *Information and Control* 7 (1964). For the thermal relation, use canonical microstate probabilities with a specified measure; energy-level probabilities may include degeneracy. For the Euclidean relation, a positive weight $e^{-S_E/\\hbar}$ is required; a real-time history instead has an amplitude $e^{iS/\\hbar}$, not that probability. See David Tong, [*Statistical Field Theory*, §2](https://www.damtp.cam.ac.uk/user/tong/sft/sfthtml/S2.html). Algorithmic probability and Shannon surprise coincide in this way only after choosing an algorithmic prior; Kolmogorov complexity is not the surprise under an arbitrary distribution."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-landauerlimit",
+    "before": "R. Landauer, “Irreversibility and Heat Generation in the Computing Process,” *IBM Journal of Research and Development* 5 (1961): 183–191; Antoine Bérut et al., “Experimental verification of Landauer's principle linking information and thermodynamics,” *Nature* 483 (2012): 187–189; Charles H. Bennett, “The Thermodynamics of Computation: A Review,” *International Journal of Theoretical Physics* 21 (1982): 905–940, on Maxwell's demon. At 300 K the bound is about $2.9 \\times 10^{-21}$ joules per bit.",
+    "after": "R. Landauer, “[Irreversibility and Heat Generation in the Computing Process](https://doi.org/10.1147/rd.53.0183),” *IBM Journal of Research and Development* 5 (1961): 183–191; Antoine Bérut et al., “[Experimental verification of Landauer's principle linking information and thermodynamics](https://doi.org/10.1038/nature10872),” *Nature* 483 (2012): 187–189; Charles H. Bennett, “[The Thermodynamics of Computation: A Review](https://doi.org/10.1007/BF02084158),” *International Journal of Theoretical Physics* 21 (1982): 905–940, on Maxwell's demon. At 300 K the bound is about $2.9 \\times 10^{-21}$ joules per bit. The $k_B T\\ln2$ statement is the average minimum heat for resetting an unbiased classical bit in an ideal isothermal cycle. A known or biased bit, side information and nonideal implementations require the corresponding entropy accounting; copying is not therefore free of all physical costs."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-bits",
+    "before": "The Bekenstein–Hawking entropy in units of bits is the horizon area divided by $4\\,\\ell_P^2 \\ln 2$. Estimates of the entropy associated with the cosmic horizon are of order $10^{122}$ in units of Boltzmann's constant; see Chas A. Egan and Charles H. Lineweaver, “A Larger Estimate of the Entropy of the Universe,” *Astrophysical Journal* 710 (2010): 1825–1834, and Seth Lloyd, “Computational Capacity of the Universe,” *Physical Review Letters* 88 (2002): 237901. The comparison with the length of the laws is the author's, and order-of-magnitude only.",
+    "after": "The Bekenstein–Hawking entropy in units of bits is the horizon area divided by $4\\,\\ell_P^2 \\ln 2$. Estimates of the entropy associated with the cosmic horizon are of order $10^{122}$ in units of Boltzmann's constant; see Chas A. Egan and Charles H. Lineweaver, “[A Larger Estimate of the Entropy of the Universe](https://arxiv.org/abs/0909.3983),” *Astrophysical Journal* 710 (2010): 1825–1834, and Seth Lloyd, “[Computational Capacity of the Universe](https://arxiv.org/abs/quant-ph/0110141),” *Physical Review Letters* 88 (2002): 237901. The comparison with the length of the laws is the author's, and order-of-magnitude only. A cosmological event horizon and the observable universe’s particle horizon are different boundaries. These entropy bounds are not counts of every quantum amplitude or a proof that ordinary Hilbert spaces are finite. Entropy expressed in bits is not a measured shortest program for an actual universe."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-semantic",
+    "before": "Artemy Kolchinsky and David H. Wolpert, “Semantic information, autonomous agency and non-equilibrium statistical physics,” *Interface Focus* 8 (2018): 20180041. Their measure is one formal proposal among several for meaningful information; it is defined relative to a system's ability to maintain itself out of equilibrium.",
+    "after": "Artemy Kolchinsky and David H. Wolpert, “[Semantic information, autonomous agency and non-equilibrium statistical physics](https://arxiv.org/abs/1806.08053),” *Interface Focus* 8 (2018): 20180041. Their measure is one formal proposal among several for meaningful information; it is defined relative to a system's ability to maintain itself out of equilibrium."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-closure",
+    "before": "Fernando E. Rosas, Bernhard C. Geiger, Andrea I. Luppi, Anil K. Seth, Daniel Polani, Michael Gastpar and Pedro A. M. Mediano, [“Software in the natural world: A computational approach to hierarchical emergence”](https://arxiv.org/abs/2402.09090) (2024). The paper defines informational, causal and computational closure of a macroscopic process with respect to the levels below it. See also Erik P. Hoel, Larissa Albantakis and Giulio Tononi, “Quantifying causal emergence shows that macro can beat micro,” *Proceedings of the National Academy of Sciences* 110 (2013): 19790–19795. Neither paper makes this chapter's claim about “worlds” or about reality as a status.",
+    "after": "Fernando E. Rosas, Bernhard C. Geiger, Andrea I. Luppi, Anil K. Seth, Daniel Polani, Michael Gastpar and Pedro A. M. Mediano, [“Software in the natural world: A computational approach to hierarchical emergence”](https://arxiv.org/abs/2402.09090) (2024). The paper defines informational, causal and computational closure of a macroscopic process with respect to the levels below it. See also Erik P. Hoel, Larissa Albantakis and Giulio Tononi, “Quantifying causal emergence shows that macro can beat micro,” *Proceedings of the National Academy of Sciences* 110 (2013): 19790–19795. Neither paper makes this chapter's claim about “worlds” or about reality as a status. The paper distinguishes information, causal and computational closure. Predictive sufficiency can depend on a macro-history, not only the most recent macro-observation. These statistical notions do not by themselves establish a conscious or ontologically independent inner world."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-adh",
+    "before": "Ahmed Almheiri, Xi Dong and Daniel Harlow, “Bulk Locality and Quantum Error Correction in AdS/CFT,” *Journal of High Energy Physics* 04 (2015): 163. The result holds in anti-de Sitter models of holography; whether anything like it describes our own expanding universe is unknown.",
+    "after": "Ahmed Almheiri, Xi Dong and Daniel Harlow, “[Bulk Locality and Quantum Error Correction in AdS/CFT](https://arxiv.org/abs/1411.7041),” *Journal of High Energy Physics* 04 (2015): 163. The result holds in anti-de Sitter models of holography; whether anything like it describes our own expanding universe is unknown."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-redundancy",
+    "before": "C. Jess Riedel and Wojciech H. Zurek, \"Quantum Darwinism in an everyday environment: Huge redundancy in scattered photons\" (2010), *Physical Review Letters* 105: 020404; see also their longer treatment in *New Journal of Physics* 13 (2011): 073038. In their concluding section, a grain of dust 1 μm across, lit by the Sun for 1 μs, \"will have its location imprinted about 100×10⁶ times in the scattered photons\": a model estimate under the paper's stated conditions.",
+    "after": "C. Jess Riedel and Wojciech H. Zurek, [“Quantum Darwinism in an everyday environment: Huge redundancy in scattered photons”](https://arxiv.org/abs/1001.3419) (2010), *Physical Review Letters* 105: 020404, and [their extended treatment](https://arxiv.org/abs/1102.3179), *New Journal of Physics* 13 (2011): 073038. Zurek’s [2014 account](https://physicstoday.aip.org/features/quantum-darwinism-classical-reality-and-the-randomness-of-quantum-jumps) explicitly gives about $10^8$ redundant records in a microsecond for a 1 μm sphere with a 1 μm position separation in sunlight, retaining 90 percent of the relevant information. This is a model estimate, not an experimental count; illumination conditions matter, and decoherence need not produce redundant readable records."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-budget",
+    "before": "Chas A. Egan and Charles H. Lineweaver, \"A Larger Estimate of the Entropy of the Universe\" (2010), *Astrophysical Journal* 710: 1825–1834, estimate the entropy of supermassive black holes at about $3\\times10^{104}$ and of the cosmic microwave background at about $5\\times10^{89}$ (in units of Boltzmann's constant), with the cosmic event horizon near $10^{122}$. G. W. Gibbons and S. W. Hawking, \"Cosmological event horizons, thermodynamics, and particle creation\" (1977), *Physical Review D* 15: 2738–2751, gave the cosmic horizon its temperature and entropy. The holographic bound is the horizon area divided by $4\\,\\ell_P^2 \\ln 2$, about $1.4\\times10^{69}$ bits per square meter. (AI-added, from memory; to be verified.)",
+    "after": "Chas A. Egan and Charles H. Lineweaver, \"[A Larger Estimate of the Entropy of the Universe](https://arxiv.org/abs/0909.3983)\" (2010), *Astrophysical Journal* 710: 1825–1834, estimate the entropy of supermassive black holes at about $3\\times10^{104}$ and of the cosmic microwave background at about $5\\times10^{89}$ (in units of Boltzmann's constant), with the cosmic event horizon near $10^{122}$. G. W. Gibbons and S. W. Hawking, \"[Cosmological event horizons, thermodynamics, and particle creation](https://doi.org/10.1103/PhysRevD.15.2738)\" (1977), *Physical Review D* 15: 2738–2751, gave the cosmic horizon its temperature and entropy. The holographic bound is the horizon area divided by $4\\,\\ell_P^2 \\ln 2$, about $1.4\\times10^{69}$ bits per square meter. The plotted central estimates are approximate orders of magnitude from this 2010 inventory, not a current precision census; components refer to the observable universe, whereas the event-horizon entropy refers to its own smaller region."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-seeds",
+    "before": "How the quantum fluctuations of inflation came to look classical is an active question; see David Polarski and Alexei A. Starobinsky, \"Semiclassicality and decoherence of cosmological perturbations\" (1996), *Classical and Quantum Gravity* 13: 377–392, and Claus Kiefer and David Polarski, \"Why do cosmological perturbations look classical to us?\" (2009), *Advanced Science Letters* 2: 164–173. Some researchers argue that decoherence alone is not enough. (AI-added, from memory; to be verified.)",
+    "after": "How the quantum fluctuations of inflation came to look classical is an active question; see David Polarski and Alexei A. Starobinsky, \"[Semiclassicality and decoherence of cosmological perturbations](https://arxiv.org/abs/gr-qc/9504030)\" (1996), *Classical and Quantum Gravity* 13: 377–392, and Claus Kiefer and David Polarski, \"[Why do cosmological perturbations look classical to us?](https://arxiv.org/abs/0810.0087)\" (2009), *Advanced Science Letters* 2: 164–173. Some researchers argue that decoherence alone is not enough."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-c11-eraser",
+    "before": "Marlan O. Scully and Kai Drühl, \"Quantum eraser\" (1982), *Physical Review A* 25: 2208–2213; S. P. Walborn et al., \"Double-slit quantum eraser\" (2002), *Physical Review A* 65: 033818; Yoon-Ho Kim et al., \"Delayed 'choice' quantum eraser\" (2000), *Physical Review Letters* 84: 1–5. The interference reappears only in data sorted by the partner's measurement, and only because the which-path record existed in a single controllable copy. (AI-added, from memory; to be verified.)",
+    "after": "Marlan O. Scully and Kai Drühl, \"[Quantum eraser](https://doi.org/10.1103/PhysRevA.25.2208)\" (1982), *Physical Review A* 25: 2208–2213; S. P. Walborn et al., \"[Double-slit quantum eraser](https://arxiv.org/abs/quant-ph/0106078)\" (2002), *Physical Review A* 65: 033818; Yoon-Ho Kim et al., \"[Delayed 'choice' quantum eraser](https://arxiv.org/abs/quant-ph/9903047)\" (2000), *Physical Review Letters* 84: 1–5. The interference reappears only in data sorted by the partner's measurement, provided no inaccessible which-path record survives elsewhere. The unconditioned detector pattern is unchanged; no past observation is rewritten."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-attention",
+    "before": "Ashish Vaswani et al., \"Attention Is All You Need\" (2017), *Advances in Neural Information Processing Systems* 30.",
+    "after": "Ashish Vaswani et al., \"[Attention Is All You Need](https://arxiv.org/abs/1706.03762)\" (2017), *Advances in Neural Information Processing Systems* 30."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-gpt1",
+    "before": "Alec Radford et al., \"Improving Language Understanding by Generative Pre-Training\" (OpenAI, June 2018).",
+    "after": "Alec Radford et al., \"[Improving Language Understanding by Generative Pre-Training](https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf)\" (OpenAI, June 2018)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-bert",
+    "before": "Jacob Devlin et al., \"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding\" (2018), arXiv:1810.04805.",
+    "after": "Jacob Devlin et al., \"[BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805)\" (2018), arXiv:1810.04805."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-alphafold",
+    "before": "AlphaFold placed first in the 13th Critical Assessment of protein Structure Prediction (CASP13), whose results were announced in December 2018; see Andrew W. Senior et al. (2020), *Nature* 577: 706–710.",
+    "after": "Andrew W. Senior et al., [“Improved protein structure prediction using potentials from deep learning”](https://doi.org/10.1038/s41586-019-1923-7) (2020), *Nature* 577: 706–710. AlphaFold placed first at CASP13, whose results were presented in December 2018."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-gpt2",
+    "before": "OpenAI, \"Better Language Models and Their Implications\" (14 February 2019). The full model was released in November 2019.",
+    "after": "OpenAI, \"[Better Language Models and Their Implications](https://openai.com/index/better-language-models/)\" (14 February 2019). The full model was released in November 2019."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-legg",
+    "before": "Shane Legg and Marcus Hutter, \"Universal Intelligence: A Definition of Machine Intelligence\" (2007), *Minds and Machines* 17: 391–444.",
+    "after": "Shane Legg and Marcus Hutter, \"[Universal Intelligence: A Definition of Machine Intelligence](https://arxiv.org/abs/0712.3329)\" (2007), *Minds and Machines* 17: 391–444. See also the authors’ [collection of definitions](https://arxiv.org/abs/0706.3639) (2007)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-chollet",
+    "before": "François Chollet, \"On the Measure of Intelligence\" (2019), arXiv:1911.01547; the Abstraction and Reasoning Corpus (ARC).",
+    "after": "François Chollet, \"[On the Measure of Intelligence](https://arxiv.org/abs/1911.01547)\" (2019), arXiv:1911.01547; the Abstraction and Reasoning Corpus (ARC)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-searle",
+    "before": "John R. Searle, \"Minds, Brains, and Programs\" (1980), *Behavioral and Brain Sciences* 3(3): 417–457.",
+    "after": "John R. Searle, \"[Minds, Brains, and Programs](https://doi.org/10.1017/S0140525X00005756)\" (1980), *Behavioral and Brain Sciences* 3(3): 417–457."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-zeiler",
+    "before": "Matthew D. Zeiler and Rob Fergus, \"Visualizing and Understanding Convolutional Networks\" (2013), arXiv:1311.2901.",
+    "after": "Matthew D. Zeiler and Rob Fergus, \"[Visualizing and Understanding Convolutional Networks](https://arxiv.org/abs/1311.2901)\" (2013), arXiv:1311.2901."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-word2vec",
+    "before": "Tomas Mikolov et al., \"Efficient Estimation of Word Representations in Vector Space\" (2013), arXiv:1301.3781, whose word vectors famously placed \"king − man + woman\" near \"queen.\"",
+    "after": "Tomas Mikolov et al., \"[Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781)\" (2013), arXiv:1301.3781, whose word vectors famously placed \"king − man + woman\" near \"queen.\""
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-distill",
+    "before": "Geoffrey Hinton, Oriol Vinyals and Jeff Dean, \"Distilling the Knowledge in a Neural Network\" (2015), arXiv:1503.02531.",
+    "after": "Geoffrey Hinton, Oriol Vinyals and Jeff Dean, \"[Distilling the Knowledge in a Neural Network](https://arxiv.org/abs/1503.02531)\" (2015), arXiv:1503.02531."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-llama3",
+    "before": "Llama Team, AI @ Meta, [\"The Llama 3 Herd of Models\"](https://ar5iv.labs.arxiv.org/html/2407.21783) (2024), arXiv:2407.21783. Figures used here: models of 8, 70 and 405 billion parameters; vocabulary of 128,000 tokens; rotary position embeddings; for the 405B model, 126 layers, model dimension 16,384, feed-forward dimension 53,248, 128 attention heads and 8 key-value heads (grouped-query attention); about $3.8\\times10^{25}$ FLOPs on up to 16,000 H100 GPUs at 38–43 percent BF16 model FLOPs utilization; scaling-law experiments from $6\\times10^{18}$ to $10^{22}$ FLOPs predicting a compute-optimal model of about 402B parameters on 16.55T tokens, against the 405B trained on 15.6T; a data mix of roughly 50 percent general knowledge, 25 percent mathematics and reasoning, 17 percent code and 8 percent multilingual text; context extended from 8K to 128K tokens in six stages using about 800B tokens; annealing on upsampled high-quality data with checkpoint averaging; in a 54-day snapshot, 466 interruptions (47 planned, 419 unexpected, about 78 percent of the unexpected attributed to confirmed or suspected hardware issues, 58.7 percent to GPUs) with effective training time above 90 percent; post-training in six rounds of reward modeling, rejection sampling, supervised fine-tuning and direct preference optimization.",
+    "after": "Llama Team, AI @ Meta, [\"The Llama 3 Herd of Models\"](https://arxiv.org/html/2407.21783) (2024), arXiv:2407.21783. Figures used here: models of 8, 70 and 405 billion parameters; vocabulary of 128,000 tokens; rotary position embeddings; for the 405B model, 126 layers, model dimension 16,384, feed-forward dimension 53,248, 128 attention heads and 8 key-value heads (grouped-query attention); about $3.8\\times10^{25}$ FLOPs on up to 16,000 H100 GPUs at 38–43 percent BF16 model FLOPs utilization; scaling-law experiments from $6\\times10^{18}$ to $10^{22}$ FLOPs predicting a compute-optimal model of about 402B parameters on 16.55T tokens, against the 405B trained on 15.6T; a data mix of roughly 50 percent general knowledge, 25 percent mathematics and reasoning, 17 percent code and 8 percent multilingual text; context extended from 8K to 128K tokens in six stages using about 800B tokens; annealing on upsampled high-quality data with checkpoint averaging; in a 54-day snapshot, 466 interruptions (47 planned, 419 unexpected, about 78 percent of the unexpected attributed to confirmed or suspected hardware issues, 58.7 percent to GPUs) with effective training time above 90 percent; post-training in six rounds of reward modeling, rejection sampling, supervised fine-tuning and direct preference optimization."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-t5",
+    "before": "Colin Raffel et al., \"Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer\" (T5, 2020), *Journal of Machine Learning Research* 21; Mike Lewis et al., \"BART\" (2020), ACL.",
+    "after": "Colin Raffel et al., \"[Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](https://jmlr.org/papers/v21/20-074.html)\" (T5, 2020), *Journal of Machine Learning Research* 21; Mike Lewis et al., \"[BART](https://aclanthology.org/2020.acl-main.703/)\" (2020), ACL."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-scaling",
+    "before": "Jared Kaplan et al., \"Scaling Laws for Neural Language Models\" (2020), arXiv:2001.08361; Jordan Hoffmann et al., \"Training Compute-Optimal Large Language Models\" (2022), arXiv:2203.15556.",
+    "after": "Jared Kaplan et al., \"[Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361)\" (2020), arXiv:2001.08361; Jordan Hoffmann et al., \"[Training Compute-Optimal Large Language Models](https://arxiv.org/abs/2203.15556)\" (2022), arXiv:2203.15556."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-emergent",
+    "before": "Jason Wei et al., \"Emergent Abilities of Large Language Models\" (2022), *Transactions on Machine Learning Research*.",
+    "after": "Jason Wei et al., \"[Emergent Abilities of Large Language Models](https://arxiv.org/abs/2206.07682)\" (2022), *Transactions on Machine Learning Research*."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-mirage",
+    "before": "Rylan Schaeffer, Brando Miranda and Sanmi Koyejo, \"Are Emergent Abilities of Large Language Models a Mirage?\" (2023), NeurIPS.",
+    "after": "Rylan Schaeffer, Brando Miranda and Sanmi Koyejo, \"[Are Emergent Abilities of Large Language Models a Mirage?](https://arxiv.org/abs/2304.15004)\" (2023), NeurIPS."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-instruct",
+    "before": "Jason Wei et al., \"Finetuned Language Models Are Zero-Shot Learners\" (2021), arXiv:2109.01652.",
+    "after": "Jason Wei et al., \"[Finetuned Language Models Are Zero-Shot Learners](https://arxiv.org/abs/2109.01652)\" (2021), arXiv:2109.01652."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-christiano",
+    "before": "Paul F. Christiano et al., \"Deep Reinforcement Learning from Human Preferences\" (2017), NeurIPS.",
+    "after": "Paul F. Christiano et al., \"[Deep Reinforcement Learning from Human Preferences](https://arxiv.org/abs/1706.03741)\" (2017), NeurIPS."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-instructgpt",
+    "before": "Long Ouyang et al., \"Training language models to follow instructions with human feedback\" (2022), arXiv:2203.02155; Rafael Rafailov et al., \"Direct Preference Optimization\" (2023), arXiv:2305.18290.",
+    "after": "Long Ouyang et al., \"[Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155)\" (2022), arXiv:2203.02155; Rafael Rafailov et al., \"[Direct Preference Optimization](https://arxiv.org/abs/2305.18290)\" (2023), arXiv:2305.18290."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-r1",
+    "before": "DeepSeek-AI, [\"DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning\"](https://ar5iv.labs.arxiv.org/html/2501.12948) (2025), arXiv:2501.12948. R1-Zero applied reinforcement learning (Group Relative Policy Optimization) directly to DeepSeek-V3-Base with rule-based accuracy and format rewards; its pass@1 on AIME 2024 rose from 15.6 to 71.0 percent (86.7 with majority voting). R1 added cold-start chain-of-thought data, a language-consistency reward, about 800,000 rejection-sampled examples (about 600,000 reasoning, 200,000 other) and a final reinforcement-learning stage; distilled models of 1.5–70B parameters were built on Qwen2.5 and Llama 3 bases by supervised fine-tuning only.",
+    "after": "DeepSeek-AI, [\"DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning\"](https://arxiv.org/html/2501.12948) (2025), arXiv:2501.12948. R1-Zero applied reinforcement learning (Group Relative Policy Optimization) directly to DeepSeek-V3-Base with rule-based accuracy and format rewards; its pass@1 on AIME 2024 rose from 15.6 to 71.0 percent (86.7 with majority voting). R1 added cold-start chain-of-thought data, a language-consistency reward, about 800,000 rejection-sampled examples (about 600,000 reasoning, 200,000 other) and a final reinforcement-learning stage; distilled models of 1.5–70B parameters were built on Qwen2.5 and Llama 3 bases by supervised fine-tuning only."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-cot",
+    "before": "Jason Wei et al., \"Chain-of-Thought Prompting Elicits Reasoning in Large Language Models\" (2022); Takeshi Kojima et al., \"Large Language Models are Zero-Shot Reasoners\" (2022).",
+    "after": "Jason Wei et al., \"[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903)\" (2022); Takeshi Kojima et al., \"[Large Language Models are Zero-Shot Reasoners](https://arxiv.org/abs/2205.11916)\" (2022)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-reasoning",
+    "before": "OpenAI released o1 in September 2024; DeepSeek released DeepSeek-R1 in January 2025.",
+    "after": "OpenAI, [“Learning to reason with LLMs”](https://openai.com/index/learning-to-reason-with-llms/), 12 September 2024, announcing o1-preview and o1-mini; DeepSeek-R1 appeared in January 2025. These are historical milestones, not a current product ranking."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-faithful",
+    "before": "Anthropic, \"Reasoning models don't always say what they think\" (2025); see also Miles Turpin et al., \"Language Models Don't Always Say What They Think\" (2023), NeurIPS.",
+    "after": "Anthropic, \"[Reasoning models don't always say what they think](https://www.anthropic.com/research/reasoning-models-dont-say-think)\" (2025); see also Miles Turpin et al., \"[Language Models Don't Always Say What They Think](https://arxiv.org/abs/2305.04388)\" (2023), NeurIPS."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-longtail",
+    "before": "Nikhil Kandpal, Haikang Deng, Adam Roberts, Eric Wallace and Colin Raffel, \"Large Language Models Struggle to Learn Long-Tail Knowledge\" (2023), *Proceedings of the 40th International Conference on Machine Learning* (ICML).",
+    "after": "Nikhil Kandpal, Haikang Deng, Adam Roberts, Eric Wallace and Colin Raffel, \"[Large Language Models Struggle to Learn Long-Tail Knowledge](https://arxiv.org/abs/2211.08411)\" (2023), *Proceedings of the 40th International Conference on Machine Learning* (ICML)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-hallucinate",
+    "before": "Adam Tauman Kalai et al., \"Why Language Models Hallucinate\" (OpenAI, September 2025).",
+    "after": "Adam Tauman Kalai et al., \"[Why Language Models Hallucinate](https://openai.com/index/why-language-models-hallucinate/)\" (OpenAI, September 2025)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-rag",
+    "before": "Patrick Lewis et al., \"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\" (2020), NeurIPS.",
+    "after": "Patrick Lewis et al., \"[Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401)\" (2020), NeurIPS."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-tools",
+    "before": "Timo Schick et al., \"Toolformer: Language Models Can Teach Themselves to Use Tools\" (2023), arXiv:2302.04761.",
+    "after": "Timo Schick et al., \"[Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761)\" (2023), arXiv:2302.04761."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-fncall",
+    "before": "Function calling entered commercial model APIs in 2023; the documented flow has the model return a structured call, the application execute it and return the result, and the model continue. See, for example, OpenAI's function-calling guide and Anthropic's tool-use documentation.",
+    "after": "For the documented model → structured call → application execution → result flow, see OpenAI’s [function-calling guide](https://developers.openai.com/api/docs/guides/function-calling) and Anthropic’s [tool-use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview). Tool calls do not execute themselves merely because a model proposes them."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-ctxeng",
+    "before": "Anthropic, \"Effective context engineering for AI agents\" (September 2025), describing context as a finite resource and techniques including compaction, structured note-taking and sub-agents with clean contexts.",
+    "after": "Anthropic, \"[Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)\" (September 2025), describing context as a finite resource and techniques including compaction, structured note-taking and sub-agents with clean contexts."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-lora",
+    "before": "Edward J. Hu et al., \"LoRA: Low-Rank Adaptation of Large Language Models\" (2021), arXiv:2106.09685: compared with full fine-tuning of GPT-3 175B, trainable parameters reduced by about 10,000 times and GPU memory by about three times.",
+    "after": "Edward J. Hu et al., \"[LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)\" (2021), arXiv:2106.09685: compared with full fine-tuning of GPT-3 175B, trainable parameters reduced by about 10,000 times and GPU memory by about three times."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-qlora",
+    "before": "Tim Dettmers et al., \"QLoRA: Efficient Finetuning of Quantized LLMs\" (2023), arXiv:2305.14314, fine-tuning a 65B-parameter model on a single 48 GB GPU.",
+    "after": "Tim Dettmers et al., \"[QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314)\" (2023), arXiv:2305.14314, fine-tuning a 65B-parameter model on a single 48 GB GPU."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-langgraph",
+    "before": "LangChain, [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview): \"a low-level orchestration framework and runtime for long-running, stateful agents,\" with workflows defined as graphs of \"shared state, nodes, and edges,\" durable execution and human-in-the-loop interrupts (both relying on a configured checkpointer for persistence) and memory; \"LangGraph does not require LangChain.\" The workflow in the figure is an original illustration, not a product's design.",
+    "after": "LangChain, [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview): \"a low-level orchestration framework and runtime for long-running, stateful agents,\" with workflows defined as graphs of \"shared state, nodes, and edges,\" durable execution and human-in-the-loop interrupts (both relying on a configured checkpointer for persistence) and memory; \"LangGraph does not require LangChain.\" The workflow in the figure is an original illustration, not a product's design. See the [persistence documentation](https://docs.langchain.com/oss/python/langgraph/persistence): surviving a process restart requires a durable store, not merely an in-memory saver. Resuming a workflow does not by itself make external side effects exactly-once."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-metr",
+    "before": "Thomas Kwa et al. (METR), \"Measuring AI Ability to Complete Long Tasks\" (2025), arXiv:2503.14499. Check current estimates before print.",
+    "after": "Thomas Kwa et al. (METR), [“Measuring AI Ability to Complete Long Tasks,” March 2025 version](https://arxiv.org/abs/2503.14499v1). The roughly seven-month doubling concerns the human-expert duration of mainly software/reasoning tasks completed with 50 percent success, over the models studied; it is not an established doubling rate for all work. Later versions revise the title and analysis."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-af2",
+    "before": "John Jumper et al., \"Highly accurate protein structure prediction with AlphaFold\" (2021), *Nature* 596: 583–589; AlphaFold 2's results at CASP14 were announced on 30 November 2020. The AlphaFold Protein Structure Database expanded to over 200 million structures in 2022.",
+    "after": "John Jumper et al., \"[Highly accurate protein structure prediction with AlphaFold](https://doi.org/10.1038/s41586-021-03819-2)\" (2021), *Nature* 596: 583–589; AlphaFold 2's results at CASP14 were announced on 30 November 2020. The AlphaFold Protein Structure Database expanded to over 200 million structures in 2022. The [2022 database release](https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/) supplied over 200 million predictions, not experimentally verified structures or solutions to all protein dynamics."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-nobel",
+    "before": "Nobel Prize in Physics 2024 (John J. Hopfield and Geoffrey E. Hinton); Nobel Prize in Chemistry 2024 (David Baker; Demis Hassabis and John M. Jumper).",
+    "after": "Nobel Foundation, [Physics 2024](https://www.nobelprize.org/prizes/physics/2024/summary/) (John J. Hopfield and Geoffrey E. Hinton) and [Chemistry 2024](https://www.nobelprize.org/prizes/chemistry/2024/summary/) (David Baker; Demis Hassabis and John M. Jumper)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-mamba",
+    "before": "Albert Gu and Tri Dao, \"Mamba: Linear-Time Sequence Modeling with Selective State Spaces\" (2023), arXiv:2312.00752.",
+    "after": "Albert Gu and Tri Dao, \"[Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752)\" (2023), arXiv:2312.00752."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-moe",
+    "before": "DeepSeek-AI, \"DeepSeek-V3 Technical Report\" (2024), arXiv:2412.19437: 671B total parameters, 37B activated per token. Meta, \"The Llama 4 herd\" (5 April 2025): Llama 4 Scout (17B active parameters, 16 experts, 109B total, a claimed 10-million-token context) and Maverick (17B active, 128 experts, about 400B total), natively multimodal. Check current figures before print.",
+    "after": "DeepSeek-AI, \"[DeepSeek-V3 Technical Report](https://arxiv.org/abs/2412.19437)\" (2024), arXiv:2412.19437: 671B total parameters, 37B activated per token. The active count measures parameters used per token, not total storage."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-diffusion",
+    "before": "Jonathan Ho, Ajay Jain and Pieter Abbeel, \"Denoising Diffusion Probabilistic Models\" (2020), NeurIPS; DALL·E 2, Midjourney and Stable Diffusion reached the public in 2022.",
+    "after": "Jonathan Ho, Ajay Jain and Pieter Abbeel, \"[Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239)\" (2020), NeurIPS; DALL·E 2, Midjourney and Stable Diffusion reached the public in 2022."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-graphcast",
+    "before": "Remi Lam et al., \"Learning skillful medium-range global weather forecasting\" (GraphCast), *Science* 382 (2023): 1416–1421.",
+    "after": "Remi Lam et al., \"[Learning skillful medium-range global weather forecasting](https://arxiv.org/abs/2212.12794)\" (GraphCast), *Science* 382 (2023): 1416–1421."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-genie",
+    "before": "Google DeepMind, \"Genie 3: A new frontier for world models\" (August 2025), which generates interactive environments from a prompt and lists their limitations, including consistency over only a few minutes.",
+    "after": "Google DeepMind, \"[Genie 3: A new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/)\" (August 2025), which generates interactive environments from a prompt and lists their limitations, including consistency over only a few minutes."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-titans",
+    "before": "Ali Behrouz, Peilin Zhong and Vahab Mirrokni, \"Titans: Learning to Memorize at Test Time\" (Google Research, 2024–2025), arXiv:2501.00663: a neural long-term memory updated during use.",
+    "after": "Ali Behrouz, Peilin Zhong and Vahab Mirrokni, \"[Titans: Learning to Memorize at Test Time](https://arxiv.org/abs/2501.00663)\" (Google Research, 2024–2025), arXiv:2501.00663: a neural long-term memory updated during use."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-neuromorphic",
+    "before": "For example, Intel's Hala Point (2024), built from Loihi 2 neuromorphic chips with about 1.15 billion artificial neurons. The brain's power budget of roughly twenty watts appears in Interlude 3.",
+    "after": "Intel, [“Intel Builds World’s Largest Neuromorphic System to Enable More Sustainable AI”](https://www.intel.com/content/www/us/en/newsroom/news/intel-builds-worlds-largest-neuromorphic-system.html), 17 April 2024: Hala Point uses 1,152 Loihi 2 chips and supports about 1.15 billion artificial neurons. Artificial-neuron counts are not biological equivalences. The brain’s roughly twenty-watt budget appears in Interlude 3."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-muse",
+    "before": "Meta, [\"Introducing Muse Spark\"](https://ai.meta.com/blog/introducing-muse-spark-msl/) (April 2026), available in Meta's apps and to selected partners through a private API preview; see also [9to5Mac](https://9to5mac.com/2026/04/08/goodbye-llama-meta-unveils-muse-spark-ai-with-new-contemplating-mode/) (8 April 2026).",
+    "after": "Meta, [“Introducing Muse Spark”](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/), 8 April 2026, and [“Introducing Muse Spark Open”](https://research.meta.ai/blog/muse-spark-open), 15 October 2026. The initial closed release was followed by an open-weight release; openness is a changing distribution choice, not an architectural property."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-superposition",
+    "before": "Nelson Elhage et al., \"Toy Models of Superposition\" (Anthropic, 2022); Trenton Bricken et al., \"Towards Monosemanticity\" (Anthropic, 2023).",
+    "after": "Nelson Elhage et al., \"[Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html)\" (Anthropic, 2022); Trenton Bricken et al., \"[Towards Monosemanticity](https://transformer-circuits.pub/2023/monosemantic-features/index.html)\" (Anthropic, 2023)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-monosemanticity",
+    "before": "Adly Templeton et al., \"Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet\" (Anthropic, May 2024).",
+    "after": "Adly Templeton et al., \"[Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html)\" (Anthropic, May 2024)."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-biology",
+    "before": "Jack Lindsey et al., \"On the Biology of a Large Language Model\" (Anthropic, March 2025), with the companion \"Circuit Tracing: Revealing Computational Graphs in Language Models\": two-hop reasoning (Dallas → Texas → Austin), planning in rhymed poetry, and parallel paths in mental arithmetic that differ from the model's own description of carrying.",
+    "after": "Jack Lindsey et al., \"[On the Biology of a Large Language Model](https://transformer-circuits.pub/2025/attribution-graphs/biology.html)\" (Anthropic, March 2025), with the companion \"Circuit Tracing: Revealing Computational Graphs in Language Models\": two-hop reasoning (Dallas → Texas → Austin), planning in rhymed poetry, and parallel paths in mental arithmetic that differ from the model's own description of carrying."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-gaming",
+    "before": "Victoria Krakovna et al., \"Specification gaming: the flip side of AI ingenuity\" (DeepMind, 2020), with a public list of examples.",
+    "after": "Victoria Krakovna et al., \"[Specification gaming: the flip side of AI ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/)\" (DeepMind, 2020), with a public list of examples."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-faking",
+    "before": "Ryan Greenblatt et al., \"Alignment Faking in Large Language Models\" (Anthropic and Redwood Research, December 2024), arXiv:2412.14093.",
+    "after": "Ryan Greenblatt et al., \"[Alignment Faking in Large Language Models](https://arxiv.org/abs/2412.14093)\" (Anthropic and Redwood Research, December 2024), arXiv:2412.14093. This was a deliberately constructed training scenario. It demonstrates a possible behavior under the tested conditions, not a finding that every deployed model secretly pursues a persistent independent goal."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-rsp",
+    "before": "For example, Anthropic's Responsible Scaling Policy (2023, revised since) and similar frameworks at other developers.",
+    "after": "For example, Anthropic's [Responsible Scaling Policy](https://www.anthropic.com/responsible-scaling-policy) (2023, revised since) and similar frameworks at other developers."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-frontier",
+    "before": "Fabrizio Dell'Acqua et al., \"Navigating the Jagged Technological Frontier\" (2023), Harvard Business School Working Paper 24-013.",
+    "after": "Fabrizio Dell’Acqua et al., [“Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality”](https://www.hbs.edu/faculty/Pages/item.aspx?num=64700) (2023), Harvard Business School Working Paper 24-013. Benefits and harms depended on the task and how the tool was used."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-shannon51",
+    "before": "Claude E. Shannon, \"Prediction and Entropy of Printed English\" (1951), *Bell System Technical Journal* 30(1): 50–64, estimating roughly 0.6 to 1.3 bits per letter with about a hundred letters of context. Shannon's numbers are bounds on the entropy of English inferred from human guesses, not a model's test loss. The figure's own estimate is reproducible from `assets/11-interlude/source/ngram.py`, with results in `ngram-results.csv` and the corpus files and hashes in `ngram-corpus.txt`: Volume I canon chapters and interludes 1–10, letters and spaces only (873,101 characters); every tenth 20,000-character block held out (80,000 characters); a Witten–Bell interpolated character model of orders 0–12; deterministic. Its rise past five letters reflects this estimator and corpus size; a better-smoothed or larger model would rise less or not at all.",
+    "after": "Claude E. Shannon, \"[Prediction and Entropy of Printed English](https://www.princeton.edu/~wbialek/rome/refs/shannon_51.pdf)\" (1951), *Bell System Technical Journal* 30(1): 50–64, estimating roughly 0.6 to 1.3 bits per letter with about a hundred letters of context. Shannon's numbers are bounds on the entropy of English inferred from human guesses, not a model's test loss. The figure’s reproducible illustration uses a saved snapshot of Chapters and Interludes 1–10: 873,101 cleaned lowercase letters/spaces, with every tenth 20,000-character block (starting with block six) held out—80,000 characters. An interpolated character counting model uses contexts of zero to twelve letters; every third eligible test character is scored. The uniform baseline is $\\log_2 27$. This is a finite-corpus model comparison, not a measurement of English’s entropy or a direct race against Shannon’s readers. Code, results and exact input hashes are preserved in the editorial source audit."
+  },
+  {
+    "kind": "A/B reference",
+    "reason": "v1-i11-nfl",
+    "before": "David H. Wolpert and William G. Macready, \"No Free Lunch Theorems for Optimization\" (1997), *IEEE Transactions on Evolutionary Computation* 1(1): 67–82. The averaging is over all possible objective functions; real problems are not drawn uniformly from that set.",
+    "after": "David H. Wolpert and William G. Macready, \"[No Free Lunch Theorems for Optimization](https://www.cs.ubc.ca/~hutter/earg/papers07/00585893.pdf)\" (1997), *IEEE Transactions on Evolutionary Computation* 1(1): 67–82. The averaging is over all possible objective functions; real problems are not drawn uniformly from that set."
+  },
+  {
+    "kind": "B",
+    "reason": "Uniform baseline differs from empirical zero-context frequencies; bounds are not human model cross-entropy.",
+    "before": "With no context at all, a letter is one choice among 27 (counting the space), worth about 4.75 bits. With a hundred letters of context, his readers needed somewhere between 0.6 and 1.3. Context closes doors, exactly in Chapter 11's sense: every bit of foreknowledge halves what the next letter could be.",
+    "after": "If all 27 letters and spaces were equally likely, the next symbol would cost about 4.75 bits. English already does better because its letters aren't equally common. From human guesses with about a hundred letters of context, Shannon derived bounds of roughly 0.6 to 1.3 bits per letter. Context closes doors, exactly in Chapter 11's sense: foreknowledge reduces the uncertainty about the next letter."
+  },
+  {
+    "kind": "B",
+    "reason": "Keep daylight NFL as precise as Bob.",
+    "before": "averaged over every possible problem, no search or learning method beats any other, the \"no free lunch\" theorems.",
+    "after": "averaged uniformly over all objective functions on a finite search space, no non-revisiting search method beats any other, the \"no free lunch\" theorems."
+  },
+  {
+    "kind": "B",
+    "reason": "Exhausted retries route to a reviewer in the illustrative graph; no silent success at exhausted budget.",
+    "before": "after a few tries it records the question as open and carries the uncertainty forward rather than inventing an answer. It then revises the picture it presents.",
+    "after": "after a few tries it pauses for a person with the question marked open rather than inventing an answer. When the evidence is adequate, it revises the picture it presents."
+  },
+  {
+    "kind": "B",
+    "reason": "Caption reflects retry exit.",
+    "before": "for a limited number of tries; if not, it revises its picture",
+    "after": "for a limited number of tries before pausing with the question open; if not, it revises its picture"
+  },
+  {
+    "kind": "B",
+    "reason": "Accessible description reflects retry exit.",
+    "before": "with a note: after a few tries, stop and keep the question open.",
+    "after": "with a separate arrow: when tries run out, pause for a person with the question open."
+  },
+  {
+    "kind": "B",
+    "reason": "Use accessible primary working paper.",
+    "before": "https://www.hbs.edu/faculty/Pages/item.aspx?num=64700",
+    "after": "https://www.hbs.edu/ris/download.aspx?name=24-013.pdf"
+  },
+  {
+    "kind": "B",
+    "reason": "Initial task performance is not equivalent to career experience.",
+    "before": "with the largest gains going to the less experienced",
+    "after": "with the largest gains going to those who had initially performed less well"
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-chaitin]: Gregory Chaitin, *Meta Math! The Quest for Omega* (2005).",
+    "after": "[^v1-c11-chaitin]: Gregory Chaitin, *Meta Math! The Quest for Omega* (2005); see also his [“Omega and why maths has no TOEs”](https://plus.maths.org/comment/852), explaining the halting probability and its algorithmic randomness."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-bateson]: Gregory Bateson, *Steps to an Ecology of Mind* (1972).",
+    "after": "[^v1-c11-bateson]: Gregory Bateson, [*Steps to an Ecology of Mind*](https://ejcj.orfaleacenter.ucsb.edu/wp-content/uploads/2017/06/1972.-Gregory-Bateson-Steps-to-an-Ecology-of-Mind.pdf) (1972), “Form, Substance, and Difference.”"
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-floridi]: Luciano Floridi, *The Philosophy of Information* (2011); Warren Weaver's introduction to Claude E. Shannon and Warren Weaver, *The Mathematical Theory of Communication* (1949).",
+    "after": "[^v1-c11-floridi]: Luciano Floridi, [*The Philosophy of Information*](https://academic.oup.com/book/32518) (2011); Warren Weaver's introduction to Claude E. Shannon and Warren Weaver, *The Mathematical Theory of Communication* (1949)."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-schrodinger]: Erwin Schrödinger, *What Is Life?* (1944).",
+    "after": "[^v1-c11-schrodinger]: Erwin Schrödinger, [*What Is Life?*](https://doi.org/10.1017/CBO9781107295629) (1944)."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-infosphere]: Luciano Floridi, *The Fourth Revolution: How the Infosphere Is Reshaping Human Reality* (2014).",
+    "after": "[^v1-c11-infosphere]: Luciano Floridi, [*The Fourth Revolution: How the Infosphere Is Reshaping Human Reality*](https://issc.al.uw.edu.pl/wp-content/uploads/sites/2/2022/05/Luciano-Floridi-The-Fourth-Revolution_-How-the-infosphere-is-reshaping-human-reality-Oxford-University-Press-2014.pdf) (2014)."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-wiener]: Norbert Wiener, *Cybernetics: Or Control and Communication in the Animal and the Machine* (1948).",
+    "after": "[^v1-c11-wiener]: Norbert Wiener, [*Cybernetics: Or Control and Communication in the Animal and the Machine*](https://www.electronicliteraturereview.org/downloads/PDF/Wiener_1948.pdf) (1948)."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-harari]: Yuval Noah Harari, *Nexus: A Brief History of Information Networks from the Stone Age to AI* (2024).",
+    "after": "[^v1-c11-harari]: Yuval Noah Harari, [*Nexus: A Brief History of Information Networks from the Stone Age to AI*](https://www.ynharari.com/book/nexus/) (2024)."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-vinge]: Vernor Vinge, \"The Coming Technological Singularity: How to Survive in the Post-Human Era\" (1993), NASA VISION-21 Symposium.",
+    "after": "[^v1-c11-vinge]: Vernor Vinge, [“The Coming Technological Singularity: How to Survive in the Post-Human Era”](https://ntrs.nasa.gov/citations/19940022856) (1993), NASA VISION-21 Symposium."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-kurzweil]: Ray Kurzweil, *The Singularity Is Near* (2005) and *The Singularity Is Nearer* (2024).",
+    "after": "[^v1-c11-kurzweil]: Ray Kurzweil, *The Singularity Is Near* (2005) and [*The Singularity Is Nearer*](https://www.penguinrandomhouse.com/books/535433/the-singularity-is-nearer-by-ray-kurzweil/9780399562785/) (2024)."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-tolkien]: J. R. R. Tolkien, “On Fairy-Stories” (lecture 1939; published 1947), reprinted in *Tree and Leaf* (1964). The quoted phrase is Tolkien's.",
+    "after": "[^v1-c11-tolkien]: J. R. R. Tolkien, [“On Fairy-Stories”](https://assets-us-01.kc-usercontent.com/c7bb3f89-eb78-007e-971a-d5864cf7a236/55878368-8d09-4741-ab30-7cd576d5e8c3/Tolkien_On%20Fairy-stories_Excerpt.pdf) (lecture 1939; published 1947), reprinted in *Tree and Leaf* (1964). Tolkien uses the phrase “the inner consistency of reality” in his discussion of fantasy; the chapter borrows his formulation, not a physical theorem."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-c11-status]: John R. Searle, *The Construction of Social Reality* (1995), on status functions; David J. Chalmers, *Reality+: Virtual Worlds and the Problems of Philosophy* (2022). Extending “real” to every level that meets the two conditions is the author's proposal.",
+    "after": "[^v1-c11-status]: John R. Searle, [*The Construction of Social Reality*](https://www.simonandschuster.com/books/The-Construction-of-Social-Reality/John-R-Searle/9780684831794) (1995), on status functions; David J. Chalmers, [*Reality+: Virtual Worlds and the Problems of Philosophy*](https://consc.net/reality/) (2022). Extending “real” to every level that meets the two conditions is the author's proposal."
+  },
+  {
+    "kind": "B",
+    "reason": "Primary reference/edition locator; see source audit for access level.",
+    "before": "[^v1-i11-g]: Charles Spearman, \"'General Intelligence,' Objectively Determined and Measured\" (1904), *American Journal of Psychology* 15(2): 201–292; Howard Gardner, *Frames of Mind* (1983).",
+    "after": "[^v1-i11-g]: Charles Spearman, [“‘General Intelligence,’ Objectively Determined and Measured”](https://doi.org/10.2307/1412107) (1904), *American Journal of Psychology* 15(2): 201–292; Howard Gardner, *Frames of Mind* (1983)."
+  },
+  {
+    "kind": "A",
+    "reason": "Free fall has no felt proper acceleration; preserve the horizon image and all concluding dialogue.",
+    "before": "From the inside, a fall toward a horizon feels like acceleration.",
+    "after": "From the inside, a fall toward a horizon carries on."
+  }
+]

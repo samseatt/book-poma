@@ -1,0 +1,201 @@
+[
+  {
+    "name": "01-chapter.md",
+    "expected_prefix": "6006c48f2f2476e2",
+    "source": [
+      "/Users/samseatt/projects/book_poma/sam/claude/fable/01-chapter.md"
+    ],
+    "sha256": "6006c48f2f2476e29b794768f19856d6d0f13ce559a65debba855408916dd9f4",
+    "fallback": "corpus-fallback/01-chapter.md"
+  },
+  {
+    "name": "01-interlude.md",
+    "expected_prefix": "76087691591cedd9",
+    "source": [
+      "e4640cd73faff0ef86780e088ce728414e535bbc:manuscripts/volume-1/01-interlude.md"
+    ],
+    "sha256": "76087691591cedd9b73e328c10e68f107488b1435682e45b76927cf6aeed6a9d",
+    "git_commit": "e4640cd73faff0ef86780e088ce728414e535bbc",
+    "git_path": "manuscripts/volume-1/01-interlude.md"
+  },
+  {
+    "name": "02-chapter.md",
+    "expected_prefix": "85fa7659b4f08443",
+    "source": [
+      "76cf9237f7679d201924792ff2517a6dfb58d8d0:manuscripts/volume-1/02-chapter.md"
+    ],
+    "sha256": "85fa7659b4f0844375964d6dceb50b925c1bd022ab9eadc900dcf6d67a1ecc8f",
+    "git_commit": "76cf9237f7679d201924792ff2517a6dfb58d8d0",
+    "git_path": "manuscripts/volume-1/02-chapter.md"
+  },
+  {
+    "name": "02-interlude.md",
+    "expected_prefix": "5067bb8a0890dd30",
+    "source": [
+      "c14e97d73ab2b8eff8e8ba0b23896c2e28014e6f:manuscripts/volume-1/02-interlude.md"
+    ],
+    "sha256": "5067bb8a0890dd30d4d2ce3b173792c8c7b8fd4ff5438cd8e00902c3bda1fb33",
+    "git_commit": "c14e97d73ab2b8eff8e8ba0b23896c2e28014e6f",
+    "git_path": "manuscripts/volume-1/02-interlude.md"
+  },
+  {
+    "name": "03-chapter.md",
+    "expected_prefix": "3d3325802844a5e3",
+    "source": [
+      "5dd4fd23e48b88714f2a2b310c9f4ffabe9c8c42:manuscripts/volume-1/03-chapter.md"
+    ],
+    "sha256": "3d3325802844a5e305b0d365564f6513027d1801ea33ce8401eec8f950f20b28",
+    "git_commit": "5dd4fd23e48b88714f2a2b310c9f4ffabe9c8c42",
+    "git_path": "manuscripts/volume-1/03-chapter.md"
+  },
+  {
+    "name": "03-interlude.md",
+    "expected_prefix": "b03ac4120bb49be8",
+    "source": [
+      "183eca4a494c8fca45126cb3870e040784f4bb85:manuscripts/volume-1/03-interlude.md"
+    ],
+    "sha256": "b03ac4120bb49be8b334ce224fc783cb7721526a61431ecaf9b98b307065de53",
+    "git_commit": "183eca4a494c8fca45126cb3870e040784f4bb85",
+    "git_path": "manuscripts/volume-1/03-interlude.md"
+  },
+  {
+    "name": "04-chapter.md",
+    "expected_prefix": "d9786f7a9825ca5f",
+    "source": [
+      "adb85e7511d52669f6aa77a53926352023f04709:manuscripts/volume-1/04-chapter.md"
+    ],
+    "sha256": "d9786f7a9825ca5ff900ca0fef233d97efaceb12d875dc84c6eceaf8673b0d23",
+    "git_commit": "adb85e7511d52669f6aa77a53926352023f04709",
+    "git_path": "manuscripts/volume-1/04-chapter.md"
+  },
+  {
+    "name": "04-interlude.md",
+    "expected_prefix": "d05820cb4e4d2952",
+    "source": [
+      "9ee58f38d67904136666cc4948a6c9bb92edd52b:manuscripts/volume-1/04-interlude.md"
+    ],
+    "sha256": "d05820cb4e4d2952b7e26b12abc65b0d3b32f01e4c5751d5ea7e103319152866",
+    "git_commit": "9ee58f38d67904136666cc4948a6c9bb92edd52b",
+    "git_path": "manuscripts/volume-1/04-interlude.md"
+  },
+  {
+    "name": "05-chapter.md",
+    "expected_prefix": "25291840e695a362",
+    "source": [
+      "178a05dc0287f670d15a53f4f148e8b87d1766a7:manuscripts/volume-1/05-chapter.md"
+    ],
+    "sha256": "25291840e695a3623894c5b1b4ff42d513d1fb0f20f14a697ebf0325ba5ec5a8",
+    "git_commit": "178a05dc0287f670d15a53f4f148e8b87d1766a7",
+    "git_path": "manuscripts/volume-1/05-chapter.md"
+  },
+  {
+    "name": "05-interlude.md",
+    "expected_prefix": "cfd31eb685ed4385",
+    "source": [
+      "2c48b1ed3b338e2812e5cec6f3beb0a2aef64d86:manuscripts/volume-1/05-interlude.md"
+    ],
+    "sha256": "cfd31eb685ed4385cf478048bf0640e43c005c11cade39af2d8c200036761234",
+    "git_commit": "2c48b1ed3b338e2812e5cec6f3beb0a2aef64d86",
+    "git_path": "manuscripts/volume-1/05-interlude.md"
+  },
+  {
+    "name": "06-chapter.md",
+    "expected_prefix": "c24f9a1888b6c050",
+    "source": [
+      "8a7e0f38a57243b6c57ebc87e0c4c5db270b8077:manuscripts/volume-1/06-chapter.md"
+    ],
+    "sha256": "c24f9a1888b6c0509877281edba9049855f0058cf7ee4d08ff8e2dc25e8d3e37",
+    "git_commit": "8a7e0f38a57243b6c57ebc87e0c4c5db270b8077",
+    "git_path": "manuscripts/volume-1/06-chapter.md"
+  },
+  {
+    "name": "06-interlude.md",
+    "expected_prefix": "c010b2ae8b64b3e7",
+    "source": [
+      "8a7e0f38a57243b6c57ebc87e0c4c5db270b8077:manuscripts/volume-1/06-interlude.md"
+    ],
+    "sha256": "c010b2ae8b64b3e70f8ddf28f62220a5bc92ff3094138ac02a35dd67c6454106",
+    "git_commit": "8a7e0f38a57243b6c57ebc87e0c4c5db270b8077",
+    "git_path": "manuscripts/volume-1/06-interlude.md"
+  },
+  {
+    "name": "07-chapter.md",
+    "expected_prefix": "add485ada3ff325a",
+    "source": [
+      "34fac0996f6d5be0340d164600eeef0e68baebae:manuscripts/volume-1/07-chapter.md"
+    ],
+    "sha256": "add485ada3ff325a6bf9e63326d9ac06cb9add1ef7fd1e50cfdd860a6bdf01d9",
+    "git_commit": "34fac0996f6d5be0340d164600eeef0e68baebae",
+    "git_path": "manuscripts/volume-1/07-chapter.md"
+  },
+  {
+    "name": "07-interlude.md",
+    "expected_prefix": "f2672b92bb1933b6",
+    "source": [
+      "34fac0996f6d5be0340d164600eeef0e68baebae:manuscripts/volume-1/07-interlude.md"
+    ],
+    "sha256": "f2672b92bb1933b6708db74e3c1e7d85069b07621a19fe60c9b991b75e4fb3e2",
+    "git_commit": "34fac0996f6d5be0340d164600eeef0e68baebae",
+    "git_path": "manuscripts/volume-1/07-interlude.md"
+  },
+  {
+    "name": "08-chapter.md",
+    "expected_prefix": "dda7ced6b2ea231d",
+    "source": [
+      "/Users/samseatt/projects/book-poma/manuscripts/volume-1/08-chapter.md"
+    ],
+    "sha256": "dda7ced6b2ea231daca4eb3655b6528207f6c3dfb5102d1ff936fe28d1973d12",
+    "git_commit": "e440f359b824e924cb3b5c93cbcd23c576d87b24",
+    "git_path": "manuscripts/volume-1/08-chapter.md"
+  },
+  {
+    "name": "08-interlude.md",
+    "expected_prefix": "322fe47705765dfb",
+    "source": [
+      "/Users/samseatt/projects/book-poma/manuscripts/volume-1/08-interlude.md"
+    ],
+    "sha256": "322fe47705765dfb4182a976b7cf0b53d36bf0daa10eee329dc937d78a98beb5",
+    "git_commit": "b96e6a17e29cf32b49b0e4af3d4811bcc225b0f6",
+    "git_path": "manuscripts/volume-1/08-interlude.md"
+  },
+  {
+    "name": "09-chapter.md",
+    "expected_prefix": "2b809cc35e790aad",
+    "source": [
+      "/Users/samseatt/projects/book-poma/manuscripts/volume-1/09-chapter.md"
+    ],
+    "sha256": "2b809cc35e790aadc68a7a62e23f153387bd00a4da7733f2c653f4c14d9d231b",
+    "git_commit": "22cdaab02819ede02dffe2ce65e41b43c9346668",
+    "git_path": "manuscripts/volume-1/09-chapter.md"
+  },
+  {
+    "name": "09-interlude.md",
+    "expected_prefix": "02015140ff264541",
+    "source": [
+      "/Users/samseatt/projects/book-poma/manuscripts/volume-1/09-interlude.md"
+    ],
+    "sha256": "02015140ff264541a62c0aced665b51d18a28f71381caad9d74830cfef4fcdbf",
+    "git_commit": "22cdaab02819ede02dffe2ce65e41b43c9346668",
+    "git_path": "manuscripts/volume-1/09-interlude.md"
+  },
+  {
+    "name": "10-chapter.md",
+    "expected_prefix": "0aa1258b2d36aa38",
+    "source": [
+      "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md"
+    ],
+    "sha256": "0aa1258b2d36aa3860a901b7f7a97f60ed388c6af48667b11695811903cdaa8a",
+    "git_commit": "82acd0b76454d1f061dedc8f88e3cc20a8cadfd8",
+    "git_path": "manuscripts/volume-1/10-chapter.md"
+  },
+  {
+    "name": "10-interlude.md",
+    "expected_prefix": "474bd0550841b755",
+    "source": [
+      "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-interlude.md"
+    ],
+    "sha256": "474bd0550841b755fb647e6d50758f95833e9d6b77272520e9e66f47e8cdfaf7",
+    "git_commit": "82acd0b76454d1f061dedc8f88e3cc20a8cadfd8",
+    "git_path": "manuscripts/volume-1/10-interlude.md"
+  }
+]

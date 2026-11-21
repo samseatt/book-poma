@@ -1,0 +1,69 @@
+{
+  "chapter": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/11-chapter.md",
+    "sha256": "b48b9ee219b1fd43aebb1abdca418417f4a4d29b3c198563bfa46e5577d8fa79",
+    "defined_notes": 44,
+    "note_references": 45,
+    "parsed_notes": 45,
+    "html_note_backlinks": 45,
+    "display_equations": 4,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true,
+    "captioned_figures": 1,
+    "images": 2,
+    "no_prose_hidden_in_raw_html": true
+  },
+  "interlude": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/11-interlude.md",
+    "sha256": "73ca6bf65616e8318f89d85b37af327758e2b6fba29cd189cdf63f67125f873c",
+    "defined_notes": 56,
+    "note_references": 57,
+    "parsed_notes": 57,
+    "html_note_backlinks": 57,
+    "display_equations": 1,
+    "bookwide_note_collisions": [],
+    "warnings": [],
+    "errors": [],
+    "passed": true,
+    "captioned_figures": 3,
+    "images": 5,
+    "no_prose_hidden_in_raw_html": true
+  },
+  "figures": {
+    "rendered_and_inspected": 4,
+    "all_svg_xml_valid": true,
+    "grayscale": true,
+    "captioned_figures": 4,
+    "images_resolve": true
+  },
+  "experiment": {
+    "ngram-results.csv": {
+      "byte_identical": true,
+      "sha256": "4f285ab24614792937fa95bf807d1ad6a2af6a0c71aeec981fdcc81d98ad34ee"
+    },
+    "ngram-corpus.txt": {
+      "byte_identical": true,
+      "sha256": "841d25cdf4d960f70d360919627c1593b7e7b325f860afc80c1cb41c8861f21e"
+    }
+  },
+  "preservation": {
+    "chapter": {
+      "all_incoming_comments_preserved": 46,
+      "exact_final_literary_paragraph_preserved": true,
+      "footnote_definitions": 44
+    },
+    "interlude": {
+      "all_incoming_comments_preserved": 35,
+      "exact_final_literary_paragraph_preserved": true,
+      "footnote_definitions": 56
+    }
+  },
+  "format_notes": [
+    "Chapter note definitions are not in first-use order; Pandoc resolves all 45 references and return links correctly.",
+    "Unified-diff context lines intentionally contain their format prefix; original and reproduced CSV files retain exact CRLF bytes. These provenance formats are excluded from ordinary trailing-whitespace checks."
+  ]
+}

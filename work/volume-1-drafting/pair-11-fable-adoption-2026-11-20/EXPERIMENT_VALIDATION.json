@@ -1,0 +1,10 @@
+{
+  "ngram-results.csv": {
+    "byte_identical": true,
+    "sha256": "4f285ab24614792937fa95bf807d1ad6a2af6a0c71aeec981fdcc81d98ad34ee"
+  },
+  "ngram-corpus.txt": {
+    "byte_identical": true,
+    "sha256": "841d25cdf4d960f70d360919627c1593b7e7b325f860afc80c1cb41c8861f21e"
+  }
+}

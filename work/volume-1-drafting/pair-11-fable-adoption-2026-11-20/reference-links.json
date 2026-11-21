@@ -1,0 +1,484 @@
+{
+  "v1-c11-jaynes": [
+    [
+      "An Essay towards Solving a Problem in the Doctrine of Chances",
+      "https://www2.isye.gatech.edu/isyebayes/bank/Bayesessay.pdf"
+    ]
+  ],
+  "v1-c11-rovelli": [
+    [
+      "Relational Quantum Mechanics",
+      "https://arxiv.org/abs/quant-ph/9609002"
+    ]
+  ],
+  "v1-c11-qbism": [
+    [
+      "An introduction to QBism with an application to the locality of quantum mechanics",
+      "https://arxiv.org/abs/1311.5253"
+    ]
+  ],
+  "v1-c11-wilson": [
+    [
+      "Renormalization Group and Critical Phenomena",
+      "https://doi.org/10.1103/PhysRevB.4.3174"
+    ]
+  ],
+  "v1-c11-regulator": [
+    [
+      "On Computable Numbers, with an Application to the Entscheidungsproblem",
+      "https://doi.org/10.1112/plms/s2-42.1.230"
+    ],
+    [
+      "Every good regulator of a system must be a model of that system",
+      "https://doi.org/10.1080/00207727008920220"
+    ]
+  ],
+  "v1-c11-bekenstein": [
+    [
+      "Black Holes and Entropy",
+      "https://doi.org/10.1103/PhysRevD.7.2333"
+    ],
+    [
+      "Universal upper bound on the entropy-to-energy ratio for bounded systems",
+      "https://doi.org/10.1103/PhysRevD.23.287"
+    ]
+  ],
+  "v1-c11-hawking": [
+    [
+      "Black Holes and Entropy",
+      "https://doi.org/10.1103/PhysRevD.7.2333"
+    ],
+    [
+      "Particle creation by black holes",
+      "https://doi.org/10.1007/BF02345020"
+    ],
+    [
+      "Breakdown of predictability in gravitational collapse",
+      "https://doi.org/10.1103/PhysRevD.14.2460"
+    ]
+  ],
+  "v1-c11-page": [
+    [
+      "Entanglement wedge reconstruction and the information paradox",
+      "https://arxiv.org/abs/1905.08255"
+    ],
+    [
+      "The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole",
+      "https://arxiv.org/abs/1905.08762"
+    ],
+    [
+      "Information in black hole radiation",
+      "https://doi.org/10.1103/PhysRevLett.71.3743"
+    ]
+  ],
+  "v1-c11-holographic": [
+    [
+      "Dimensional reduction in quantum gravity",
+      "https://arxiv.org/abs/gr-qc/9310026"
+    ],
+    [
+      "The World as a Hologram",
+      "https://arxiv.org/abs/hep-th/9409089"
+    ],
+    [
+      "The Large N Limit of Superconformal Field Theories and Supergravity",
+      "https://arxiv.org/abs/hep-th/9711200"
+    ]
+  ],
+  "v1-c11-constructor": [
+    [
+      "Constructor theory of information",
+      "https://arxiv.org/abs/1405.5563"
+    ]
+  ],
+  "v1-c11-ashby": [
+    [
+      "An Introduction to Cybernetics",
+      "https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf"
+    ]
+  ],
+  "v1-c11-falsenews": [
+    [
+      "The spread of true and false news online",
+      "https://doi.org/10.1126/science.aap9559"
+    ]
+  ],
+  "v1-c11-extended": [
+    [
+      "The Extended Mind",
+      "https://consc.net/papers/extended.html"
+    ]
+  ],
+  "v1-c11-offload": [
+    [
+      "Google Effects on Memory",
+      "https://doi.org/10.1126/science.1207745"
+    ],
+    [
+      "Habitual use of GPS negatively impacts spatial memory during self-guided navigation",
+      "https://doi.org/10.1038/s41598-020-62877-0"
+    ]
+  ],
+  "v1-c11-engelbart": [
+    [
+      "Augmenting Human Intellect: A Conceptual Framework",
+      "https://www.dougengelbart.org/content/view/138/"
+    ]
+  ],
+  "v1-c11-cox": [
+    [
+      "Probability, Frequency and Reasonable Expectation",
+      "https://doi.org/10.1119/1.1990764"
+    ]
+  ],
+  "v1-c11-jaynes57": [
+    [
+      "Information Theory and Statistical Mechanics",
+      "https://doi.org/10.1103/PhysRev.106.620"
+    ],
+    [
+      "A Formal Theory of Inductive Inference",
+      "https://raysolomonoff.com/publications/1964pt1.pdf"
+    ]
+  ],
+  "v1-c11-landauerlimit": [
+    [
+      "Irreversibility and Heat Generation in the Computing Process",
+      "https://doi.org/10.1147/rd.53.0183"
+    ],
+    [
+      "Experimental verification of Landauer's principle linking information and thermodynamics",
+      "https://doi.org/10.1038/nature10872"
+    ],
+    [
+      "The Thermodynamics of Computation: A Review",
+      "https://doi.org/10.1007/BF02084158"
+    ]
+  ],
+  "v1-c11-bits": [
+    [
+      "A Larger Estimate of the Entropy of the Universe",
+      "https://arxiv.org/abs/0909.3983"
+    ],
+    [
+      "Computational Capacity of the Universe",
+      "https://arxiv.org/abs/quant-ph/0110141"
+    ]
+  ],
+  "v1-c11-semantic": [
+    [
+      "Semantic information, autonomous agency and non-equilibrium statistical physics",
+      "https://arxiv.org/abs/1806.08053"
+    ]
+  ],
+  "v1-c11-adh": [
+    [
+      "Bulk Locality and Quantum Error Correction in AdS/CFT",
+      "https://arxiv.org/abs/1411.7041"
+    ]
+  ],
+  "v1-c11-budget": [
+    [
+      "A Larger Estimate of the Entropy of the Universe",
+      "https://arxiv.org/abs/0909.3983"
+    ],
+    [
+      "Cosmological event horizons, thermodynamics, and particle creation",
+      "https://doi.org/10.1103/PhysRevD.15.2738"
+    ]
+  ],
+  "v1-c11-seeds": [
+    [
+      "Semiclassicality and decoherence of cosmological perturbations",
+      "https://arxiv.org/abs/gr-qc/9504030"
+    ],
+    [
+      "Why do cosmological perturbations look classical to us?",
+      "https://arxiv.org/abs/0810.0087"
+    ]
+  ],
+  "v1-c11-eraser": [
+    [
+      "Quantum eraser",
+      "https://doi.org/10.1103/PhysRevA.25.2208"
+    ],
+    [
+      "Double-slit quantum eraser",
+      "https://arxiv.org/abs/quant-ph/0106078"
+    ],
+    [
+      "Delayed 'choice' quantum eraser",
+      "https://arxiv.org/abs/quant-ph/9903047"
+    ]
+  ],
+  "v1-i11-attention": [
+    [
+      "Attention Is All You Need",
+      "https://arxiv.org/abs/1706.03762"
+    ]
+  ],
+  "v1-i11-gpt1": [
+    [
+      "Improving Language Understanding by Generative Pre-Training",
+      "https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf"
+    ]
+  ],
+  "v1-i11-bert": [
+    [
+      "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "https://arxiv.org/abs/1810.04805"
+    ]
+  ],
+  "v1-i11-gpt2": [
+    [
+      "Better Language Models and Their Implications",
+      "https://openai.com/index/better-language-models/"
+    ]
+  ],
+  "v1-i11-legg": [
+    [
+      "Universal Intelligence: A Definition of Machine Intelligence",
+      "https://arxiv.org/abs/0712.3329"
+    ]
+  ],
+  "v1-i11-chollet": [
+    [
+      "On the Measure of Intelligence",
+      "https://arxiv.org/abs/1911.01547"
+    ]
+  ],
+  "v1-i11-searle": [
+    [
+      "Minds, Brains, and Programs",
+      "https://doi.org/10.1017/S0140525X00005756"
+    ]
+  ],
+  "v1-i11-zeiler": [
+    [
+      "Visualizing and Understanding Convolutional Networks",
+      "https://arxiv.org/abs/1311.2901"
+    ]
+  ],
+  "v1-i11-word2vec": [
+    [
+      "Efficient Estimation of Word Representations in Vector Space",
+      "https://arxiv.org/abs/1301.3781"
+    ]
+  ],
+  "v1-i11-distill": [
+    [
+      "Distilling the Knowledge in a Neural Network",
+      "https://arxiv.org/abs/1503.02531"
+    ]
+  ],
+  "v1-i11-t5": [
+    [
+      "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+      "https://jmlr.org/papers/v21/20-074.html"
+    ],
+    [
+      "BART",
+      "https://aclanthology.org/2020.acl-main.703/"
+    ]
+  ],
+  "v1-i11-scaling": [
+    [
+      "Scaling Laws for Neural Language Models",
+      "https://arxiv.org/abs/2001.08361"
+    ],
+    [
+      "Training Compute-Optimal Large Language Models",
+      "https://arxiv.org/abs/2203.15556"
+    ]
+  ],
+  "v1-i11-emergent": [
+    [
+      "Emergent Abilities of Large Language Models",
+      "https://arxiv.org/abs/2206.07682"
+    ]
+  ],
+  "v1-i11-mirage": [
+    [
+      "Are Emergent Abilities of Large Language Models a Mirage?",
+      "https://arxiv.org/abs/2304.15004"
+    ]
+  ],
+  "v1-i11-instruct": [
+    [
+      "Finetuned Language Models Are Zero-Shot Learners",
+      "https://arxiv.org/abs/2109.01652"
+    ]
+  ],
+  "v1-i11-christiano": [
+    [
+      "Deep Reinforcement Learning from Human Preferences",
+      "https://arxiv.org/abs/1706.03741"
+    ]
+  ],
+  "v1-i11-instructgpt": [
+    [
+      "Training language models to follow instructions with human feedback",
+      "https://arxiv.org/abs/2203.02155"
+    ],
+    [
+      "Direct Preference Optimization",
+      "https://arxiv.org/abs/2305.18290"
+    ]
+  ],
+  "v1-i11-cot": [
+    [
+      "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "https://arxiv.org/abs/2201.11903"
+    ],
+    [
+      "Large Language Models are Zero-Shot Reasoners",
+      "https://arxiv.org/abs/2205.11916"
+    ]
+  ],
+  "v1-i11-faithful": [
+    [
+      "Reasoning models don't always say what they think",
+      "https://www.anthropic.com/research/reasoning-models-dont-say-think"
+    ],
+    [
+      "Language Models Don't Always Say What They Think",
+      "https://arxiv.org/abs/2305.04388"
+    ]
+  ],
+  "v1-i11-longtail": [
+    [
+      "Large Language Models Struggle to Learn Long-Tail Knowledge",
+      "https://arxiv.org/abs/2211.08411"
+    ]
+  ],
+  "v1-i11-hallucinate": [
+    [
+      "Why Language Models Hallucinate",
+      "https://openai.com/index/why-language-models-hallucinate/"
+    ]
+  ],
+  "v1-i11-rag": [
+    [
+      "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "https://arxiv.org/abs/2005.11401"
+    ]
+  ],
+  "v1-i11-tools": [
+    [
+      "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "https://arxiv.org/abs/2302.04761"
+    ]
+  ],
+  "v1-i11-ctxeng": [
+    [
+      "Effective context engineering for AI agents",
+      "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"
+    ]
+  ],
+  "v1-i11-lora": [
+    [
+      "LoRA: Low-Rank Adaptation of Large Language Models",
+      "https://arxiv.org/abs/2106.09685"
+    ]
+  ],
+  "v1-i11-qlora": [
+    [
+      "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "https://arxiv.org/abs/2305.14314"
+    ]
+  ],
+  "v1-i11-af2": [
+    [
+      "Highly accurate protein structure prediction with AlphaFold",
+      "https://doi.org/10.1038/s41586-021-03819-2"
+    ]
+  ],
+  "v1-i11-mamba": [
+    [
+      "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "https://arxiv.org/abs/2312.00752"
+    ]
+  ],
+  "v1-i11-moe": [
+    [
+      "DeepSeek-V3 Technical Report",
+      "https://arxiv.org/abs/2412.19437"
+    ]
+  ],
+  "v1-i11-diffusion": [
+    [
+      "Denoising Diffusion Probabilistic Models",
+      "https://arxiv.org/abs/2006.11239"
+    ]
+  ],
+  "v1-i11-graphcast": [
+    [
+      "Learning skillful medium-range global weather forecasting",
+      "https://arxiv.org/abs/2212.12794"
+    ]
+  ],
+  "v1-i11-genie": [
+    [
+      "Genie 3: A new frontier for world models",
+      "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    ]
+  ],
+  "v1-i11-titans": [
+    [
+      "Titans: Learning to Memorize at Test Time",
+      "https://arxiv.org/abs/2501.00663"
+    ]
+  ],
+  "v1-i11-superposition": [
+    [
+      "Toy Models of Superposition",
+      "https://transformer-circuits.pub/2022/toy_model/index.html"
+    ],
+    [
+      "Towards Monosemanticity",
+      "https://transformer-circuits.pub/2023/monosemantic-features/index.html"
+    ]
+  ],
+  "v1-i11-monosemanticity": [
+    [
+      "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+      "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
+    ]
+  ],
+  "v1-i11-biology": [
+    [
+      "On the Biology of a Large Language Model",
+      "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+    ]
+  ],
+  "v1-i11-gaming": [
+    [
+      "Specification gaming: the flip side of AI ingenuity",
+      "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
+    ]
+  ],
+  "v1-i11-faking": [
+    [
+      "Alignment Faking in Large Language Models",
+      "https://arxiv.org/abs/2412.14093"
+    ]
+  ],
+  "v1-i11-rsp": [
+    [
+      "Responsible Scaling Policy",
+      "https://www.anthropic.com/responsible-scaling-policy"
+    ]
+  ],
+  "v1-i11-nfl": [
+    [
+      "No Free Lunch Theorems for Optimization",
+      "https://www.cs.ubc.ca/~hutter/earg/papers07/00585893.pdf"
+    ]
+  ],
+  "v1-i11-shannon51": [
+    [
+      "Prediction and Entropy of Printed English",
+      "https://www.princeton.edu/~wbialek/rome/refs/shannon_51.pdf"
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+chars after cleaning: 873101; train 793101; test 80000
+01-chapter.md  sha256:6006c48f2f2476e2
+01-interlude.md  sha256:76087691591cedd9
+02-chapter.md  sha256:85fa7659b4f08443
+02-interlude.md  sha256:5067bb8a0890dd30
+03-chapter.md  sha256:3d3325802844a5e3
+03-interlude.md  sha256:b03ac4120bb49be8
+04-chapter.md  sha256:d9786f7a9825ca5f
+04-interlude.md  sha256:d05820cb4e4d2952
+05-chapter.md  sha256:25291840e695a362
+05-interlude.md  sha256:cfd31eb685ed4385
+06-chapter.md  sha256:c24f9a1888b6c050
+06-interlude.md  sha256:c010b2ae8b64b3e7
+07-chapter.md  sha256:add485ada3ff325a
+07-interlude.md  sha256:f2672b92bb1933b6
+08-chapter.md  sha256:dda7ced6b2ea231d
+08-interlude.md  sha256:322fe47705765dfb
+09-chapter.md  sha256:2b809cc35e790aad
+09-interlude.md  sha256:02015140ff264541
+10-chapter.md  sha256:0aa1258b2d36aa38
+10-interlude.md  sha256:474bd0550841b755

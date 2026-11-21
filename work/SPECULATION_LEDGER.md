@@ -571,3 +571,45 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 **Useful next work:** compare equivalent task systems with ordinary retrieval, continued training/distillation, explicit knowledge structures and the proposed settled representation. Measure reuse, correction propagation, cost and out-of-distribution behavior. Seed mutually consistent errors, novel truths, contradictory evidence, deletion requests and changing meanings. Make evidence provenance and reopening possible; do not let a self-correcting structure become a self-sealing one.
 
 **Disposition:** retain Bob and its ending; distinguish established scaffolding from the offer and place the consistency/truth problem in a footnote. [Rung 10 adoption](volume-1-drafting/pair-10-fable-adoption-2026-11-20/ADOPTION_NOTES.md) records the related cloud/learning repairs.
+
+## S036 — Information as the return from law to possibility
+
+**Recorded:** 21 November 2026, Chapter 11 Fable adoption. **Status:** retained central interpretation, including its place outside Alice. Related: the Chapter 1 possibility/recipe wagers and S032–S035.
+
+**The offer:** read the ascent as possibility bounded into probability, probability recorded into fact, and persistent/coarse-grained regularities into law. Information is not only the last rung but the medium of the climb; records and laws bring the argument back to its possibility-space beginning. “A physical fact is a story that has outrun its retraction” remains the chapter’s formulation.
+
+**Supported footing:** Shannon surprise; canonical thermal probabilities; positive Euclidean path weights in the appropriate settings; algorithmic priors; Landauer erasure; no-cloning; decoherence and redundant records; renormalization; black-hole/horizon entropy and particular holographic dualities. Each has its own definitions, measure and domain. They motivate a comparison rather than automatically constituting one universal derivation.
+
+**Why still speculative:** probability has to be defined before its negative logarithm is available. Not every distribution is an algorithmic prior, nor is a real-time path amplitude a positive probability. Entropy, stored records and shortest-description length are not interchangeable. Quantum Darwinism does not by itself select one outcome or explain why there are laws at all. Coarse-graining needs an underlying dynamics and choice of variables; deriving regularities within a model does not establish an origin of that model. The cosmic event horizon and observable-region budget describe different regions; a horizon capacity is not its actual contents. These are live obligations, not reasons to erase the reading.
+
+**Useful next work:** specify a possibility space, measure, record criterion and coarse-graining rule in a toy model. Ask what stability, selection and effective law follow without silently supplying the desired dynamics. Compare models with stable records but different laws, and lawful systems lacking durable accessible records. Keep recipe complexity and entropy budgets separate. Interludes 12–15 inherit the time, history and quantum-foundation obligations already signposted in the manuscript.
+
+**Disposition:** retain the main-seam thesis and final return. Local footnotes expose model assumptions; no move into Alice or substitution with a conventional origin story. See the [rung 11 audit](volume-1-drafting/pair-11-fable-adoption-2026-11-20/SOURCE_AUDIT.md).
+
+## S037 — Are closure and repair sufficient to host another reality?
+
+**Recorded:** 21 November 2026, Chapter 11 Alice. **Status:** open sufficiency claim and proposed extension across domains. Related: S034 (Gaia), S035 (organized knowledge), S036.
+
+**The offer:** a level with sufficient predictive closure and error repair can support another world with its own laws and a defensible claim to reality. The “floor downstairs” carries the hosted world’s witnesses and upkeep. Gaia’s consequential regulation and a language model’s reflective capability might supply complementary parts of stewardship.
+
+**Supported footing:** universal simulation; statistical/computational closure definitions; digital noise margins and error correction; biological proofreading; specified AdS/CFT error-correcting constructions; conditional fault-tolerance thresholds. Gödel’s second incompleteness theorem concerns consistent, effectively axiomatized theories strong enough for arithmetic under the standard provability setup.
+
+**Why still speculative:** these results do not prove that closure plus repair is sufficient at every rung, that every stable system is a world, or that internal consistency establishes truth. Predictive closure can depend on the observational history, distribution, scale and intervention. Holographic constructions need not describe our universe. Gödel does not entail that every physical world’s audit must occur in its host, and a stronger theory does not acquire an absolute certificate merely by being stronger. The downstairs claim is the author’s extension, expressly retained as such. Above a coding threshold the theorem’s guarantee is lost; a sharp, simultaneous collapse of all institutions does not follow. Giving a model sensors/tools is neither proof of felt stakes nor proof that it cannot acquire consequential organization.
+
+**Useful next work:** operationalize closure, repair costs, failure tolerance and internal checking in matched hosted systems. Perturb the substrate and measure where prediction ceases to close, whether corrections restore it, and whether failure is sharp or gradual. Compare truth-preserving correction with a self-sealing false consensus. Separate welfare or goal commitments from fluent representations of welfare. Test grounding against equal-cost text additions; do not count repeated copies as independent witnesses.
+
+**Disposition:** retain the bold Alice, including its two conditions, Gödel extension, Gaia/AI contrast and research invitation. The passage now distinguishes theorem, analogy and wager without removing them.
+
+## S038 — Intelligence as a grip, and the possibility space as master
+
+**Recorded:** 21 November 2026, Interlude 11 Bob. **Status:** proposed framework, not yet a defined scalar measure or uniquely tested theory. Related: S035–S037 and the Volume II model/cage lenses.
+
+**The offer:** intelligence is competence relative to a possibility space and to the representation that makes it navigable. Fit can be applied from outside or acquired within; a successful map can conceal its own limits. A stronger offer lets knowledge organize the space itself, so that its constraints, including human and planetary consequences, help discipline the learner. Humpty Dumpty’s mastery becomes the question of whose space and whose objectives govern the grip.
+
+**Supported footing:** solved games and finite search; chunking and learned representations; reinforcement learning; task distributions; formal intelligence proposals; No Free Lunch under its uniform-objective assumptions; modest observed representational alignment; grounding, evaluation and model rebuilding. The counting illustration is independently reproduced but demonstrates only finite-data model behavior.
+
+**Why still speculative:** number of possibilities alone supplies no useful denominator; useful moves and tasks need weights and values. Not all intelligence requires gradient descent, and external versus acquired fit is not a sharp dichotomy of kinds of knowledge. Better grounding and failure under distribution shift already follow from familiar accounts. Increasing cross-modal agreement need not converge without limit, and representational agreement can share bias. Rebuilding a map may cost more than extending it; correction costs can grow with a larger knowledge body. None of these predictions is uniquely diagnostic yet. Physical success cannot choose what deserves to happen, and a single answering voice need not preserve the plurality of its contributors.
+
+**Useful next work:** define task distributions, resources and a competence measure for System Alpha and System Beta; include changing domains and the cost of revising a representation. Compare grounding with matched additional training; test separate modalities with independently checked evidence; scramble shared biases as a control. Measure marginal extension/correction costs in ordinary retrieval, retraining and the proposed organized knowledge substrate. Preserve dissent, evidence provenance and means to revise objectives rather than treating convergent embeddings as public consent.
+
+**Disposition:** retain the new Bob and its Carroll outfit. The old Bob’s plurality/authority problem is recovered within it. Two general predictions are acknowledged as shared; the sharper three remain proposals requiring discriminating tests. The closing sends values and design to Volume III rather than pretending the world supplies an ethics automatically.
