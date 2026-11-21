@@ -430,3 +430,9 @@ David H. Wolpert and William G. Macready, "[No Free Lunch Theorems for Optimizat
 **v1-i11-humpty** — Public-domain Carroll source and chapter VI passage; quotation is literary support, not empirical proof.
 
 Lewis Carroll, *Through the Looking-Glass, and What Alice Found There* (1871), chapter VI, "Humpty Dumpty." [Primary text](https://www.gutenberg.org/ebooks/12).
+
+## Voice follow-up — 21 November 2026
+
+The author supplied a revised pair containing the shorter BERT sentence, Alice’s two-beat Gaia/model contrast, and restored horizon language with two new explanatory notes (`v1-c11-horizon`, `v1-i11-horizon`). All four prose changes are adopted verbatim. The surrounding wager/qualification remains around Alice, and the notes identify acceleration as events quickening within the civilization image rather than measured proper acceleration.
+
+The Chapter 11 note’s assertion that tidal stretching grows only nearer the singularity was repaired: tidal forces can be large already at or outside the horizon of a small black hole. Both notes include fading as well as redshift/delay for the distant observer. Checked against Matt McIrvin’s [black-hole FAQ hosted by NASA](https://science.nasa.gov/apod/frequently-asked-questions-faqs-on-black-holes/), especially its falling-in and distant-observer sections. This is a source for the physical distinction, not evidence for the civilizational metaphor. The note count is now 102; the original audit/validation records describe the earlier adoption, with `VOICE_FOLLOWUP.json` and its validation recording this follow-up. No figure or Coda changes.
