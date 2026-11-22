@@ -1,0 +1,26 @@
+[
+  {
+    "source": "assets/12-chapter/phase-and-nucleation.svg",
+    "preview": "previews/phase-and-nucleation.png",
+    "exit_code": 0,
+    "png_exists": true
+  },
+  {
+    "source": "assets/12-interlude/gravity-and-clocks.svg",
+    "preview": "previews/gravity-and-clocks.png",
+    "exit_code": 0,
+    "png_exists": true
+  },
+  {
+    "source": "assets/12-interlude/horizon-light-cones.svg",
+    "preview": "previews/horizon-light-cones.png",
+    "exit_code": 0,
+    "png_exists": true
+  },
+  {
+    "source": "assets/12-interlude/proper-time-paths.svg",
+    "preview": "previews/proper-time-paths.png",
+    "exit_code": 0,
+    "png_exists": true
+  }
+]

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="950" viewBox="0 0 1000 950" role="img" aria-labelledby="title desc">
+<title id="title">Same reunion, different elapsed times</title><desc id="desc">A flat spacetime diagram with space and ct in the same scale. The home twin ages ten years. A traveler moving at 0.6c for each five-year leg in the home frame ages eight years in total. An idealized brief turnaround changes direction. Dashed lines bound the light cone at departure.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717;font-size:24px} .head{font-size:29px;font-weight:700}.sub{font-size:25px;font-weight:700}.small{font-size:21px}.eq{font-family:Georgia,'Times New Roman',serif;font-size:27px}.muted{fill:#555}</style>
+<rect width="1000" height="950" fill="white"/>
+<text x="40" y="46" class="head" text-anchor="start">Same reunion, different elapsed times</text>
+<text x="40" y="85" class="small" text-anchor="start">Flat spacetime; equal scales on the two axes.</text>
+<path d="M465,636 L5,176 L925,176Z" stroke="none" stroke-width="0" fill="#f0f0f0"/>
+<path d="M465,636 L336,765 L594,765Z" stroke="none" stroke-width="0" fill="#f0f0f0"/>
+<path d="M594,765 L5,176" stroke="#888" stroke-width="2" fill="none" stroke-dasharray="8 7"/>
+<path d="M336,765 L925,176" stroke="#888" stroke-width="2" fill="none" stroke-dasharray="8 7"/>
+<path d="M45,636 L955,636" stroke="#222" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<path d="M465,772 L465,125" stroke="#222" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="478" y="136" class="eq" text-anchor="start">ct</text>
+<text x="882" y="671" class="small" text-anchor="middle">x (light-years)</text>
+<text x="49" y="615" class="small" text-anchor="start">elsewhere</text>
+<text x="783" y="614" class="small" text-anchor="start">elsewhere</text>
+<text x="180" y="300" class="small" text-anchor="start">future</text>
+<text x="465" y="750" class="small" text-anchor="middle">past</text>
+<path d="M465,636 L465,176" stroke="#222" stroke-width="5" fill="none"/>
+<path d="M465,636 L603,406 L465,176" stroke="#222" stroke-width="5" fill="none"/>
+<circle cx="465" cy="636" r="6" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="603" cy="406" r="6" fill="white" stroke="#222" stroke-width="2.5"/>
+<circle cx="465" cy="176" r="6" fill="white" stroke="#222" stroke-width="2.5"/>
+<text x="438" y="625" class="small" text-anchor="end">D: depart</text>
+<text x="478" y="166" class="small" text-anchor="start">R: reunite</text>
+<rect x="615" y="371" width="332" height="69" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="620" y="397" class="small" text-anchor="start">Turn around</text>
+<text x="620" y="426" class="small" text-anchor="start">5 years on home clock</text>
+<path d="M614,400 L606,405" stroke="#222" stroke-width="1.5" fill="none"/>
+<text x="425" y="409" class="" text-anchor="end">Home clock</text>
+<text x="425" y="440" class="" text-anchor="end">10 years</text>
+<text x="656" y="508" class="" text-anchor="start">Traveler’s clock</text>
+<text x="656" y="539" class="" text-anchor="start">8 years</text>
+<path d="M642,508 L568,474" stroke="#222" stroke-width="1.5" fill="none"/>
+<text x="625" y="254" class="small" text-anchor="start">v = −0.6c</text>
+<path d="M610,260 L540,286" stroke="#222" stroke-width="1.4" fill="none"/>
+<text x="604" y="563" class="small" text-anchor="start">v = +0.6c</text>
+<text x="70" y="478" class="small" text-anchor="start">light: |x| = ct</text>
+<path d="M235,485 L310,481" stroke="#888" stroke-width="1.2" fill="none"/>
+<text x="40" y="814" class="eq" text-anchor="start">τ = ∫ √(1 − v²/c²) dt</text>
+<text x="525" y="814" class="eq" text-anchor="start">Traveler: 10√(1 − 0.6²) = 8 years</text>
+<text x="40" y="859" class="small" text-anchor="start">Both paths join the same events; their proper times differ.</text>
+<text x="40" y="889" class="small" text-anchor="start">The turn is idealized as brief. The straight inertial path has the greatest</text>
+<text x="40" y="919" class="small" text-anchor="start">proper time between these events in flat spacetime.</text>
+</svg>

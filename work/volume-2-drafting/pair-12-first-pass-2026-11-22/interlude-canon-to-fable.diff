@@ -1,0 +1,897 @@
+--- canon/12-interlude.md
++++ fable/interlude-12.md
+@@ -1,526 +1,383 @@
+ ![](../assets/shared/interlude-gear.png)
+ 
++<!-- AI-assisted: rebuilt from Sam's two vignette drafts and the new plan; Sam's own lines kept wherever they survived; awaiting Sam's pass. Diagram requests for Codex are marked DIAGRAM. -->
++
+ INTERLUDE 12
+ 
+-# Clockwork and Complexity
+-
+-*Time, Entropy, and Coordination*
+-
+-*CHANGE*
+-
+-[[OLD: 
+-The Omega wasn't new, but to me it was sacred.
+-
+-My father had worn it through years when minutes mattered---when he was building things, solving things, steering a family through a world most children only half-understand. When he handed it to me---somewhere in that foggy range between twelve and fourteen---it felt less like a watch and more like an initiation: a small, heavy ticket into adulthood. A machine that claimed to keep time, even if I barely managed to keep homework straight.
++# The Shape of Time
++
++*Time, Entropy and Coordination*
++
++*TIME*
++
++The Omega wasn't new, but to me it was sacred. My father had worn it since he came to pick me up a decade before. Then he handed it down to me, somewhere between twelve and fourteen: the last letter of the Greek alphabet, my first serious watch, and never once in the custody of *Pulp Fiction*'s Captain Koons. It was a machine that claimed to keep time, on the wrist of a boy who could barely keep his homework straight.
+ 
+ Naturally, I opened it.
+ 
+-Not out of malice, not even out of mischief---out of the unbearable curiosity that children carry like contraband. I wanted to see how time worked. Not philosophically, not cosmically: mechanically. I wanted to see the tiny gears breathe. Perhaps its time telling was a fixed feature not movement. The metronome was just stasis, a reinforcer of conformity. What was interesting was how the stasis came about: the internal gears assembly and its purposeful structure.
+-
+-To do that properly, the glass had to go.
+-
+-So I pried it off.
+-
+-For a few days my wrist ticked with the naked heartbeat of the watch---exposed cogs turning like planets without atmospheres. If you tilted it just right, sunlight caught the wheels and made the whole dial look like a miniature solar system. Time, in its raw form, was beautiful. Time, I decided, should be allowed to breathe.
+-
+-Then one morning my father noticed.
+-
+-We were ready to go to my school and his work, the car already warming with the breath of winter. As dad was about to reverse the car out of the driveway he glanced at my wrist. The missing glass caught his eye before I could tuck the watch under my sleeve. His voice sharpened---not in anger, but in inquiry.
++I wanted to see how it worked. Telling time was the boring part. That was a fixed feature, not movement: the hands kept coming back to the same places, twice a day, every day, a metronome reinforcing conformity. What was interesting was how all that stasis came about, whatever purposeful structure sat under the dial. (That's how I'd put it now. At the time, I mostly wanted the hands without the glass in the way.) So I took to taking the glass off. I may also have pried at the back for a look at the machinery itself, though I can't swear to it.
++
++Then one morning, as we were getting ready to leave, me for school and him for work, he was about to back the car out of the driveway when he glanced at my wrist.
+ 
+ "Where is the glass?"
+ 
+-I panicked. I lied. Something about it falling off. Something about not noticing. Something about physics doing what physics does.
+-
+-The slap was instant---not vicious, not uncontrolled, but precise, like a metronome tick correcting a drifting orchestra.
+-
+-He didn't mind that I had taken the watch apart.
+-
+-He minded that I tried to take truth apart.
+-
+-He said it simply, the way engineers say things when they don't want poetry to distract from consequences: curiosity was fine; the lie was not. A broken watch was tolerable. A broken account was not.
+-
+-For the rest of the ride the air in the car did what lectures couldn't. I sat there with heat on my cheek, gears exposed on my wrist, and a new kind of discomfort blooming in my chest---the discomfort of realizing that "what happened" and "what you said happened" are not the same thing.
+-
+-That Omega is gone now, but the lesson stayed.
+-]]
+-
+-The Omega wasn't new, but to me it was sacred. My father had worn it since he came to pick me up a decade before. Then he handed it down to me, somewhere between twelve and fourteen: the last letter of the Greek alphabet, my first serious watch, and never once in the custody of _Pulp Fiction_'s Captain Koons. This was a machine that claimed to keep time, on the wrist of a boy who could barely keep his homework straight.
+-
+-Naturally, I opened it.
+-
+-I wanted to see how it worked. Telling time was the boring part. That was a fixed feature, not movement: the hands keep coming back to the same places, twice a day, every day, a metronome reinforcing conformity. What was interesting was how all that stasis came about, whatever purposeful structure sat under the dial. (That's how I'd put it now. At the time I mostly wanted the hands without the glass in the way.)
+-
+-So I took to taking the glass off. I may also have pried at the back for a look at the machinery itself, though I can't swear to it.
+-
+-Then one morning, as we were getting ready to leave (me for school, him for work), and he was about to back the car out of the driveway, he glanced at my wrist.
+-
+-"Where is the glass?"
+-
+ I lied, and looked down at the watch with great surprise, as though I were noticing for the first time.
+ 
+-He was furious. He stopped the car, which on those mornings said a lot by itself: he normally had to drop us at our schools and still make it to his own work on time. Then he said it:
++He was furious. He stopped the car, which on those mornings said a lot by itself: he had to drop us at our schools and still make it to his own work on time. Then he said it:
+ 
+ "I don't even mind that you took the glass off. But I hate lying."
+ 
+-[[OLD:
+-The Omega is gone now. It soon lost out to those early digital watches, languished in some drawer, and was eventually lost to the same time it was so good at pretending to locate.
+-
+-The lesson stayed: "what happened" and "what you said happened" are not the same thing. But the older I get, the more I see the same pattern scaled up: drift is inevitable. Entropy guarantees it, systems slip, and incentives bend stories. Every civilization becomes an expert at telling itself what it prefers to be true.
+-
+-And so we build clocks, and all the other measurement regimes and paraphernalia.
+-
+-Not only to measure the world, but to keep ourselves honest about change. To put a grid under drift. To say: *this happened before that*; *this changed after that*; *this claim doesn't match the timestamped record*. Timekeeping, at its best, is a kind of discipline against convenient storytelling.
+-]]
+-
+-The Omega is gone now. It soon lost out to those early digital watches, languished in some drawer, and was eventually lost to the same time it was so good at pretending to find.
+-
+-What happened and what I said happened came apart in that car, and the older I get, the more I see the same gap at larger scales. Systems drift, and the stories about them drift faster, usually toward whatever is most comfortable. Civilizations become very good at telling themselves what they would prefer to be true.
+-
+-So we build clocks (and calendars, ledgers, census forms, logs, and the rest of the measurement paraphernalia), partly to measure the world and partly to keep ourselves honest about it: to put a grid under the drift, so that this happened before that, and a convenient story can be checked against the timestamped record.
+-
+-The record can be unflattering in a quieter way, too. A clock can show that an enormous amount of ticking went on and the hands ended up exactly where they started. My father's Omega, ticking away behind its missing glass, was a small model of a civilization that is extremely busy and hardly moving.
+-
+-Which returns us to Chapter 12.
+-
+-If the Still Arrow of Sapiens is the mystery---how a species can move furiously and still not change in meaning---then time is the instrument that makes the mystery visible. The universe refuses to stand still. Entropy keeps score. Stars age. Bodies decay. Information disperses. Meanwhile, our institutions can remain morally frozen while the clocks race ahead.
+-
+-So in this interlude we do what I did to that Omega, only with better manners: we pry the glass off and look at the gears.
+-
+-What is time in physics---what does it mean to say it "passes," when nothing actually flows?\
+-Why does time have a direction at all---and why does that direction look like the universe slowly forgetting its own arrangements?\
+-How did humans turn shadows into calendars, bells into schedules, and schedules into empires?\
+-How did clocks become the hidden infrastructure of civilization---disciplining bodies, synchronizing cities, and eventually coordinating machines?\
+-And what happens when our ability to measure time becomes exquisitely precise, while our ability to change wisely remains embarrassingly coarse?
+-
+-Because if the Arrow of Sapiens is still, it may not be because the universe refuses to move.
+-
+-It may be because we keep perfect time---and keep drifting anyway.
+-
+-The rest of this interlude is the adult version of that childhood curiosity: a look inside the machinery of time, not just in the universe but in our systems --- the clocks that regulate physics, history, cities, factories, computers, and finally, the lives we attempt to stitch together inside them. Because if the Arrow of Sapiens is stuck, it may be because the clocks beating beneath it --- cosmic, mechanical, political, computational --- are not aligned.
+-
+-What follows is less a chronology and more a disassembly: a guided opening of the watch.
+-
+-Yet, time is the axis that makes change (or lack of change) legible. Without a shared clock, stasis can masquerade as motion because there's no agreed "before/after" to compare against. With clocks, you can't hide that the arrow hasn't moved where it matters. Time thus becomes truth---like the truth dad expected from me---as it measures cause and effect. Each tick of the clock (whatever the unit may be) is also a pause, a moment to reflect, audit, synchronize, and quality correct.
+-
+-[[ADD: That watch said time, but it was showing me space. I took out the glass and I didn't see time in there, I saw the space, the dial more deeply. Now I'm opening the case of a different watch, of time itself.]]
+-
+-**What Is Time, Really?**
+-
+-Time is the strangest dimension we all pretend to understand. Ask a physicist, and she'll say: *time is the parametric index of change.* Ask a philosopher, and he'll mumble something about duration, becoming, and the arrow. Ask a child, and she'll say: *it's what makes birthdays happen.*
+-
+-All three are right, but none are sufficient.
+-
+-**Time does not "flow."**
+-
+-There is no river we float down. There is no cosmic hourglass draining away cosmic sand. Time is simply the bookkeeping system that tracks *change.* If nothing changed, time would evaporate from the physics.
+-
+-**Entropy gives time its direction.**
+-
+-The universe was born in a state of outrageously low entropy. Like a tightly wound spring, its early order guarantees that disorder increases over time. Not because chaos is morally superior---simply because there are more chaotic configurations than orderly ones.
+-
+-**The Arrow of Time exists because the cosmos began wound up.**
+-
+-If the Big Bang had started in high entropy, our universe would not have a meaningful arrow. There would be no past to remember and no future to predict---only statistical stagnation.
+-
+-In other words:
+-
+--   Change happens because entropy moves.
+-
+--   Entropy moves because initial conditions were absurdly special.
+-
+--   We exist inside that specialness like children inside an Omega watch they did not build.
+-
+-**4. The Still Arrow of Sapiens vs. the Moving Arrow of Physics**
+-
+-Here lies the tension of Part II: **Civilization sits still. Entropy refuses to.**
+-
+-We are a species whose institutions drift even as the universe accelerates into greater possibility-space. The cosmos is dynamic; our systems are inertial. Perhaps that is why time feels uncomfortable. We are always slightly out of sync with the substrate.
+-
+-**Time as a Compression Algorithm in a Universe of Possibilities**
+-
+-Physics teaches a humbling lesson: the universe does not owe us a narrative.
+-
+-We are the ones who demand a story---beginning, middle, end; cause, effect; past, present, future---because a mind built inside a survival machine needs direction the way lungs need oxygen. But the formalism of physics, at its deepest levels, is often less committed to "flowing time" than our intuition is. Much of the machinery treats time as a parameter, a coordinate, a label on relations. The equations work even when our metaphors don't.
+-
+-So here is a lens I find useful---speculative, but disciplined: **Time is what a reality becomes when it is compressed into something navigable.**
+-
+-In Chapter 1 I talked about a vast **possibility space**, more generous than any single universe. Out of that space, some regimes become stable enough to host repeatability---what we experience as laws. Some regimes are "cheap" in Occam's sense: not morally cheap, but structurally compressible. They can be described by relatively simple regularities. They can be re-instantiated again and again. They can produce patterns that recognize themselves.
+-
+-In such a regime, "time" may not be a river at all. It may be the bookkeeping that emerges when a system can **compare states**---when "this" can be distinguished from "that," and when the distinction is consistent enough to count.
+-
+-In other words: if the universe is a set of possible configurations, then time is what you get when configurations can be ordered by a stable rule---when changes can be treated as a sequence rather than as an unstructured cloud.
+-
+-Now add the thermodynamic arrow.
+-
+-Entropy is not "chaos." It is a counting measure: there are simply more disordered microstates than ordered ones. When a system starts in an extraordinarily low-entropy condition---our best description of the early universe---then, overwhelmingly, it evolves toward states that are more numerous. That drift is not a preference. It is statistics with teeth.
+-
+-This gives a pragmatic meaning to "past" and "future":
+-
+--   **Past** is the direction in which compression is high---where a small description captures a state (low entropy, high structure).
+-
+--   **Future** is the direction in which compression becomes expensive---where you need more information to specify the state (higher entropy, more microstate possibilities).
+-
+-So the arrow of time can be read as the universe's **increasing cost of description**---a kind of growing informational bill we can never fully pay. The world becomes harder to summarize as it disperses. Memory becomes necessary because exact reconstruction becomes impossible. And prediction becomes probabilistic because the space of futures is larger than the space of faithful narratives.
+-
+-That's the lens: **time as an emergent ordering principle inside a compressible reality.**
+-
+-Now the physics seatbelt---what this lens must not violate:
+-
+--   It must respect that local physics is time-reversal symmetric in many domains, while the arrow emerges statistically.
+-
+--   It must respect relativity: different observers slice spacetime differently; "simultaneity" is not absolute.
+-
+--   It must not smuggle in a cosmic "now" as a substance.
+-
+--   It must treat the arrow of time as a property of boundary conditions and statistics, not as a mystical force.
+-
+-Within those constraints, the lens becomes useful---not as a claim that "time is literally an algorithm," but as a way to understand why time feels real, why it has direction, and why we can measure it.
+-
+-And it returns us to your diagnostic theme:
+-
+-If time is the axis along which change becomes legible, then a civilization's stasis is not just a moral failure. It is an informational pattern: enormous activity with little change in the order parameters that matter---motion that does not reduce uncertainty where it counts.
+-
+-We measure nanoseconds and call it progress.
+-
+-But if the compression cost of the world is rising---ecologically, informationally, morally---then the question becomes brutal:
+-
+-**What, exactly, are we measuring---and what are we refusing to change?**
+-
+-**Special Relativity --- When Time Stops Behaving**
+-
+-Einstein did not invent chaos; he merely gave it better geometry. Before 1905, time was assumed to be universal --- a single cosmic metronome beating the same rhythm for all observers, like a celestial Vivaldi. Then Einstein pointed out that if the speed of light is constant, time cannot be. And that was that. Simultaneity died before it reached its teens.
+-
+-**Proper Time vs. Coordinate Time**
+-
+-Proper time is the time you experience. Coordinate time is the time someone else assigns you from far away. Relativity says both are valid. Your watch is not wrong; neither is the distant astronomer's. The universe just doesn't bother reconciling the two.
+-
+-**Time stretches and shrinks**
+-
+--   Travel fast → your clock slows down.
+-
+--   Sit still → everyone else ages too quickly.
+-
+--   Dive into a gravitational well → time molasses.
+-
+-The arrow keeps pointing forward, yes---but the *rate* at which it moves is embarrassingly negotiable.
+-
+-**The Twin Paradox**
+-
+-One twin travels near light-speed, comes back younger. The other stays home, pays taxes, watches TV, dies earlier. This is not a paradox. It is a design flaw in evolution. We never evolved to sense relativistic shifts in time. We evolved for fruit, not photons.
+-
+-**Intuition vs reality**
+-
+-Just as our moral and civilizational intuitions cannot sense slow-moving existential risks (climate, democracy decay, AI drift), our brains cannot sense relativistic time. We inhabit a universe structured by truths our senses cannot feel. We are strangers to the substrate.
+-
+-Which raises the question that Chapter 12 begins to answer: **If our intuitions misread time, what else do they misread?**
+-
+-**Time as a Diagnostician's Tool**
+-
+-A diagnostician doesn't only ask, "What happened?" They ask, **"In what order?"** And then, more quietly: **"Compared to what tempo?"** Because many failures are not failures of parts. They are failures of timing.
+-
+-A heart can be anatomically intact and still kill you if its rhythm is wrong. A supply chain can be full of inventory and still collapse if the replenishment cycle is mis-timed. A democracy can have laws and still rot if its feedback loops run slower than its threats. In complex systems, causality often hides inside cadence: delays, latencies, oscillations, and phase shifts that look like "human nature" until you measure them.
+-
+-This is why timekeeping becomes more than a convenience. It becomes a diagnostic instrument.
+-
+-Not because clocks create truth---clocks can be wrong, and people can still lie with a timestamp attached---but because clocks constrain storytelling. They turn drift into a quantity. They make the difference between "we're improving" and "we've been saying that for thirty years" visible enough to embarrass us into clarity.
+-
+-In that sense, time is an axis of accountability.
+-
+-A shared clock lets you ask the questions that systems fear:
+-
+--   **Latency:** How long does it take for harm to be recognized as harm?\
+-    A heat dome arrives; how many news cycles until policy changes? A drug side effect appears; how many patients before the protocol updates?
+-
+--   **Feedback frequency:** How often does the system check itself against reality?\
+-    Do we audit quarterly, yearly, every election cycle, or only after a catastrophe?
+-
+--   **Phase lag:** When signals change, how long before behavior follows?\
+-    If trust collapses in weeks but institutions adapt in decades, the mismatch is not a moral failure alone; it's a timing failure.
+-
+--   **Half-life of attention:** How quickly does the system forget?\
+-    Some crises fade in hours; their consequences persist for generations. If memory decays faster than damage accumulates, the system will repeat itself with fresh confidence each time.
+-
+--   **Irreversibility windows:** When does "later" become "never"?\
+-    Some changes have deadlines: ecosystems, ice sheets, debt spirals, social cohesion. Past a threshold, the system doesn't return even if intentions improve. That's hysteresis in human clothing.
+-
+-Diagnosticians in medicine watch vitals. Diagnosticians in engineering watch logs. Diagnosticians in systems watch time-series.
+-
+-Civilization has vitals too: emissions curves, inequality curves, trust curves, institutional performance curves, fertility curves, morbidity curves, information integrity curves. The problem isn't that we lack data. The problem is that we treat time as scenery---something that "passes"---instead of treating it as the primary medium in which systems reveal whether they are healing or decaying.
+-
+-Chapter 12 paused the Still Arrow mid-air and asked why the macro world can look busy while refusing to change. Timekeeping is how we prove that refusal. Because if we can measure nanoseconds and still can't change what we reward, then the problem isn't precision. It's direction. And that is the uncomfortable gift of clocks: they don't merely tell you what hour it is.
+-
+-They tell you how long you've been telling yourself the same story.
+-
+-## **How Humans First Measured Time --- From Shadows to Bells**
+-
+-Long before physicists tried to translate time into equations, humans tried to trap it in **objects**. A sundial was our first polite attempt to ask the Sun what it thought of our schedule. It answered slowly, and only on clear days, but it answered. Shadows became hours; hours became habits. We began to carve civilization out of the sky.
+-
+-When the sundial faltered, we built water clocks---dripping bowls, regulated leaks, the kind of engineering that would have impressed any child caught dismantling an Omega watch. Water clocks ticked even when clouds sulked, even when the Sun refused to perform. Time was becoming **less celestial, more mechanical**, and with that shift came a deeper one: **time stopped being a natural feature and became a human responsibility.**
+-
+-Then came bells.
+-
+-Monasteries rang them to synchronize prayer; villages rang them to synchronize work; empires rang them to synchronize obedience. Bells stitched communities together with sonic thread. A bell tower may as well have been a government office, a public utility, and a theology course rolled into one. Whoever rang the bells shaped the day, and whoever shaped the day shaped the people.
+-
+-By the time ship chronometers arrived---those magnificent brass contraptions that finally allowed longitude to behave---we had stumbled on a profound truth:
+-
+-**Every civilization is a timekeeping machine disguised as a culture.**
+-
+-Calendars controlled harvests. Bells controlled bodies. Hours controlled economies. What we measured became what we obeyed, and what we obeyed became the architecture of our world.
+-
+-**Parallel to Part II:**\
+-This is the first clue in diagnosing the Still Arrow: before institutions froze, **our clocks froze our institutions**. Regularity birthed predictability; predictability birthed hierarchy; hierarchy birthed stasis. Progress moved, yes---but only along rails hammered in place by the very clocks we invented.
+-
+-## **Industrial Time --- The Great Discipline**
+-
+-Then came the Industrial Revolution---the moment humanity traded in its bells for **steam whistles**, its sundials for **railroad schedules**, and its slow, agrarian pulse for the **heartbeat of coal**.
+-
+-Railroads broke civilization's long tolerance for temporal diversity. Noon could no longer mean "whenever the Sun is roughly overhead." Noon had to mean the same thing in every city a train passed through, because running two locomotives toward each other and leaving the definition of "noon" ambiguous was the kind of experiment only done once.
+-
+-Thus were born **time zones**, the most unappreciated peace treaty between civilization and physics. Local customs surrendered. Clocks were standardized. The world itself was carved into longitudinal slices like a bureaucratic orange.
+-
+-Factories deepened the discipline. The machine did not care if a worker's cow had stumbled, or if their child needed an extra minute to tie a shoe. The machine cared only for punctuality. Work stopped being an act and became a timestamp.
+-
+-The punch card---an unremarkable piece of cardboard to the untrained eye---may have been the most consequential psychological technology of the 19th century. It taught workers to think of themselves as **inputs**. It taught managers to think of workers as **latency**. It taught the world to think of time not as a shared fabric, but as a **metered service**.
+-
+-And with that shift, the modern human was born:\
+-disciplined by clocks, ruled by schedules, and slowly forgotten by the very systems built to empower them.
+-
+-**Parallel to Volume II:**\
+-This is the Still Arrow made visible. We say we move quicker than ever, but much of our "motion" is treadmill-motion---steps taken within tracks laid by machines. Our institutions are still running versions of the operating system written in smokestacks and rail timetables. We moved, yes. But only where the rails allowed.
+-
+-## **Computational Time --- The Machine That Never Sleeps**
+-
+-If sundials taught us to measure shadows and factories taught us to obey bells, the computer taught us the true gospel of time: **that order can be salvaged from chaos if you chop reality into intervals small enough that nothing interesting can happen between them.**
+-
+-The first programmable machines didn't understand "time" the way we use the word---they understood only cadence.\
+-A **clock pulse**---1 MHz, 10 MHz, 3.2 GHz---wasn't a measure of duration; it was a *commandment*:
+-
+-**"Now."**\
+-**"Now."**\
+-**"Now again."**
+-
+-The universe of silicon runs on this drumming. A von Neumann architecture is simply a cathedral built around the idea that, if you impose a steady enough beat, logic will fall into line like parishioners who have forgotten why they showed up but know when to stand.
+-
+-Each tick is a tiny negotiation with entropy.\
+-Between one tick and the next, electrons wander, heat blooms, quantum jitter makes mischief. But when the pulse arrives, the machine snaps to attention. This is computational time: **not a river, but a metronome disciplining electrons into meaning.**
+-
+-Humanity has never created a more obedient arrow than the CPU cycle.\
+-Where Zeno worried his arrow could never reach the target because it must cross infinite half-distances, computers resolve the paradox by refusing to recognize the distances at all. They simply break the trip into micro-steps and declare victory after each.
+-
+-A few consequences:
+-
+--   **Pipelining** is our way of pretending time is wider than it is---multiple instructions staggered like a factory line that hopes entropy won't notice.
+-
+--   **Branch prediction** is time insurance: the machine guesses the future, then rewinds politely if it guessed wrong.
+-
+--   **Locks, semaphores, synchronization barriers**---these are time treaties signed between warring threads, each promising not to step on the others' toes.
+-
+--   **Event loops** are secular temples where asynchronous functions wait like monks, chanting in callback order.
+-
+-Computers do not "experience" time; they *perform* it.\
+-They are metronomes pretending to be minds.
+-
+-Meanwhile, we---the species that built them---sassily declare that we're the ones in charge. Our machines sprint in picoseconds; our institutions lumber in decades. Even our moods have their own geological epochs.
+-
+-If Chapter 12 diagnosed a **Still Arrow of civilization**, computational time is its opposite: **a hyperactive arrow flapping in place, burning cycles, accomplishing... exactly what we told it to.**
+-
+-This section's hidden thesis:\
+-**Silicon solved motion. We have not solved meaning.**
+-
+-## **Networked Time --- The Era of Synchronization**
+-
+-Once computers discovered how to keep perfect time alone, they made the next inevitable request:\
+-**"Let's all agree what time it is, together."**
+-
+-This was not a trivial ambition. Humans have gone to war over less.
+-
+-Enter the **Network Time Protocol (NTP)**---the quietest peace treaty ever written.\
+-Somewhere out there, **Stratum-0 clocks**---ultra-precise cesium fountains---count atomic oscillations. They feed **Stratum-1** computers. Those feed Stratum-2. And soon your phone, your router, your smart toaster, and an uncomfortably large number of weapons systems are all humming the same tune, agreeing on time down to milliseconds.
+-
+-But NTP was only the opening act.\
+-**GPS** elevated synchronization into a global religion.\
+-Each satellite carries atomic clocks adjusted for:
+-
+--   special relativity (because satellites move fast),
+-
+--   general relativity (because satellites sit in weaker gravity), and
+-
+--   human stubbornness (because satellites must pretend Newton was right or else your Uber gets lost).
+-
+-Your phone's location is determined by how long it takes satellite signals to reach it---a calculation that only works because we spent billions ensuring that space-borne clocks run *incorrectly* so that your local clock can run *correctly*.
+-
+-Networked time is no longer a convenience; it is a **sovereign substrate**.\
+-Finance trades on microsecond arbitrage.\
+-Missile defense systems react on millisecond windows.\
+-Machine learning clusters schedule distributed training based on synchronized timestamps.\
+-Censorship regimes throttle or delay packets---weaponizing latency itself.
+-
+-Time has become both currency and constraint.
+-
+-And here the Twain-ism returns:\
+-**When everyone agrees on the same clock, you can coordinate brilliance---or synchronize disaster.**\
+-A wrong timestamp can bring down a stock exchange faster than a wrong ideology can bring down a parliament.
+-
+-Networked time is coordination without comprehension.\
+-Billions of devices now share a common second without sharing a common world.
+-
+-Parallel to Part II's critique, the irony deepens:\
+-Our machines run on a unified temporal fabric.\
+-Our societies still run on fractured calendars of fear, suspicion, and habit.
+-
+-Our networks pulse together.\
+-Our cultures pulse apart.
+-
+-## **Psychological Time --- The Mind's Broken Clock**
+-
+-There is no clock more unreliable than the one lodged behind the human forehead. Sand runs upward, downward, sideways depending entirely on mood, glucose levels, and how much sleep we didn't get. Ask any economist: people are willing to trade a tomorrow for a today at exchange rates that would make a loan shark blush. Evolution built us to survive afternoons, not millennia.
+-
+-We respond to alarms but not analyses. We leap from beds when the smoke detector chirps, yet stare blankly at reports predicting our slow asphyxiation. A meteor heading straight for Earth in twelve hours would unite humanity; climate projections for 2100 barely unify a conference panel. Our ancestors didn't evolve to appreciate "gradual." If a tiger was coming at them gradually, natural selection took care of the paperwork.
+-
+-This mismatch between **biological time** and **civilizational time** is why nearly every system that matters---public health, ecology, infrastructure, democracy---fails in the same predictable rhythm. We race toward the visible cliff edge and nap through the invisible slope.
+-
+-Temporal discounting turns distant suffering into theoretical abstractions. Future generations become speculative fiction. Long-term planning becomes a luxury commodity, mostly sold by consultants with glossy slide decks and immune systems strong enough to withstand boardroom pastries.
+-
+-And here lies the Still Mind's kinship with the Still Arrow:\
+-**Humanity is exquisitely engineered for short-termism**---a species of sprinters attempting a marathon, constantly surprised by the distance.
+-
+-Civilizations do not collapse because people are evil; they collapse because people are impatient. Because the brain compresses the future to a vanishing point and then wonders why it always arrives unprepared.
+-
+-The irony is sharp: every clock we have built---sundials, pendulums, quartz crystals, atomic oscillators---has become more precise, while the one inside us remains a sloppy improvisation. We mastered punctuality; we never mastered foresight.
+-
+-Psychological time is where the whole Part II diagnosis tightens:\
+-**The mind's time constants are too short for the age it built.**\
+-We are moderns running prehistoric firmware.
+-
+-## **Complexity Time --- When Systems Have Their Own Rhythms**
+-
+-If psychological time is unreliable, complexity time is downright mischievous. Complex systems ignore the metronomes we impose on them. They operate on their own biomechanical, ecological, financial, or informational tempos, and they do not ask permission.
+-
+-A rainforest does not grow faster because a quarter ends in March.\
+-A supply chain does not recover faster because a politician needs a headline.\
+-A pandemic does not flatten earlier because we're tired of hearing about it.
+-
+-Every complex system---climate, markets, ecosystems, neural networks, civilizations---obeys an internal clock defined not by seconds but by **feedback loops, delays, thresholds, and collective memory**. Some systems hum quietly for centuries; others remain placid until they snap like a stressed violin string.
+-
+-This is the temporal trap of complexity:\
+-**Change feels slow... until the moment everything accelerates.**\
+-Then it feels instantaneous.
+-
+-Tipping points arrive the way bankruptcies do in Hemingway novels---gradually, then suddenly. Path dependence---the idea that history is a narrow corridor shaped by prior steps---means the arrow moves not through space but through possibility. Once a society picks a path (coal, gasoline, plastics, growth-at-any-cost) it becomes a kind of temporal inertia: the future stiffens around past decisions.
+-
+-Civilizational lag is the result. Technology sprints; culture strolls. Innovations arrive, but their integrations require generational digestion. This is why societies oscillate: new tools stretch norms, norms strike back, progress stalls, and then one day---usually after a crisis---everything jumps to a new equilibrium.
+-
+-Complexity time is not intuitive. It is punctuated. Lumpy. Irritable. It often behaves like a Twain character: obstinate, stubborn, and secretly consistent in its contradictions.
+-
+-And here the parallel to your Still Arrow becomes most precise:\
+-**Civilizations do change---but usually only after reality refuses to wait.**\
+-The arrow doesn't move until the bow cracks.
+-
+-The world of complexity refuses the dignity of a steady march. It prefers ambushes, reversals, catalytic loops. It teaches us the most uncomfortable lesson of all:\
+-**Progress is not slow; it is delayed. And delays accrue interest.**
+-
+-## **The Moral Architecture of Time**
+-
+-*Time is not neutral. It is distributed, taxed, weaponized, withheld.*
+-
+-If space is what empires conquer, time is what they extract.
+-
+-Every society has an economy of hours---some people spend them, some people trade them, and some people have them taken. A queue outside a government office is not simply mismanagement; it is a political allocation of who waits. A patient on a surgical backlog is not merely delayed; they are told which bodies deserve immediacy and which can be postponed. A migrant waiting three years for a hearing learns that the state's clock is not merely slow---it is selective.
+-
+-Time is the most regressive tax in existence.
+-
+-The poor pay it in transit, in queues, in unstable jobs, in bureaucratic loops.\
+-The wealthy pay to skip the line---sometimes literally.\
+-The powerful control the calendar itself.
+-
+-History tells the story plainly:
+-
+--   *Courts use delay as a verdict.*
+-
+--   *Corporations use delay as a strategy.*
+-
+--   *Hospitals use triage as temporal rationing.*
+-
+--   *Governments use waiting periods as silencers.*
+-
+-The unequal distribution of time is baked into every institution we built.
+-
+-But the moral asymmetry goes deeper: some people's crises are treated as urgent; others are treated as mere conditions of existence. A heatwave in a wealthy district is a disaster; a heatwave in a slum is called "summer." A chronic illness among the poor is "lifestyle-related"; among the rich, it becomes a fundraising gala.
+-
+-The machinery of time is moral machinery.
+-
+-And then there is the largest inequity of all: *the future*.\
+-No resource is more unequally distributed than tomorrow.
+-
+-Some children inherit a century's worth of opportunities; others inherit a few months of breathable air. Some nations plan in decades; others scramble in weeks. Some families pass down wealth; others pass down warnings.
+-
+-We pretend time belongs to all of us, but it does not.\
+-It belongs to those who have enough stability that a year feels usable.
+-
+-And that brings us back to the core thesis of Part II:\
+-Humanity's Still Arrow is not just stasis---it is rationed time, unevenly divided, poorly spent, catastrophically budgeted.
+-
+-Zeno would say the arrow never moves.\
+-But the deeper tragedy is: for most people, *the arrow was never released at all.*
+-
+-## **What This Means for the Arrow of Sapiens**
+-
+-*Our clocks accelerated; our institutions coagulated.*
+-
+-We measure time in nanoseconds, but we change policy in geologic epochs.\
+-We synchronize satellites to within billionths of a second, but we cannot synchronize public will for even a decade-long project.
+-
+-The paradox is brutal:
+-
+--   We live in the fastest era of measured time.
+-
+--   And the slowest era of meaningful change.
+-
+-The omega of your childhood watch has become the omega of civilization:\
+-**we exposed the mechanisms, but not the truth.**\
+-We learned how to count time, but not how to value it.\
+-We mastered the rhythm of machines, but ignored the rhythms of meaning.\
+-We engineered global clocks, but not global foresight.
+-
+-Entropy has an arrow.\
+-Humanity does not.
+-
+-Every system in this interlude---physical, mechanical, computational, civic---has a temporal logic, a cadence, a structural rhythm.
+-
+-Humanity's rhythm, by contrast, has become a stutter:
+-
+--   progress without wisdom,
+-
+--   speed without direction,
+-
+--   innovation without coherence,
+-
+--   acceleration without comprehension.
+-
+-We move through micro-time like gods, and moral time like sleepwalkers.
+-
+-From Part I we carry the illusion of upward motion.\
+-From Part II we now see the pattern:\
+-**we built an epoch of clocks without building an epoch of clarity.**
+-
+-This interlude ends with a single distilled insight:
+-
+-**If time is the medium of change, then the crisis of our age is not temporal---it is directional.\
+-We are not out of time; we are out of trajectory.**
+-
+-And that is where Chapter 13 begins.
+-
+-## **Where Two Clocks Collide**
+-
+-Civilizations move on institutional time.\
+-Individuals move on narrative time.
+-
+-The gap between the two is where thin arrows form---those rare lives that bend the stasis of the collective. That is the subject of Chapter 13: the personal arrow as a counter-rhythm to civilizational inertia.
+-
+-Mneme says: *The past is not fixed; it is a metronome.*\
+-Logos replies: *And the future is not given; it is a design problem.*
+-
+-Together they whisper the thesis of Part II's next chapter:
+-
+-**Civilizations may be still, but people are not.\
+-The thin arrow is the only arrow that ever truly moves.**
++The Omega is gone now. It soon lost out to those early digital watches, languished in some drawer, and was eventually lost to the same time it was so good at pretending to find. But what happened and what I said happened came apart in that car, and the older I get, the more I see the same gap at larger scales. Systems drift, and the stories about them drift faster, usually toward whatever is most comfortable. Civilizations become very good at telling themselves what they'd prefer to be true. So we build clocks, and calendars, ledgers, census forms, logs and the rest of the measurement paraphernalia, partly to measure the world and partly to keep ourselves honest about it: to put a grid under the drift, so that this happened before that, and a convenient story can be checked against the timestamped record.
++
++The record can be unflattering in a quieter way, too. A clock can show that an enormous amount of ticking went on and the hands ended up exactly where they started. My father's Omega, ticking away behind its missing glass, was a small model of the civilization of Chapter 12: extremely busy and hardly moving.
++
++And there was something I didn't understand until much later. When I took the glass off that watch, I wasn't looking at time. I was looking at space: a dial, hands, gears turning through angles. A clock never shows you time directly. It shows you one motion and asks you to compare it with another. So in this interlude, we do what I did to that Omega, only with better manners: we pry the glass off time itself and look at the gears.
++
++## The Clock Behind the Clocks
++
++For most of history, time seemed too obvious to need a theory. The sun rose and set; seasons turned; people aged. When natural philosophers finally formalized it, they did so in the image of a perfect clock. In 1687, Isaac Newton wrote that "absolute, true, and mathematical time, of itself, and from its own nature, flows equably without relation to anything external."[^v2-i12-newton] Newton's time was a single universal clock, ticking identically everywhere, in the background of all events, whether or not anything happened at all.
++
++It was a magnificent assumption, and an enormously productive one. Newtonian mechanics predicted eclipses, guided cannonballs, set the tides into equations and, two centuries later, still sufficed to send spacecraft to the Moon. But even Newton's contemporary Gottfried Leibniz objected that time couldn't be a thing in itself. It was, he argued, merely the order of successive events, the way space is the order of things existing together.[^v2-i12-leibniz] If nothing changed, there would be no time to speak of. The argument between Newton's time as a container and Leibniz's time as a relation never fully ended. Physics merely changed sides of it, more than once.
++
++## Clocks That Disagree
++
++The first great blow to Newton's absolute time came from light. In the nineteenth century, James Clerk Maxwell's equations showed that light is a wave in electric and magnetic fields, traveling at a fixed speed, *c*, about 300,000 kilometers per second. Fixed relative to what? Physicists assumed an invisible medium, the luminiferous ether, but experiments, most famously Albert Michelson and Edward Morley's in 1887, couldn't detect the Earth moving through it.[^v2-i12-mm] In 1905, Albert Einstein took the bold way out: he dropped the ether and made two postulates. The laws of physics are the same for everyone moving at constant velocity, and the speed of light is the same for every such observer, however fast they're moving relative to its source.
++
++Something has to give for both to be true, and what gives is time. If two observers moving relative to each other must measure the same speed of light, they must disagree about distances and durations. A clock moving relative to you ticks more slowly, by your measurement, than a clock at rest beside you, by a factor physicists call gamma:
++
++**γ = 1 / √(1 − v²/c²)**
++
++At everyday speeds, *v* is so much smaller than *c* that gamma is indistinguishable from one, which is why Newton was right for so long. At ninety percent of the speed of light, gamma is about 2.3; a moving clock ticks less than half as fast as yours. The effect has been measured countless times. Unstable particles called muons, created when cosmic rays strike the upper atmosphere, live on average about two microseconds before decaying, far too short to reach the ground even at nearly the speed of light. Yet they reach the ground in large numbers, because, from our frame, their clocks run slow.[^v2-i12-muons]
++
++Even simultaneity, Newton's universal "now," came apart. Two events that happen at the same moment for one observer can happen at different moments for another moving relative to the first. There is no single cosmic present slicing through the universe. There are only the presents each observer slices for themselves.
++
++### What the clocks actually measure
++
++It's tempting to summarize all this as "time slows down when you move fast," and it's worth being a little skeptical of that phrase, because it smuggles Newton's picture back in, as if there were a substance called time, flowing at different rates in different places. A more careful reading is less dramatic and more interesting. In 1908, Einstein's former teacher Hermann Minkowski showed that special relativity is simplest when space and time are combined into a single four-dimensional geometry, spacetime. Observers moving differently slice that geometry into "space" and "time" differently, the way two people standing at different angles to a table disagree about its length and width while agreeing on its diagonal. What every observer agrees on is the **spacetime interval** between two events:
++
++**s² = (cΔt)² − (Δx)² − (Δy)² − (Δz)²**
++
++The interval plays the role that distance plays in ordinary geometry, with one strange difference: the minus signs, which make time and space different in kind. For any object moving slower than light, the interval along its path through spacetime, its worldline, gives its **proper time**: the time its own clock actually records.
++
++<!-- DIAGRAM (greyscale): A Minkowski spacetime diagram. Vertical axis labeled "time (ct)," horizontal axis "space (x)." Two 45-degree lines through the origin form a light cone (upper cone: future; lower cone: past; outside: elsewhere). Two worldlines connect the same two events: one straight and vertical (the stay-at-home twin), one bent outward and back (the traveling twin), labeled with their proper times, the bent path's shorter. -->
++
++That reframes the famous twin paradox. One twin stays home; the other travels away at high speed and returns. The traveler comes back younger, not because time "slowed down" for her in some mysterious substance, but because she took a different path through spacetime between the same two events, departure and return, and the path she took is shorter in proper time. Clocks, on this view, are like odometers: two cars driving from one city to another by different roads will register different distances, and nobody concludes that distance itself was flowing at different rates. In relativity, the straightest path between two events, the one a free, unaccelerated clock follows, is the one with the *most* proper time, which is why the twin who stays home ages more.
++
++<!-- AI draft, 2026-11-13. -->
++There is a way of saying this that I find hard to forget. Rearranged, the interval says that every object moves through spacetime at one fixed rate. Sit still, and all of that motion goes into time: you travel into the future at one second per second, flat out. Start moving through space, and some of it is diverted, so your clock falls behind one that stayed home. Nothing in the universe is ever at rest. The most a thing can do is spend all its motion on getting older.[^v2-i12-fourvelocity]
++<!-- End AI draft 2026-11-13. -->
++
++So special relativity doesn't so much tell us what time is as tell us what clocks do: each one measures the length of its own path through a four-dimensional geometry. That's already a long way from Newton's universal river. But special relativity still treats spacetime as a fixed stage, flat and unchanging, on which things happen. The real revolution came when Einstein made the stage itself part of the play.
++
++
++## When the Stage Joined the Play
++
++In 1907, Einstein had what he later called the happiest thought of his life: a person falling freely doesn't feel their own weight.[^v2-i12-happiest] Drop a closed elevator down a shaft, and everything inside floats, as if gravity had been switched off. Put the same elevator in deep space and accelerate it upward, and everything inside presses to the floor, as if gravity had been switched on. No experiment performed inside the box can tell the difference. This is the **equivalence principle**, and its everyday face is a fact Galileo is said to have tested from a tower: all objects fall at the same rate, whatever they're made of. Modern experiments have confirmed it to better than one part in a quadrillion.[^v2-i12-microscope] (Chapter 1 gave a reason it has to be so: a force that acts on everything can be consistent only if it acts on everything alike.)
++
++Einstein took the principle at its word. If falling feels like floating, then perhaps a falling body isn't being pulled by a force at all. Perhaps it's simply moving as straight as it can, through a spacetime that is itself curved. On a curved surface, the straightest possible paths, called geodesics, can converge or diverge: two travelers setting off due north from different points on the equator, each walking perfectly straight, will meet at the pole, and might conclude that a force drew them together. In general relativity, that's gravity. The Earth isn't pulling the Moon. The Moon is following the straightest path available to it, through a spacetime bent by the Earth's presence.
++
++### The equations
++
++It took Einstein eight more years, and a great deal of unfamiliar mathematics, to say precisely how matter bends spacetime. The result, published in November 1915, is a single compact line:[^v2-i12-efe]
++
++**G<sub>μν</sub> + Λ g<sub>μν</sub> = (8πG / c⁴) T<sub>μν</sub>**
++
++It looks forbidding, but each part has a plain meaning.
++
++The left side describes **geometry**. The symbol g<sub>μν</sub>, the **metric**, is spacetime's rulebook for measurement: at every point, it tells you how to turn coordinates into actual distances and actual durations, how long a ruler is and how fast a clock ticks. The little indices μ and ν run over the four dimensions, one of time and three of space, so the metric is really a four-by-four table of numbers at every point, sixteen entries of which ten are independent. From the metric, and from how it changes from place to place, one computes the **Einstein tensor**, G<sub>μν</sub>, which measures how spacetime curves: in particular, how a small ball of freely falling particles would change its volume as it moves. The term Λg<sub>μν</sub> contains the **cosmological constant**, Λ, which Einstein added in 1917, later called his biggest blunder, and which is now back in favor as the simplest description of the dark energy accelerating the expansion of the universe.
++
++The right side describes **matter and energy**. The symbol T<sub>μν</sub>, the **stress-energy tensor**, records the density of energy (including mass, through E = mc²), the flow of momentum, and the pressures and stresses at each point. Not only mass curves spacetime, in other words. So does pressure, and so does the energy of light.
++
++In between sits the conversion factor, 8πG/c⁴, where *G* is Newton's gravitational constant. It's tiny, about 2 × 10⁻⁴³ in standard units, which says that spacetime is extraordinarily stiff: it takes the mass of a planet to bend it measurably. That stiffness is why we live our lives without noticing that we're floating in a curved geometry, and why Newton's mechanics worked so well for so long.
++
++John Wheeler compressed the whole equation into a dozen words: "Spacetime tells matter how to move; matter tells spacetime how to curve."[^v2-i12-wheeler] <!-- AI draft, 2026-11-21. -->In Chapter Δ's terms, that's a milieu and its holons in a single line: the surround shapes what the parts can do, and the parts make the surround. Nowhere else in physics is the reciprocity so exact.<!-- End AI draft 2026-11-21. --> The equation is really ten coupled equations, one for each independent entry in the metric, and they're nonlinear: curvature itself carries energy, which itself curves spacetime. That's why they are, in all but the most symmetrical cases, ferociously hard to solve, and why physicists needed supercomputers to simulate two black holes colliding.
++
++### Gravity is mostly time
++
++Here's the part I find most beautiful, and most relevant to this interlude. For weak gravitational fields and slow-moving bodies, which describes nearly everything in the solar system, almost all of the curvature that matters is in the time part of the metric. Near a mass, clocks run slower: a clock at a gravitational potential Φ below a distant observer ticks slower by a fraction of about Φ/c². And that difference in the rate of clocks is, to a very good approximation, all that Newtonian gravity is. A dropped apple falls because the straightest path through spacetime bends toward the place where time runs slower. In the most literal sense general relativity allows, things fall toward slower time.
++
++<!-- DIAGRAM (greyscale): Two identical clocks, one on the floor and one on a high shelf, with slightly different readings; beside them, a ball's trajectory curving downward, annotated "falling toward slower time." Optional inset: the gravitational redshift of a light signal climbing from the floor to the shelf. -->
++
++That isn't a metaphor, and it has been measured with increasing precision. In 1959, Robert Pound and Glen Rebka sent gamma rays up and down a 22.5-meter tower at Harvard and detected the tiny shift in their frequency predicted by gravitational time dilation.[^v2-i12-poundrebka] In 1971, Joseph Hafele and Richard Keating flew atomic clocks around the world on commercial airliners and found them ahead of, or behind, clocks on the ground, by the amounts relativity predicted from their speed and altitude.[^v2-i12-hafele] Today, the satellites of the Global Positioning System, about twenty thousand kilometers up, have clocks that run faster than ground clocks by about forty-five microseconds a day because of weaker gravity, and slower by about seven because of their speed, a net gain of about thirty-eight. Left uncorrected, that would throw positions off by roughly ten kilometers a day.[^v2-i12-gps] Your phone's map works because general relativity is right. And the most precise optical clocks now detect gravitational time dilation across heights of a fraction of a millimeter.[^v2-i12-optical] Raise one end of the room, and time there runs measurably faster.
++
++General relativity has passed every test it has been given. It explained the slow drift in Mercury's orbit that had puzzled astronomers for half a century; it predicted the bending of starlight around the Sun, confirmed during the solar eclipse of 1919; and it predicted ripples in spacetime itself, gravitational waves, first detected directly in 2015, from two black holes merging over a billion light-years away.[^v2-i12-ligo]
++
++### Where time stops, for someone
++
++Push the bending far enough, and general relativity predicts black holes. Squeeze any mass inside a radius called the Schwarzschild radius,
++
++**r<sub>s</sub> = 2GM / c²**
++
++(about three kilometers for a mass like the Sun's, and about nine millimeters for the Earth's), and the curvature becomes so strong that nothing, not even light, can escape from inside it. The boundary is the event horizon.
++
++Time near a horizon behaves in ways that sharpen this interlude's theme. To a distant observer, a clock falling toward a black hole ticks slower and slower, its light growing redder and dimmer, and appears to freeze at the horizon, never quite crossing it. Yet for the falling clock itself, nothing special happens at the horizon: it crosses in a finite time on its own clock and carries on toward the center. Inside, the roles of space and time are, in a sense, exchanged: the direction toward the center becomes the future, as unavoidable as tomorrow. At the very center, general relativity predicts a singularity, where curvature becomes infinite and the theory breaks down, a sign that it isn't the last word. Chapter 11's black hole information paradox lives at the horizon, where quantum mechanics and general relativity are forced into the same room. <!-- AI draft, 2026-11-21. -->(Chapter 11 and Chapter Δ borrowed this horizon for the book's own ceremony: stillness seen from afar, acceleration felt from inside. The physics is gentler than the ceremony. The faller notices nothing at the crossing; only the ceremony's clock quickens.)<!-- End AI draft 2026-11-21. -->
++
++<!-- DIAGRAM (greyscale): Light cones along a path approaching a black hole, tipping progressively inward until, inside the horizon, every future-directed direction points toward the center. -->
++
++### The age of everything
++
++There's one more surprise. If clocks everywhere run at different rates, depending on motion and gravity, can we even speak of the age of the universe? We can, because on the largest scales, matter is spread out evenly, and the universe is expanding. Cosmologists define a **cosmic time**: the time recorded by clocks that move along with the expansion, at rest relative to the cosmic microwave background, the afterglow Chapter 1 heard as a hiss. By those clocks, the universe is about 13.8 billion years old.[^v2-i12-planck] It's a privileged time, but a practical rather than an absolute one, picked out by how the matter happens to be arranged rather than by any law that demands it.
++
++And general relativity permits stranger things still. In 1949, the logician Kurt Gödel, Einstein's walking companion at Princeton, found a solution to the field equations describing a rotating universe in which paths through spacetime loop back to their own past.[^v2-i12-godel] Our universe doesn't appear to be like that. But the fact that the equations allow it says something important: general relativity treats time as part of a geometry, and geometries can have shapes in which "before" and "after" don't line up the way our clocks and calendars assume.
++
++So, from Newton's universal river, we've arrived at something very different: a four-dimensional geometry that bends with its contents, in which every clock measures the length of its own path, gravity is largely the difference in the rates of clocks, and there's no universal present. What general relativity doesn't explain is why time has a direction at all. Its equations work equally well run forward or backward. A film of a planet orbiting the Sun looks just as plausible played in reverse. And yet we remember yesterday and not tomorrow, eggs break and don't unbreak, and my father's Omega ran down rather than up. The direction must come from somewhere else.
++
++
++## The Frontier of Time
++
++General relativity is more than a century old, and it has never failed a test. But physicists are increasingly sure it isn't the last word on time, because it has to be reconciled with quantum mechanics, and when they try, time is the first casualty.
++
++In 1967, Bryce DeWitt wrote down an equation, building on work by John Wheeler, describing the quantum state of an entire universe obeying general relativity. The Wheeler–DeWitt equation has a famous and unnerving feature: it contains no time at all.[^v2-i12-wdw] The universe, described as a whole, just *is*; it doesn't evolve. This is known as the problem of time, and it has several faces. In quantum mechanics, time is a fixed external parameter, the clock on the laboratory wall against which everything else changes. In general relativity, time is part of the dynamical geometry, bent by whatever it contains. The two theories don't merely disagree about details; they disagree about what kind of thing time is.
++
++<!-- AI draft, 2026-11-13. -->
++There is a scale at which the quarrel can't be put off. To see something small, you need a probe of short wavelength, which means high energy. Pack enough energy into a small enough region, and general relativity says it collapses into a black hole and hides what you were trying to see. The two effects meet at the Planck length and the Planck time:
++
++**ℓ<sub>P</sub> = √(ħG / c³) ≈ 1.6 × 10⁻³⁵ m  and  t<sub>P</sub> = ℓ<sub>P</sub> / c ≈ 5.4 × 10⁻⁴⁴ s**
++
++Below those, "how far" and "how long" may have no meaning that any instrument could give them. And quantum mechanics would put spacetime itself into superposition there, which leaves no single clock on the wall for the Schrödinger equation to tick against. A quantum theory needs a time to evolve in. A theory of gravity says time is one of the things evolving.[^v2-i12-planckscale]
++<!-- End AI draft 2026-11-13. -->
++
++One proposed answer is that time isn't fundamental at all, but emerges from correlations. In 1983, Don Page and William Wootters showed that a universe which is static as a whole can contain a subsystem, a clock, whose correlations with everything else look, from inside, exactly like the passage of time.[^v2-i12-pagewootters] Time, on this view, is what entanglement between a clock and the rest of the world feels like from inside. In 2014, a team in Italy demonstrated the idea in a toy universe of two entangled photons: viewed from outside, the pair was static; viewed relative to one photon, used as a clock, the other evolved.[^v2-i12-moreva] It's a laboratory curiosity, not a theory of the cosmos. But it shows that "time from timelessness" isn't merely a slogan.
++
++<!-- Moved from Bob, 2026-11-13; the author's text. -->
++Others go further. The physicist Julian Barbour has argued that time doesn't exist at a fundamental level at all, only configurations, and that change is the comparison between them.[^v2-i12-barbour] Carlo Rovelli, whose relational quantum mechanics appeared in Chapter 11, has proposed with the mathematician Alain Connes a "thermal time hypothesis," in which the flow of time emerges from a system's statistical state.[^v2-i12-thermaltime] And causal set theory, developed by Rafael Sorkin and others, models spacetime as a vast set of discrete events related only by which can influence which; its slogan is "order plus number equals geometry," the order giving causal structure and the number of events giving volume, and so duration.[^v2-i12-causalsets] Each of these is a serious research program; none is confirmed.
++<!-- End moved passage. -->
++
++Meanwhile, experimenters are pushing clocks into regimes no one has tested. Optical clocks are now precise enough to detect gravity's effect on time across less than a millimeter, as we saw, and researchers are designing experiments to put a single quantum clock into a superposition of two heights at once, so that it would tick at two different rates simultaneously.[^v2-i12-superposedclock] What a clock reads when it's in two gravitational potentials at once is a question only a theory uniting quantum mechanics and gravity can answer.
++
++There's even a new phase of matter defined by time. In 2012, the physicist Frank Wilczek asked whether a system could break the symmetry of time the way an ordinary crystal breaks the symmetry of space, settling into a pattern that repeats in time rather than in space. The idea turned out to be impossible in its original form, but a modified version, a "discrete time crystal" that ticks at a multiple of the rhythm with which it's driven, was realized in 2016 and 2017, first in a chain of trapped ions and then in diamond.[^v2-i12-timecrystal] It's a clock that keeps its own rhythm, robustly, without being told.
++
++And the largest clocks are dead stars. Pulsars, the spinning remnants of collapsed stars, sweep beams of radio waves past the Earth with a regularity rivaling atomic clocks. By timing dozens of them across the galaxy for years, astronomers can detect gravitational waves too long to fit in any laboratory, as the passing waves stretch and squeeze the space between us and the pulsars. In 2023, several collaborations announced evidence of a background hum of such waves, probably from pairs of supermassive black holes orbiting each other across the universe.[^v2-i12-pta] The galaxy, it turns out, is an instrument for keeping time.
++
++Back on Earth, the clocks have outgrown their own definition. Since 1967, the second has been defined as exactly 9,192,631,770 oscillations of the radiation emitted when cesium atoms switch between two energy levels. Optical clocks, which tick at the far higher frequencies of visible light, are now about a hundred times more precise, and the international body that governs measurement is preparing to redefine the second accordingly, possibly around 2030.[^v2-i12-second] We are about to change what we mean by a second because we've learned to count more finely than our definition allows.
++
++## Why Time Has a Direction
++
++None of this, though, tells us why time runs one way. The laws of mechanics, electromagnetism and general relativity work equally well forward and backward. Film two billiard balls colliding, and the reversed film is just as lawful. Yet nobody has ever seen an egg unscramble, a coffee cup unmix its cream or smoke gather itself back into a cigarette.
++
++The answer, worked out by Boltzmann and refined ever since, is the **second law of thermodynamics**: in an isolated system, entropy, the measure Chapter 12 introduced as the number of microstates behind a macrostate, almost never decreases. The reason is counting, not force. There are vastly more disordered arrangements of cream and coffee than ordered ones, so a system wandering among its possible microstates almost always drifts toward the macrostates with more of them. The egg could unscramble; nothing in the laws forbids it. It's just so overwhelmingly improbable that the universe's age isn't long enough to expect it. The arrow of time, in this view, is a statistical arrow.
++
++But statistics alone can't give an arrow; they cut both ways. If you find a half-melted ice cube in a glass and ask what it was like a minute ago, the same counting argument that predicts it will be more melted in a minute also predicts it was more melted a minute ago, since there are far more ways to have reached its present state from a more disordered one. The counting is symmetric. To get an arrow, you need one more ingredient: the past must have been more ordered than the present. And following that back as far as it goes leads to the beginning. The universe must have started in a state of extraordinarily low entropy. Philosophers call this assumption the **Past Hypothesis**: the arrow of time isn't written into the laws, but into the initial conditions.[^v2-i12-pasthypothesis] Every record, every memory, every footprint and every photograph points toward the past because entropy was lower there.
++
++That raises an odd puzzle. The early universe, as the cosmic microwave background shows, was a nearly uniform, hot gas, which sounds like maximum entropy, the most disordered state possible. How could it have been low-entropy? The answer, emphasized by Roger Penrose, is gravity. For ordinary gases, uniformity is disordered; but for gravitating matter, the opposite is true: clumping is the high-entropy direction, ending in black holes, which, as Bekenstein and Hawking showed, are the highest-entropy objects there are. A smooth, uniform universe is, gravitationally, a fantastically ordered one. Penrose estimated that the odds of a universe beginning so smooth by chance are one in ten to the power of ten to the power of 123, a number with more zeros than there are particles in the observable universe, and proposed that some still-unknown law constrains the gravitational degrees of freedom at the beginning.[^v2-i12-penrose] Why the universe began so special remains, in this book's language, the best candidate for a confounder hole in all of physics: a cause outside the frame of every explanation we have. (Chapter 1 placed a bet on this hole. Count worlds by the length of their recipes, as Russell Standish does, and a smooth start is the cheap one: the beginning an observer should expect to find behind her. On that count, Penrose's number measures how badly the other way of counting fits. It's a wager, and the hole stays on the map until someone settles it.)
++
++From there, the other arrows of time follow. The thermodynamic arrow, entropy increasing, is the master. The radiative arrow, waves spreading outward from sources rather than converging on them, follows from it. The psychological arrow, remembering the past and not the future, follows because memory is a physical record, and records form only in the direction of increasing entropy. The cosmological arrow, the expansion of the universe, points the same way, though whether it's connected to the others is debated. (Chapter 1 sided with those who say it is: the expansion keeps raising the ceiling on disorder faster than matter can reach it.) And there's one more arrow, small and strange, that doesn't come from entropy at all.
++
++### The universe's slight limp
++
++Chapter 1 spoke of a universe with a slight limp: the small asymmetries in the laws of physics that let matter survive the early universe instead of annihilating with antimatter. One of them is an asymmetry in time itself. Physicists combine three mirror operations, C (swapping particles for antiparticles), P (reflecting space as in a mirror) and T (running time backward), and a deep theorem of quantum field theory guarantees that the combination of all three, CPT, is an exact symmetry of nature. In 1964, James Cronin and Val Fitch found that particles called neutral kaons violate CP, the combination of the first two.[^v2-i12-cronin] If CPT holds, CP violation implies T violation: the laws governing these particles must distinguish past from future. In 2012, the BaBar experiment at Stanford observed the time-reversal violation directly, in the decays of B mesons.[^v2-i12-babar]
++
++The effect is tiny, confined to the weak force, and far too small to explain the everyday arrow of time, which remains thermodynamic. But it means that time's direction isn't entirely a matter of initial conditions after all. Somewhere in the grammar of particles, the laws themselves lean very slightly one way. Why they do, and what it means that the arrow shows up in the identity of particles, belongs to the next interlude.
++
++
++<!-- AI draft, 2026-11-13. -->
++## Two Things Called Time
++
++This interlude has now told two stories and called both of them time. It's worth asking whether they are about the same thing.
++
++The first is the time of geometry. It is a length: the length of a path through spacetime, read off by whatever clock travels it. It comes in seconds. It differs from one observer to the next, it bends with gravity, and it has no direction at all. Nothing in Einstein's equation prefers later to earlier, and nothing in it picks out a moving *now*. The whole of history is simply there, like a landscape, which philosophers call the block universe.
++
++The second is the time of entropy. It is a direction: the way the egg breaks, the way records pile up. It doesn't come in seconds. Entropy can tell you that the cold coffee came after the hot, not how long the cooling took. It exists only at the level of macrostates, since entropy belongs to the summary and not to any single arrangement of molecules. And where the geometric kind rests on a law, this kind rests on a fact about the beginning.
++
++So one is a ruler without an arrowhead, and the other is an arrowhead without a ruler. They are logically independent. A frictionless pendulum in empty space would mark duration forever without once distinguishing forward from back. A cooling cup marks forward from back without marking duration. I think we call them by one name because we never meet them apart, and the reason we never meet them apart was sitting under the dial of my father's watch.
++
++### Why a clock needs both
++
++When I pried at that Omega, there were two machines inside. One was the balance wheel, swinging back and forth: nearly frictionless, nearly reversible, each swing the same as the last. That's the ruler. The other was the escapement, fed by the mainspring. At each swing it lets one tooth of a wheel slip, gives the balance a small kick and moves the hands on. That step can't be undone. It turns stored energy into a click and a little heat, and it's what makes a tick a *record* instead of a wobble. That's the arrow. Take the escapement away and the wheel goes on swinging, but nothing counts the swings, and the watch tells no time.
++
++This turns out to be a general pattern, not a quirk of Swiss engineering. Over the past decade, physicists have worked out the thermodynamics of clocks, from single atoms upward, and then measured it: the more accurately a clock is to tick, the more entropy it must produce with each tick.[^v2-i12-clockcost] A clock is a machine for turning the second kind of time into readings of the first. You can't find out how much time has passed without spending a little of the universe's supply of direction. It's my father's lesson in the driveway, done as physics. A record has to cost something, or it isn't one.
++
++### Where the two already meet
++
++Physics hasn't united the two, but it has caught them holding hands, and always in the neighborhood of gravity. The first hint is an old one. In 1930 Richard Tolman showed that a column of gas at equilibrium in a gravitational field isn't at one temperature. It is slightly hotter at the bottom, where clocks run slower, by exactly the factor by which the clocks differ, so that temperature times clock rate comes out the same at every height.[^v2-i12-tolman] Heat knows about the geometry of time.
++
++The second is Hawking's. A black hole, the purest piece of geometry there is, has a temperature:
++
++**T = ħc³ / (8πG M k<sub>B</sub>)**
++
++Every constant of this book's physics is in that line: *G* for gravity, *c* for relativity, ħ for the quantum, and k<sub>B</sub> for the statistics of the many.[^v2-i12-hawkingtemp] And it has an entropy, proportional to the area of its horizon, as Chapter 11 described. Now read that with Boltzmann's formula from Chapter 12 in hand. Entropy counts microstates. If a horizon has entropy, then geometry has microstates: an astronomical number of hidden arrangements behind one smooth exterior. Nobody knows what they are.
++
++
++<!-- End AI draft 2026-11-13. -->
++
++<!-- Moved from Bob, 2026-11-13; the author's text. -->
++In 1995, Ted Jacobson showed that Einstein's field equations can be derived from thermodynamics, as an equation of state, if one assumes that every small patch of a horizon carries entropy in proportion to its area.[^v2-i12-jacobson] Gravity, which we saw is mostly the slowing of clocks, might then be a thermodynamic phenomenon, the way a gas's pressure is.
++<!-- End moved passage. -->
++<!-- AI draft, 2026-11-13. -->
++Jacobson drew the moral himself. If Einstein's equation is an equation of state, then trying to quantize it directly may be like looking for atoms by quantizing the equations of sound. You would get quanta of sound. You wouldn't get air.
++
++That is the cleanest way I know to say why the large and the small won't merge, and why this book splits them between two rungs. General relativity may be a macrostate theory: smooth, steady, magnificently reliable, and silent about what it is a macrostate *of*. <!-- AI draft, 2026-11-21. -->Spacetime, on this reading, is a milieu whose holons nobody has met.<!-- End AI draft 2026-11-21. --> The particle physics of the next interlude is a microstate theory that takes its stage for granted. Each assumes what the other would have to explain. Whether the two times are one thing seen at two grains, or two things that happen to share a clock, I'll leave to Bob.
++
++### Ticking without changing
++
++One more piece of physics belongs here, because Chapter 1 left it for this interlude. Why does anything keep going? Part of the answer is that nothing has the option of stopping. In relativity, as we saw, a body at rest is still traveling through time at full speed. In quantum mechanics, perfect rest is forbidden outright: even at absolute zero the atoms of a crystal keep a residual quiver, and absolute zero itself can't be reached.
++
++But keeping going isn't the same as changing, and quantum mechanics is exact about the difference. A system with one definite energy *E* has a phase that turns steadily, forever, at a rate set by that energy, and nothing about it that anyone could observe changes at all:
++
++**ψ(t) = e<sup>−iEt/ħ</sup> ψ(0)**
++
++Physicists call it a stationary state: all tick and no tock. For anything to *happen*, a system has to be a mixture of energies, so that its parts turn at different rates and drift out of step with one another.[^v2-i12-stationary] So a pattern can hold perfectly still while everything that composes it keeps time. That was the Omega's dial, with its hands returning twice a day to where they began, and it was Chapter 12's civilization. Sometimes the motion under a still pattern is repair, the upkeep Chapter 11 said every hosted world owes its floor. Sometimes it's only motion. Telling the two apart is the business of the next rung.
++<!-- End AI draft 2026-11-13. -->
++
++
++## Time in Carbon
++
++Long before physicists argued about what time is, people needed to know what time it was. The first clocks were the sky itself: the sun's shadow on a stick, the phases of the Moon, the rising of particular stars before dawn, which told Egyptian farmers the Nile would soon flood. Sundials and water clocks divided the day; calendars reconciled the year with the Moon, usually badly, which is why so many of them needed priests. Mechanical clocks appeared in European towers in the thirteenth century, ringing the hours for monasteries and markets. In 1656, Christiaan Huygens built the first pendulum clock, improving accuracy from about a quarter of an hour a day to under a minute. A century later, John Harrison's marine chronometer kept time well enough at sea for sailors to work out their longitude, which had been killing ships and sailors for centuries.[^v2-i12-harrison]
++
++Then the railways made time a matter of coordination. Every town had kept its own local time by the sun, so that noon in one city was a few minutes off noon in the next, which hardly mattered at the speed of a horse and mattered a great deal at the speed of a train. A Canadian railway engineer, Sandford Fleming, campaigned for a worldwide system of standard time zones; North American railways adopted standard time in 1883, and an international conference in 1884 chose Greenwich as the prime meridian.[^v2-i12-fleming] The historian E. P. Thompson traced what followed in factories: workers who had once organized their days by tasks were reorganized by the clock, the bell and the timesheet, and time became something that could be spent, wasted and stolen.[^v2-i12-thompson] Chapter 12's still arrow, measured to the minute.
++
++Living things keep time too, and they did it long before we did. Nearly every organism, from bacteria to people, has an internal circadian clock with a period of about a day. In animals, it runs on a molecular feedback loop inside each cell: two proteins, CLOCK and BMAL1, switch on the genes for other proteins, PERIOD and CRYPTOCHROME, which slowly accumulate and then shut down their own production, until they're broken down and the cycle starts again, about twenty-four hours later. The discovery of that loop won Jeffrey Hall, Michael Rosbash and Michael Young the Nobel Prize in 2017.[^v2-i12-circadian] A master clock in a small region of the brain, the suprachiasmatic nucleus, keeps the body's many cellular clocks in step, resetting them each day by light. Cyanobacteria do it with just three proteins, KaiA, KaiB and KaiC, and the clock keeps ticking even when the three are mixed in a test tube with a little fuel, a timekeeper without a cell.[^v2-i12-kai]
++
++The body even keeps a clock of its own aging. In 2013, the geneticist Steve Horvath showed that chemical marks on DNA, methyl groups attached at particular sites, change so predictably with age that they can estimate a person's age from a tissue sample, and that people whose "epigenetic clocks" run fast tend to face higher risks of disease and death.[^v2-i12-horvath] Even after death, carbon keeps the time. Cosmic rays striking the upper atmosphere make a radioactive form of carbon, carbon-14, which living things absorb along with the ordinary kind for as long as they live, and which then decays, at death, with a half-life of about 5,730 years. Measure how much is left in a bone, a seed or a scrap of linen, and you can tell how long ago its owner stopped breathing; Willard Libby won the 1960 Nobel Prize in Chemistry for the method.[^v2-i12-libby] It's tempting to call it a fine coincidence that this book's Carbon side should keep its time with carbon, but it's a confounder hiding in plain sight: we date life with carbon because life is made of it. The atomic tests of the 1950s and 1960s even nearly doubled the carbon-14 in the air for a while, a pulse that scientists have since used to work out when the cells in a person's body were born, and which proved that some neurons in the adult human brain are renewed.[^v2-i12-bombpulse]
++
++And the brain constructs its own present. What we experience as "now" is assembled from signals that arrive at different speeds from different senses, bound together over a window of a few tenths of a second. The mind keeps time the way a newsroom keeps a story: by waiting a moment for the late reports and then publishing a coherent version.
++
++## Time in Silicon
++
++The successors of my father's Omega were the digital watches that sent it to the drawer, and inside them was a sliver of quartz. Quartz is piezoelectric: squeeze it, and it produces a voltage; apply a voltage, and it flexes. Cut into a tiny tuning fork and placed in a circuit, it vibrates at a precise frequency, in a watch usually 32,768 times a second, chosen because it's a power of two (2¹⁵), so a chain of fifteen simple counters, each halving the frequency, produces exactly one pulse a second.[^v2-i12-quartz] The mechanical watch had kept time with a spring, gears and a balance wheel; the digital watch keeps it by counting the vibrations of a crystal.
++
++Every computer runs on the same principle, much faster. A crystal oscillator, multiplied up electronically, produces the clock signal that marches a processor forward billions of times a second, and each tick of that clock is a cycle in which signals propagate through the logic gates of Interlude 1 and settle before the next tick reads them. Distributing that signal across a chip, so that it arrives everywhere at the same instant, is a serious engineering problem in its own right; the timing differences, called clock skew, limit how fast a chip can run. Some designers have tried to dispense with the clock altogether, in asynchronous circuits that let each part proceed when its inputs are ready, which can save power but is much harder to design and verify. Most of the world's computing still marches to a drum.
++
++Where two clocks meet, Chapter 12's physics returns in miniature. When a signal passes from a part of a chip running on one clock to a part running on another, it can arrive just as the receiving circuit is deciding whether it saw a zero or a one. The circuit can then hang, for an unpredictable time, between the two states. Engineers call this metastability, the same word as for supercooled water, and for the same reason: a system balanced at the top of a barrier, waiting for noise to tip it into one valley or the other. Designers can't eliminate it, only make it astronomically rare, by passing signals through chains of circuits that give each one time to settle.
++
++Across networks, keeping time becomes a negotiation. Since the 1980s, computers on the internet have set their clocks with the Network Time Protocol, designed by David Mills, which exchanges timestamped messages with time servers and estimates the network's delay; it typically keeps machines within a few milliseconds of one another.[^v2-i12-ntp] Stock exchanges, power grids and cell networks need more, and use protocols that reach microseconds or better, or take their time directly from GPS satellites, whose clocks are corrected, as we saw, for general relativity. Interlude 5 described Leslie Lamport's insight that in a distributed system, what matters is often not the time but the order of events, which can be kept with logical clocks that never consult a physical one. Google's Spanner database went a step further: it uses atomic clocks and GPS receivers in its data centers to bound how uncertain each machine's clock is, and simply waits out that uncertainty before committing a transaction, buying global consistency with a few milliseconds of patience.[^v2-i12-spanner]
++
++Even our calendar of seconds has proved hard to keep. Because the Earth's rotation is slightly irregular, the world's official time has been adjusted, every few years since 1972, by inserting a leap second, which has crashed websites and airline systems that didn't expect a minute with sixty-one seconds. In 2022, the world's metrologists voted to stop adding them by 2035.[^v2-i12-leapsecond] And a different deadline looms: many computers count time as the number of seconds since the start of 1970, stored in a 32-bit number that will overflow in January 2038, a smaller cousin of the Y2K problem, quietly waiting in embedded systems that no one remembers installing.
++
++## Bob, Through the Looking-Glass: Time as the Ordering of Change
++
++<!-- AI draft, 2026-11-13: Bob reduced to the conjecture and extended. The conjecture line, the hidden-variables paragraph, the heat-and-budget paragraph and the closing test paragraph are the author's, unchanged; established material has moved into the main text; the previous Bob is kept in 01-chapter-relocations.md. -->
++*The conjecture, in one line: Bell's experiments showed there's no determinism hiding beneath quantum randomness; perhaps there's something hiding beneath relativity's smooth time instead, an ordering of changes from which duration and direction both emerge.*
++
++
++The famous argument about hidden variables ran in one direction. Einstein suspected that quantum randomness hid a deeper, deterministic layer; Bell's theorem and the experiments that followed showed that no local layer of that kind exists. My conjecture inverts the question. Perhaps what's hiding isn't beneath quantum mechanics, but beneath relativity: beneath the smooth, continuous time coordinate of general relativity's geometry. What if that smooth time is a coarse-grained description, the way temperature is a coarse-grained description of molecules, and underneath it there's something more granular and more relational: an ordering of changes, with duration emerging from how many changes there are, and direction from how they're arranged?
++
++This isn't a lone idea. Leibniz argued for something like it three centuries ago, against Newton, and the frontier section met its modern relatives: Barbour's configurations, Connes and Rovelli's thermal time, Page and Wootters's clocks, and the causal sets whose slogan, order plus number equals geometry, is very nearly my conjecture in five words.
++
++My own version adds a question I've carried for a long time: if a tick is a change, does heat make time run faster? Relativity says no; faster-moving particles' clocks run slightly slower, not faster. But there's a real physical cousin of the intuition. The Margolus–Levitin theorem shows that a quantum system can pass through distinguishable states no faster than a rate set by its average energy: roughly, more energy permits more changes per second.[^v2-i12-ml] A hot system, or the furnace of a star, doesn't run time faster. But it can do more distinct things per unit of time, explore more possibilities and, in that sense, make more history. If time at bottom is the ordering of change, then energy, in a precise sense, is the budget for it, which connects to another idea filed from Chapter 1: energy as the gradient of possibility, with its foothold in Boltzmann's relation between energy differences and probability ratios.
++
++That budget lets me pay a debt from Chapter 1: why we aren't simply frozen at one spot in possibility space. The whole of it may well be frozen; the Wheeler–DeWitt equation says as much. But consider what staying put would take. If possibility is the free lunch nobody can refuse, then the neighboring possibilities are on the table too, and to remain exactly where you are, those neighbors would have to be not merely unlikely but infinitely so. Give staying any odds short of certainty, and sooner or later you move; and since there are many neighbors and only one *here*, moving is the cheap thing and staying the dear one. The cheapest move of all is to the possibility next door. I think that step is what a tick is. And since ticks are all we have ever meant by time, we find ourselves moving at a steady one second per second, which is the rate relativity says nobody can decline.
++
++Notice what the argument doesn't require. It doesn't require the *pattern* to change. A walk through possibility space can go round and round a loop, as a stationary state does, as the hands of a watch do. We travel the search space whether or not we get anywhere, which is this interlude's physics and Chapter 12's complaint in one sentence. When the neighbors are many, the step forks, and that is Everett's branching, which costs possibility nothing.
++
++Now the two times of the main text can be put together, at least down here. Suppose time at bottom is a walk, one adjacent possibility after another. Then duration is the *number* of steps, and direction is the side on which there are more places left to step. The first is a count; the second is a census of neighbors. Geometry's ruler and entropy's arrowhead would be two readings of one walk, which is why every clock needs both and why no theory built on only one of them can be the whole story. There's a hint that matter itself keeps the count. Chapter 1 said mass is a note, the rate at which a quantum's phase turns when it sits still, and in 2013 a group at Berkeley built a clock on exactly that, tying a tick to the mass of a cesium atom.[^v2-i12-matterclock] A rock, on this reading, is a clock that nobody is reading. Chapter 1 also supplied the lopsidedness: the expansion keeps raising the ceiling on disorder faster than matter can reach it, so there are always more chairs on one side. Time looks less like a river than like a rule of the house. Nobody keeps their seat, everybody moves one chair over, and there are more chairs on one side.
++
++If Jacobson is right that Einstein's equation is an equation of state, then the two halves of this interlude, the geometry of time and the arrow of entropy, would be one subject seen from two sides.
++
++What would support or challenge the conjecture? Discreteness in spacetime might show up as tiny violations of relativity's symmetries at very high energies, which astronomers search for in light from distant gamma-ray bursts; none has been found, which already constrains the simplest discrete models. A clock placed in a superposition of two heights would test how quantum mechanics treats time where gravity and superposition meet. And a successful theory of quantum gravity, if one ever arrives, will have to say what time is when there's no smooth geometry to define it. The honest status is this: established physics says time is part of a smooth geometry that bends; serious, unconfirmed research says that geometry may be emergent; and my conjecture is that what lies beneath is an ordering of change, with energy as its budget and entropy as its direction. One last speculation of mine belongs here too, held more loosely still: that a black hole, the place where all of these ideas meet, may preserve one symmetry the rest of the universe has broken, which is why our theories fail inside it. If so, the trouble lies at its center, where general relativity predicts a singularity, rather than at its horizon, which a falling observer would cross without noticing anything at all.
++
++![](../assets/shared/separator.png)
++
++> ***Mneme:** I remember a civilization that moved every day and never changed its hour.*
++>
++> ***Logos:** Time never stopped for it. Clocks don't stop; they only measure the paths we take.*
++>
++> ***Mneme:** Then why did nothing move?*
++>
++> ***Logos:** Because ticking isn't change. A clock counts motion. Only a new arrangement counts as history.*
++>
++> ***Both:** The hour is set by what we change, not by how fast we run.*
++
++
++<!-- SOURCE NOTES: verify each before print. -->
++
++[^v2-i12-newton]: Isaac Newton, *Philosophiæ Naturalis Principia Mathematica* (1687), Scholium to the Definitions, in the 1729 English translation by Andrew Motte.
++
++[^v2-i12-leibniz]: Gottfried Wilhelm Leibniz, correspondence with Samuel Clarke (1715–1716).
++
++[^v2-i12-mm]: Albert A. Michelson and Edward W. Morley, "On the Relative Motion of the Earth and the Luminiferous Ether" (1887), *American Journal of Science* 34: 333–345.
++
++[^v2-i12-muons]: See, e.g., David H. Frisch and James H. Smith, "Measurement of the Relativistic Time Dilation Using μ-Mesons" (1963), *American Journal of Physics* 31: 342–355.
++
++[^v2-i12-happiest]: Einstein described the thought, from 1907, in an unpublished 1920 manuscript; see Abraham Pais, *Subtle Is the Lord* (1982).
++
++[^v2-i12-microscope]: Pierre Touboul et al. (MICROSCOPE Collaboration), "MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle" (2022), *Physical Review Letters* 129: 121102.
++
++[^v2-i12-efe]: Albert Einstein, "Die Feldgleichungen der Gravitation" (1915), *Sitzungsberichte der Preußischen Akademie der Wissenschaften*: 844–847; the cosmological constant was added in 1917.
++
++[^v2-i12-wheeler]: John Archibald Wheeler with Kenneth Ford, *Geons, Black Holes, and Quantum Foam* (1998).
++
++[^v2-i12-poundrebka]: R. V. Pound and G. A. Rebka Jr., "Apparent Weight of Photons" (1960), *Physical Review Letters* 4: 337–341.
++
++[^v2-i12-hafele]: J. C. Hafele and R. E. Keating, "Around-the-World Atomic Clocks" (1972), *Science* 177: 166–170.
++
++[^v2-i12-gps]: Neil Ashby, "Relativity in the Global Positioning System" (2003), *Living Reviews in Relativity* 6: 1.
++
++[^v2-i12-optical]: C. W. Chou et al., "Optical Clocks and Relativity" (2010), *Science* 329: 1630–1633 (a height difference of about 33 centimeters); Tobias Bothwell et al., "Resolving the gravitational redshift across a millimetre-scale atomic sample" (2022), *Nature* 602: 420–424.
++
++[^v2-i12-ligo]: B. P. Abbott et al. (LIGO Scientific Collaboration and Virgo Collaboration), "Observation of Gravitational Waves from a Binary Black Hole Merger" (2016), *Physical Review Letters* 116: 061102.
++
++[^v2-i12-planck]: Planck Collaboration, "Planck 2018 results. VI. Cosmological parameters" (2020), *Astronomy & Astrophysics* 641: A6.
++
++[^v2-i12-godel]: Kurt Gödel, "An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation" (1949), *Reviews of Modern Physics* 21: 447–450.
++
++[^v2-i12-wdw]: Bryce S. DeWitt, "Quantum Theory of Gravity. I. The Canonical Theory" (1967), *Physical Review* 160: 1113–1148.
++
++[^v2-i12-pagewootters]: Don N. Page and William K. Wootters, "Evolution without evolution: Dynamics described by stationary observables" (1983), *Physical Review D* 27: 2885–2892.
++
++[^v2-i12-moreva]: Ekaterina Moreva et al., "Time from quantum entanglement: an experimental illustration" (2014), *Physical Review A* 89: 052122.
++
++[^v2-i12-superposedclock]: For example, Magdalena Zych et al., "Quantum interferometric visibility as a witness of general relativistic proper time" (2011), *Nature Communications* 2: 505. Check the status of current experiments before print.
++
++[^v2-i12-timecrystal]: Frank Wilczek, "Quantum Time Crystals" (2012), *Physical Review Letters* 109: 160401; J. Zhang et al., "Observation of a discrete time crystal" (2017), *Nature* 543: 217–220; Soonwon Choi et al., "Observation of discrete time-crystalline order in a disordered dipolar many-body system" (2017), *Nature* 543: 221–225.
++
++[^v2-i12-pta]: Gabriella Agazie et al. (NANOGrav Collaboration), "The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background" (2023), *Astrophysical Journal Letters* 951: L8, with simultaneous results from other pulsar timing arrays.
++
++[^v2-i12-second]: The current definition of the second dates to 1967; the International Committee for Weights and Measures has proposed a roadmap toward an optical redefinition. Check the timetable before print.
++
++[^v2-i12-pasthypothesis]: David Z. Albert, *Time and Chance* (2000); see also Sean Carroll, *From Eternity to Here* (2010).
++
++[^v2-i12-penrose]: Roger Penrose, *The Emperor's New Mind* (1989) and *The Road to Reality* (2004), on the Weyl curvature hypothesis.
++
++[^v2-i12-cronin]: J. H. Christenson, J. W. Cronin, V. L. Fitch and R. Turlay, "Evidence for the 2π Decay of the K₂⁰ Meson" (1964), *Physical Review Letters* 13: 138–140.
++
++[^v2-i12-babar]: J. P. Lees et al. (BaBar Collaboration), "Observation of Time-Reversal Violation in the B⁰ Meson System" (2012), *Physical Review Letters* 109: 211801.
++
++[^v2-i12-harrison]: Dava Sobel, *Longitude* (1995). Huygens built his pendulum clock in 1656–1657; Harrison's H4 was tested at sea in 1761–1762.
++
++[^v2-i12-fleming]: North American railways adopted standard time on 18 November 1883; the International Meridian Conference met in Washington in October 1884.
++
++[^v2-i12-thompson]: E. P. Thompson, "Time, Work-Discipline, and Industrial Capitalism" (1967), *Past & Present* 38: 56–97.
++
++[^v2-i12-circadian]: Nobel Prize in Physiology or Medicine 2017 (Jeffrey C. Hall, Michael Rosbash and Michael W. Young).
++
++[^v2-i12-kai]: Masato Nakajima et al., "Reconstitution of Circadian Oscillation of Cyanobacterial KaiC Phosphorylation in Vitro" (2005), *Science* 308: 414–415.
++
++[^v2-i12-horvath]: Steve Horvath, "DNA methylation age of human tissues and cell types" (2013), *Genome Biology* 14: R115.
++
++[^v2-i12-quartz]: The first quartz wristwatch, Seiko's Astron, went on sale in 1969.
++
++[^v2-i12-ntp]: David L. Mills, RFC 958 (1985) and later versions of the Network Time Protocol; the Precision Time Protocol is IEEE 1588.
++
++[^v2-i12-spanner]: James C. Corbett et al., "Spanner: Google's Globally-Distributed Database" (2012), OSDI.
++
++[^v2-i12-leapsecond]: Resolution of the 27th General Conference on Weights and Measures (November 2022).
++
++[^v2-i12-barbour]: Julian Barbour, *The End of Time* (1999).
++
++[^v2-i12-thermaltime]: Alain Connes and Carlo Rovelli, "Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories" (1994), *Classical and Quantum Gravity* 11: 2899–2917; Carlo Rovelli, *The Order of Time* (2018).
++
++[^v2-i12-causalsets]: Luca Bombelli, Joohan Lee, David Meyer and Rafael D. Sorkin, "Space-time as a causal set" (1987), *Physical Review Letters* 59: 521–524.
++
++[^v2-i12-ml]: Norman Margolus and Lev B. Levitin, "The maximum speed of dynamical evolution" (1998), *Physica D* 120: 188–195.
++
++[^v2-i12-jacobson]: Ted Jacobson, "Thermodynamics of Spacetime: The Einstein Equation of State" (1995), *Physical Review Letters* 75: 1260–1263.
++
++[^v2-i12-libby]: Nobel Prize in Chemistry 1960 (Willard F. Libby). The commonly used half-life of carbon-14 is about 5,730 years.
++
++[^v2-i12-bombpulse]: Kirsty L. Spalding et al., "Retrospective Birth Dating of Cells in Humans" (2005), *Cell* 122: 133–143; Kirsty L. Spalding et al., "Dynamics of Hippocampal Neurogenesis in Adult Humans" (2013), *Cell* 153: 1219–1227.
++
++<!-- NEW SOURCE NOTES, AI draft 2026-11-13; given from memory, to be verified. -->
++
++[^v2-i12-fourvelocity]: The statement is that the four-velocity of any massive object has fixed magnitude *c*; see Edwin F. Taylor and John Archibald Wheeler, *Spacetime Physics*, 2nd ed. (1992), and, for the popular form used here, Brian Greene, *The Elegant Universe* (1999), ch. 2. "Motion through time" is a way of reading the geometry, not an additional physical claim.
++
++[^v2-i12-planckscale]: The black-hole argument for a minimum measurable length is heuristic; see Sabine Hossenfelder, "Minimal Length Scale Scenarios for Quantum Gravity" (2013), *Living Reviews in Relativity* 16: 2. A further technical obstacle, not discussed in the text, is that general relativity treated as an ordinary quantum field theory is not renormalizable.
++
++[^v2-i12-clockcost]: Paul Erker et al., "Autonomous Quantum Clocks: Does Thermodynamics Limit Our Ability to Measure Time?" (2017), *Physical Review X* 7: 031022; A. N. Pearson et al., "Measuring the Thermodynamic Cost of Timekeeping" (2021), *Physical Review X* 11: 021029. The relation between accuracy and entropy production has been shown for particular classes of clocks; whether it is universal is an open question.
++
++[^v2-i12-tolman]: Richard C. Tolman and Paul Ehrenfest, "Temperature Equilibrium in a Static Gravitational Field" (1930), *Physical Review* 36: 1791–1798. The effect is far too small to measure on Earth; it is a consequence of general relativity and thermodynamics taken together.
++
++[^v2-i12-hawkingtemp]: S. W. Hawking, "Particle Creation by Black Holes" (1975), *Communications in Mathematical Physics* 43: 199–220. For a black hole of the Sun's mass the temperature is about sixty billionths of a kelvin. A microscopic count of black-hole entropy exists only for special cases in string theory: Andrew Strominger and Cumrun Vafa, "Microscopic Origin of the Bekenstein–Hawking Entropy" (1996), *Physics Letters B* 379: 99–104. The sound-wave comparison is Jacobson's own, in the paper cited in the next note.
++
++[^v2-i12-stationary]: Richard P. Feynman, Robert B. Leighton and Matthew Sands, *The Feynman Lectures on Physics*, vol. III, ch. 7, "The Dependence of Amplitudes on Time." Zero-point motion follows from the uncertainty principle, and the unattainability of absolute zero is the third law of thermodynamics.
++
++[^v2-i12-matterclock]: Shau-Yu Lan et al., "A Clock Directly Linking Time to a Particle's Mass" (2013), *Science* 339: 554–557. The interpretation of a massive particle as a clock ticking at its Compton frequency is debated; the conjecture built on it here is the author's.

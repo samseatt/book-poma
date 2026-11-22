@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="840" viewBox="0 0 1000 840" role="img" aria-labelledby="title desc">
+<title id="title">At the horizon, the future points inward</title><desc id="desc">Local radial light cones for a nonrotating, uncharged black hole in ingoing Painlevé–Gullstrand coordinates. At radius 2rs one future light direction points outward. At rs the outgoing direction stays on the horizon. At 0.6rs both future radial light directions have decreasing radius. The drawing shows local tangent cones, not extended light trajectories; local observers still measure light at c.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717;font-size:24px} .head{font-size:29px;font-weight:700}.sub{font-size:25px;font-weight:700}.small{font-size:21px}.eq{font-family:Georgia,'Times New Roman',serif;font-size:27px}.muted{fill:#555}</style>
+<rect width="1000" height="840" fill="white"/>
+<text x="40" y="47" class="head" text-anchor="start">At the horizon, the future points inward</text>
+<text x="40" y="87" class="small" text-anchor="start">A nonrotating, uncharged black hole; radial directions only.</text>
+<rect x="48" y="180" width="422" height="390" fill="#f1f1f1" stroke="none" stroke-width="1.5"/>
+<text x="58" y="157" class="sub" text-anchor="start">INSIDE</text>
+<text x="785" y="157" class="sub" text-anchor="start">OUTSIDE</text>
+<path d="M470,175 L470,590" stroke="#222" stroke-width="2.5" fill="none" stroke-dasharray="8 6"/>
+<text x="484" y="207" class="small" text-anchor="start">horizon: r = rₛ</text>
+<path d="M48,573 L944,573" stroke="#222" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="795" y="607" class="small" text-anchor="start">radius r →</text>
+<path d="M68,544 L68,230" stroke="#222" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="82" y="247" class="small" text-anchor="start">time</text>
+<text x="82" y="275" class="small" text-anchor="start">ctPG</text>
+<path d="M326.0,439 L147.30243299860717,361 L303.3024329986072,361Z" stroke="none" stroke-width="0" fill="#ccc"/>
+<path d="M326.0,439 L147.30243299860717,361" stroke="#222" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M326.0,439 L303.3024329986072,361" stroke="#222" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M326.0,439 L260.5465814490947,388.3" stroke="#222" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="326.0" cy="439" r="5" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="326.0" y="480" class="small" text-anchor="middle">0.6 rₛ</text>
+<path d="M470.0,439 L314.0,361 L470.0,361Z" stroke="none" stroke-width="0" fill="#ccc"/>
+<path d="M470.0,439 L314.0,361" stroke="#222" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M470.0,439 L470.0,361" stroke="#222" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M470.0,439 L419.3,388.3" stroke="#222" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="470.0" cy="439" r="5" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="470.0" y="480" class="small" text-anchor="middle">1 rₛ</text>
+<path d="M830.0,439 L696.8456710674493,361 L852.8456710674493,361Z" stroke="none" stroke-width="0" fill="#ccc"/>
+<path d="M830.0,439 L696.8456710674493,361" stroke="#222" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M830.0,439 L852.8456710674493,361" stroke="#222" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M830.0,439 L794.1496861938421,388.3" stroke="#222" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<circle cx="830.0" cy="439" r="5" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="830.0" y="480" class="small" text-anchor="middle">2 rₛ</text>
+<text x="145" y="287" class="small" text-anchor="start">Both future light directions</text>
+<text x="145" y="316" class="small" text-anchor="start">lead to smaller radius.</text>
+<text x="490" y="287" class="small" text-anchor="start">Outgoing light</text>
+<text x="490" y="316" class="small" text-anchor="start">stays on the horizon.</text>
+<text x="773" y="287" class="small" text-anchor="start">Outward is</text>
+<text x="773" y="316" class="small" text-anchor="start">still possible.</text>
+<text x="40" y="657" class="eq" text-anchor="start">dr / d(ctPG) = −√(rₛ/r) ± 1</text>
+<text x="40" y="704" class="small" text-anchor="start">Ingoing Painlevé–Gullstrand coordinates; shaded wedges are local futures.</text>
+<text x="40" y="734" class="small" text-anchor="start">The tilt depends on coordinates. The causal restriction does not:</text>
+<text x="40" y="764" class="small" text-anchor="start">inside this horizon, no future-directed path can increase r.</text>
+<text x="40" y="794" class="small" text-anchor="start">These are tangent cones, not full light paths. Light is locally measured at c.</text>
+</svg>

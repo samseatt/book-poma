@@ -1,0 +1,30 @@
+[
+  {
+    "path": "assets/12-chapter/phase-and-nucleation.svg",
+    "sha256": "82c4c1988292013e93ed6573a36fdf0ad5258086d9b1383d3b1fdb4da75b3fc7",
+    "svg_xml_valid": true,
+    "rendered_preview": "previews/phase-and-nucleation.png",
+    "visual_review": "inspected at 760px after label-clearance revisions"
+  },
+  {
+    "path": "assets/12-interlude/gravity-and-clocks.svg",
+    "sha256": "ba5a72e16d4b64c266671c60457953b35e9d58fd9f2a6ca4b696b82e98e06ac5",
+    "svg_xml_valid": true,
+    "rendered_preview": "previews/gravity-and-clocks.png",
+    "visual_review": "inspected at 760px after label-clearance revisions"
+  },
+  {
+    "path": "assets/12-interlude/horizon-light-cones.svg",
+    "sha256": "d2fe86be344b6ed6af5fa2b1525d99b9bbd9598578ea6f23ac88ed4ffba674ba",
+    "svg_xml_valid": true,
+    "rendered_preview": "previews/horizon-light-cones.png",
+    "visual_review": "inspected at 760px after label-clearance revisions"
+  },
+  {
+    "path": "assets/12-interlude/proper-time-paths.svg",
+    "sha256": "62d45f6b6b8d4014d4c4862280d0e792ea4297fc9878c56d44153a97a45f2f61",
+    "svg_xml_valid": true,
+    "rendered_preview": "previews/proper-time-paths.png",
+    "visual_review": "inspected at 760px after label-clearance revisions"
+  }
+]
