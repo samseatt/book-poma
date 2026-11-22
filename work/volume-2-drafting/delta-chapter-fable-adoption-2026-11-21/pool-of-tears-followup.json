@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-21",
+  "authority": "Author explicitly requested four targeted Fable replacements and updated handoff intake.",
+  "canonical_sha256_before": "8af28c4e09e63c10119b43190879c8b468d5faa5267e5cdb0e27aa786730defc",
+  "canonical_sha256_after": "1fcf18fcbfa190d5ce1034a986fa888e30b499a59c777d63330ce94df80dd055",
+  "edits": [
+    {
+      "label": "Author-requested scene heading",
+      "before": "## Alice, at the Mad Tea-Party: The Storytellers Nobody Elected",
+      "after": "## Alice, in the Pool of Tears: The Storytellers Nobody Elected"
+    },
+    {
+      "label": "Author-requested opening; about retained from Carroll for pool depth",
+      "before": "Alice has left the rabbit hole for the Mad Hatter's tea party, where it is always six o'clock and the guests, rather than wash the cups, simply move round the table to the next clean place. It's a fine picture of this volume's subject: constant motion, no change. It's also a picture of this chapter's. The dirty cups don't go anywhere. \"But what happens when you come to the beginning again?\" Alice asks. \"Suppose we change the subject,\" says the March Hare.[^v2-cd-teaparty]",
+      "after": "Alice has left the rabbit hole, and in this volume she wanders Wonderland's rooms, one to a chapter, each a picture of what its chapter diagnoses. She starts where Carroll's story does, just past the fall. Grown more than nine feet tall, too big for the little door, she cries gallons of tears, until a pool about four inches deep reaches halfway down the hall. Then she shrinks, slips, and is up to her chin in salt water. \"I shall be punished for it now, I suppose,\" she says, \"by being drowned in my own tears!\"[^v2-cd-pool] It's a fine picture of this chapter's subject: a remainder shed at one size, coming back at another, and not to her alone, since the pool soon fills with creatures who fell in too. (In Chapter 12 she'll reach the Mad Hatter's tea party, where it is always six o'clock: constant motion, no change.)"
+    },
+    {
+      "label": "Author-requested closing image",
+      "before": "The tea party's dirty cups are still on the table. Someone could wash them.",
+      "after": "Alice didn't drown. She swam to the bank, and the whole party that had fallen into her tears came ashore behind her."
+    },
+    {
+      "label": "Author-requested footnote key and chapter locator",
+      "before": "[^v2-cd-teaparty]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/ebooks/11) (1865), chapter VII, \"A Mad Tea-Party\";",
+      "after": "[^v2-cd-pool]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/ebooks/11) (1865), chapter II, \"The Pool of Tears\";"
+    }
+  ],
+  "only_deviation_from_supplied_text": "Added about before four inches deep to retain Carroll's approximate measurement.",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/files/11/old/11-h/11-h.htm",
+      "checked": "More than nine feet; gallons of tears; about four inches deep; reaching half down the hall."
+    },
+    {
+      "url": "https://www.gutenberg.org/files/11/old/old/alice30.pdf",
+      "checked": "Chapter II: I shall be punished for it now, I suppose, by being drowned in my own tears!"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/28885/28885-h/28885-h.htm",
+      "checked": "Exact quotation in chapter II; always six o'clock in chapter VII."
+    },
+    {
+      "url": "https://www.gutenberg.org/files/19033/19033-h/19033-h.htm",
+      "checked": "Alice leads and the whole party swims to shore."
+    },
+    {
+      "url": "https://iiif.library.cmu.edu/file/Posner_823_D64A_1866/Posner_823_D64A_1866.pdf",
+      "checked": "1866 scan indexed passage corroborates the party swimming to shore."
+    }
+  ],
+  "access_method": "Indexed primary-source passages after direct Gutenberg reads failed with 503/timeouts.",
+  "preservation": {
+    "alice_argument_and_bob_explanation": true,
+    "all_html_comments": true,
+    "chapter_ending": true,
+    "other_manuscripts": true,
+    "figures": true,
+    "incoming_files": true,
+    "unrelated_author_edit": true
+  },
+  "handoff_source_sha256": "615bcd7ba4504659b2762eaeb673df31000ed953bcfe9e0b41fb088b4dd655ac",
+  "validation": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/delta-chapter.md",
+    "sha256": "1fcf18fcbfa190d5ce1034a986fa888e30b499a59c777d63330ce94df80dd055",
+    "defined_notes": 38,
+    "note_references": 38,
+    "parsed_notes": 38,
+    "html_note_backlinks": 38,
+    "display_equations": 1,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true,
+    "git_diff_check": "passed",
+    "chapter_final_section_verbatim": true
+  }
+}

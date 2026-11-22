@@ -120,7 +120,7 @@ Coda II makes Volume II's background objective visible: the letters J and K arri
 
 The Greek-lettered chapters may now carry an Alice; the Greek-lettered interludes still carry no Bob.
 
-- **Each Greek-lettered Alice also says what Alice and Bob do in that volume.** Chapter Δ's tea-party Alice does this for Volume II: Alice at the Mad Tea-Party in chapters, Bob racing the Red Queen in interludes.
+- **Each Greek-lettered Alice also says what Alice and Bob do in that volume.** Chapter Δ's Alice does this for Volume II: Alice wanders Wonderland's rooms, one Carroll scene per chapter and none repeated (Chapter Δ takes the Pool of Tears; Chapter 12 keeps the Mad Tea-Party), while Bob stays through the looking-glass, racing the Red Queen.
 - **Chapter Φ's Alice (pending):** soft Gödel, soft emergence, or how mathematics comes about; it introduces Volume I's rabbit hole and looking glass.
 - **Chapter Θ's Alice (pending):** the Breadboard as building the world's inverted graph, after Feynman's "What I cannot create, I do not understand"; it introduces Volume III's Alice and Bob.
 - **Spine doc (The Ceremonial Spine) still needs:** this V1→V2 framework recorded, and its "no Alice in Greek-lettered chapters" rule changed to the rule above.

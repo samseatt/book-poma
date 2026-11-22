@@ -73,6 +73,7 @@ Each rung uses the same set of forms, in roughly the same order. The repetition 
 - **Mainstream sections.** Mechanism first. They explain how the thing works before anyone gets a name, and researchers go into footnotes. A name appears in the prose only when it entices or the person is an interlocutor.
 - **Possibility.** The section naming what the rung opens (from Chapter 4 on).
 - **Alice and Bob.** These are the speculative sections, and they always come after the mainstream material they build on. Alice takes the Carbon-side wager and opens on a Wonderland hook; Bob takes the Silicon-side or systems wager and opens on a Looking-Glass hook. Each ends on a twist line and makes predictions that could be checked. Nothing mainstream goes in them.
+- **Volume II's Carroll scenes.** Alice wanders Wonderland, with a different scene for each chapter and no repeated scene: Chapter Δ takes the Pool of Tears, Chapter 12 the Mad Tea-Party. Bob stays in the looking-glass country, racing the Red Queen; he does not need a new scene in every interlude. Later chapter allocations are checked during their own drafting/merge passes.
 - **Upheaval.** The rung's failure mode, the monster the new layer lets loose, which hands its problem to the next rung.
 - **Handoff and closing line.** Each piece ends by passing a question up the ladder. Sam's closing lines are kept exactly as written.
 - **Companions.** Each volume has its own closing pair (Maggie and Alex in Volume I).

@@ -667,7 +667,7 @@ The author calls the Silicon rail's crossings into shared Carbon consequences **
 
 ## Greek-lettered Alice sections and Chapter Δ adoption — 21 November 2026
 
-**B-067 supersedes the earlier blanket prohibition above.** The author now permits Alice in Greek-lettered chapters when it carries a substantive speculative proposal. Chapter Δ's Mad Tea-Party Alice is adopted intact in purpose. No automatic requirement to add Alice to every Greek chapter or Bob to Greek interludes follows. Keep novel inquiry possible in the main seam too.
+**B-067 supersedes the earlier blanket prohibition above.** The author now permits Alice in Greek-lettered chapters when it carries a substantive speculative proposal. Chapter Δ's Alice is adopted intact in purpose; its scene is now the Pool of Tears (author-approved same-day follow-up), with the Mad Tea-Party reserved for Chapter 12. No automatic requirement to add Alice to every Greek chapter or Bob to Greek interludes follows. Keep novel inquiry possible in the main seam too.
 
 Chapter Δ is now the reviewed Fable revision with local factual/reference repairs and a larger, corrected fire/remainder diagram. The three informational singularities, proposed remainder coupling and no-pure-forgetting law remain author wagers; see S039–S040 and the adoption packet. Its personal frame, compassionate suspicion, disconfirmation test and closing survive. No Interlude Δ merge or whole-volume rewrite was performed.
 
@@ -678,3 +678,5 @@ Interlude Δ is now the reviewed, expanded Fable physiology version with nine gr
 ## Volume II discussion handoff filed — 21 November 2026
 
 Before the next V2 rung, read [the reconciled Fable discussion record](handoffs/2026-11-21-volume-ii-decisions/EDITORIAL_INTAKE.md), with its verbatim source and reading audit. V2-017 maps the three consequence arrangements, applied/earned fit, bend/flip and relational Neusphere to the actual 12–22 scope. These are carried-forward ideas and drafting obligations, not completed manuscript changes. Protect their boldness without treating the handoff's taxonomies or fat-tail grades as established results. Preserve the signals' different functions and the full A–Z reveal in Coda III. Several tidy items are already done; protected comments remain. Numbered canon is the adoption baseline, not a reason to discard newer unmerged Fable/Claude work.
+
+**Same-day Carroll allocation update:** V2 Alice uses a different Wonderland scene in each chapter, without repeats. Δ now opens and closes with the Pool of Tears; C12 retains the Mad Tea-Party. Bob's Red Queen frame stays. The updated Fable handoff differs by one line; source history, the ceremonial working document and the adoption record are synchronized. The other chapter allocations await their own merges.

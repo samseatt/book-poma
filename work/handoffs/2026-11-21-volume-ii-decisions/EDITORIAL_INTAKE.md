@@ -91,3 +91,9 @@ Breiger/Simmel, Kramers–Wannier, Yoneda, the tail-domain sources and the North
 **Pending with the appropriate future pass:** rung 12 ownership brief; J/K development and first-reveal choice; later-lens tests of Alice's arrangements; bend/flip and relational-Neusphere development; Coda II synthesis; optional Φ/Θ Alice proposals; named-researcher compression in Δ; Northridge count check before adding a number; the V1 technical-interlude style sweep. Do not initiate that sweep from this intake.
 
 **Unchanged by this filing:** all manuscripts, figures, references, manifest, incoming files, and Sam's existing uncommitted edit to `work/VOLUME_CLOSING_MOVEMENTS.md`.
+
+## Same-day update: distinct Wonderland scenes
+
+Sam supplied a revised handoff and explicitly requested the corresponding Chapter Δ patch. The incoming handoff changes **one line only**: Volume II's Alice visits a different Carroll scene in each chapter, without repeats; Δ takes the Pool of Tears, Chapter 12 keeps the Mad Tea-Party, and Bob retains the Red Queen. The exact revised source replaces the current snapshot; the initial snapshot remains in commit `9b15c9d` and its hash is retained in the source record.
+
+The four authorized Δ changes are now implemented: heading, opening image, closing image and footnote. The substantive conjecture and Bob explanation are unchanged. Carroll's measurement is **about** four inches; that single word is retained in the supplied prose. The ceremonial working document records the scene allocation. Review the remaining chapter choices at their own merges; no whole-volume motif rewrite was performed. This follow-up supersedes the initial intake's no-manuscript-change statement only for this separately authorized patch.

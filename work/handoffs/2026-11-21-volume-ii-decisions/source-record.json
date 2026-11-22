@@ -3,8 +3,8 @@
   "baseline_commit": "682ca8d",
   "source": {
     "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/Volume II Handoff Decisions Carried Forward.md",
-    "sha256": "8d4fb7e82319612420ec08607659a40cb0ef38e9c1c3f6557936f1e255cb3bc7",
-    "bytes": 17489,
+    "sha256": "615bcd7ba4504659b2762eaeb673df31000ed953bcfe9e0b41fb088b4dd655ac",
+    "bytes": 17620,
     "preserved_as": "FABLE_HANDOFF.md"
   },
   "status": "context intake only; implementation pending",
@@ -138,5 +138,21 @@
     }
   ],
   "protected_uncommitted_path": "work/VOLUME_CLOSING_MOVEMENTS.md",
-  "protected_uncommitted_sha256": "1ef6a339bcdeb31f84ec77dd3ca10eb0abf1637ea0d051874f10e9a7fbb2e81c"
+  "protected_uncommitted_sha256": "1ef6a339bcdeb31f84ec77dd3ca10eb0abf1637ea0d051874f10e9a7fbb2e81c",
+  "source_history": [
+    {
+      "revision": "initial intake, preserved in commit 9b15c9d",
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/Volume II Handoff Decisions Carried Forward.md",
+      "sha256": "8d4fb7e82319612420ec08607659a40cb0ef38e9c1c3f6557936f1e255cb3bc7",
+      "bytes": 17489,
+      "preserved_as": "FABLE_HANDOFF.md"
+    }
+  ],
+  "followups": [
+    {
+      "date": "2026-11-21",
+      "change": "One revised line: distinct Wonderland scene per Volume II chapter; Delta Pool of Tears, Chapter 12 Mad Tea-Party; Bob retains Red Queen. Author separately requested and authorized the four corresponding canonical Delta edits.",
+      "verification": "Updated source is otherwise byte-for-byte the initial handoff."
+    }
+  ]
 }

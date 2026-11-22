@@ -39,3 +39,9 @@ The original SVG is preserved as `remainder-account-original.svg`. Its embedded 
 S039–S040 in the speculation ledger hold the substantive research obligations. The broader cross-domain law is not proved by the cited analogues, and no novelty claim has been certified. `SOURCE_AUDIT.md` distinguishes direct passage checks, bibliographic checks and limited access; it does not pretend every cited book was reread in full. No need for an additional author decision blocks this adoption.
 
 No narrative polish pass, whole-book reconciliation, publication, bibliography migration or new speculative section elsewhere was performed. An unrelated author edit to `work/VOLUME_CLOSING_MOVEMENTS.md` was left unmodified and excluded from the commit.
+
+## Same-day author-approved Carroll revision: Pool of Tears
+
+Replaced the Alice heading and the two scene images with Sam's supplied Fable wording. Only additional local adjustment: “a pool **about** four inches deep,” matching Carroll's approximation. The renamed `v2-cd-pool` note identifies chapter II and retains the Looking-Glass half verbatim. The conjecture, explanation of Bob, source comments, figure and chapter closing are unchanged. Chapter 12 keeps the Mad Tea-Party; the working handoff and ceremonial notes now record a distinct Wonderland scene per V2 chapter. This expressly authorizes replacing Alice's previously protected closing image; it does not authorize any other closing rewrite.
+
+See `pool-of-tears-followup.json` for exact edits, primary-text evidence and mechanical validation.
