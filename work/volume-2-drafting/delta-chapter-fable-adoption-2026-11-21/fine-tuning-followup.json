@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "authority": "Author-approved Fable final fine-tuning",
+  "changes": [
+    {
+      "file": "manuscripts/volume-2/delta-chapter.md",
+      "before": "In the reversible microscopic account, what the register forgets is dispersed into its surroundings and their correlations.",
+      "after": "In the reversible microscopic account, what the register forgets is dispersed into its surroundings and their correlations: the forgotten bit leaves the machine and scatters into the room.",
+      "authority": "Author-requested Fable fine-tuning"
+    },
+    {
+      "file": "manuscripts/volume-2/delta-chapter.md",
+      "before": "The fuel balance is input minus burning, decay and removal.",
+      "after": "The fuel balance is fuel added minus fuel burned minus fuel decomposed or removed.",
+      "authority": "Author-requested Fable fine-tuning"
+    },
+    {
+      "file": "manuscripts/volume-2/assets/delta-chapter/remainder-account.svg",
+      "before": "x=\"898\" y=\"269\"",
+      "after": "x=\"878\" y=\"249\"",
+      "authority": "Author-requested Fable fine-tuning"
+    },
+    {
+      "file": "manuscripts/volume-2/assets/delta-chapter/remainder-account.svg",
+      "before": "x=\"898\" y=\"298\"",
+      "after": "x=\"878\" y=\"278\"",
+      "authority": "Author-requested Fable fine-tuning"
+    },
+    {
+      "file": "manuscripts/volume-2/assets/delta-chapter/remainder-account.svg",
+      "before": "H990 V312",
+      "after": "H985 V312",
+      "authority": "Author-requested Fable fine-tuning"
+    },
+    {
+      "file": "manuscripts/volume-2/assets/delta-chapter/remainder-account.svg",
+      "before": "dS/dt = input − burning − decay − removal",
+      "after": "dS/dt = fuel added − fuel burned − fuel decomposed or removed",
+      "authority": "Author-requested Fable fine-tuning"
+    }
+  ],
+  "scope": "Landauer image restored verbatim within the existing reversible-microscopic framing; the note still distinguishes heat from a readable copy. Equation uses the manuscript's exact terms. Label moved up and left; connector moved inward.",
+  "before_sha256": {
+    "manuscripts/volume-2/delta-chapter.md": "68a9778c1b672367611423d189a6dcaeba64e5da98d5008d6af980930027eabf",
+    "manuscripts/volume-2/assets/delta-chapter/remainder-account.svg": "507bf68f94302ca099d7f478e33c5da6f76f22569d53ec8e2ee49a67cfe40443"
+  },
+  "after_sha256": {
+    "manuscripts/volume-2/delta-chapter.md": "8af28c4e09e63c10119b43190879c8b468d5faa5267e5cdb0e27aa786730defc",
+    "manuscripts/volume-2/assets/delta-chapter/remainder-account.svg": "e191b619f059caca88f5d895e1c455b09dd26bf6489a90d1fea763c13c025bac"
+  },
+  "visual_review": "Quick Look render inspected at 700px reading width; equation fits and the burn label clears both the arrowhead and connector.",
+  "validation": {
+    "passed": true,
+    "notes_resolved": 38,
+    "bookwide_note_collisions": 0,
+    "assets_resolve": true,
+    "svg_xml_valid": true,
+    "git_diff_check": "passed",
+    "render_visually_checked": true
+  }
+}

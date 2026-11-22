@@ -36,9 +36,9 @@
   <text x="695" y="347" text-anchor="middle" class="head">Fuel stock</text>
   <text x="695" y="389" text-anchor="middle" font-style="italic" class="head">S</text>
   <path class="flow" d="M820 330 H975"/>
-  <text x="898" y="269" text-anchor="middle">Small /</text>
-  <text x="898" y="298" text-anchor="middle">managed burns</text>
-  <path d="M355 245 H440 V95 H990 V312 H900 V322" fill="none" stroke="#222" stroke-width="2.5"/>
+  <text x="878" y="249" text-anchor="middle">Small /</text>
+  <text x="878" y="278" text-anchor="middle">managed burns</text>
+  <path d="M355 245 H440 V95 H985 V312 H900 V322" fill="none" stroke="#222" stroke-width="2.5"/>
   <path d="M890 320 L910 340 M910 320 L890 340" stroke="#222" stroke-width="3.5"/>
   <path class="flow" d="M820 390 H975"/>
   <text x="898" y="441" text-anchor="middle">Large fires,</text>
@@ -62,6 +62,6 @@
   <text x="478" y="447" text-anchor="middle">the rule</text>
   <text x="478" y="480" text-anchor="middle" font-style="italic">if heard</text>
 
-  <text x="500" y="741" text-anchor="middle">dS/dt = input − burning − decay − removal</text>
+  <text x="500" y="741" text-anchor="middle">dS/dt = fuel added − fuel burned − fuel decomposed or removed</text>
   <text x="500" y="790" text-anchor="middle">Thick arrows: fuel flows. Thin arrows: causal links.</text>
 </svg>
