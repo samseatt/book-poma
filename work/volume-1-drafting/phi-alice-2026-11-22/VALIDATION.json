@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-22",
+  "checker": "work/editorial-tools/check_manuscript.py (Pandoc JSON and HTML)",
+  "reports": [
+    {
+      "path": "manuscripts/volume-1/phi-chapter.md",
+      "defined_notes": 28,
+      "note_references": 28,
+      "parsed_notes": 28,
+      "html_note_backlinks": 28,
+      "display_equations": 0,
+      "errors": [],
+      "passed": true,
+      "sha256": "c566603b666e5b63737e930a08438767cd992b773a9f2abb5cebde9d099c1e9b",
+      "preexisting_note_order_warning": true,
+      "all_prior_comments_preserved": true,
+      "prior_comment_count": 17,
+      "all_prior_image_links_preserved": true,
+      "prior_image_link_count": 2,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; this warning predates the edit."
+      ]
+    },
+    {
+      "path": "manuscripts/volume-1/01-chapter.md",
+      "defined_notes": 75,
+      "note_references": 76,
+      "parsed_notes": 76,
+      "html_note_backlinks": 76,
+      "display_equations": 18,
+      "errors": [],
+      "passed": true,
+      "sha256": "c15d69c3dee2ad8663bbc11125dd5af699cce9effc89c47b8e64d21d440aeb6b",
+      "preexisting_note_order_warning": true,
+      "all_prior_comments_preserved": true,
+      "prior_comment_count": 59,
+      "all_prior_image_links_preserved": true,
+      "prior_image_link_count": 3,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; this warning predates the edit."
+      ]
+    }
+  ],
+  "interlude_phi_unchanged": true,
+  "unrelated_author_edit_untouched": true,
+  "diff_check_passed": true,
+  "new_section_exact_closing_preserved": true,
+  "passed": true
+}

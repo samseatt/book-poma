@@ -1,0 +1,46 @@
+diff --git a/manuscripts/volume-1/01-chapter.md b/manuscripts/volume-1/01-chapter.md
+index b9b274e..f23ce44 100644
+--- a/manuscripts/volume-1/01-chapter.md
++++ b/manuscripts/volume-1/01-chapter.md
+@@ -117,0 +118,6 @@ Alice followed a rabbit with a pocket watch, and the hole dipped so suddenly tha
++<!-- AI draft, 2026-11-22: continue Φ's question without changing these three conjectures. -->
++
++In Φ, Alice asked where the rules come from. Here she wants to know what they might be rules *of*.
++
++<!-- End AI draft 2026-11-22. -->
++
+@@ -255 +261 @@ Consistency even dictates who feels the force. In the Ω⁻'s own year, Steven W
+-And here I part company with Plato. Φ wondered whether the laws and the mathematics we describe the universe with might be things it produced, as a river produces its own banks. I think so. If mathematics were a set of perfect forms the universe has to run on, the fit between equations and bubble tracks would be the miracle Wigner himself once called it. If math is what a uniform enough patch gives off, the fit is no miracle at all. There are places where you can watch the banks form. Low-energy electron excitations in graphene obey a Dirac-like equation, with their own characteristic speed. The carbon lattice and electron hopping produce a law no isolated carbon atom possesses.[^v1-c1-universality] The details of a crowd can wash out while a few simple forms survive. Even counting needs interchangeable things to count, and the electron field is where nature gets them. Logic, the bare ban on contradiction, I'll grant comes with possibility itself. The rest (number, geometry, calculus) may be local produce: not the mathematical universe so much as the universe's math.
++And here I part company with Plato. <!-- AI draft, 2026-11-22: callback to the new Chapter Φ Alice. -->Φ's Alice asked whether<!-- End AI draft 2026-11-22. --> the laws and the mathematics we describe the universe with might be things it produced, as a river produces its own banks. I think so. If mathematics were a set of perfect forms the universe has to run on, the fit between equations and bubble tracks would be the miracle Wigner himself once called it. If math is what a uniform enough patch gives off, the fit is no miracle at all. There are places where you can watch the banks form. Low-energy electron excitations in graphene obey a Dirac-like equation, with their own characteristic speed. The carbon lattice and electron hopping produce a law no isolated carbon atom possesses.[^v1-c1-universality] The details of a crowd can wash out while a few simple forms survive. Even counting needs interchangeable things to count, and the electron field is where nature gets them. Logic, the bare ban on contradiction, I'll grant comes with possibility itself. The rest (number, geometry, calculus) may be local produce: not the mathematical universe so much as the universe's math.
+diff --git a/manuscripts/volume-1/phi-chapter.md b/manuscripts/volume-1/phi-chapter.md
+index f562d03..8e23e48 100644
+--- a/manuscripts/volume-1/phi-chapter.md
++++ b/manuscripts/volume-1/phi-chapter.md
+@@ -176,0 +177,20 @@ I won't settle that here. A definition is not a cosmological event, and Φ's bus
++## Alice, Down the Rabbit Hole: The Rules Nobody Wrote
++
++<!-- AI draft, 2026-11-22: author-requested compact Alice; mathematics and a world as a joint emergence, with a smaller-world research challenge. -->
++
++At the trial in Wonderland, the King announces Rule Forty-two, requiring anyone more than a mile high to leave the court. Alice says he has just invented it. He calls it the oldest rule in the book. "Then it ought to be Number One," she says.[^v1-phi-c-alice-rules] The King shuts his notebook. A useful person to have around when someone is explaining the foundations of everything.
++
++I'll borrow her for this book's more adventurous proposals, following a thought down the rabbit hole to see where it goes. Bob takes the looking-glass in the interludes. These inquiries can change as we go; the reader is welcome to push.
++
++My first wager is that mathematics may be something a world produces along with its order. Suppose a world takes a cheap route: instead of specifying every event afresh, it gets a great deal out of a few repeatable relationships. *This, again* supplies sameness; stable differences give it something to relate. From inside, we learn to describe those relationships as mathematics. Repetition gives arithmetic a foothold; persistent relations give geometry one. The universe wouldn't need to consult either before becoming regular enough for them to apply.
++
++I suspect the regularity and the reality come together. Relationships sustain one another, and what they sustain becomes a world to whatever can register it. Mathematics would be the account of that mutual consistency from within. Eventually a creature made of those relationships learns to write equations about them. The fit between the creature, its mathematics and its world would have a common ancestry. We would be asking the world how it works with an instrument it had grown for the purpose (our purpose, anyway).
++
++Proof would still tell us what follows from stated assumptions. It wouldn't settle whether those assumptions were the universe's building instructions. The difficult part is saying what *cheap* means before we have chosen a mathematics to measure it with. Chapter 1 will try a way of counting; whether the count explains why there is a world remains a wager.
++
++We might start smaller. An arranged patch of matter could be a little universe for processes confined to it, with its own regularities and a mathematics to match. It would inherit our physics, of course. But it might still show us how a world acquires rules its inhabitants would take for granted.
++
++If worlds make their own mathematics, could we catch a little world doing it?
++
++<!-- End AI draft 2026-11-22. -->
++
+@@ -252,0 +273,6 @@ Now let us see what else was.
++<!-- AI draft, 2026-11-22: source for Alice's Rule Forty-two exchange. -->
++
++[^v1-phi-c-alice-rules]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/files/11/11-h/11-h.htm) (1865), chapter XII, “Alice's Evidence.” The King announces Rule Forty-two; Alice challenges its age and numbering. The inquiry into mathematics is mine.
++
++<!-- End AI draft 2026-11-22. -->
++

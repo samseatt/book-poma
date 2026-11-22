@@ -174,6 +174,26 @@ That is the spectator problem again, and it is the same shape as Gödel's. We ca
 
 I won't settle that here. A definition is not a cosmological event, and Φ's business is the ground of our claims, not the ground under our feet. But Chapter 1 will take the question up, and it will start from exactly where this ladder leaves us: inside, with nothing to stand on except possibility.
 
+## Alice, Down the Rabbit Hole: The Rules Nobody Wrote
+
+<!-- AI draft, 2026-11-22: author-requested compact Alice; mathematics and a world as a joint emergence, with a smaller-world research challenge. -->
+
+At the trial in Wonderland, the King announces Rule Forty-two, requiring anyone more than a mile high to leave the court. Alice says he has just invented it. He calls it the oldest rule in the book. "Then it ought to be Number One," she says.[^v1-phi-c-alice-rules] The King shuts his notebook. A useful person to have around when someone is explaining the foundations of everything.
+
+I'll borrow her for this book's more adventurous proposals, following a thought down the rabbit hole to see where it goes. Bob takes the looking-glass in the interludes. These inquiries can change as we go; the reader is welcome to push.
+
+My first wager is that mathematics may be something a world produces along with its order. Suppose a world takes a cheap route: instead of specifying every event afresh, it gets a great deal out of a few repeatable relationships. *This, again* supplies sameness; stable differences give it something to relate. From inside, we learn to describe those relationships as mathematics. Repetition gives arithmetic a foothold; persistent relations give geometry one. The universe wouldn't need to consult either before becoming regular enough for them to apply.
+
+I suspect the regularity and the reality come together. Relationships sustain one another, and what they sustain becomes a world to whatever can register it. Mathematics would be the account of that mutual consistency from within. Eventually a creature made of those relationships learns to write equations about them. The fit between the creature, its mathematics and its world would have a common ancestry. We would be asking the world how it works with an instrument it had grown for the purpose (our purpose, anyway).
+
+Proof would still tell us what follows from stated assumptions. It wouldn't settle whether those assumptions were the universe's building instructions. The difficult part is saying what *cheap* means before we have chosen a mathematics to measure it with. Chapter 1 will try a way of counting; whether the count explains why there is a world remains a wager.
+
+We might start smaller. An arranged patch of matter could be a little universe for processes confined to it, with its own regularities and a mathematics to match. It would inherit our physics, of course. But it might still show us how a world acquires rules its inhabitants would take for granted.
+
+If worlds make their own mathematics, could we catch a little world doing it?
+
+<!-- End AI draft 2026-11-22. -->
+
 ## On the Order of the Arrows
 
 If the eleven archers that follow look suspiciously well behaved, I should confess that they didn't begin as a clean diagram. They began as moves: countries, homes, schools, occupations, kinds of certainty. Only later did I notice how one domain after another kept being dragged into the foreground, like a reluctant syllabus written in my passport stamps.
@@ -249,6 +269,12 @@ Now let us see what else was.
 [^v1-phi-c-hawking]: Stephen Hawking, [“The Beginning of Time”](https://www.hawking.org.uk/in-words/lectures/the-beginning-of-time) (1996), concluding discussion of the Hartle–Hawking no-boundary proposal and the North Pole analogy. This is a model-dependent illustration, not proof that every cosmology excludes earlier time.
 
 [^v1-phi-c-leibniz]: Gottfried Wilhelm Leibniz, [“Principles of Nature and Grace, Based on Reason”](https://www.earlymoderntexts.com/assets/pdfs/leibniz1714a.pdf) (1714), §7, in Jonathan Bennett’s modernized translation. The ladder and the inversion of nothing as a default are the author’s.
+
+<!-- AI draft, 2026-11-22: source for Alice's Rule Forty-two exchange. -->
+
+[^v1-phi-c-alice-rules]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/files/11/11-h/11-h.htm) (1865), chapter XII, “Alice's Evidence.” The King announces Rule Forty-two; Alice challenges its age and numbering. The inquiry into mathematics is mine.
+
+<!-- End AI draft 2026-11-22. -->
 
 [^v1-phi-c-companions]: Royal Society of Chemistry, [“Magnesium”](https://periodic-table.rsc.org/element/12/magnesium) and [“Aluminium”](https://periodic-table.rsc.org/element/13/aluminium), name histories; Douglas Harper, _Online Etymology Dictionary_, [“Margaret”](https://www.etymonline.com/word/Margaret) and [“Alexander”](https://www.etymonline.com/word/Alexander) (accessed 15 October 2026). The human-name associations are wordplay, distinct from the elements’ etymologies.
 
