@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-21",
+  "baseline_commit": "682ca8d",
+  "source": {
+    "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/Volume II Handoff Decisions Carried Forward.md",
+    "sha256": "8d4fb7e82319612420ec08607659a40cb0ef38e9c1c3f6557936f1e255cb3bc7",
+    "bytes": 17489,
+    "preserved_as": "FABLE_HANDOFF.md"
+  },
+  "status": "context intake only; implementation pending",
+  "review_scope": "Read full supplied handoff; checked V2 index, latest opportunity signals, selected canonical and planning passages, all numbered V2 chapter/interlude heading inventories. Not a full reread or external verification of V2.",
+  "read_sources": [
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/front-matter/index.md",
+      "scope": "Volume II descriptions",
+      "sha256_at_intake": "24ed4aee9db583ba10d61f0e6c0ec9c22e73ef2f3e14eb2de4350d99184e9375"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/work/ceremony/The Ceremonial Spine of The Path of Many Arrows.md",
+      "scope": "ceremonial rules and J/K/Gate placement",
+      "sha256_at_intake": "231ccdbfa15170a263be86600373bdc095ca953b2463020a99b9b17f99b4da7f"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/work/VOLUME_CLOSING_MOVEMENTS.md",
+      "scope": "headings and current signal inventory; existing author edit preserved",
+      "sha256_at_intake": "1ef6a339bcdeb31f84ec77dd3ca10eb0abf1637ea0d051874f10e9a7fbb2e81c"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/work/volume-closing-movements-sources.json",
+      "scope": "source selection register",
+      "sha256_at_intake": "b3af86bda9712a736aef8f201afc7e0ab2d76813f60910f10b85e5700535626b"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/work/VOLUME_III_DEPENDENCIES_AND_THETA_FOUNDATIONS.md",
+      "scope": "scope/dependency headings and mapping",
+      "sha256_at_intake": "de60a36075c0222f789cd87733b9f59b7acce3a1b9469e79c298348922519256"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/work/handoffs/2026-11-06-neuverse-and-tiers-comprehensive-background.md",
+      "scope": "folds/expression/chaperones passages",
+      "sha256_at_intake": "315e55a0286067b1f2081d95bee5be9e4f450b29ae727013f6c01adb1076e395"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/delta-chapter.md",
+      "scope": "remainder, fit, coupling and source-note continuity",
+      "sha256_at_intake": "8af28c4e09e63c10119b43190879c8b468d5faa5267e5cdb0e27aa786730defc"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/delta-interlude.md",
+      "scope": "B4 bridge and related mechanism/voice continuity",
+      "sha256_at_intake": "989c9c0b5bb448867dbcf4bc526189602fc1756f97ada2ac89b656c0c3ebac14"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/coda.md",
+      "scope": "chronology and present reveal content",
+      "sha256_at_intake": "a1936caca8b2c609e0ae840f202b243f390320bf1afdcd3b1f3347e408bdc2e7"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/work/journal/volume-2.md",
+      "scope": "existing decisions and completed work",
+      "sha256_at_intake": "a8fc7081e8cde3d5a916cbe355c769013ffbda5b7e16aebce8de4244dd23d8b1"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/work/journal/book.md",
+      "scope": "recent standing decisions",
+      "sha256_at_intake": "4bc47ca4213e9d42f070aa8ce00ecb3e6108cc37a0857026d3d87963701a9bdd"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/work/EDITORIAL_CONTEXT.md",
+      "scope": "standing editorial context",
+      "sha256_at_intake": "b34f8dc4914ad8985a54a46aa09d635b1ba26e57ec01eae5ba2687affac65deb"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-12.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "aa48cfa592e184b5a73bc7df1981d92b0308e1bf0209fac1d179297e0293ffc6",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-13.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "b9e36e982a9776eed73527388157d7aba0a798dbd86a038e4e5d1d832a99bf7e",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-14.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "0b0254a7dc5755b75f5438c59f57e91cf08b871f28c716d76fb650b790e38acd",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-15.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "4e0f9cd34d7b23c65930d09080cb839d09af6227315559f66eb15ae53b8b0d18",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-16.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "97122594b2e3a04b032851d252a35f6a3c280f268ff4cf1d1e76a77b5f18995f",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-17.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "d04e47a313d7855135b72d213f15238a0688f4c1575983c3f1bbd0be90b56af3",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-18.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "27bf32501c823ece3a4365c0b894ecb672438bda51443a11efe016cab115a18c",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-19.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "44e7523c3a78644db75f776d74a2ef5fa4dc4d963b57d16034ca3fd36e64f864",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-20.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "d41c37a672681135a2e211e8c87cb243c738da66da7ecfc162119e849552ef9a",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-21.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "4d0e77b387bae2d98798ac3d0211171d3cadf031594b775ca14385ee934c497b",
+      "status": "incoming, not adopted"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-22.md",
+      "scope": "complete opportunity-signal passage; selected overlap passages for chapters 12–14",
+      "sha256_at_intake": "5fa20580e963ce60b7c900a4d94b64c6de443809fbad884f9e30a948f0d84e2d",
+      "status": "incoming, not adopted"
+    }
+  ],
+  "protected_uncommitted_path": "work/VOLUME_CLOSING_MOVEMENTS.md",
+  "protected_uncommitted_sha256": "1ef6a339bcdeb31f84ec77dd3ca10eb0abf1637ea0d051874f10e9a7fbb2e81c"
+}

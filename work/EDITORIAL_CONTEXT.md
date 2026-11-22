@@ -674,3 +674,7 @@ Chapter Δ is now the reviewed Fable revision with local factual/reference repai
 ## Interlude Δ and biology-first reconstruction — 21 November 2026
 
 Interlude Δ is now the reviewed, expanded Fable physiology version with nine grayscale mechanism diagrams and a source-audited B4 caseboard. Follow B-068: start with coupled biology on a scratchpad, not conventional diagnostic/protocol compliance as an arbiter. The author's alternative readings remain proposals where the necessary patient measurements are absent. The full records-based reconstruction is optional future VitalEdge work and may inform a later Body rewrite; it is not claimed complete and does not block this merge. See V2-016 and S041 for scope and open evidence.
+
+## Volume II discussion handoff filed — 21 November 2026
+
+Before the next V2 rung, read [the reconciled Fable discussion record](handoffs/2026-11-21-volume-ii-decisions/EDITORIAL_INTAKE.md), with its verbatim source and reading audit. V2-017 maps the three consequence arrangements, applied/earned fit, bend/flip and relational Neusphere to the actual 12–22 scope. These are carried-forward ideas and drafting obligations, not completed manuscript changes. Protect their boldness without treating the handoff's taxonomies or fat-tail grades as established results. Preserve the signals' different functions and the full A–Z reveal in Coda III. Several tidy items are already done; protected comments remain. Numbered canon is the adoption baseline, not a reason to discard newer unmerged Fable/Claude work.
