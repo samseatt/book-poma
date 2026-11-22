@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "B/D-authorized",
+    "before": "One can see how the wrong model might quietly begin loading in a physician's head:",
+    "after": "I feared a model might quietly be loading in the physician's head:",
+    "reason": "Keep memoir fear without claiming access to physician intent"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "My father's admissions serve here not because he was uniquely mismanaged, though there was enough of that to keep the family occupied, but because, over a few years, they exposed a sequence of distinct failure modes: a heart attack nearly treated as death; a liver episode read through the wrong organ's story; an electrolyte crisis whose diabetes label, I believed, left too much unexplained; repeated episodes of congestion from the right side of the heart, misnamed while fluid accumulated by the tens of pounds; and finally, when the right explanation arrived, a machine that overshot the body and called the damage a new baseline.",
+    "after": "My father's admissions put those two machines in the same room: a heart with a slowing rhythm, a liver episode, a glucose crisis, recurrent fluid overload, and finally a weight on a board that disagreed with the weight in his diary. Each episode offers more than one possible account. The events I witnessed and the explanations I was given sent me looking at the biology behind them.",
+    "reason": "Replace introductory causal verdicts with observations and competing explanations; retain preceding machine description"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "### The opening indictment: October 2022",
+    "after": "### Opening the case: October 2022",
+    "reason": "Caseboard supplies evidence and possibilities rather than delivering an indictment"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "Looking back at those images, I find the congestion far easier to believe.",
+    "after": "Looking back at those images, I wanted the venous explanation examined alongside the stone.",
+    "reason": "Keep both candidate explanations available"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "As a clue, the episode was invaluable. It showed how readily the machine reaches for the nearest tidy noun, a stone, when a more distributed explanation would require someone to think in pressures, venous return and coupled organs. The old medicine likes organ stories with single villains. The old body had stopped cooperating with them.",
+    "after": "As a clue, the episode was invaluable. A stone offers a tidy account; congestion asks someone to follow pressures, venous return and coupled organs. Either account has to answer to the findings. The old body had stopped offering simple stories.",
+    "reason": "Mechanism contrast rather than a conclusion that the unreviewed differential was wrong"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "This is where the prosecutor rises from his chair. What I feared was that the machine had institutionalized an incomplete explanation. An electrolyte and stress-driven crisis had acquired a disease identity, and the treatment followed the label.",
+    "after": "The crisis acquired a disease identity, and the treatment followed the label. My question was what that identity retained of the electrolyte disturbance, the stress response and the body that had to live with the treatment.",
+    "reason": "Keep the label question without asserting the cause of the glucose crisis"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "I came to suspect a loop the machine never saw.",
+    "after": "I came to suspect a loop I never heard discussed.",
+    "reason": "Report the author’s experience without claiming what no clinician considered"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "It strengthened my suspicion that the noun had outrun the mechanism, which is one of medicine's favorite sports.",
+    "after": "Had the noun outrun the mechanism, one of medicine's favorite sports? The change deserved an explanation.",
+    "reason": "Keep voice and open inquiry rather than making withdrawal an adjudication"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "A label had stepped forward, and once again, the wrong noun acquired privileges.",
+    "after": "A label had stepped forward, and once again, a noun acquired privileges.",
+    "reason": "Later respirologist’s reported judgment remains; narrator need not independently certify it"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "The physiology explains why the lungs looked guilty.",
+    "after": "The physiology offers another reason the lungs could look guilty.",
+    "reason": "Mechanism as competing account"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "Each person in the chain could pass the hot potato along, and the machine let them, because nothing in its rules said otherwise.",
+    "after": "The hot potato kept moving. My request to reconcile the two weights remained unanswered.",
+    "reason": "Retain witnessed interface failure without inventing the contents of hospital rules"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "Each is a dimensionality reduction with an error hiding inside the arithmetic.",
+    "after": "Each is a dimensionality reduction that can hide an error inside the arithmetic.",
+    "reason": "Compression is not necessarily error; keep the systems question"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "That's the prosecutor's case for the Body. The indictment isn't that modern medicine knows too little. At the molecular level, it knows far too much to keep making these higher-order mistakes so casually. The indictment is that its institutional grammar still belongs to an older era, one that thinks in disease nouns, specialty silos, single thresholds and protocol steps, while the patient before it is a partly observed, many-looped control system whose visible numbers are only shadows cast by deeper mechanisms.",
+    "after": "That is the Body on the caseboard: a partly observed, many-looped system, and another system trying to make decisions about it. A disease noun, a threshold or a protocol can preserve something useful and leave something consequential out. Which did it do here, and what would let us tell? The chapters ahead can work on those questions. Here, the machinery and the unresolved possibilities need to remain visible.",
+    "reason": "Author direction: case can support either interpretation; numbered chapters develop systems lessons"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "On March 11, 2026, came the last blow of this volume's frame, and it drained what reserve he had left.",
+    "after": "On March 11, 2026, came the last blow of this volume's frame, and I feared he had little reserve left.",
+    "reason": "Keep ceremony and emotional observation without a settled causal mechanism"
+  },
+  {
+    "kind": "B/D-authorized",
+    "before": "How much better might his life have been if even one of these layers had worked a little more honestly?",
+    "after": "How much might have changed if these possibilities had been made answerable?",
+    "reason": "Frame the closing questions as inquiry rather than an accusation of bad faith"
+  }
+]

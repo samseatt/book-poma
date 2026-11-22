@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+<title id="title">The loop I came to suspect</title><desc id="desc">The author’s proposed loop, not an established diagnosis in his father. A glucose label may sustain a regimen containing an SGLT2 inhibitor. Urinary glucose loss is established; net energy deficit, muscle loss and higher measured glucose are conditional. A separate inhibitory arrow shows the drug’s direct glucose-lowering effect.</desc>
+<!-- Original Codex schematic, 2026-11-21. Mechanism illustration, not a patient record or clinical recommendation. -->
+<defs><marker id="cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9" fill="none" stroke="#222" stroke-width="1.5"/></marker>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111}.head{font-size:28px;font-weight:700}.small{font-size:22px}.box{fill:#f4f4f4;stroke:#222;stroke-width:2}.flow{fill:none;stroke:#222;stroke-width:5;marker-end:url(#flow)}.cause{fill:none;stroke:#222;stroke-width:2.5;marker-end:url(#cause)}.hyp{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 6;marker-end:url(#cause)}</style></defs>
+<rect width="1000" height="1000" fill="white"/>
+<text x="35" y="43" text-anchor="start" class="head" >The loop I came to suspect</text>
+<rect x="30" y="95" width="940" height="735" rx="10" fill="none" stroke="#777" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="500" y="133" text-anchor="middle" class="small" >THE MACHINE: RECORDS, TARGETS, RENEWALS, REVIEW</text>
+<rect x="80" y="180" width="300" height="95" rx="8" class="box" />
+<text x="230.0" y="220.5" text-anchor="middle" class="" >Glucose label</text>
+<text x="230.0" y="250.5" text-anchor="middle" class="" >regimen renewed</text>
+<rect x="620" y="180" width="300" height="95" rx="8" class="box" />
+<text x="770.0" y="220.5" text-anchor="middle" class="" >SGLT2 inhibition</text>
+<text x="770.0" y="250.5" text-anchor="middle" class="" >urinary glucose loss</text>
+<path d="M380 225 H610" class="cause"/>
+<text x="500" y="207" text-anchor="middle" class="small" >may sustain</text>
+<rect x="620" y="500" width="300" height="125" rx="8" class="box" />
+<text x="770.0" y="540.5" text-anchor="middle" class="small" >If intake falls short:</text>
+<text x="770.0" y="570.5" text-anchor="middle" class="small" >net energy deficit</text>
+<text x="770.0" y="600.5" text-anchor="middle" class="small" >and loss of reserve</text>
+<path d="M770 275 V490" class="hyp"/>
+<text x="785" y="411" text-anchor="start" class="small" >conditional</text>
+<rect x="80" y="500" width="300" height="125" rx="8" class="box" />
+<text x="230.0" y="540.5" text-anchor="middle" class="small" >Muscle loss?</text>
+<text x="230.0" y="570.5" text-anchor="middle" class="small" >Less glucose disposal;</text>
+<text x="230.0" y="600.5" text-anchor="middle" class="small" >resistance may add to it</text>
+<path d="M620 555 H390" class="hyp"/>
+<rect x="80" y="350" width="300" height="70" rx="8" class="box" />
+<text x="230.0" y="393.0" text-anchor="middle" class="small" >Higher glucose reading?</text>
+<path d="M230 500 V430" class="hyp"/>
+<path d="M230 350 V285" class="hyp"/>
+<text x="257" y="318" text-anchor="start" class="small" >reinforces?</text>
+<path d="M920 225 H945 V755 H450 V385 H390" class="cause"/>
+<text x="420" y="368" text-anchor="start" class="head" >−</text>
+<text x="660" y="720" text-anchor="middle" class="small" >Direct glucose-lowering effect</text>
+<text x="660" y="750" text-anchor="middle" class="small" >opposes the loop.</text>
+<text x="250" y="692" text-anchor="middle" class="small" >R?  A possible reinforcing loop.</text>
+<text x="40" y="871" text-anchor="start" class="small" >Solid arrows: prescribing link / established drug effect.</text>
+<text x="40" y="906" text-anchor="start" class="small" >Dashed arrows: conditional links, not findings about this patient.</text>
+<text x="40" y="955" text-anchor="start" class="small" >Illness, intake, inactivity and congestion can also change reserve.</text>
+</svg>

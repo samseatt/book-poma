@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="756" viewBox="0 0 1000 1080" role="img" aria-labelledby="title desc">
+<title id="title">The nephron: one tube, several doors</title><desc id="desc">A schematic map follows filtrate from the glomerulus through the proximal tubule, descending and thick ascending limbs, distal convoluted tubule and collecting duct. Drug targets are placed at each segment. Macula densa cells sense salt; neighboring juxtaglomerular cells release renin. Percentages are approximate shares of filtered sodium, not guaranteed drug-induced losses.</desc>
+<!-- Original Codex schematic, 2026-11-21. Mechanism illustration, not a patient record or clinical recommendation. -->
+<defs><marker id="cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9" fill="none" stroke="#222" stroke-width="1.5"/></marker>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111}.head{font-size:28px;font-weight:700}.small{font-size:22px}.box{fill:#f4f4f4;stroke:#222;stroke-width:2}.flow{fill:none;stroke:#222;stroke-width:5;marker-end:url(#flow)}.cause{fill:none;stroke:#222;stroke-width:2.5;marker-end:url(#cause)}.hyp{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 6;marker-end:url(#cause)}</style></defs>
+<rect width="1000" height="1080" fill="white"/>
+<text x="35" y="43" text-anchor="start" class="head" >The nephron: one tube, several doors</text>
+<text x="35" y="82" text-anchor="start" class="small" >Schematic pathway; proportions vary with the body’s needs.</text>
+<rect x="55" y="125" width="260" height="90" rx="8" class="box" />
+<text x="185.0" y="163.0" text-anchor="middle" class="" >Glomerulus</text>
+<text x="185.0" y="193.0" text-anchor="middle" class="" >filters plasma</text>
+<text x="205" y="250" text-anchor="start" class="small" >filtrate</text>
+<path d="M185 215 V275" class="flow"/>
+<rect x="55" y="285" width="350" height="110" rx="8" class="box" />
+<text x="230.0" y="333.0" text-anchor="middle" class="" >Proximal tubule  ≈65%</text>
+<text x="230.0" y="363.0" text-anchor="middle" class="" >SGLT2: Na⁺ + glucose</text>
+<text x="75" y="435" text-anchor="start" class="small" >SGLT2 inhibitors block uptake.</text>
+<text x="75" y="466" text-anchor="start" class="small" >Furosemide is secreted here;</text>
+<text x="75" y="496" text-anchor="start" class="small" >it acts farther along the tube.</text>
+<path d="M185 395 V412 H35 V550 H185 V570" class="flow"/>
+<rect x="55" y="580" width="300" height="85" rx="8" class="box" />
+<text x="205.0" y="615.5" text-anchor="middle" class="" >Descending limb</text>
+<text x="205.0" y="645.5" text-anchor="middle" class="" >water can leave</text>
+<path d="M205 665 V720 Q205 765 250 765 H445 Q485 765 485 720 V695" class="flow"/>
+<text x="345" y="809" text-anchor="middle" class="small" >Loop of Henle</text>
+<rect x="380" y="535" width="280" height="150" rx="8" class="box" />
+<text x="520.0" y="573.0" text-anchor="middle" class="small" >Thick ascending limb</text>
+<text x="520.0" y="603.0" text-anchor="middle" class="small" >≈25%: NKCC2; ROMK</text>
+<text x="520.0" y="633.0" text-anchor="middle" class="small" >Furosemide</text>
+<text x="520.0" y="663.0" text-anchor="middle" class="small" >blocks NKCC2.</text>
+<path d="M515 535 V400" class="flow"/>
+<rect x="415" y="305" width="250" height="85" rx="8" class="box" />
+<text x="540.0" y="340.5" text-anchor="middle" class="" >Macula densa</text>
+<text x="540.0" y="370.5" text-anchor="middle" class="" >senses NaCl</text>
+<rect x="405" y="140" width="260" height="95" rx="8" class="box" />
+<text x="535.0" y="180.5" text-anchor="middle" class="" >Juxtaglomerular</text>
+<text x="535.0" y="210.5" text-anchor="middle" class="" >cells release renin</text>
+<path d="M490 305 V245" class="cause"/>
+<text x="685" y="166" text-anchor="start" class="small" >β₁-blockers reduce</text>
+<text x="685" y="196" text-anchor="start" class="small" >renin release.</text>
+<path d="M315 168 H405" fill="none" stroke="#777" stroke-width="6"/>
+<text x="350" y="120" text-anchor="middle" class="small" >arteriole</text>
+<path d="M665 347 H725" class="flow"/>
+<rect x="735" y="300" width="230" height="180" rx="8" class="box" />
+<text x="850.0" y="338.0" text-anchor="middle" class="small" >Distal tubule</text>
+<text x="850.0" y="368.0" text-anchor="middle" class="small" >≈5%: NCC</text>
+<text x="850.0" y="398.0" text-anchor="middle" class="small" >Na⁺ + Cl⁻</text>
+<text x="850.0" y="428.0" text-anchor="middle" class="small" >Metolazone</text>
+<text x="850.0" y="458.0" text-anchor="middle" class="small" >blocks NCC.</text>
+<path d="M850 480 V520" class="flow"/>
+<rect x="710" y="530" width="270" height="170" rx="8" class="box" />
+<text x="845.0" y="578.0" text-anchor="middle" class="" >Collecting system</text>
+<text x="845.0" y="608.0" text-anchor="middle" class="" >≈1–3%</text>
+<text x="845.0" y="638.0" text-anchor="middle" class="" >ENaC: Na⁺ uptake</text>
+<text x="845.0" y="668.0" text-anchor="middle" class="" >K⁺ / H⁺ secretion</text>
+<path d="M850 700 V790" class="flow"/>
+<text x="865" y="762" text-anchor="start" class="small" >urine</text>
+<text x="710" y="840" text-anchor="start" class="small" >Spironolactone blocks the</text>
+<text x="710" y="870" text-anchor="start" class="small" >mineralocorticoid receptor.</text>
+<rect x="40" y="860" width="600" height="100" rx="8" class="box" />
+<text x="340.0" y="903.0" text-anchor="middle" class="small" >Every segment uses a blood-side Na⁺/K⁺ pump.</text>
+<text x="340.0" y="933.0" text-anchor="middle" class="small" >ADH adds AQP2 water channels in principal cells.</text>
+<text x="40" y="1005" text-anchor="start" class="small" >Thick arrows: tubular flow. Thin arrows: signaling / drug action.</text>
+<text x="40" y="1040" text-anchor="start" class="small" >Renin comes from arteriole cells, not from the macula densa.</text>
+</svg>

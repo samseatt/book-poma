@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="651" viewBox="0 0 1000 930" role="img" aria-labelledby="title desc">
+<title id="title">One liver, two directions of flow</title><desc id="desc">Portal venous and hepatic arterial blood enter a sinusoid and flow toward the central vein. Fenestrated endothelial cells permit plasma exchange across the space of Disse with hepatocytes. Bile in canaliculi runs back toward the portal tract. Functional zonation is graded rather than an absolute partition. Outflow congestion can enter from the hepatic veins.</desc>
+<!-- Original Codex schematic, 2026-11-21. Mechanism illustration, not a patient record or clinical recommendation. -->
+<defs><marker id="cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9" fill="none" stroke="#222" stroke-width="1.5"/></marker>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111}.head{font-size:28px;font-weight:700}.small{font-size:22px}.box{fill:#f4f4f4;stroke:#222;stroke-width:2}.flow{fill:none;stroke:#222;stroke-width:5;marker-end:url(#flow)}.cause{fill:none;stroke:#222;stroke-width:2.5;marker-end:url(#cause)}.hyp{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 6;marker-end:url(#cause)}</style></defs>
+<rect width="1000" height="930" fill="white"/>
+<text x="35" y="43" text-anchor="start" class="head" >One liver, two directions of flow</text>
+<text x="75" y="120" text-anchor="start" class="head" >PORTAL TRACT</text>
+<text x="765" y="120" text-anchor="start" class="head" >CENTRAL VEIN</text>
+<text x="40" y="175" text-anchor="start" class="small" >Portal vein +</text>
+<text x="40" y="205" text-anchor="start" class="small" >hepatic artery</text>
+<path d="M205 190 H285 V235" class="flow"/>
+<rect x="260" y="230" width="505" height="110" fill="#eee"/>
+<path d="M280 270 H780" class="flow"/>
+<text x="500" y="313" text-anchor="middle" class="small" >blood in sinusoid</text>
+<path d="M260 230 H765 M260 340 H765" fill="none" stroke="#555" stroke-width="5" stroke-dasharray="23 12"/>
+<text x="330" y="210" text-anchor="start" class="small" >Pores in the endothelial wall</text>
+<path d="M350 345 V410" class="flow"/>
+<path d="M550 345 V410" class="flow"/>
+<text x="500" y="442" text-anchor="middle" class="small" >Plasma exchange across the space of Disse</text>
+<rect x="265" y="470" width="115" height="95" rx="8" class="box" />
+<text x="322.5" y="525.5" text-anchor="middle" class="small" >Cell</text>
+<rect x="390" y="470" width="115" height="95" rx="8" class="box" />
+<text x="447.5" y="525.5" text-anchor="middle" class="small" >Cell</text>
+<rect x="515" y="470" width="115" height="95" rx="8" class="box" />
+<text x="572.5" y="525.5" text-anchor="middle" class="small" >Cell</text>
+<rect x="640" y="470" width="115" height="95" rx="8" class="box" />
+<text x="697.5" y="525.5" text-anchor="middle" class="small" >Cell</text>
+<text x="500" y="603" text-anchor="middle" class="small" >hepatocytes (working cells)</text>
+<path d="M750 640 H215" class="flow"/>
+<text x="470" y="675" text-anchor="middle" class="small" >bile in canaliculi → portal bile duct</text>
+<text x="40" y="635" text-anchor="start" class="small" >Bile duct</text>
+<text x="810" y="260" text-anchor="start" class="small" >outflow</text>
+<path d="M790 280 H930 V420" class="flow"/>
+<path d="M930 550 V445" class="cause"/>
+<text x="815" y="585" text-anchor="middle" class="small" >Right-heart backpressure</text>
+<text x="815" y="615" text-anchor="middle" class="small" >can enter at the drain.</text>
+<rect x="40" y="730" width="440" height="120" rx="8" class="box" />
+<text x="260.0" y="768.0" text-anchor="middle" class="small" >More oxygen near the inlet</text>
+<text x="260.0" y="798.0" text-anchor="middle" class="small" >Glucose production; urea synthesis</text>
+<text x="260.0" y="828.0" text-anchor="middle" class="small" >Graded specialization, not a wall</text>
+<rect x="520" y="730" width="440" height="120" rx="8" class="box" />
+<text x="740.0" y="768.0" text-anchor="middle" class="small" >Less oxygen near the outlet</text>
+<text x="740.0" y="798.0" text-anchor="middle" class="small" >Glycolysis; many drug pathways</text>
+<text x="740.0" y="828.0" text-anchor="middle" class="small" >Final glutamine-synthetase ring</text>
+<text x="40" y="885" text-anchor="start" class="small" >No continuous basement membrane beneath the endothelial wall.</text>
+<text x="40" y="920" text-anchor="start" class="small" >Thick arrows: fluid movement. Thin arrow: transmitted pressure.</text>
+</svg>

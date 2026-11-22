@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="511" viewBox="0 0 1000 730" role="img" aria-labelledby="title desc">
+<title id="title">A slow growth, a sudden closure</title><desc id="desc">Three schematic cross-sections show outward remodeling around plaque, rupture of a fibrous cap and a platelet-fibrin thrombus obstructing the lumen. Platelet signaling targets of aspirin and P2Y12 inhibitors are identified.</desc>
+<!-- Original Codex schematic, 2026-11-21. Mechanism illustration, not a patient record or clinical recommendation. -->
+<defs><marker id="cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9" fill="none" stroke="#222" stroke-width="1.5"/></marker>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111}.head{font-size:28px;font-weight:700}.small{font-size:22px}.box{fill:#f4f4f4;stroke:#222;stroke-width:2}.flow{fill:none;stroke:#222;stroke-width:5;marker-end:url(#flow)}.cause{fill:none;stroke:#222;stroke-width:2.5;marker-end:url(#cause)}.hyp{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 6;marker-end:url(#cause)}</style></defs>
+<rect width="1000" height="730" fill="white"/>
+<text x="35" y="43" text-anchor="start" class="head" >A slow growth, a sudden closure</text>
+<text x="170" y="112" text-anchor="middle" class="head" >1  GROWTH</text>
+<circle cx="170" cy="285" r="135" fill="#ddd" stroke="#222" stroke-width="3"/><circle cx="170" cy="285" r="102" fill="white" stroke="#777" stroke-width="2"/>
+<path d="M80 340 Q170 270 260 340 Q230 403 170 409 Q110 403 80 340" fill="#999" stroke="#222" stroke-width="3"/>
+<text x="500" y="112" text-anchor="middle" class="head" >2  RUPTURE</text>
+<circle cx="500" cy="285" r="135" fill="#ddd" stroke="#222" stroke-width="3"/><circle cx="500" cy="285" r="102" fill="white" stroke="#777" stroke-width="2"/>
+<path d="M410 340 Q500 270 590 340 Q560 403 500 409 Q440 403 410 340" fill="#999" stroke="#222" stroke-width="3"/>
+<text x="830" y="112" text-anchor="middle" class="head" >3  THROMBOSIS</text>
+<circle cx="830" cy="285" r="135" fill="#ddd" stroke="#222" stroke-width="3"/><circle cx="830" cy="285" r="102" fill="white" stroke="#777" stroke-width="2"/>
+<path d="M740 340 Q830 270 920 340 Q890 403 830 409 Q770 403 740 340" fill="#999" stroke="#222" stroke-width="3"/>
+<text x="170" y="220" text-anchor="middle" class="small" >open lumen</text>
+<text x="170" y="372" text-anchor="middle" class="small" >fat + debris</text>
+<path d="M485 308 L499 337 L516 306" fill="white" stroke="white" stroke-width="10"/>
+<text x="500" y="226" text-anchor="middle" class="small" >cap tears</text>
+<path d="M500 242 V301" class="cause"/>
+<path d="M745 333 Q735 235 785 213 Q880 183 915 270 L915 336 Z" fill="#555" stroke="#222" stroke-width="2"/>
+<path d="M765 245 L790 320 M765 320 L790 245" fill="none" stroke="#eee" stroke-width="2"/>
+<path d="M792 245 L817 320 M792 320 L817 245" fill="none" stroke="#eee" stroke-width="2"/>
+<path d="M819 245 L844 320 M819 320 L844 245" fill="none" stroke="#eee" stroke-width="2"/>
+<path d="M846 245 L871 320 M846 320 L871 245" fill="none" stroke="#eee" stroke-width="2"/>
+<path d="M873 245 L898 320 M873 320 L898 245" fill="none" stroke="#eee" stroke-width="2"/>
+<path d="M900 245 L925 320 M900 320 L925 245" fill="none" stroke="#eee" stroke-width="2"/>
+<text x="830" y="375" text-anchor="middle" class="small" >core</text>
+<text x="170" y="463" text-anchor="middle" class="small" >LDL retained in the wall;</text>
+<text x="170" y="493" text-anchor="middle" class="small" >macrophages fill with fat;</text>
+<text x="170" y="523" text-anchor="middle" class="small" >a collagen cap covers the core.</text>
+<text x="500" y="463" text-anchor="middle" class="small" >Blood meets collagen</text>
+<text x="500" y="493" text-anchor="middle" class="small" >and tissue factor;</text>
+<text x="500" y="523" text-anchor="middle" class="small" >platelets and clotting activate.</text>
+<text x="830" y="463" text-anchor="middle" class="small" >Platelets link by fibrinogen;</text>
+<text x="830" y="493" text-anchor="middle" class="small" >thrombin makes fibrin;</text>
+<text x="830" y="523" text-anchor="middle" class="small" >the mesh obstructs flow.</text>
+<rect x="60" y="585" width="880" height="95" rx="8" class="box" />
+<text x="500.0" y="625.5" text-anchor="middle" class="small" >Aspirin reduces thromboxane signaling. P2Y12 blockers interrupt ADP signaling.</text>
+<text x="500.0" y="655.5" text-anchor="middle" class="small" >Both reduce platelet recruitment.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="581" viewBox="0 0 1000 830" role="img" aria-labelledby="title desc">
+<title id="title">The leaflets are normal. The geometry isn’t.</title><desc id="desc">Schematic long sections illustrate one form of secondary tricuspid regurgitation. Two visible leaflets meet when annulus and tethering structures align. Ventricular dilation and displaced papillary muscles can pull them apart. Atrial functional regurgitation can occur through annular enlargement without this whole ventricular mechanism.</desc>
+<!-- Original Codex schematic, 2026-11-21. Mechanism illustration, not a patient record or clinical recommendation. -->
+<defs><marker id="cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9" fill="none" stroke="#222" stroke-width="1.5"/></marker>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111}.head{font-size:28px;font-weight:700}.small{font-size:22px}.box{fill:#f4f4f4;stroke:#222;stroke-width:2}.flow{fill:none;stroke:#222;stroke-width:5;marker-end:url(#flow)}.cause{fill:none;stroke:#222;stroke-width:2.5;marker-end:url(#cause)}.hyp{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 6;marker-end:url(#cause)}</style></defs>
+<rect width="1000" height="830" fill="white"/>
+<text x="35" y="43" text-anchor="start" class="head" >The leaflets are normal. The geometry isn’t.</text>
+<text x="260" y="110" text-anchor="middle" class="head" >COAPTING VALVE</text>
+<rect x="40" y="140" width="440" height="510" rx="10" fill="none" stroke="#777" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="260" y="195" text-anchor="middle" class="small" >right atrium</text>
+<text x="260" y="603" text-anchor="middle" class="small" >right ventricle</text>
+<path d="M130 265 Q115 490 260 550 Q405 490 390 265" fill="#f4f4f4" stroke="#555" stroke-width="4"/>
+<path d="M130 265 Q170 355 260 345 Q350 355 390 265" fill="none" stroke="#111" stroke-width="6"/>
+<path d="M205 455 L170 320 M205 455 L256 345 M320 455 L264 345 M320 455 L355 320" fill="none" stroke="#777" stroke-width="2"/>
+<text x="260" y="237" text-anchor="middle" class="small" >edges meet</text>
+<path d="M260 250 V330" fill="none" stroke="#777" stroke-width="1.5"/>
+<path d="M193 510 L205 455 L217 510 Z" fill="#777"/>
+<path d="M308 510 L320 455 L332 510 Z" fill="#777"/>
+<text x="740" y="110" text-anchor="middle" class="head" >DILATED / TETHERED</text>
+<rect x="520" y="140" width="440" height="510" rx="10" fill="none" stroke="#777" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="740" y="195" text-anchor="middle" class="small" >right atrium</text>
+<text x="740" y="603" text-anchor="middle" class="small" >right ventricle</text>
+<path d="M585 265 Q540 525 740 570 Q940 525 895 265" fill="#f4f4f4" stroke="#555" stroke-width="4"/>
+<path d="M585 265 Q625 360 710 390 M895 265 Q855 360 770 390" fill="none" stroke="#111" stroke-width="6"/>
+<path d="M615 485 L640 345 M615 485 L710 390 M870 485 L840 345 M870 485 L770 390" fill="none" stroke="#777" stroke-width="2"/>
+<path d="M740 460 V220" class="flow"/>
+<text x="805" y="425" text-anchor="start" class="small" >leak</text>
+<path d="M603 540 L615 485 L627 540 Z" fill="#777"/>
+<path d="M858 540 L870 485 L882 540 Z" fill="#777"/>
+<text x="260" y="702" text-anchor="middle" class="small" >Ring → leaflets → cords → muscle pillars</text>
+<text x="750" y="702" text-anchor="middle" class="small" >Wider ring; outward displacement; gap</text>
+<text x="40" y="765" text-anchor="start" class="small" >Backflow raises right-atrial pressure and can transmit it into the hepatic veins.</text>
+<text x="40" y="802" text-anchor="start" class="small" >Two leaflets shown; simplified geometry, not an echocardiogram of this patient.</text>
+</svg>

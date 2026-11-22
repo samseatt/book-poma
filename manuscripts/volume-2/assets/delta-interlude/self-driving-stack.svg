@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="756" viewBox="0 0 1000 1080" role="img" aria-labelledby="title desc">
+<title id="title">Two ways from a measurement to a movement</title><desc id="desc">A conceptual comparison, not a commercial blueprint. Modular perception, tracking, prediction and planning are shown beside a learned end-to-end mapping. Both receive calibrated, time-aligned sensor measurements and vehicle state; both require physical control and feedback. The surrounding machine provides operational limits, validation, software release, fleet support and roads. End-to-end does not mean absence of safety checks or control hardware.</desc>
+<!-- Original Codex schematic, 2026-11-21. Mechanism illustration, not a patient record or clinical recommendation. -->
+<defs><marker id="cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9" fill="none" stroke="#222" stroke-width="1.5"/></marker>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111}.head{font-size:28px;font-weight:700}.small{font-size:22px}.box{fill:#f4f4f4;stroke:#222;stroke-width:2}.flow{fill:none;stroke:#222;stroke-width:5;marker-end:url(#flow)}.cause{fill:none;stroke:#222;stroke-width:2.5;marker-end:url(#cause)}.hyp{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 6;marker-end:url(#cause)}</style></defs>
+<rect width="1000" height="1080" fill="white"/>
+<text x="35" y="43" text-anchor="start" class="head" >Two ways from a measurement to a movement</text>
+<rect x="25" y="90" width="950" height="935" rx="10" fill="none" stroke="#777" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="500" y="130" text-anchor="middle" class="head" >THE MACHINE AROUND BOTH DESIGNS</text>
+<text x="500" y="165" text-anchor="middle" class="small" >Roads • operating limits • validation • releases • fleet support</text>
+<rect x="90" y="205" width="820" height="95" rx="8" class="box" />
+<text x="500.0" y="245.5" text-anchor="middle" class="small" >Cameras / lidar / radar + vehicle state + maps where used</text>
+<text x="500.0" y="275.5" text-anchor="middle" class="small" >Calibrate positions; align timestamps</text>
+<path d="M130 300 V355" class="flow"/>
+<path d="M575 300 V355" class="flow"/>
+<text x="280" y="342" text-anchor="middle" class="head" >MODULAR</text>
+<text x="730" y="342" text-anchor="middle" class="head" >END-TO-END</text>
+<rect x="105" y="370" width="350" height="75" rx="8" class="box" />
+<text x="280.0" y="415.5" text-anchor="middle" class="" >Perception + localization</text>
+<path d="M280 445 V470" class="flow"/>
+<rect x="105" y="485" width="350" height="75" rx="8" class="box" />
+<text x="280.0" y="530.5" text-anchor="middle" class="" >Tracks + possible futures</text>
+<path d="M280 560 V585" class="flow"/>
+<rect x="105" y="600" width="350" height="75" rx="8" class="box" />
+<text x="280.0" y="645.5" text-anchor="middle" class="" >Planning: choose a path</text>
+<rect x="555" y="370" width="350" height="305" rx="8" class="box" />
+<text x="730.0" y="440.5" text-anchor="middle" class="small" >Learned mapping</text>
+<text x="730.0" y="470.5" text-anchor="middle" class="small" ></text>
+<text x="730.0" y="500.5" text-anchor="middle" class="small" >observations + history</text>
+<text x="730.0" y="530.5" text-anchor="middle" class="small" >↓</text>
+<text x="730.0" y="560.5" text-anchor="middle" class="small" >trajectory / driving actions</text>
+<text x="730.0" y="590.5" text-anchor="middle" class="small" ></text>
+<text x="730.0" y="620.5" text-anchor="middle" class="small" >intermediate forms vary</text>
+<path d="M280 675 V750 H335" class="flow"/>
+<path d="M730 675 V750 H665" class="flow"/>
+<rect x="345" y="700" width="310" height="100" rx="8" class="box" />
+<text x="500.0" y="743.0" text-anchor="middle" class="" >Checks + control</text>
+<text x="500.0" y="773.0" text-anchor="middle" class="" >steering / braking</text>
+<path d="M500 800 V840" class="flow"/>
+<rect x="325" y="855" width="350" height="80" rx="8" class="box" />
+<text x="500.0" y="903.0" text-anchor="middle" class="" >Vehicle + tires + road</text>
+<path d="M675 895 H940 V250 H920" class="flow"/>
+<text x="810" y="925" text-anchor="middle" class="small" >measured feedback</text>
+<text x="500" y="982" text-anchor="middle" class="small" >Both need timely evidence, actuators and a tested operating envelope.</text>
+<text x="35" y="1063" text-anchor="start" class="small" >Thick arrows: data / command flow.</text>
+</svg>

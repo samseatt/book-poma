@@ -670,3 +670,7 @@ The author calls the Silicon rail's crossings into shared Carbon consequences **
 **B-067 supersedes the earlier blanket prohibition above.** The author now permits Alice in Greek-lettered chapters when it carries a substantive speculative proposal. Chapter Δ's Mad Tea-Party Alice is adopted intact in purpose. No automatic requirement to add Alice to every Greek chapter or Bob to Greek interludes follows. Keep novel inquiry possible in the main seam too.
 
 Chapter Δ is now the reviewed Fable revision with local factual/reference repairs and a larger, corrected fire/remainder diagram. The three informational singularities, proposed remainder coupling and no-pure-forgetting law remain author wagers; see S039–S040 and the adoption packet. Its personal frame, compassionate suspicion, disconfirmation test and closing survive. No Interlude Δ merge or whole-volume rewrite was performed.
+
+## Interlude Δ and biology-first reconstruction — 21 November 2026
+
+Interlude Δ is now the reviewed, expanded Fable physiology version with nine grayscale mechanism diagrams and a source-audited B4 caseboard. Follow B-068: start with coupled biology on a scratchpad, not conventional diagnostic/protocol compliance as an arbiter. The author's alternative readings remain proposals where the necessary patient measurements are absent. The full records-based reconstruction is optional future VitalEdge work and may inform a later Body rewrite; it is not claimed complete and does not block this merge. See V2-016 and S041 for scope and open evidence.

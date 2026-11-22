@@ -1,0 +1,860 @@
+[
+  {
+    "kind": "B",
+    "before": "The full clinical record belongs to a separate case report. `[COMPANION: Body — full case report, CARE format]` What follows is the mechanism behind each episode, at the depth needed to see what went wrong.",
+    "after": "A detailed review of his records may follow separately. `[COMPANION: Body — full case report, CARE format]` Here I combine what I witnessed with my later reading of the physiology. Those mechanisms can explain how an episode could happen; they do not, by themselves, establish what happened in him.",
+    "reason": "Distinguish recollection and physiological reconstruction; case study optional, not purportedly completed"
+  },
+  {
+    "kind": "B",
+    "before": "If the AV node fails too, the ventricles' own conduction cells can set a rhythm, but only at about twenty to forty.",
+    "after": "If impulses fail to reach the ventricles, their own conduction cells can set a rhythm, but only at about twenty to forty.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "A pulse in the low thirties is the body's blunt announcement that the heart's electrical government is now ruling from its back benches.",
+    "after": "An escape rhythm in the low thirties is the body's blunt announcement that the heart's electrical government is now ruling from its back benches. The pulse alone cannot tell us where the interruption lies.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "have no off switch.",
+    "after": "lack the ordinary LDL receptor's cholesterol-feedback brake.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "a walled-off abscess of cholesterol in the wall of an artery.",
+    "after": "something like a walled-off abscess of cholesterol in the wall of an artery, though not an infection.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "and on the electrocardiogram that current lifts the segment between beats. That is the ST elevation",
+    "after": "and those electrical differences can shift the segment between beats on the electrocardiogram. One result is the ST elevation",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "A heart cell can live like this for about twenty minutes. After that, cells begin to die,",
+    "after": "With severe, sustained ischemia, irreversible injury can begin within roughly twenty to thirty minutes, though the timing depends on residual flow and other conditions. Cells begin to die,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The heart has its own versions, made nowhere else in the body, so troponin in the blood is the heart's wreckage and no other organ's.",
+    "after": "Cardiac troponin assays let that wreckage be detected in the blood. They establish myocardial injury; its cause still needs the ECG and the rest of the clinical picture.[^v2-id-troponin]",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "It's a common explanation, and perhaps the true one.",
+    "after": "Perhaps it was the true explanation.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "So the plain reading was the right one: acute ischemic heart block. The clot had starved the conduction system itself, the sinus node and the AV node had both dropped out, and what the monitor showed was the last backup doing the job alone.",
+    "after": "So the reading I found most convincing was acute ischemic heart block: injured tissue interrupting conduction, with a slower backup keeping the ventricles going. That would not require the sinus node to have stopped firing as well.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "It deserves one sentence, because it is the kind of pattern a protocol reaches for in an old man on heart medications, and one glance at his numbers dismisses it. His potassium was normal, at 3.9; his kidneys, though moderately impaired (his creatinine was about 144 that day, a few weeks after a reading near 111), weren't failing; and he wasn't in shock. Two stories can fit the same pulse, and only one fits the body.",
+    "after": "His normal potassium of 3.9 and absence of shock argued against that particular loop; creatinine around 144, after a reading near 111, did not by itself settle his renal status. Two stories can fit the same pulse. The rest of the body has to decide between them.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Then there was the morphine, and here the argument doesn't need a study. It needs only the state he was in.",
+    "after": "Then there was the morphine, and here my concern began with the state he was in.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "**output = heart rate × volume per beat**",
+    "after": "$$\nQ = f\\,V_{\\mathrm{beat}}\n$$\n\nOutput is heart rate multiplied by volume per beat.",
+    "reason": "Native display math; unchanged physiology"
+  },
+  {
+    "kind": "B",
+    "before": "A healthy heart asked for more raises its rate. His couldn't. An escape rhythm has no accelerator, so with the rate pinned in the low thirties, everything he had was riding on the volume of each beat, which depends on how well the heart fills, and on the pressure in the aorta between beats, which is what drives blood through the coronary arteries. Morphine works against each of those.",
+    "after": "A healthy heart asked for more can raise its rate. His had little room to do that. With the rate in the low thirties, output depended heavily on the volume of each beat: filling, contraction and the pressure it pumped against. Coronary perfusion also depended on maintaining pressure between beats. Morphine can work against that precarious balance.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "It releases histamine, which opens blood vessels and drops the pressure. It relaxes the veins, so less blood returns to fill the heart, and a heart attack on the underside often injures the right ventricle,",
+    "after": "It can release histamine and lower vascular tone and pressure. Relaxed veins return less blood to fill the heart, and a heart attack on the underside can also injure the right ventricle,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "And it tilts the nervous system's balance toward the vagus nerve,",
+    "after": "It can also tilt the nervous system's balance toward the vagus nerve,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "It isn't the rhythm to sedate.",
+    "after": "It wasn't a rhythm in which I could regard sedation as a small decision.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "But those studies weren't run on men of ninety with a pulse in the low thirties, and I wouldn't rest his case on them. His case rests on the arithmetic above: treat the blocked artery first, and the pain has its answer.",
+    "after": "But those studies do not decide the case of a man of ninety with a pulse in the low thirties. Nor does the arithmetic alone. My concern was that relief of pain must not stand in for restoring the circulation that was causing it.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "channels called sinusoids, lined with hepatocytes, the liver's working cells,",
+    "after": "channels called sinusoids, lined with endothelial cells and bordered by hepatocytes, the liver's working cells,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "A sinusoid is like no other vessel in the body. Elsewhere, a capillary's wall is a sealed tube, and what crosses it is carefully rationed. The wall of a sinusoid is full of holes, with nothing laid beneath it, so plasma (though not the blood cells) washes straight through into a narrow gap and over the bare surface of the hepatocytes. No other organ shows its working cells to the blood so openly. It's the reason a liver can strip a drug from the blood in a single pass. It's also the reason a liver has no defense against pressure.",
+    "after": "A liver sinusoid is unusually open to exchange. Its endothelial wall has pores and no continuous basement membrane underneath, so plasma, though not the blood cells, can pass into a narrow gap and over the hepatocytes. Other organs have permeable vessels too; the liver puts that openness to work on what the blood carries. It helps the liver extract some drugs efficiently in a single pass. But it also leaves the tissue exposed to sustained pressure at the drain.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "My father's was a case of what cardiologists call functional regurgitation: its three leaflets were sound, but everything they were attached to had moved.",
+    "after": "The explanation I came to understand was functional regurgitation: leaflets that may be sound, but whose attachments have moved.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "the tension the wall must bear is roughly\n\n**T = P × r / 2h**",
+    "after": "the wall stress, in a thin-walled spherical approximation, is roughly\n\n$$\n\\sigma_{\\mathrm{wall}} \\approx \\frac{Pr}{2h}.\n$$",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "A dilated chamber has a larger radius and a thinner wall, so it needs more tension to hold the same pressure. More tension stretches it further. The equation has no point of rest in it.",
+    "after": "A larger radius, or a thinner wall, means more stress at the same pressure. That can contribute to further remodeling. The right ventricle is no sphere, and this equation alone cannot tell us whether the feedback will settle or run away.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Each of the signs on his imaging has its mechanism.",
+    "after": "Each of the signs on his imaging could fit that mechanism.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "That was the trace of fluid.",
+    "after": "That could explain the trace of fluid.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "If the liver episode was suggestive, the 2024 episode was an outright tutorial in how medicine can turn a transient systems collapse into a durable disease identity.",
+    "after": "If the liver episode was suggestive, the 2024 episode made me ask how much of a systems collapse can disappear behind a durable disease identity.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The filters, called glomeruli, pass about 180 liters of fluid a day,",
+    "after": "In a healthy adult, the two kidneys' filters, called glomeruli, pass about 180 liters of fluid a day,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "It throws everything overboard and chooses what to rescue.",
+    "after": "It throws most of the small dissolved cargo overboard and chooses what to rescue; blood cells and most large proteins stay aboard.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Its glucose door is SGLT2,",
+    "after": "Its main glucose door is SGLT2, with SGLT1 recovering most of the remainder,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "A quarter of the filtered salt stays in the tube, the gradient washes out, and calcium and magnesium are lost along with it.",
+    "after": "More of that salt stays in the tube, the gradient weakens, and calcium and magnesium loss can rise too. Downstream segments still reclaim part of the load; blocking a segment is not the same as losing its whole share in the urine.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "potassium through ROMK, and hydrogen from the acid-secreting cells next door.",
+    "after": "potassium through channels including ROMK; the cells next door actively pump hydrogen out as well.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Every condition for the exchange is at its maximum.",
+    "after": "The conditions for potassium loss now reinforce one another.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "a resting membrane lets potassium, and little else, leak back out.",
+    "after": "many resting membranes are especially permeable to potassium.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "**E = 61 mV × log₁₀( [K⁺] outside / [K⁺] inside )**",
+    "after": "$$\nE_K \\approx 61\\,\\mathrm{mV}\\,\\log_{10}\\!\\left(\\frac{[K^+]_{\\mathrm{outside}}}{[K^+]_{\\mathrm{inside}}}\\right).\n$$",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "A change on the lab sheet that looks like a rounding error has moved the resting point of every excitable cell in the body by more than a tenth.",
+    "after": "A small-looking change on the lab sheet has shifted potassium's balance voltage by about thirteen millivolts. The actual membrane voltage also depends on other ions and channels; it is not this number alone.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "mainly through a transporter called GLUT1;",
+    "after": "through transporters including GLUT1 and GLUT3;",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The rising ATP closes potassium channels",
+    "after": "The rising ATP relative to ADP closes potassium channels",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "they saturate when blood glucose passes about 10 millimoles per liter.",
+    "after": "glucose commonly begins spilling into urine around 10 millimoles per liter, though the threshold varies.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "**effective osmolality ≈ 2 × [Na⁺] + [glucose]**\n\nin millimoles per liter, normally about 285. Glucose at 41 adds some 36 to it on its own.",
+    "after": "$$\n\\mathrm{Effective\\ osmolality} \\approx 2[Na^+] + [\\mathrm{glucose}]\n$$\n\nwith both concentrations in millimoles per liter, giving an estimate in milliosmoles per kilogram, normally around 285. Glucose at 41 rather than 5 adds about 36 if sodium stays fixed; the actual sodium measurement is needed to calculate his value.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "A",
+    "before": "A year earlier, his HbA1c had been 6.7, just above the usual diagnostic threshold of 6.5 percent, but squarely within the range of 7.0 to 8.5 that guidelines recommend for frail people of his age. The reading drawn during the crisis was 10.4, and the label followed it. In my reading, measuring a three-month average in the middle of an extreme hyperglycemic storm, rather than once his glucose had settled, invited exactly that misreading.",
+    "after": "A year earlier, his HbA1c had been 6.7, just above the usual diagnostic threshold of 6.5 percent. A relaxed treatment target for a frail older person is a different question from whether diabetes is present. The reading drawn during the crisis was 10.4, and the label followed it. The crisis itself does not invalidate a three-month average: unless red-cell turnover or the assay distorted it, that value points to substantial preceding hyperglycemia. My objection is narrower, and still matters: neither the label nor the average explains what drove this particular spike, or how aggressively this particular body should be treated.",
+    "reason": "Diagnostic threshold is not treatment target; acute crisis does not itself invalidate HbA1c"
+  },
+  {
+    "kind": "B",
+    "before": "It presumes beta cells capable of responding, and an islet whose failure was the problem.",
+    "after": "It needs beta cells capable of responding; its use does not establish that the islet was where the crisis began.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The machine didn't merely misunderstand a crisis. It institutionalized the misunderstanding. A temporary electrolyte and stress-driven derangement was converted into a disease identity, and the treatment followed the label.",
+    "after": "What I feared was that the machine had institutionalized an incomplete explanation. An electrolyte and stress-driven crisis had acquired a disease identity, and the treatment followed the label.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "But in a frail old man, it means a steady loss of calories every day, with less appetite to replace them, and the body pays in muscle.",
+    "after": "But if a frail old man cannot replace those calories, the loss could come out of reserves he cannot spare. Whether it did so in him is a question for his record, not a consequence we can assume for everyone taking the drug.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "His albumin, a rough measure of the body's protein reserves, was falling,",
+    "after": "His albumin, affected by inflammation, liver function and dilution as well as illness and intake, was falling,[^v2-id-albumin]",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "That set up a loop the machine never saw. The label prescribed drugs that wasted calories and muscle; lost muscle meant fewer places for glucose to go and more insulin resistance; and more insulin resistance looked like confirmation of the label. A positive feedback loop, built not by the body but by its caretakers.",
+    "after": "I came to suspect a loop the machine never saw. The label kept a regimen in place; urinary calorie loss, if not replaced, could contribute to wasting; less muscle could reduce glucose disposal; and higher glucose could then seem to confirm the label. The drug's direct glucose-lowering action pulls the other way. Illness, appetite and inactivity could also explain the wasting. The possible reinforcing loop is my reading, not a clinical finding established by this account.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "It proves only that the noun had outrun the mechanism,",
+    "after": "It strengthened my suspicion that the noun had outrun the mechanism,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Never mind the absence of fever, or of the rise in white blood cells an infection usually brings;",
+    "after": "The absence of fever or a raised white count could not exclude infection at his age, but it deserved weighing;",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "so a rise in venous pressure passes almost undiminished into the capillary.",
+    "after": "so rising venous pressure can transmit substantially back into the capillaries.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "the back and in the lungs.[^v2-id-starling]",
+    "after": "the dependent tissues of the back.[^v2-id-starling] Fluid within the lung's air spaces usually involves raised pulmonary venous pressure, often from the left heart; right-sided congestion alone is not the same mechanism.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "and all 180 liters a day depend on the 10 that are left.",
+    "after": "and a healthy adult's roughly 180 liters a day depend on the small difference that remains. These are illustrative pressures, not measurements from his kidneys.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The body's main volume sensors sit on the arterial side:",
+    "after": "A powerful set of signals for retaining volume comes from the arterial side:",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "ACE, which lines the blood vessels of the lungs,",
+    "after": "ACE, abundant on the endothelium of the lungs and present elsewhere too,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "the kidney stops listening to them.",
+    "after": "the kidney's response to them can be blunted.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "**flow out = K × [ (P inside − P outside) − σ × (π inside − π outside) ]**",
+    "after": "$$\nJ_v = K_f\\big[(P_c-P_i)-\\sigma(\\pi_c-\\pi_i)\\big].\n$$\n\nThis is the classic Starling account: capillary and interstitial pressures, with a permeability factor and a protein-reflection coefficient.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "K and σ describe how leaky the wall is.",
+    "after": "The factors $K_f$ and $\\sigma$ describe permeability and how effectively the barrier holds proteins back.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "In my father, the threshold had been raised from every side. The swollen gut absorbed less. Low albumin meant fewer carriers to bring the drug to the proximal tubule.",
+    "after": "In my father, several things could reduce delivery to that threshold. The swollen gut could delay absorption. Low albumin could alter drug distribution and delivery.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "A single dose climbs past the ceiling for an hour or two, where the excess is wasted, and then falls below the threshold for the rest of the day, and during that gap the salt-starved nephron takes back with interest what it had just lost. An infusion holds the concentration inside the working band.",
+    "after": "A dose can briefly exceed the useful range, then fall below it before the next dose; during the gap, the salt-starved nephron can take back what it had just lost. The timing depends on dose and renal function. An infusion can keep delivery in the working band, though trials have not shown it universally superior to well-adjusted intermittent doses.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "That's the point at which intravenous furosemide is needed.",
+    "after": "The oral treatment was no longer controlling his fluid; that, rather than an eGFR cutoff alone, was the reason to consider intravenous treatment.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The standard approach in such admissions is to keep removing fluid until creatinine begins to rise, a sign of acute kidney injury, then stop and step back to oral diuretics.",
+    "after": "Rising creatinine is one warning clinicians weigh against the remaining congestion, blood pressure and response to treatment; it is not an automatic instruction either to stop or to continue.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "and both running on less oxygen than a climber's blood carries on the summit of Everest.",
+    "after": "and both working at remarkably low tissue oxygen tensions.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "In an old one, they often don't.",
+    "after": "In an old one, repair can be less complete.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "On March 10, his weight passed the point of kidney injury. That was the moment to stop the infusion.",
+    "after": "By March 10, I believed the fluid removal had crossed from relief into injury. To me, that was the moment to stop the infusion.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "What I feared that night had a physiology.",
+    "after": "What I feared that night had possible physiological routes, though I cannot establish which occurred.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Ammonia crosses the blood-brain barrier,",
+    "after": "If clearance cannot keep up and blood ammonia rises, ammonia crosses the blood-brain barrier,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "I can say that nobody had a reason to ask.",
+    "after": "I wondered whether anyone was asking how those losses might combine.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Doctors rarely measure ammonia unless a patient carries one of two labels, liver failure or seizures; my father carried neither, so no one looked. Meanwhile, he was being given insulin he didn't need. The brain can't store fuel.",
+    "after": "Ammonia was not measured, so elevated urea cannot tell me that it rose in his blood. Meanwhile, I worried that the insulin he was receiving could push his glucose too low. The brain has only limited stored fuel.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Add a body drained of circulating volume by the infusion, and carotid arteries narrowed by age, and the brain was being asked to run on less blood, less fuel and more poison at the same time.",
+    "after": "If the infusion had depleted his circulating volume, and if insulin had lowered glucose too far, the brain could have faced less blood and less fuel together. Ammonia was a further possibility, not a measured third insult.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "If I had to give it a single face, I'd say his brain went too many hours without enough perfusion, while ammonia rose around its neurons, unmeasured because no protocol asked anyone to measure it.",
+    "after": "My leading concern was inadequate perfusion; the ammonia route remains an untested possibility, not something I know happened.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "he would have kept more of his neurons, and might have kept more of his life.",
+    "after": "I believe he might have kept more of his neurons, and more of his life.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "C-authorized",
+    "before": "Third, intervention, layered on top:",
+    "after": "Third, intervention, layered on top. Drugs enter like constitutional amendments passed at gunpoint:",
+    "reason": "Recover vivid canonical phrase"
+  },
+  {
+    "kind": "C-authorized",
+    "before": "my father was an engineer of the American age of mobility,",
+    "after": "my father was an engineer who had studied traffic in New England during the American age of mobility,",
+    "reason": "Recover older personal anchor without inventing a new scene"
+  },
+  {
+    "kind": "B",
+    "before": "shifts in their frequency reveal range and how fast an object is approaching or receding.",
+    "after": "Doppler shifts reveal relative radial speed, while timing, or the beat frequency of a swept-frequency signal, gives range.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "All of that happens in training, in data centers, not in the car. On the road, the car only runs inference: it applies its trained weights to new observations, without adjusting them.",
+    "after": "That large-scale training generally happens in data centers. On the road, deployed driving networks mostly run inference: they apply trained weights to new observations.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "a single network learns from far more experience, and is far harder to look inside.",
+    "after": "an end-to-end network can learn the links jointly, but can be harder to inspect stage by stage. The division is not a permanent border between companies: Waymo also researches end-to-end models, and Tesla's named system still requires a supervising driver.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "a method descended from the guidance of Apollo spacecraft,",
+    "after": "a method used in the guidance of Apollo spacecraft,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The weights come from training.",
+    "after": "<!-- AI draft, 2026-11-21; compact recovery of localization from earlier canon. -->\nThe car must also locate itself: wheel motion and inertial measurements carry an estimate between observations, while satellite signals and matching road features can correct the drift. Knowing where an object is relative to a camera is not yet knowing where either one is on the road.\n<!-- End AI draft 2026-11-21. -->\n\nThe weights come from training.",
+    "reason": "Recover missing mechanism from older canon"
+  },
+  {
+    "kind": "B",
+    "before": "It's Interlude 10's edge and cloud, divided between doing and learning.",
+    "after": "Recorded encounters can also be replayed in simulation, with variations that test what the fleet rarely sees. Fleet operations add maintenance, operating limits and, in some services, remote assistance; none makes an untested maneuver safe merely by being connected. It's Interlude 10's edge and cloud, divided between doing and learning.",
+    "reason": "Recover simulation and outer machine from prior canon"
+  },
+  {
+    "kind": "B",
+    "before": "**15² ÷ (2 × 5) = 22.5 meters.**",
+    "after": "$$\nd_{\\mathrm{brake}}=\\frac{v^2}{2a}=\\frac{15^2}{2\\times5}=22.5\\,\\mathrm{m}.\n$$",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "two-thirds of both houses of Congress to propose an amendment,",
+    "after": "two-thirds of both houses of Congress to propose an amendment (or a convention called on the application of two-thirds of state legislatures),",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "who has ten days to sign it or veto it; a veto can be overridden by two-thirds of each chamber.",
+    "after": "who has ten days, excluding Sundays, to sign it or veto it; a veto can be overridden by two-thirds of each chamber. Inaction normally lets it become law, unless an adjournment prevents its return, producing a pocket veto.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "for nearly everything except budget measures passed through a special procedure called reconciliation.",
+    "after": "for much ordinary legislation, with exceptions including budget reconciliation and nominations.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "an agency making a significant rule must generally",
+    "after": "an agency making a substantive legislative rule must generally",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "respond to it and then publish a final rule,",
+    "after": "address material comments and then publish a final rule,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "around four thousand political appointees sit atop roughly two million federal civilian employees,",
+    "after": "thousands of political appointees sit atop a career workforce numbering in the millions,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The Supreme Court claimed that power for itself in *Marbury v. Madison* in 1803, and it has held ever since.",
+    "after": "The Supreme Court affirmed that power over federal statutes in *Marbury v. Madison* in 1803, drawing on an idea already present in the constitutional debates.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "a person actually injured, must bring a case; it moves from a federal district court",
+    "after": "a party with a concrete stake and actual or sufficiently imminent injury, must bring a case; a typical federal case moves from a district court",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "who take up around sixty of the several thousand petitions they receive each year.",
+    "after": "who in recent years have heard oral argument in roughly sixty to seventy cases a term, from thousands of petitions.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "each state receives as many electors as it has members of Congress,",
+    "after": "each state receives as many electors as it has members of Congress, and the District of Columbia has three,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "with the Tenth Amendment reserving to them the powers not delegated to the federal government.",
+    "after": "with the Tenth Amendment reserving undelegated powers to the states or the people, unless the Constitution prohibits them to the states.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Primary elections, which became decisive only in the 1970s, mean that",
+    "after": "Presidential nomination shifted decisively toward primaries after the reforms of the late 1960s and 1970s. Congressional primaries have a longer history; today,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The two layers can be seen working together in the law that followed six months after my visit to the border.",
+    "after": "The two layers can be seen working together after the attacks that came exactly six months after my visit to the border.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "The executive branch implemented it, reorganized itself into a new Department of Homeland Security, which absorbed the agency whose officers had turned me back,",
+    "after": "The executive branch implemented it; Congress subsequently created the Department of Homeland Security, which took over functions of the immigration agency whose officers had turned me back,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "because costly signals prove commitment and build trust.",
+    "after": "consistent with the proposal that costly signals can make commitment credible and support trust, though longevity alone cannot establish that mechanism.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Its signature move is to bypass the interpretive machine, to go straight from text to action,",
+    "after": "Its claimed move is to bypass the interpretive machine, to go straight from text to action, while in practice installing selective interpretations and authorities of its own,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "a machine running without its brakes, steering a machine running without its pilots.",
+    "after": "a machine stripped of its interpretive brakes, commandeering another machine's controls.",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "Every large story has its own version of Gödel at the edges,",
+    "after": "Every large story has, in my analogy, its own Gödel at the edges,",
+    "reason": "Local precision repair"
+  },
+  {
+    "kind": "B",
+    "before": "### August 2025: the lungs accuse, the veins confess",
+    "after": "![The loop I came to suspect. Dashed links are conditional; the opposing glucose-lowering effect is shown too. This figure does not establish causation in my father.](assets/delta-interlude/label-and-reserve-loop.svg)\n\n### August 2025: the lungs accuse, the veins confess",
+    "reason": "Requested proposed-loop diagram with epistemic status"
+  },
+  {
+    "kind": "B",
+    "before": "### Remembering and anticipating",
+    "after": "![A mechanism within a machine. Modular and end-to-end designs both need measured feedback, physical control and a tested operating envelope. This compares approaches, not fixed company blueprints.](assets/delta-interlude/self-driving-stack.svg)\n\n### Remembering and anticipating",
+    "reason": "Requested driving diagram"
+  },
+  {
+    "kind": "B",
+    "before": "They aren't the whole world. They're enough of it.",
+    "after": "They aren't the whole world. They're enough of it.\n\n<!-- AI draft, 2026-11-21. -->\nChapter Δ called what an account leaves out its remainder. Here we can point to it: the diary's weight against the hospital's number; the encounter a driving model has scarcely seen; a booth with no drawer for me; a tradition whose shelter can become exclusion. The chapters ahead will ask what each machine does when that remainder comes back.\n<!-- End AI draft 2026-11-21. -->",
+    "reason": "Accepted optional B4 bridge, without assuming every case is a power law"
+  },
+  {
+    "kind": "B",
+    "before": "The diagram condenses the requested voltage inset because Nernst potential is not whole-cell voltage.",
+    "after": "Low potassium can make the electrical trigger harder to reach.",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "something no one designing cockpit doors or security screening had seriously imagined.",
+    "after": "a possibility that had been imagined and warned about, but not adequately built into the defenses.[^v2-id-911]",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "In exile, that narrowed into a claim that there is only one God,",
+    "after": "During and after exile, an increasingly explicit claim emerged that there is only one God,",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "in some places nearly line for line.",
+    "after": "with some close verbal parallels whose extent and direction are debated.",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "Islam received them through a new revelation,",
+    "after": "Islam recast related themes through a new revelation,",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "a fixed canon of scripture, closed so that no new prophet could amend it;",
+    "after": "bounded canons of scripture and rules governing the authority of any later claim to revelation;",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "The anthropologist Scott Atran found that people willing to die for a cause hold what he calls sacred values, commitments they refuse to trade off against any material gain, and that offering compensation for compromising them makes people more resistant, not less.",
+    "after": "Studies of sacred values examine commitments people refuse to trade for material gain. In some conflict settings, offering compensation for compromising them increased resistance; symbolic concessions by the other side could reduce it.",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "The anthropologist Richard Sosis found that religious communities demanding costly rituals and restrictions tend to last longer than those that demand little,",
+    "after": "A study of nineteenth-century American communes found that religious communities demanding costlier rituals and restrictions tended to last longer,",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "Fundamentalism, as the scholars Gabriel Almond, Scott Appleby and Emmanuel Sivan described it after a decade-long comparative study,",
+    "after": "Fundamentalism, in one major comparative study,",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "That lowers blood sugar, and these drugs also help many hearts and kidneys.",
+    "after": "That lowers blood sugar, and these drugs also help many hearts and kidneys, including in people without diabetes.",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "poorly controlled sugar was, in part, a compensation.",
+    "after": "poorly controlled sugar was, in part, a compensation. The fuel shift alone does not establish that the body benefits from maintaining higher blood glucose; that is the unproved step in my hypothesis.",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "an electrolyte crisis relabeled as diabetes;",
+    "after": "an electrolyte crisis whose diabetes label, I believed, left too much unexplained;",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "Every one of these systems is designed for a body losing blood,",
+    "after": "These responses help a body losing effective circulating volume,",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "B",
+    "before": "The right coronary artery supplies the AV node in roughly 80 to 90 percent of people. Inferior myocardial infarction is commonly associated with AV block.",
+    "after": "Kjell Nikus et al., “Conduction Disorders in the Setting of Acute STEMI” (2021), *Current Cardiology Reviews* 17: 41–49. The AV nodal branch usually arises from the right coronary artery; inferior infarction can impair conduction through ischemia and vagal mechanisms. An ECG, not pulse rate alone, identifies the rhythm.",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "A",
+    "before": "Thomas F. Meine",
+    "after": "Thomas J. Meine",
+    "reason": "Correct cited author name"
+  },
+  {
+    "kind": "A",
+    "before": "Juan Ignacio Fortea",
+    "after": "José Ignacio Fortea",
+    "reason": "Correct cited author name"
+  },
+  {
+    "kind": "A",
+    "before": "Anna McCulloch et al. (2011)",
+    "after": "Laura J. McCulloch et al., “GLUT2 (SLC2A2) is not the principal glucose transporter in human pancreatic beta cells” (2011)",
+    "reason": "Correct author and supply identifiable title"
+  },
+  {
+    "kind": "A",
+    "before": "Allan J. Zillich",
+    "after": "Alan J. Zillich",
+    "reason": "Correct cited author name"
+  },
+  {
+    "kind": "A",
+    "before": "\"Aggressive Hemoconcentration in Patients With Heart Failure Is Associated With Improved 180-Day Survival\"",
+    "after": "\"Potential effects of aggressive decongestion during the treatment of decompensated heart failure on renal function and survival\"",
+    "reason": "Correct paper title"
+  },
+  {
+    "kind": "B",
+    "before": "showing that mice lacking the Kir6.2 subunit of the cardiac K-ATP channel do not develop ST elevation",
+    "after": "showing markedly suppressed ST elevation in mice lacking the Kir6.2 subunit of the cardiac K-ATP channel",
+    "reason": "Verification / seam repair"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-alkalosis]: Diuretic-induced metabolic alkalosis results from volume contraction, increased aldosterone activity and potassium depletion; see standard nephrology references, e.g. *Brenner and Rector's The Kidney*.",
+    "after": "[^v2-id-alkalosis]: Catherine Do, Pamela C. Vasquez and Manoocher Soleimani, “Metabolic Alkalosis Pathogenesis, Diagnosis, and Treatment: Core Curriculum 2022,” *American Journal of Kidney Diseases* 80: 536–551. Volume depletion, chloride deficiency, potassium loss and aldosterone interact in maintaining alkalosis.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-hba1c]: On glycation chemistry and conditions that distort HbA1c, see American Diabetes Association, *Standards of Care in Diabetes* (current edition), sections on diagnosis and older adults.",
+    "after": "[^v2-id-hba1c]: American Diabetes Association, *Standards of Care in Diabetes—2026*, sections 2 (diagnosis) and 13 (older adults), especially the discussion of altered red-cell turnover and Table 13.1. A diagnostic threshold is not a treatment target. Less stringent goals are individualized; in very complex illness, avoiding hypoglycemia and symptomatic hyperglycemia may matter more than an HbA1c target. Drawing the test during acute illness does not itself erase the preceding months it reflects.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-sglt2]: SGLT2 inhibitors cause urinary glucose loss on the order of 60–80 grams a day, roughly 240–320 kilocalories.",
+    "after": "[^v2-id-sglt2]: The FDA’s 2025 *Jardiance* prescribing information describes urinary glucose excretion, volume-depletion risks and heart-failure/CKD indications, including use without diabetes. Glucose loss depends on glycemia and renal function; a fixed calorie loss cannot be assigned to this patient. The EMPA-ELDERLY randomized trial (2023) did not find a significant loss of muscle mass or strength in its selected older population. That does not settle this frail patient’s course, but it rules out presenting muscle wasting as an inevitable drug effect.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-ammonia]: On urea recycling to ammonia by gut bacterial urease, and ammonia's effects on astrocytes, see Roger F. Butterworth, \"Pathophysiology of brain dysfunction in hyperammonemic syndromes\" (2014) and related reviews.",
+    "after": "[^v2-id-ammonia]: Roger F. Butterworth, “Pathophysiology of brain dysfunction in hyperammonemic syndromes: The many faces of glutamine” (2014), *Molecular Genetics and Metabolism* 113: 113–117. This describes injury when ammonia is elevated; it does not establish that it was elevated here. Nosratola D. Vaziri et al., “Effects of end-stage renal disease and dialysis modalities on blood ammonia level” (2017), *Hemodialysis International* 21: 343–347, found no baseline blood-ammonia elevation in their renal-failure groups relative to controls. Increased intestinal ammonia production is not equivalent to systemic hyperammonemia.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-orin]: NVIDIA, DRIVE AGX Orin developer kit specifications, https://developer.nvidia.com/drive/agx. Check current specifications before print.",
+    "after": "[^v2-id-orin]: NVIDIA, *DRIVE AGX Orin Developer Kit* specifications (the Orin section of the linked page, not the newer Thor section): twelve Arm Cortex-A78AE cores, sixteen GMSL camera inputs, six CAN interfaces and memory bandwidth of about 200 GB/s. These are development-platform specifications, not a claim about every production vehicle.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-gmsl]: For an example serializer–deserializer, see Analog Devices, MAX96716A/MAX96716F user guide.",
+    "after": "[^v2-id-gmsl]: Analog Devices, *MAX96716A: Dual GMSL2 to CSI-2 Deserializer*, product documentation and data sheet, especially the Overview and link rates. It supports coaxial or shielded twisted-pair links and reconstructs camera streams for CSI-2 output.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-approaches]: Waymo publishes technical and safety reports on its approach; Tesla introduced an end-to-end network in its \"Full Self-Driving (Supervised)\" software version 12 in 2024. Both architectures are evolving; check current descriptions before print.",
+    "after": "[^v2-id-approaches]: The comparison is illustrative. Tesla’s *Full Self-Driving (Supervised)* documentation requires active driver supervision. Waymo’s EMMA research (2024), “End-to-End Multimodal Model for Autonomous Driving,” explores learned end-to-end mapping as well; a company name does not fix an architecture forever.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-constitution]: The Constitution was signed on 17 September 1787 and took effect after New Hampshire became the ninth state to ratify it, on 21 June 1788. Word counts vary slightly by edition.",
+    "after": "[^v2-id-constitution]: U.S. Constitution, Articles I–VII and Amendments X, XVII and XXIII. Signed 17 September 1787; New Hampshire supplied the ninth ratification on 21 June 1788, and the new federal government began operating in 1789. The roughly 4,500-word count refers to the original text, not all amendments. Article V also provides a convention route for proposing amendments.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-civilservice]: Pendleton Civil Service Reform Act of 1883. Garfield was shot in July 1881 and died that September. Figures on appointees and employees are approximate; check current figures before print.",
+    "after": "[^v2-id-civilservice]: *Pendleton Civil Service Reform Act*, 16 January 1883, National Archives. It followed Garfield’s assassination in 1881. The merit system expanded over time; the chapter uses only approximate workforce scale rather than a purported current head count.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-marbury]: *Marbury v. Madison*, 5 U.S. 137 (1803).",
+    "after": "[^v2-id-marbury]: *Marbury v. Madison*, 5 U.S. (1 Cranch) 137, 177–180 (1803). Judicial review had antecedents in state practice and the ratification debates; this was the Supreme Court’s first invalidation of a federal statutory provision. The chapter’s litigation route is typical, not universal.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-exile]: The dating and composition of the Hebrew Bible are debated; many scholars hold that much of the Torah and the historical books took their final form during and after the Babylonian exile (586–539 BCE), drawing on older sources. See, e.g., Richard Elliott Friedman, *Who Wrote the Bible?* (1987); Israel Finkelstein and Neil Asher Silberman, *The Bible Unearthed* (2001).",
+    "after": "[^v2-id-exile]: The dating and composition are contested. Christine Hayes’s Yale lectures on the Hebrew Bible, especially Lecture 19, describe exile, redaction and the explicit monotheism of Second Isaiah. Further reading retained from the draft: Richard Elliott Friedman, *Who Wrote the Bible?* (1987); Israel Finkelstein and Neil Asher Silberman, *The Bible Unearthed* (2001). These are scholarly reconstructions, not a single uncontested account of authorship.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-monotheism]: Mark S. Smith, *The Early History of God* (second edition, 2002); see Deuteronomy 32:8–9 in the Dead Sea Scrolls and Septuagint readings, and Psalm 82.",
+    "after": "[^v2-id-monotheism]: Mark S. Smith, *The Early History of God*, second edition (2002); compare Christine Hayes’s Yale Lecture 19 on Second Isaiah. The development was gradual and is debated. Psalm 82 and the older readings of Deuteronomy 32:8–9 preserve divine-council imagery; they do not give a complete chronology by themselves.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-fusion]: William B. Swann Jr. et al., \"When group membership gets personal: A theory of identity fusion\" (2012), *Psychological Review* 119: 441–456; Harvey Whitehouse, \"Dying for the group\" (2018), *Behavioral and Brain Sciences* 41: e192.",
+    "after": "[^v2-id-fusion]: William B. Swann Jr. et al., “When group membership gets personal: A theory of identity fusion” (2012), *Psychological Review* 119: 441–456; Harvey Whitehouse, “Dying for the group: Towards a general theory of extreme self-sacrifice” (2018), *Behavioral and Brain Sciences* 41: e192. Identity fusion can predict willingness to sacrifice; it does not make violence inevitable.",
+    "reason": "Source verification, precise support and limits"
+  },
+  {
+    "kind": "B",
+    "before": "over hours, some of those attachments rearrange into a stable form",
+    "after": "more slowly, some of those attachments rearrange into a stable form",
+    "reason": "Final precision / voice seam"
+  },
+  {
+    "kind": "B",
+    "before": "A relaxed treatment target for a frail older person is a different question from whether diabetes is present.",
+    "after": "That diagnostic cutoff and a treatment target for a frail older person are different things.",
+    "reason": "Final precision / voice seam"
+  },
+  {
+    "kind": "B",
+    "before": "My objection is narrower, and still matters:",
+    "after": "But the biological question remains:",
+    "reason": "Author steering: do not narrow the biological challenge into acceptance of the diagnostic framework"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-hba1c]: American Diabetes Association, *Standards of Care in Diabetes—2026*, sections 2 (diagnosis) and 13 (older adults), especially the discussion of altered red-cell turnover and Table 13.1. A diagnostic threshold is not a treatment target. Less stringent goals are individualized; in very complex illness, avoiding hypoglycemia and symptomatic hyperglycemia may matter more than an HbA1c target. Drawing the test during acute illness does not itself erase the preceding months it reflects.  [Diagnosis](https://doi.org/10.2337/dc26-S002), [Older adults](https://doi.org/10.2337/dc26-S013).",
+    "after": "[^v2-id-hba1c]: Robert M. Cohen et al., “Red cell life span heterogeneity in hematologically normal people is sufficient to alter HbA1c” (2008), *Blood* 112: 4284–4291, especially the discussion and Figure 6: glucose exposure and red-cell age both affect the result. That supports questioning a number's physiological meaning, without establishing the direction or size of distortion in this patient. [Original study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2581997/). The American Diabetes Association's *Standards of Care in Diabetes—2026*, sections 2 and 13, identify the diagnostic convention and distinguish it from individualized treatment goals; they describe the clinical framework discussed here, not evidence that it explained his crisis. [Diagnostic conventions](https://doi.org/10.2337/dc26-S002), [Older-adult targets](https://doi.org/10.2337/dc26-S013).",
+    "reason": "Anchor HbA1c interpretation in red-cell biology; distinguish descriptive protocol context from explanatory evidence"
+  },
+  {
+    "kind": "C-authorized",
+    "before": "Drugs enter like constitutional amendments passed at gunpoint: furosemide",
+    "after": "Drugs enter like constitutional amendments passed at gunpoint. Furosemide",
+    "reason": "Restore original aphorism cadence; retain mechanism list"
+  },
+  {
+    "kind": "B",
+    "before": "The absence of fever or a raised white count could not exclude infection at his age, but it deserved weighing; never mind that his C-reactive protein",
+    "after": "Never mind the absence of fever or a raised white count, neither conclusive at his age; never mind that his C-reactive protein",
+    "reason": "Keep author’s repeated cadence with a compact qualification"
+  },
+  {
+    "kind": "A",
+    "before": "The executive branch implemented it; Congress subsequently created the Department of Homeland Security, which took over functions of the immigration agency whose officers had turned me back, and created programs such as a special registration of men from certain countries.",
+    "after": "The executive branch implemented it and introduced programs such as a special registration of men from certain countries. Congress subsequently created the Department of Homeland Security, which took over functions of the immigration agency whose officers had turned me back.",
+    "reason": "NSEERS introduced by the executive/INS in 2002, before DHS began operations"
+  },
+  {
+    "kind": "A",
+    "before": "*Ye shall keep my statutes, and my judgments: which if a man do, he shall live in them.*",
+    "after": "*Ye shall therefore keep my statutes, and my judgments: which if a man do, he shall live in them.*",
+    "reason": "Restore omitted word in Leviticus 18:5 KJV quotation"
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-id-patriot]: USA PATRIOT Act, signed 26 October 2001; Homeland Security Act of 2002; the National Security Entry-Exit Registration System (NSEERS), begun in 2002; *ACLU v. Clapper* (2d Cir. 2015); USA FREEDOM Act (2015). These measures were distinct actions over several years, not all provisions of the PATRIOT Act. DHS was created by Congress in 2002; INS functions transferred in 2003. [House vote](https://clerk.house.gov/Votes/2001398), [Senate vote](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1071/vote_107_1_00313.htm), [INS history](https://www.uscis.gov/sites/default/files/document/fact-sheets/INSHistory.pdf).",
+    "after": "[^v2-id-patriot]: USA PATRIOT Act, signed 26 October 2001; Homeland Security Act of 2002; the National Security Entry-Exit Registration System (NSEERS), begun in 2002; *ACLU v. Clapper* (2d Cir. 2015); USA FREEDOM Act (2015). These measures were distinct actions over several years, not all provisions of the PATRIOT Act. DHS was created by Congress in 2002; INS functions transferred in 2003. [House vote](https://clerk.house.gov/Votes/2001398), [Senate vote](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1071/vote_107_1_00313.htm), [INS history](https://www.uscis.gov/sites/default/files/document/fact-sheets/INSHistory.pdf). [NSEERS regulatory history](https://www.govinfo.gov/content/pkg/FR-2016-12-23/html/2016-30885.htm), [Clapper opinion, pp. 2–3](https://assets.aclu.org/live/uploads/legal-documents/clapper-ca2-opinion.pdf), [USA FREEDOM Act, §103](https://www.govinfo.gov/content/pkg/PLAW-114publ23/html/PLAW-114publ23.htm).",
+    "reason": "Complete direct support for public chronology"
+  },
+  {
+    "kind": "B",
+    "before": "These responses help a body losing effective circulating volume, and every one of them, in a body drowning in its veins while its arteries feel underfilled, retains exactly the fluid that's doing the harm.",
+    "after": "Those retention signals help a body losing effective circulating volume. In a body drowning in its veins while its arteries feel underfilled, they keep demanding exactly the fluid that's doing the harm.",
+    "reason": "Keep natriuretic counter-regulation distinct from retention signals"
+  },
+  {
+    "kind": "B",
+    "before": "one of them, BNP, is the blood test for heart failure",
+    "after": "one of them, BNP, is measured in a blood test for heart failure",
+    "reason": "Avoid implying BNP is the unique or conclusive test"
+  }
+]

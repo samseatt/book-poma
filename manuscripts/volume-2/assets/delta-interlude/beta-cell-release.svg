@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="693" viewBox="0 0 1000 990" role="img" aria-labelledby="title desc">
+<title id="title">How glucose becomes an insulin pulse</title><desc id="desc">A beta-cell mechanism diagram follows glucose entry, metabolism, ATP-dependent potassium channel closure, depolarization, calcium entry and granule fusion. GLP-1 signaling amplifies secretion. Potassium equilibrium and cellular voltage are distinguished.</desc>
+<!-- Original Codex schematic, 2026-11-21. Mechanism illustration, not a patient record or clinical recommendation. -->
+<defs><marker id="cause" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1 L9 5 L0 9" fill="none" stroke="#222" stroke-width="1.5"/></marker>
+<marker id="flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111}.head{font-size:28px;font-weight:700}.small{font-size:22px}.box{fill:#f4f4f4;stroke:#222;stroke-width:2}.flow{fill:none;stroke:#222;stroke-width:5;marker-end:url(#flow)}.cause{fill:none;stroke:#222;stroke-width:2.5;marker-end:url(#cause)}.hyp{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 6;marker-end:url(#cause)}</style></defs>
+<rect width="1000" height="990" fill="white"/>
+<text x="35" y="43" text-anchor="start" class="head" >How glucose becomes an insulin pulse</text>
+<rect x="30" y="110" width="940" height="665" rx="10" fill="none" stroke="#777" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="500" y="151" text-anchor="middle" class="head" >INSIDE A HUMAN BETA CELL</text>
+<rect x="70" y="200" width="220" height="110" rx="8" class="box" />
+<text x="180.0" y="248.0" text-anchor="middle" class="small" >Glucose enters</text>
+<text x="180.0" y="278.0" text-anchor="middle" class="small" >GLUT1 / GLUT3</text>
+<rect x="390" y="200" width="220" height="110" rx="8" class="box" />
+<text x="500.0" y="248.0" text-anchor="middle" class="small" >Glucokinase</text>
+<text x="500.0" y="278.0" text-anchor="middle" class="small" >metabolism → ATP</text>
+<rect x="710" y="200" width="220" height="110" rx="8" class="box" />
+<text x="820.0" y="248.0" text-anchor="middle" class="small" >K-ATP closes</text>
+<text x="820.0" y="278.0" text-anchor="middle" class="small" >Kir6.2 + SUR1</text>
+<rect x="710" y="420" width="220" height="110" rx="8" class="box" />
+<text x="820.0" y="468.0" text-anchor="middle" class="small" >Depolarization</text>
+<text x="820.0" y="498.0" text-anchor="middle" class="small" >Ca²⁺ channels open</text>
+<rect x="390" y="420" width="220" height="110" rx="8" class="box" />
+<text x="500.0" y="468.0" text-anchor="middle" class="small" >Ca²⁺ enters</text>
+<text x="500.0" y="498.0" text-anchor="middle" class="small" >release machinery</text>
+<rect x="70" y="420" width="220" height="110" rx="8" class="box" />
+<text x="180.0" y="468.0" text-anchor="middle" class="small" >SNARE fusion</text>
+<text x="180.0" y="498.0" text-anchor="middle" class="small" >insulin granules</text>
+<path d="M290 255 H380" class="cause"/>
+<path d="M610 255 H700" class="cause"/>
+<path d="M820 310 V410" class="cause"/>
+<path d="M710 475 H620" class="cause"/>
+<path d="M390 475 H300" class="cause"/>
+<path d="M180 530 V700" class="flow"/>
+<text x="210" y="685" text-anchor="start" class="small" >insulin released</text>
+<rect x="435" y="610" width="460" height="100" rx="8" class="box" />
+<text x="665.0" y="653.0" text-anchor="middle" class="small" >GLP-1 receptor → cAMP</text>
+<text x="665.0" y="683.0" text-anchor="middle" class="small" >amplifies glucose-triggered secretion</text>
+<path d="M435 665 H350 V500 H300" class="cause"/>
+<text x="40" y="830" text-anchor="start" class="small" >Low extracellular K⁺ can make the electrical trigger harder to reach.</text>
+<text x="40" y="870" text-anchor="start" class="small" >The Nernst equation gives K⁺’s balance voltage, not the whole cell’s voltage.</text>
+<text x="40" y="940" text-anchor="start" class="small" >Thin arrows: activation / causal sequence. Thick arrow: secreted material.</text>
+</svg>
