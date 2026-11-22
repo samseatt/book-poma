@@ -1,0 +1,336 @@
+{
+  "date": "2026-11-21",
+  "scope": "Current chapter closing movements; an inventory, not a cross-volume one-to-one mapping or a fresh event-source audit.",
+  "sources": [
+    {
+      "chapter": 1,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/01-chapter.md",
+      "status": "merged canon",
+      "sha256": "1391bd898dc98a842e4617ab18e6cf2489ae2011ace4e27b542af10018756814",
+      "heading": "Turmoil in the Old Circles",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/01-chapter.md",
+      "canon_sha256": "1391bd898dc98a842e4617ab18e6cf2489ae2011ace4e27b542af10018756814"
+    },
+    {
+      "chapter": 2,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/02-chapter.md",
+      "status": "merged canon",
+      "sha256": "80e241d6ae72ac00dc15e3be28718eb110e3aab619401c3a424493b3c61da51f",
+      "heading": "The Upheaval",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/02-chapter.md",
+      "canon_sha256": "80e241d6ae72ac00dc15e3be28718eb110e3aab619401c3a424493b3c61da51f"
+    },
+    {
+      "chapter": 3,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/03-chapter.md",
+      "status": "merged canon",
+      "sha256": "d49474e6cab59b0ff291420f51ea2135e2505e395bdef21b4fa2db366dbaa911",
+      "heading": "The Upheaval: The Day the Sky Broke Its Promise",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/03-chapter.md",
+      "canon_sha256": "d49474e6cab59b0ff291420f51ea2135e2505e395bdef21b4fa2db366dbaa911"
+    },
+    {
+      "chapter": 4,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/04-chapter.md",
+      "status": "merged canon",
+      "sha256": "60383d9044732c6e080dec68d9c6cf320f10847f23e7336158cea022d2fd9234",
+      "heading": "The Upheaval: Shadow Revealed",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/04-chapter.md",
+      "canon_sha256": "60383d9044732c6e080dec68d9c6cf320f10847f23e7336158cea022d2fd9234"
+    },
+    {
+      "chapter": 5,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/05-chapter.md",
+      "status": "merged canon",
+      "sha256": "dd4152226c2fef54300ecc373b66e49dc77629a96bfff14df554f341d238c311",
+      "heading": "The Upheaval: The City Burns",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/05-chapter.md",
+      "canon_sha256": "dd4152226c2fef54300ecc373b66e49dc77629a96bfff14df554f341d238c311"
+    },
+    {
+      "chapter": 6,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/06-chapter.md",
+      "status": "merged canon",
+      "sha256": "74fb581928f7572faa1c3ffa5eaea79567e6181853e59c70d8247c6a6b0dac89",
+      "heading": "The Upheaval: The Day the Ground Declared Independence",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/06-chapter.md",
+      "canon_sha256": "74fb581928f7572faa1c3ffa5eaea79567e6181853e59c70d8247c6a6b0dac89"
+    },
+    {
+      "chapter": 7,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/07-chapter.md",
+      "status": "merged canon",
+      "sha256": "77ad0473d846e84e792e92ab3c4f3a2b16db77c03544f7b9c6e354459db4b9ed",
+      "heading": "The Upheaval: The Battle of Seattle",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/07-chapter.md",
+      "canon_sha256": "77ad0473d846e84e792e92ab3c4f3a2b16db77c03544f7b9c6e354459db4b9ed"
+    },
+    {
+      "chapter": 8,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/08-chapter.md",
+      "status": "merged canon",
+      "sha256": "dda7ced6b2ea231daca4eb3655b6528207f6c3dfb5102d1ff936fe28d1973d12",
+      "heading": "The Upheaval: The Monster of 9/11",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/08-chapter.md",
+      "canon_sha256": "dda7ced6b2ea231daca4eb3655b6528207f6c3dfb5102d1ff936fe28d1973d12"
+    },
+    {
+      "chapter": 9,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/09-chapter.md",
+      "status": "merged canon",
+      "sha256": "2b809cc35e790aadc68a7a62e23f153387bd00a4da7733f2c653f4c14d9d231b",
+      "heading": "The Upheaval: The Monster Under the Ice",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/09-chapter.md",
+      "canon_sha256": "2b809cc35e790aadc68a7a62e23f153387bd00a4da7733f2c653f4c14d9d231b"
+    },
+    {
+      "chapter": 10,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md",
+      "status": "merged canon",
+      "sha256": "0aa1258b2d36aa3860a901b7f7a97f60ed388c6af48667b11695811903cdaa8a",
+      "heading": "The Upheaval: The Paradise That Left Me",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md",
+      "canon_sha256": "0aa1258b2d36aa3860a901b7f7a97f60ed388c6af48667b11695811903cdaa8a"
+    },
+    {
+      "chapter": 11,
+      "volume": 1,
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/11-chapter.md",
+      "status": "merged canon",
+      "sha256": "9b7c51afb7de73eb1a08c4243be282a4dc5c543099a07215b8d0e7aaeda4955b",
+      "heading": "The Upheaval: Riding the Algorithmic Bronco",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/11-chapter.md",
+      "canon_sha256": "9b7c51afb7de73eb1a08c4243be282a4dc5c543099a07215b8d0e7aaeda4955b"
+    },
+    {
+      "chapter": 12,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-12.md",
+      "status": "incoming draft",
+      "sha256": "aa48cfa592e184b5a73bc7df1981d92b0308e1bf0209fac1d179297e0293ffc6",
+      "heading": "Opportunity Signal: What Would Need to Move",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/12-chapter.md",
+      "canon_sha256": "e6858e53428c44a58cce5dbb3c22572e66d1d4daf3387f457763a266d1a271de"
+    },
+    {
+      "chapter": 13,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-13.md",
+      "status": "incoming draft",
+      "sha256": "b9e36e982a9776eed73527388157d7aba0a798dbd86a038e4e5d1d832a99bf7e",
+      "heading": "Opportunity Signal: Widening the Corridor",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/13-chapter.md",
+      "canon_sha256": "0111b025fcf168c65aa70f7459e1589161eee833a0daf3c194852ffef4156909"
+    },
+    {
+      "chapter": 14,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-14.md",
+      "status": "incoming draft",
+      "sha256": "0b0254a7dc5755b75f5438c59f57e91cf08b871f28c716d76fb650b790e38acd",
+      "heading": "Opportunity Signal: Unbury the Substrate",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/14-chapter.md",
+      "canon_sha256": "d3ad1ffa6c279a7602af0d60dba80360baba6b8d53f967160ebc0878b2182f8b"
+    },
+    {
+      "chapter": 15,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-15.md",
+      "status": "incoming draft",
+      "sha256": "4e0f9cd34d7b23c65930d09080cb839d09af6227315559f66eb15ae53b8b0d18",
+      "heading": "Opportunity Signal: Building Better Sensing",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/15-chapter.md",
+      "canon_sha256": "9261c5d2193dabf7062ffacccbd81cf50e5dcfc8a5b3aa50a2ae4785e713bd46"
+    },
+    {
+      "chapter": 16,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-16.md",
+      "status": "incoming draft",
+      "sha256": "97122594b2e3a04b032851d252a35f6a3c280f268ff4cf1d1e76a77b5f18995f",
+      "heading": "Opportunity Signal: Build Governors with the Accelerators",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/16-chapter.md",
+      "canon_sha256": "6e0894cfdf698bcc371cfafd6f5c428c5d3da036c09f61caa81c442c97a29b2d"
+    },
+    {
+      "chapter": 17,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-17.md",
+      "status": "incoming draft",
+      "sha256": "d04e47a313d7855135b72d213f15238a0688f4c1575983c3f1bbd0be90b56af3",
+      "heading": "Opportunity Signal: Keep the Door in the Cage",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/17-chapter.md",
+      "canon_sha256": "ad9b390a4a30879782658bed162cea0f4049d19146fd8cac20915de9a7a1be07"
+    },
+    {
+      "chapter": 18,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-18.md",
+      "status": "incoming draft",
+      "sha256": "27bf32501c823ece3a4365c0b894ecb672438bda51443a11efe016cab115a18c",
+      "heading": "Opportunity Signal: Obligation Scaffolding",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/18-chapter.md",
+      "canon_sha256": "0272c3f80ca735162d4d8a32a3fe94cf656cfe779433025aca69c7f1b41dc60d"
+    },
+    {
+      "chapter": 19,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-19.md",
+      "status": "incoming draft",
+      "sha256": "44e7523c3a78644db75f776d74a2ef5fa4dc4d963b57d16034ca3fd36e64f864",
+      "heading": "Opportunity Signal: Stewardship Architectures",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/19-chapter.md",
+      "canon_sha256": "ffaa40766208226cf62d0cd8d4888bf3d2ca890ab1ae9dd82341ea74ec5b671f"
+    },
+    {
+      "chapter": 20,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-20.md",
+      "status": "incoming draft",
+      "sha256": "d41c37a672681135a2e211e8c87cb243c738da66da7ecfc162119e849552ef9a",
+      "heading": "Opportunity Signal: Re-humanize Form",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/20-chapter.md",
+      "canon_sha256": "dbbc643eda75a51fc1454aec07dfff6d30072845223425e20252dd8d0f378f5a"
+    },
+    {
+      "chapter": 21,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-21.md",
+      "status": "incoming draft",
+      "sha256": "4d0e77b387bae2d98798ac3d0211171d3cadf031594b775ca14385ee934c497b",
+      "heading": "Opportunity Signal: Cognitive Scaffolds",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/21-chapter.md",
+      "canon_sha256": "d1ca9f23403b50b435a6b956ccc21cb8aea916ec248eeb27853360f1d22d36e2"
+    },
+    {
+      "chapter": 22,
+      "volume": 2,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-22.md",
+      "status": "incoming draft",
+      "sha256": "5fa20580e963ce60b7c900a4d94b64c6de443809fbad884f9e30a948f0d84e2d",
+      "heading": "Opportunity Signal: The Pause as Design Primitive",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/22-chapter.md",
+      "canon_sha256": "203919c21eabf9fb2ade870ccda9bd130184609c40ab593abe931557bdc493e8"
+    },
+    {
+      "chapter": 23,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-23.md",
+      "status": "incoming draft",
+      "sha256": "1be29eb575ae436c2acddcf0ecc2baa6507ec992b6300a897f9820ff404f3bda",
+      "heading": "The Next Move: Make Help Arrive",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/23-chapter.md",
+      "canon_sha256": "1ab1e7717c209fac5b952faad57aeac8fb3797eff7e7f426d5f60bf0fa30456c"
+    },
+    {
+      "chapter": 24,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-24.md",
+      "status": "incoming draft",
+      "sha256": "f6a3d7153f3904bb66bd0b404c09d81bd9e53fdbd2a11bee3dbb0eac8beda343",
+      "heading": "The Next Move — Keep a Key",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/24-chapter.md",
+      "canon_sha256": "259399f2ea8c2ed14e4cfd24d368bfbc78b8801e775d1b3cf8cdef3f5311e33d"
+    },
+    {
+      "chapter": 25,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-25.md",
+      "status": "incoming draft",
+      "sha256": "56cf1e15a815d80beab56fd0e00301a06e921d9a5464e08952f69534d0b32e5f",
+      "heading": "The Next Move — Give Abundance Somewhere to Go",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/25-chapter.md",
+      "canon_sha256": "bdfdb65fa27a6f4e6b890574f0d6ad5bf9d300fe751fee8edd91428a3e9f511b"
+    },
+    {
+      "chapter": 26,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-26.md",
+      "status": "incoming draft",
+      "sha256": "8875386839cb0f4f2f12637b158b2f1e384b51d1e304ac6f4246c28319a72117",
+      "heading": "The Next Move: Make Changing Your Mind Easier",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/26-chapter.md",
+      "canon_sha256": "ec4c4fa1f9ed08406cabf593738a12046e32776a887c3ebcb6a710dabd6a43cf"
+    },
+    {
+      "chapter": 27,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-27.md",
+      "status": "incoming draft",
+      "sha256": "57758877da404343ea7bea5c5a27503875f8922e2cb5d23b44f6a3ae9ccac2df",
+      "heading": "The Next Move — Take a Share of the Stewardship",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/27-chapter.md",
+      "canon_sha256": "cc511e14959c20dd6823b70241e7f1482cc6316e764523b1de11168dfb62b8be"
+    },
+    {
+      "chapter": 28,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-28.md",
+      "status": "incoming draft",
+      "sha256": "3bd603588f27568bb487fecb64ffb26495d9cede6f80cdbd605a2d4bc49a0f1c",
+      "heading": "The Next Move — Give One Thing Another Life",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/28-chapter.md",
+      "canon_sha256": "0fc8d732d00fbb0a7f2752c7cf848e4c74a46c2c0e034e961d9bc02fadf62a6b"
+    },
+    {
+      "chapter": 29,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-29.md",
+      "status": "incoming draft",
+      "sha256": "0dfd0448d685499eae15ec49de772ec1ef96362203d559a5bbcb88df61158ba8",
+      "heading": "The Next Move — Put One Rule Within Reach",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/29-chapter.md",
+      "canon_sha256": "de32a5badc7e7a5e62b9285a852ee884bef804f3f6d8c586c99a6dfd67ad534b"
+    },
+    {
+      "chapter": 30,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-30.md",
+      "status": "incoming draft",
+      "sha256": "c0d995991a1856cf6909a230271e5e0896f3c0db5e1c1945030b5784fbba628a",
+      "heading": "The Next Move — Repair One Recurring Cause",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/30-chapter.md",
+      "canon_sha256": "20250e2be2915ff9e492838b7bcd076418f00a2aff6c5b90f3ba0f439497616a"
+    },
+    {
+      "chapter": 31,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-31.md",
+      "status": "incoming draft",
+      "sha256": "77e0e1f86279e1735ca75f04485382540f0ea0adb3b5c4a5f24914a2d92a75db",
+      "heading": "The Next Move — Give Care a Future to Protect",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/31-chapter.md",
+      "canon_sha256": "097ddb1f47d4de89764dba3ca97f6c4f866e3faa6db2398ca5b9771e14f22b19"
+    },
+    {
+      "chapter": 32,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-32.md",
+      "status": "incoming draft",
+      "sha256": "4e653511558d48512feefa2dd8803e40a69967a77a98bae53d306d5bde88b7d7",
+      "heading": "The Next Move — Leave Something Living",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/32-chapter.md",
+      "canon_sha256": "c822d6de2f454ab47e6b79e1c437e615ac5e5f993eeb6fbd31c41ce816eceb37"
+    },
+    {
+      "chapter": 33,
+      "volume": 3,
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-33.md",
+      "status": "incoming draft",
+      "sha256": "426c05a8ce94d9d63d82657c022ae08773a50ceb803eef42c2a0508fd6479fa6",
+      "heading": "The Next Move — Hand Over the Keys",
+      "canon_path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/33-chapter.md",
+      "canon_sha256": "fb16a895889b785eb586519f798d7499104656bc9130621c86fa820e14c0da6e"
+    }
+  ]
+}
