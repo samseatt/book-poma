@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-22",
+  "source": "Author-pasted Fable revision and subsequent Wigner footnote",
+  "before_sha256": "c566603b666e5b63737e930a08438767cd992b773a9f2abb5cebde9d099c1e9b",
+  "after_sha256": "db6f8fc595a1eb215232cc74750d2c77b016c2d0bc9c2c9d1a0aaa8dff533631",
+  "source_section_sha256": "a00f668a67c8ea946af7ebe2647a29bd833ed23562f0c7031108e1d67a2e0a22",
+  "visible_section_word_count_including_heading": 596,
+  "edits_against_incoming": [
+    {
+      "kind": "A",
+      "before": "In the chapters, Alice follows a thought down the rabbit hole to see where it goes; in the interludes, Bob steps through the looking-glass and does the same on the machines' side. What they find is conjecture, set apart so that it can be enjoyed without being mistaken for settled science. These inquiries may change as we go, and the reader is welcome to push back.\n\n",
+      "after": "",
+      "reason": "Accidental duplicate of the preceding introduction."
+    },
+    {
+      "kind": "B",
+      "before": "On this view, Alice was right about the King's rule, though not in the way she meant: the oldest rule in the book is simply the one that kept happening first, and nobody had to write it down.",
+      "after": "On this view, the oldest rule in a world's book might simply be a relationship that kept holding, with nobody to write it down.",
+      "reason": "Retain the recurrence/King callback without conflating antiquity with persistence or treating an invented courtroom order as a physical law."
+    },
+    {
+      "kind": "B",
+      "before": "What either of them finds is conjecture, set apart so that it can be enjoyed without being mistaken for settled science.",
+      "after": "Here, conjecture can be pursued without being mistaken for settled science.",
+      "reason": "Keep room for established scaffolding within Alice/Bob and for inquiry elsewhere in the book."
+    },
+    {
+      "kind": "B",
+      "before": "Interlude 1 builds one out of silicon.",
+      "after": "Interlude 1 builds one out of silicon, with designers helping it along.",
+      "reason": "The Pocket Universe pointer is real; acknowledge design without claiming spontaneous mathematical emergence has been demonstrated."
+    }
+  ],
+  "formatting": "Keep canonical level-2 heading and all old/incoming provenance markers.",
+  "footnotes": "Extend Carroll to chapters I and XII; use author-supplied Wigner note with verified DOI link.",
+  "unrelated_author_edit_sha256": "1ef6a339bcdeb31f84ec77dd3ca10eb0abf1637ea0d051874f10e9a7fbb2e81c"
+}

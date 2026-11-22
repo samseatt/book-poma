@@ -1,0 +1,18 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/phi-chapter.md",
+  "sha256": "db6f8fc595a1eb215232cc74750d2c77b016c2d0bc9c2c9d1a0aaa8dff533631",
+  "defined_notes": 29,
+  "note_references": 29,
+  "parsed_notes": 29,
+  "html_note_backlinks": 29,
+  "display_equations": 0,
+  "bookwide_note_collisions": [],
+  "warnings": [
+    "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+  ],
+  "errors": [],
+  "passed": true,
+  "note_order_warning_preexisting": true,
+  "chapter_1_and_interlude_phi_unchanged": true,
+  "unrelated_author_edit_untouched": true
+}

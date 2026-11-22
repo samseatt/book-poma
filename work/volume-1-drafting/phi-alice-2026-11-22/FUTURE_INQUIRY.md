@@ -29,3 +29,7 @@ The author also proposed that a mind made of a world's relations may face a hard
 ## Reader participation
 
 Alice's proposals may evolve through the book and through the reader's objections or experiments. These future leads belong in the drawer until they earn a particular chapter's space. Existing results should supply mechanisms and discriminating questions, rather than being presented as proof of the book's larger wager.
+
+## Later Carroll callback: Chapter 15
+
+Author-supplied Fable reminder, 22 November 2026: Chapter 15's “Sentence First, Verdict Afterwards” draws on the same chapter XII trial as Φ's Rule Forty-two. When revising Chapter 15, consider a brief return to the earlier scene, now concerned with judgment rather than the origin of rules. The shared source is acceptable across volumes; it does not allocate the same scene twice within Volume II. No Chapter 15 edit has been made here.
