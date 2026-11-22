@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-21",
+  "canonical_sha256": "1394bd23e85aadd57dc8d3202d81d3416a2c9a2c9c772e45be43b7bbcd06780f",
+  "figure_sha256": "507bf68f94302ca099d7f478e33c5da6f76f22569d53ec8e2ee49a67cfe40443",
+  "notes": {
+    "definitions": 38,
+    "references": 38,
+    "parsed": 38,
+    "backlinks": 38,
+    "bookwide_collisions": []
+  },
+  "pandoc_standalone_figures": 1,
+  "display_equations": 1,
+  "all_local_assets_resolve": true,
+  "source_comments_preserved": true,
+  "opening_personal_frame_preserved": true,
+  "alice_corollary_preserved": true,
+  "chapter_ending_preserved": true,
+  "source_tree_unchanged": true,
+  "unrelated_author_edit_unchanged": true,
+  "svg_xml_valid": true,
+  "svg_grayscale": true,
+  "minimum_label_font_viewbox_units": 24,
+  "svg_viewbox_width": 1000,
+  "svg_render_review": "Quick Look full-size and reduced 700px preview inspected; no clipped labels or line/text collision in revised diagram. Actual bound-edition pagination remains publisher work.",
+  "errors": [],
+  "warnings": [
+    "Footnote definitions are not in first-use order; legal Markdown, numbering/backlinks verified."
+  ],
+  "passed": true,
+  "git_whitespace_check": "Passed for manuscript, artwork, records and source snapshots. The unified .diff artifact is excluded because blank context lines conventionally contain one space."
+}

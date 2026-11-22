@@ -1,0 +1,55 @@
+I'll take Codex's notes on accuracy and mechanism, keep the out-of-the-box moves, and explain the wager wherever I keep one. First, a look at the passages its notes point to.
+
+Both sources check out. Now applying the edits.
+
+Now the figure, a grayscale stock-and-flow diagram of fire suppression.
+
+One more sentence makes the main wager stronger, so I'm adding it before sending.
+
+Chapter Δ is revised, with one new figure. Where Codex caught a real gap in mechanism or accuracy, I fixed it. Where it would have flattened your thinking, I kept your idea and tightened what supports it. Everything checks out mechanically: all footnotes resolve, there are no withheld words, and the body is now about 9,500 words.
+
+**What I changed:**
+- **Recovered from canon:** "compassionate suspicion," and your sentence "A diagnosis that cannot imagine what evidence would disconfirm it is not diagnosis. It is costume." I took the sentence from Codex's quote, since the canon file isn't here. I applied the test to the book's own explanations too.
+- **Three kinds of remainder:** detail left out of a description, cost moved somewhere else, and a reporting channel shut down. Most remainder stays quiet. The question becomes "when does a useful simplification become insulation from its own consequences?"
+- **How hidden costs come back together:** a sink that can only hold so much, one barrier everyone relies on, a shared exposure, or a rule that makes everyone react at once. Suppression is only dangerous when it silences a problem while leaving its cause in place.
+- **Highly optimized tolerance** is now described as a model. I added Newman, Girvan and Farmer's result: when the design goal includes avoiding catastrophic losses, the extreme tail gets cut off. So what an optimization counts as a cost decides part of what comes back. That's a good setup for Volume III.
+- **Physics corrections:**
+  - Entropy export applies to structures kept going by a constant flow, not to every ordered thing. A crystal doesn't need it.
+  - Averaging loses detail "from the description," not from the world.
+  - The quantum eraser wording now matches Chapter 11.
+  - Effective field theory: at a given energy and accuracy, only a limited set of terms matters.
+  - Getting remainder back is now possible only "wherever its traces still lie within reach." The dirty-cups closing is unchanged.
+- **Small repairs:**
+  - The sand pile: "Even the sand becomes a system, though, when you ask why it avalanches."
+  - Stocks change only as fast as their flows fill or drain them.
+  - Balancing loops resist change only when they respond in time.
+  - "Overdetermined" is now "jointly produced."
+  - The Goodhart callback now points to Interludes 9 and 11.
+  - Northridge: the joints failed in ways design assumptions hadn't anticipated (not "no one had tested").
+  - Lytton: the record heat is separated from the fire the next day.
+  - Only the Hebrew roots are dated to the Babylonian exile.
+  - "Heavy-tailed" is kept separate from "power law," with Clauset, Shalizi and Newman's caution in a footnote.
+- **Additions:**
+  - "Fit for whom, at whose expense, and over what interval?"
+  - The Gates arrive "on a steady clock, but each opens onto more than the last."
+  - Mechanism is now "the process being followed" and machine "the larger inherited arrangement," still leaning toward emergence and story. This also fixes a clash with the caseboard, which calls constitutional procedures mechanisms.
+- **Figure Δ.1, "The remainder's account":** fire suppression drawn as stocks and flows. The fuel stock sits outside what the account measures. In symbols, $dS/dt = \text{growth} - \text{burning}$. After a delay, large fires feed back into the measured symptom, and a corrective path can be open or blocked. It's grayscale and ready for Codex to verify.
+
+**The wagers I kept, and why:**
+- **"There's no pure forgetting anywhere on the ladder."** This is your strongest out-of-the-box move. Codex's own fix makes it stronger: the main text now says detail is lost from the description, so Alice can fairly ask where it went in the world. I added Rolf Landauer as support. Erasing even one bit gives off a minimum amount of heat, so the bit doesn't vanish; it leaves the machine and scatters into the room. Physics itself turns forgetting into exile. The difference between emergence and story stays where you put it: whether anyone chose the place.
+- **The three remainders are one pattern.** Codex is right that they're different processes, and the text now says so. The wager is that they come in sequence. What a description leaves out becomes the easiest place to move a cost, and a hidden cost is easiest to keep hidden by shutting the channel that would report it.
+- **Alice's sharper claim:** the way a system hides its consequences predicts how they come back. Codex suggested this, but it extends your idea rather than replacing it. Three setups each get a bet:
+  - Consequences stay local and visible: frequent small losses, quick recovery.
+  - Consequences are pushed onto an unwatched shared dependency: the system looks more stable every year, then fails all at once.
+  - Warnings are visible but can't change the rules: it fails late and large.
+- **The predictions are more precise.** "Heavier-tailed" now means more of the total loss is concentrated in rare events, not more frequent or bigger typical failures. Near-miss reporting has a twist: a healthier culture first shows up as more reported near misses. "The wager is that all three are one law" stays.
+- **The three singularities:** I kept "a model remakes its territory," widened to "records constrain what can happen next." For the universe, the record and the model were the same thing. That's what makes the brain and silicon strange: their models are separate from what they model.
+- **Holon, milieu and microstate:** the Chapter 12 / Chapter 13 pairing stays. Chapter 13 now studies holons and "the local states they occupy," which meets Codex's point that a holon isn't itself a microstate.
+
+**Not done:**
+- **Trimming "Where Systems Thinking Came From":** moving names and dates into notes is mostly a cut to your wording, so I've left it as a suggestion. It would also bring the length back down.
+- **Codex's optional second figure** comparing light and heavy tails: I'd save it for Chapter 16.
+
+Sources:
+- [Newman, Girvan & Farmer, "Optimal design, robustness, and risk aversion"](https://arxiv.org/abs/cond-mat/0202330)
+- [North et al., "Reform forest fire management" (PubMed)](https://pubmed.ncbi.nlm.nih.gov/26383934/)

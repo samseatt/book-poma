@@ -61,7 +61,7 @@ At every rung the book returns to four questions:
 
 From Chapter 4 on, each chapter carries a **Possibility** section that names what the rung opens.
 
-The Φ, Δ and Θ rungs are the volumes' threshold rungs, outside the numbered count, and their letters are the volumes' symbols. Φ opens Volume I: Prologue, Introduction, Open Φ, Chapter Φ and Interlude Φ, then Chapter 1. Δ opens Volume II, after Coda I and Overture II. Θ opens Volume III, after Coda II and Overture III, and Interlude Θ ends on Gate Zero. They have no Alice or Bob sections, and each Greek-lettered chapter uses the Overture before it in place of a vignette (the Prologue serves as Volume I's).
+The Φ, Δ and Θ rungs are the volumes' threshold rungs, outside the numbered count, and their letters are the volumes' symbols. Φ opens Volume I: Prologue, Introduction, Open Φ, Chapter Φ and Interlude Φ, then Chapter 1. Δ opens Volume II, after Coda I and Overture II. Θ opens Volume III, after Coda II and Overture III, and Interlude Θ ends on Gate Zero. Greek-lettered chapters may include Alice when a substantive speculative proposal calls for it (author update, 21 November 2026); this is permission, not a requirement for every threshold unit. Each Greek-lettered chapter uses the Overture before it in place of a vignette (the Prologue serves as Volume I's).
 
 ## The recurring forms inside a rung
 

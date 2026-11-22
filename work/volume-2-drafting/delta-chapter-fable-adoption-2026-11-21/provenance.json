@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-21",
+  "sources": {
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-delta.md": "f2385c7532f2a1091abce4ca8a8697f8655fc894f7f208edba3f033f594b4101",
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-delta-old-1.md": "3cf8afd23288b28297c89abbeb8460d31720221e4fbd154196484c1b2a5e0619",
+    "/Users/samseatt/projects/book_poma/sam/claude/chapter-delta.md": "a53dbf915fcd7f95d23b18cc872e6917e34a3f2460f2c64d00a6aadf48cccaf1",
+    "/Users/samseatt/projects/book_poma/sam/claude/fable/assets/delta-chapter/remainder-account.svg": "5fb9053c713b878af7b86e0bb4efaa50137b15c5214adaab1cee9d62e29e0248",
+    "/Users/samseatt/projects/book-poma/manuscripts/volume-2/delta-chapter.md": "3b85c3742e0d67885172262eb3cf88278dc01584db7dc678001be2ce7163d49a"
+  },
+  "candidate_sha256": "1394bd23e85aadd57dc8d3202d81d3416a2c9a2c9c772e45be43b7bbcd06780f",
+  "figure_sha256": "507bf68f94302ca099d7f478e33c5da6f76f22569d53ec8e2ee49a67cfe40443"
+}

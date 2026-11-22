@@ -79,3 +79,9 @@ Several wording/claim issues are held for the unit adoption passes or checked be
 ## V2-014 — Overture II: author's personal edit retained
 
 **20 November 2026 — author-authorized review and commit.** Kept the new smoke-detector/IMS-bearing comparison and “or annoyed” exactly apart from “dead battery” → “dying battery”: the chirp needs remaining power. The scene remains personal reflection, not a technical diagnosis or a newly invented recollection. No wider polish. The author's incoming diff is preserved in the [rung 10 adoption record](../volume-1-drafting/pair-10-fable-adoption-2026-11-20/overture-author-edit.diff); active hash refreshed.
+
+## V2-015 — Chapter Δ Fable adoption
+
+**21 November 2026 — final review, adoption and figure enlargement completed.** Adopted the revised *Archer's Paradox*, preserving the São Paulo frame, compassionate suspicion, the three informational singularities, remainder/exile/fat-tail thesis, B4 setup and Mad Tea-Party Alice. The author has authorized Alice in Greek-lettered chapters (B-067). The chapter's ending, signature terms and incoming comments remain intact.
+
+Local repairs distinguish the Moro/Tanaland simulations, the diagnostic probability from respondents' answers, Cynefin's fifth domain, local decoherence from global information, and Landauer's bound from the microscopic exile interpretation. The complete fire balance includes burning, decay and removal, and the revised grayscale SVG has much larger labels and a corrected manuscript link. Source notes, manifest, source audit and speculation ledger S039–S040 are aligned. [Adoption notes](../volume-2-drafting/delta-chapter-fable-adoption-2026-11-21/ADOPTION_NOTES.md) preserve the baseline, optional older lines, exact edits and verification limits. This resolves the repetitive Δ scaffolding concern in V2-005 for this chapter only; Interlude Δ and the remaining volume still await their own merges.

@@ -613,3 +613,31 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 **Useful next work:** define task distributions, resources and a competence measure for System Alpha and System Beta; include changing domains and the cost of revising a representation. Compare grounding with matched additional training; test separate modalities with independently checked evidence; scramble shared biases as a control. Measure marginal extension/correction costs in ordinary retrieval, retraining and the proposed organized knowledge substrate. Preserve dissent, evidence provenance and means to revise objectives rather than treating convergent embeddings as public consent.
 
 **Disposition:** retain the new Bob and its Carroll outfit. The old Bob’s plurality/authority problem is recovered within it. Two general predictions are acknowledged as shared; the sharper three remain proposals requiring discriminating tests. The closing sends values and design to Volume III rather than pretending the world supplies an ethics automatically.
+
+## S039 — Three informational singularities and the diagnostic horizon
+
+**Recorded:** 21 November 2026, Chapter Δ. **Status:** author's organizing hypothesis and literary geometry; not three established physical singularities. Related: S035–S038.
+
+**The offer:** the universe's durable records, the brain's world model and silicon's learning from human records form three turns at which accumulated information constrains and remakes its surround. Volume II holds the third horizon still for diagnosis; Volume III restarts movement through regular Gates carrying increasing change.
+
+**Supported footing:** physical persistence and constraints, adaptive biological representations, machine learning from data and consequential feedback. These processes operate at different scales and need not share one mathematical threshold.
+
+**Why still speculative:** no common information variable, transition criterion or measure of reciprocal environmental change has been defined. Records constraining later possibilities occur long before each proposed singularity. The universe/model identity is an ontological reading, not a derived result. Horizon stillness/acceleration is the book's ceremony; a freely falling observer need feel no acceleration at a gravitational horizon.
+
+**Useful next work:** distinguish continuous accumulation from an identifiable transition; define which records, whose possibility space and what changed capacity for environmental reconstruction count. Compare distributed ecological/social representations with the three chosen cases. Preserve the image while asking what would disconfirm the unifying pattern.
+
+**Disposition:** retained, with a compact horizon note. No calendar or Gate change.
+
+## S040 — Remainder, exile and a possible common law of returning failure
+
+**Recorded:** 21 November 2026, Chapter Δ's main argument and Alice. **Status:** a proposed cross-domain mechanism and research direction, not an established conservation law or a certified novel theorem.
+
+**The offer:** omission, displaced costs and blocked correction can compound: what the account omits becomes a place to deposit consequences, and disabling reports protects that deposit. Shared sinks, barriers, exposures or rules couple the remainder, making its return correlated and sometimes extreme. The stronger Alice proposes no pure forgetting across the emergence ladder and one law relating the manner of exclusion to the manner of return. Gaia and information join human stories as possible exilers.
+
+**Supported footing:** coarse-graining loses information from a description; stocks and flows can accumulate off-account loads; HOT models can generate heavy-tailed failure and risk-averse objectives can truncate those tails; dry-forest suppression can accumulate fuels; financial commitments and common exposures couple losses; local decoherence disperses phase information into correlations; standard erasure has an entropy/heat cost; effective theories encode short-scale effects in coefficients. These are distinct mechanisms, not existing proofs of one law.
+
+**Why still speculative:** omitted details often remain irrelevant. Displacement need not produce growing loads or stronger coupling, and coupling need not produce a power-law tail. Earthquake energy tails, market increments, war sizes and institutional failures are different observables. Heat is not a readable copy of an erased bit; microscopic reversibility is an extra premise, not a conclusion of Landauer's bound. Practical loss, hidden detail, environmental cost and moral exclusion have no common conserved unit yet. Organisms and institutions do not necessarily choose in the same sense. Irreversible dynamics, stable sinks, risk management and loss of recoverability are important countercases. Institutional fattening of tails remains a wager even where earlier warnings are documented.
+
+**Useful next work:** match load, resources, exposure and reporting sensitivity across cases; measure the stock outside the account, common dependencies and the route by which observations can revise rules. Define failure-size distributions and observation windows before comparing tails. Separate improved incident reporting from increased underlying risk. Test visible/local correction against displaced shared loads and warnings with no authority to change practice. Include cases where suppression removes causes or risk aversion reduces catastrophe. A result should predict more than familiar feedback/fragility accounts, not merely rename them.
+
+**Disposition:** kept bold, including the testable three-arrangement comparison and “all three are one law.” The fire figure is an explanatory mechanism, not simulated or measured evidence. Most harmless remainder and the finite-reach recovery caveat remain.

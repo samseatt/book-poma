@@ -1,0 +1,332 @@
+[
+  {
+    "kind": "A",
+    "before": "--- **Richard Feynman**",
+    "after": "--- **Richard Feynman**[^v2-cd-feynman]",
+    "reason": "Supply the epigraph source."
+  },
+  {
+    "kind": "B",
+    "before": "That's what diagnosis is for.\n<!-- End AI draft 2026-11-21. -->",
+    "after": "That's what diagnosis is for.[^v2-cd-horizon]\n<!-- End AI draft 2026-11-21. -->",
+    "reason": "Keep the ceremonial horizon and acceleration intact; distinguish the physics in a note."
+  },
+  {
+    "kind": "B",
+    "before": "supplied the feedback loop.",
+    "after": "made feedback central.",
+    "reason": "Feedback and its engineering predate Wiener; retain the intellectual lineage without an invention claim."
+  },
+  {
+    "kind": "B",
+    "before": "It sorts situations into four domains.",
+    "after": "It sorts situations into four principal domains.",
+    "reason": "The 2007 framework already had the fifth central domain, disorder."
+  },
+  {
+    "kind": "A",
+    "before": "Most of them wrecked their worlds. In Tanaland, players drilled wells, fought pests and improved medical care,",
+    "after": "Many of them wrecked their worlds. In one simulated African region, players drilled wells, fought pests and improved medical care,",
+    "reason": "The detailed wells/groundwater sequence is the Moro simulation (chapter 4), not solely Tanaland (chapter 1). Keep the mechanism; identify the experiments in the note."
+  },
+  {
+    "kind": "B",
+    "before": "They weren't smarter. They were more humble, and more curious, and they kept the loop open.",
+    "after": "Their advantage wasn't a higher IQ score. They were more humble, and more curious, and they kept the loop open.",
+    "reason": "Dörner reports no significant IQ/performance correlation; that does not establish identical intelligence in every sense."
+  },
+  {
+    "kind": "A",
+    "before": "Most people, including, in a famous series of studies, many doctors, guess something close to ninety-five percent.",
+    "after": "Many people, including doctors in a classic study, put the probability far too high.",
+    "reason": "Casscells et al. did not establish that most people give a 95% answer; preserve the verified base-rate problem."
+  },
+  {
+    "kind": "B",
+    "before": "It was anchoring, closure and the availability of the commonest pattern, working exactly as the textbooks warn.",
+    "after": "To me, it had the shape of anchoring and premature closure, the familiar pattern crowding out the others.",
+    "reason": "Preserve the author's experience; the clinicians' specific cognitive causes are a retrospective interpretation, not measured facts."
+  },
+  {
+    "kind": "B",
+    "before": "Charles Perrow, whom Chapter 6 met, argued that in tightly coupled, interactively complex systems, such alignments are inevitable: accidents become normal.",
+    "after": "Charles Perrow, whom Chapter 6 met, argued that tight coupling and interactive complexity could make accidents normal rather than exceptional.",
+    "reason": "Do not equate Perrow's theory with Reason's holes or assert inevitable failure of every complex system."
+  },
+  {
+    "kind": "B",
+    "before": "Engineers have built models of exactly this mechanism.",
+    "after": "Engineers have built models of a related mechanism.",
+    "reason": "HOT supports the optimization/fragility mechanism; it does not already prove the cross-domain remainder wager."
+  },
+  {
+    "kind": "A/B",
+    "before": "Fire shows the whole mechanism in one place (Figure Δ.1). Put out every fire in a dry forest, and the measured symptom, area burned each year, falls. But brush and deadwood keep growing, and the small fires that once cleared them no longer do, so fuel accumulates outside the account. In symbols, for the fuel stock $S$, $dS/dt = \\text{growth} - \\text{burning}$. Years or decades later, the stock feeds the fire the account was built to prevent, larger and hotter than any it suppressed. Whether that loop can be broken depends on a single path: whether what the fuel is saying can reach the rule, as it does when prescribed and cultural burning are allowed back in.[^v2-cd-fire]",
+    "after": "Fire shows the mechanism in one place (Figure Δ.1). Put out every fire in a dry forest adapted to frequent burning, and the measured symptom, area burned each year, falls. But new growth and litter keep adding fuel, and the small fires that once cleared it no longer do, so fuel can accumulate outside the account. For the fuel stock $S$, the balance is:\n\n$$\n\\frac{dS}{dt}=\\text{fuel added}-\\text{fuel burned}-\\text{fuel decomposed or removed}.\n$$\n\nYears or decades later, that stock can feed a larger, hotter fire, the very thing the account was built to prevent. The corrective path in this example is whether what the fuel is saying can reach the rule, as it does when prescribed and cultural burning are allowed back in.[^v2-cd-fire]",
+    "reason": "Complete the fuel balance, distinguish growth from deadwood accumulation, and limit the example to frequent-fire dry forests without implying a guaranteed catastrophe."
+  },
+  {
+    "kind": "A/B",
+    "before": "![The remainder's account, in one illustrative system. Inside the dashed boundary is what a fire-suppression program measures: suppression effort lowers the area burned each year. Outside it, the fuel stock fills with growth and drains through small fires and prescribed or cultural burning, a drain that suppression cuts. After a delay of years or decades, the accumulated fuel feeds large, hot fires back into the measured symptom and calls for more suppression. A corrective path, from the fuel back to the rule, can be open or blocked. Solid lines are the illustrated causal links; the figure shows one mechanism, not a universal law of remainder.](../assets/chapter-delta/remainder-account.svg){width=95% fig-alt=\"A stock-and-flow diagram. A dashed rectangle labeled what the account measures contains two boxes: suppression effort, with an arrow labeled lowers to area burned each year. Outside the rectangle, a fuel stock box labeled S has an inflow arrow labeled growth of brush and deadwood and an outflow arrow labeled small fires and prescribed or cultural burning; a line from suppression effort cuts the outflow. An arrow from the fuel stock labeled delay, years to decades leads to large, hot fires, which has arrows back to area burned each year and to suppression effort. A path labeled corrective path: open or blocked runs from the fuel stock to the suppression rule, with a gate symbol. The equation dS/dt equals growth minus burning sits beside the stock.\"}",
+    "after": "![The remainder's account in a dry, frequent-fire forest. Suppression reduces the area burned while restricting a drain from the fuel stock outside the account. Fuel can then build over years or decades and increase the risk of large, hot fires, renewing pressure for suppression. Burning, decomposition and removal all drain the stock. The gated path asks whether fuel observations can change the rule. This illustrates a mechanism, not a forecast; ignition and weather also matter.](assets/delta-chapter/remainder-account.svg){#fig-v2-delta-c-remainder width=95% fig-alt=\"A grayscale feedback diagram. Within the dashed account boundary, suppression effort reduces annual area burned. Outside it, fuel receives new growth and litter and loses material through small or managed burns, large fires, decomposition and removal. Suppression restricts the small-fire drain. Accumulated fuel can make large, hot fires more likely; those fires increase area burned and pressure for more suppression. A gated corrective path lets fuel observations change the suppression rule. Thick arrows denote fuel flows and thin arrows causal links. The fuel balance is input minus burning, decay and removal.\"}",
+    "reason": "Correct the asset path and caption, add a stable figure bookmark and readable alt text, and match the complete stock balance."
+  },
+  {
+    "kind": "A",
+    "before": "} The economist Hyman Minsky",
+    "after": "}\n\nThe economist Hyman Minsky",
+    "reason": "Separate the standalone figure from the following paragraph so Pandoc renders a figure and caption."
+  },
+  {
+    "kind": "A",
+    "before": "Taleb calls the rare, extreme event that nobody could have imagined a black swan.",
+    "after": "Taleb calls the extreme event outside an observer's expectations, explained away afterward, a black swan.",
+    "reason": "Black swans are relative to an observer's expectations, not literally unimaginable to everyone."
+  },
+  {
+    "kind": "A",
+    "before": "poured into an atmosphere that couldn't absorb it until it did,",
+    "after": "released into a world whose chemical sinks consumed it until production outran them,",
+    "reason": "Atmospheric oxygen accumulated when production exceeded consumption by reduced chemical sinks; the atmosphere was not refusing to absorb it."
+  },
+  {
+    "kind": "B",
+    "before": "the alternatives stop interfering. The delicate relations",
+    "after": "the alternatives stop interfering in the subsystem's own statistics. The delicate relations",
+    "reason": "Decoherence suppresses local interference; it does not destroy the phase relations in the full system-environment state."
+  },
+  {
+    "kind": "B",
+    "before": "while the record still sits in a single partner particle,",
+    "after": "while the relevant records remain accessible,",
+    "reason": "A quantum eraser is not restricted to a single partner particle."
+  },
+  {
+    "kind": "B",
+    "before": "Once the record has spread into the world, no available observer can gather it back.",
+    "after": "Once the record has spread widely enough into the world, no available observer can gather it back.",
+    "reason": "Practical irretrievability depends on extensive dispersal, not the mere existence of an environmental record."
+  },
+  {
+    "kind": "A/B",
+    "before": "Not even a computer can: Rolf Landauer showed that erasing a bit has a minimum cost in heat, so the erased bit doesn't vanish; it leaves the machine, scattered into the room.",
+    "after": "Not even a computer forgets for free: resetting an unknown bit in a memory coupled to a heat bath has a minimum heat cost. In the reversible microscopic account, what the register forgets is dispersed into its surroundings and their correlations.",
+    "reason": "Retain the exile bridge, but separate Landauer's entropy/heat bound from the reversible microscopic information account. Heat is not a readable copy of the bit."
+  },
+  {
+    "kind": "B",
+    "before": "The first prediction has support in models and in fire-suppressed forests; the others are open.",
+    "after": "The first prediction has support in models; fire-suppressed forests supply a related mechanism. The others are open.",
+    "reason": "The forest source supports fuel accumulation and severity, not an empirical proof that the tail exponent changes."
+  },
+  {
+    "kind": "B",
+    "before": "<!-- SOURCE NOTES: from memory unless linked; verify each before print. -->",
+    "after": "<!-- SOURCE NOTES: from memory unless linked; verify each before print. -->\n<!-- Codex source review, 2026-11-21: links, locators and qualifications below; scope and remaining edition checks are recorded in work/volume-2-drafting/delta-chapter-fable-adoption-2026-11-21/SOURCE_AUDIT.md. -->",
+    "reason": "Preserve the source-note comment and distinguish the new audit from its historical memory-only status."
+  },
+  {
+    "kind": "A/B",
+    "before": "",
+    "after": "[^v2-cd-feynman]: Richard P. Feynman, \"[Cargo Cult Science](https://calteches.library.caltech.edu/3043/1/CargoCult.pdf),\" *Engineering and Science* 37(7) (1974): 10–13, adapted from his Caltech commencement address.",
+    "reason": "Supply missing source or qualification."
+  },
+  {
+    "kind": "A/B",
+    "before": "",
+    "after": "[^v2-cd-horizon]: The horizon and acceleration here carry the book's civilizational image, as in Chapter 11. In general relativity, a freely falling observer need feel no acceleration at the horizon; a distant observer receives increasingly delayed and redshifted signals. Here acceleration means events quickening from within, not a force felt at a black-hole boundary. The three informational singularities are the author's proposed pattern, not three established gravitational singularities.",
+    "reason": "Supply missing source or qualification."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-archer]: The archer's paradox was explained by high-speed photography in the twentieth century, notably by Clarence N. Hickman's studies in the 1930s.",
+    "after": "[^v2-cd-archer]: Paul E. Klopsteg, \"[Arrows and the Archer's Paradox](https://www.archerylibrary.com/books/hickman/archery-the-technical-side/klopsteg/physics-of-bows-and-arrows/arrows-and-the-archers-paradox2.html),\" in *Archery: The Technical Side*, describes his 1932 spark photographs and Clarence N. Hickman's later high-speed motion pictures. The bending account concerns side-rest traditional bows; correct spine and release matter, and oscillation is not itself a guarantee of a bull's-eye.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-meadows]: Donella H. Meadows, *Thinking in Systems* (2008), chapter 1.",
+    "after": "[^v2-cd-meadows]: Donella H. Meadows, [*Thinking in Systems: A Primer*](https://scrummaster.dk/lib/AgileLeanLibrary/People/DonellaMeadows/ThinkingInSystemsAPrimer.pdf), edited by Diana Wright (2008), chapter 1, especially the definitions of systems, stocks, flows and feedback. Feedback polarity alone does not guarantee stability: delay and response strength also matter.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-posiwid]: Stafford Beer, *Diagnosing the System for Organizations* (1985) and later writings.",
+    "after": "[^v2-cd-posiwid]: Stafford Beer, \"[What is cybernetics?](https://doi.org/10.1108/03684920210417283),\" *Kybernetes* 31(2) (2002): 209–219. POSIWID is a diagnostic rule of attention to behavior, not proof that every outcome was intended by someone.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-bertalanffy]: Ludwig von Bertalanffy, *General System Theory* (1968), gathering work from the 1930s onward.",
+    "after": "[^v2-cd-bertalanffy]: Ludwig von Bertalanffy, [*General System Theory: Foundations, Development, Applications*](https://uranos.ch/research/references/VonBertalanffy1968/Von_Bertalanffy_Ludwig_General_System_Theory_1968.pdf) (1968), especially chapters 1–2, gathering work from the 1930s onward.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-forrester]: Jay W. Forrester, *Industrial Dynamics* (1961); *Urban Dynamics* (1969); *World Dynamics* (1971).",
+    "after": "[^v2-cd-forrester]: Jay W. Forrester, *Industrial Dynamics* (1961); *Urban Dynamics* (1969); *World Dynamics* (1971). His retrospective, \"[On the History, the Present, and the Future of System Dynamics](https://eolss.net/sample-chapters/c15/e6-63-02-01.pdf),\" describes the progression from feedback engineering and digital computers to industrial, urban and world models.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-limits]: Donella H. Meadows, Dennis L. Meadows, Jørgen Randers and William W. Behrens III, *The Limits to Growth* (1972); for comparisons with later data, see Graham Turner (2008, 2014) and Gaya Herrington (2021).",
+    "after": "[^v2-cd-limits]: Donella H. Meadows, Dennis L. Meadows, Jørgen Randers and William W. Behrens III, *The Limits to Growth* (1972). For comparison with observations, Gaya Herrington, \"[Update to limits to growth: Comparing the World3 model with empirical data](https://doi.org/10.1111/jiec.13084),\" *Journal of Industrial Ecology* 25 (2021): 614–626, especially §§3–4. Its closest fits included both BAU2 and comprehensive technology, scenarios not yet sharply separated by the data. Agreement with past trends does not validate every mechanism or establish a date for collapse.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-senge]: Peter M. Senge, *The Fifth Discipline: The Art and Practice of the Learning Organization* (1990).",
+    "after": "[^v2-cd-senge]: Peter M. Senge, *The Fifth Discipline: The Art and Practice of the Learning Organization* (1990), chapter 6 and appendix 2, on systems archetypes. The short examples here illustrate the loop structures; they are not blanket judgments about every use of pain relief, outsourcing or shared resources.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-cas]: John H. Holland, *Hidden Order: How Adaptation Builds Complexity* (1995).",
+    "after": "[^v2-cd-cas]: John H. Holland, *Hidden Order: How Adaptation Builds Complexity* (1995), on adaptive agents, aggregation and emergent organization.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-mitchell]: Melanie Mitchell, *Complexity: A Guided Tour* (2009).",
+    "after": "[^v2-cd-mitchell]: Melanie Mitchell, [*Complexity: A Guided Tour*](https://academic.oup.com/book/51004) (2009), especially the introductory treatment of collective behavior, information processing and adaptation.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-wicked]: Horst W. J. Rittel and Melvin M. Webber, \"Dilemmas in a General Theory of Planning\" (1973), *Policy Sciences* 4: 155–169.",
+    "after": "[^v2-cd-wicked]: Horst W. J. Rittel and Melvin M. Webber, \"[Dilemmas in a General Theory of Planning](https://doi.org/10.1007/BF01405730),\" *Policy Sciences* 4 (1973): 155–169, especially the ten properties of wicked planning problems. A bridge is tame only relative to an agreed specification; deciding where, for whom and at whose cost to build it may be wicked.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-cynefin]: David J. Snowden and Mary E. Boone, \"A Leader's Framework for Decision Making\" (2007), *Harvard Business Review* 85(11): 68–76. The framework now also names a fifth, central domain of confusion.",
+    "after": "[^v2-cd-cynefin]: David J. Snowden and Mary E. Boone, \"[A Leader's Framework for Decision Making](https://pubmed.ncbi.nlm.nih.gov/18159787/),\" *Harvard Business Review* 85(11) (2007): 68–76, 149. The four principal domains surround a fifth, then called disorder, where the applicable context is unclear. The 2007 article called today's clear domain simple.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-dorner]: Dietrich Dörner, *The Logic of Failure: Recognizing and Avoiding Error in Complex Situations* (English 1996).",
+    "after": "[^v2-cd-dorner]: Dietrich Dörner, *The Logic of Failure: Recognizing and Avoiding Error in Complex Situations*, translated by Rita and Robert Kimber (English 1996; German 1989). Chapter 1 covers Tanaland and Lohhausen, called Greenvale in the English translation; chapter 4's Moro simulation supplies the wells, cattle and groundwater sequence; chapter 6 treats ballistic action without follow-up. The reported absence of a significant IQ/performance correlation does not show that intelligence is irrelevant to all complex problem-solving.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-gigerenzer]: Ward Casscells, Arno Schoenberger and Thomas Graboys, \"Interpretation by Physicians of Clinical Laboratory Results\" (1978), *New England Journal of Medicine* 299: 999–1001; Gerd Gigerenzer, *Calculated Risks* (2002).",
+    "after": "[^v2-cd-gigerenzer]: Ward Casscells, Arno Schoenberger and Thomas Graboys, \"[Interpretation by Physicians of Clinical Laboratory Results](https://doi.org/10.1056/NEJM197811022991808),\" *New England Journal of Medicine* 299 (1978): 999–1001. For the benefit of frequency formats, Ulrich Hoffrage and Gerd Gigerenzer, \"[Using Natural Frequencies to Improve Diagnostic Inferences](https://pure.mpg.de/rest/items/item_2103015/component/file_2103014/content),\" *Academic Medicine* 73(5) (1998): 538–540. In this example, $P(D\\mid +)=1/(1+0.05\\times999)\\approx1.96\\%$, assuming the tested population has the stated prevalence.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-diagnosis]: National Academies of Sciences, Engineering, and Medicine, *Improving Diagnosis in Health Care* (2015).",
+    "after": "[^v2-cd-diagnosis]: National Academies of Sciences, Engineering, and Medicine, [*Improving Diagnosis in Health Care*](https://www.ncbi.nlm.nih.gov/books/NBK338589/) (2015), especially the summary and chapter 9. The father's experience is the author's recollection; the suggested cognitive mechanisms are his retrospective reading, not findings established by the report about this particular case.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-reason]: James Reason, *Human Error* (1990); *Managing the Risks of Organizational Accidents* (1997).",
+    "after": "[^v2-cd-reason]: James Reason, \"[Human error: models and management](https://doi.org/10.1136/bmj.320.7237.768),\" *BMJ* 320 (2000): 768–770, on successive defenses, active failures and latent conditions. Charles Perrow's *Normal Accidents* (1984) is a related but distinct account of interactive complexity and tight coupling.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-dekker]: Sidney Dekker, *The Field Guide to Understanding \"Human Error\"* (third edition, 2014).",
+    "after": "[^v2-cd-dekker]: Sidney Dekker, [*The Field Guide to Understanding \"Human Error\"*](https://www.routledge.com/Drift-Into-Failure-From-Hunting-Broken-Components-to-Understanding-Complex/Dekker/p/book/9781472439055), third edition (2014), especially the distinction between error as an explanation and error as something to explain.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-campbell]: Donald T. Campbell, \"Assessing the Impact of Planned Social Change\" (1976), Occasional Paper Series 8, Dartmouth College.",
+    "after": "[^v2-cd-campbell]: Donald T. Campbell, \"[Assessing the Impact of Planned Social Change](https://jmde.com/index.php/jmde_1/article/view/297/),\" Occasional Paper Series 8, Dartmouth College (1976), reprinted in *Journal of MultiDisciplinary Evaluation* 7(15) (2011). The indicator-corruption principle is a social-scientific tendency, not a universal deterministic law.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-nagel]: Thomas Nagel, *The View from Nowhere* (1986).",
+    "after": "[^v2-cd-nagel]: Thomas Nagel, [*The View from Nowhere*](https://api.pageplace.de/preview/DT0400.9780199769926_A23609536/preview-9780199769926_A23609536.pdf) (Oxford University Press, 1986), introduction. The book's extension from situated knowledge to civilizational diagnosis is the author's.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-foerster]: Heinz von Foerster, *Observing Systems* (1981); \"Cybernetics of Cybernetics\" (1974).",
+    "after": "[^v2-cd-foerster]: Heinz von Foerster, *Observing Systems* (1981); the 1974 *Cybernetics of Cybernetics* project; and the essays collected in [*Understanding Understanding: Essays on Cybernetics and Cognition*](https://link.springer.com/book/10.1007/b97451) (2003). The observer belongs in the account; that does not make every observation equally reliable.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-holon]: Arthur Koestler, *The Ghost in the Machine* (1967), introducing the \"holon\" and its hierarchy, the \"holarchy.\" The electron-hole aside is the author's play on the word.",
+    "after": "[^v2-cd-holon]: Arthur Koestler, *The Ghost in the Machine* (1967). His later formulation, \"[Some general properties of self-regulating open hierarchic order](https://www.panarchy.org/koestler/holon.1969.html)\" (1969), §§1.2–1.5, gives the whole/part distinction explicitly. The electron-hole aside is the author's play on the word, not its etymology.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-entropy]: Erwin Schrödinger, *What Is Life?* (1944), chapter 6; Ilya Prigogine's work on dissipative structures (Nobel Prize in Chemistry, 1977), popularized in Ilya Prigogine and Isabelle Stengers, *Order Out of Chaos* (1984). Exporting entropy is a thermodynamic requirement for structures maintained away from equilibrium, not for every ordered thing; the extension to stories and institutions, and the claim that they choose where it goes, are this book's.",
+    "after": "[^v2-cd-entropy]: Erwin Schrödinger, *What Is Life?* (1944), chapter 6; Ilya Prigogine, \"[Time, Structure and Fluctuations](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf),\" Nobel lecture (1977). Entropy export concerns structures maintained away from equilibrium, not every ordered thing. Its extension to stories and institutions, and the claim that they choose where their remainder goes, are this book's; remainder is not a measured synonym for thermodynamic entropy.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-hot]: J. M. Carlson and John Doyle, \"Highly optimized tolerance: A mechanism for power laws in designed systems\" (1999), *Physical Review E* 60: 1412–1427; \"Complexity and robustness\" (2002), *Proceedings of the National Academy of Sciences* 99 (suppl. 1): 2538–2545.",
+    "after": "[^v2-cd-hot]: J. M. Carlson and John Doyle, \"[Highly optimized tolerance: A mechanism for power laws in designed systems](https://doi.org/10.1103/PhysRevE.60.1412),\" *Physical Review E* 60 (1999): 1412–1427; \"[Complexity and robustness](https://www.its.caltech.edu/~theory/carlsondoyle.pdf),\" *PNAS* 99 (suppl. 1) (2002): 2538–2545. The tail behavior follows the specified optimization models and event distributions, not optimization in general.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-fire]: Malcolm North, Scott Stephens, Brandon Collins et al., \"[Reform forest fire management](https://pubmed.ncbi.nlm.nih.gov/26383934/)\" (2015), *Science* 349: 1280–1281, on how a century of suppression has built up fuel in fire-adapted forests. The figure is an illustration of the mechanism, not a model of any particular forest.",
+    "after": "[^v2-cd-fire]: Malcolm P. North et al., \"[Reform forest fire management](https://northlab.faculty.ucdavis.edu/wp-content/uploads/sites/195/2016/02/Reform-forest-fire-management-North-2015.pdf),\" *Science* 349(6254) (2015): 1280–1281. The example concerns dry forests historically adapted to frequent fire; weather, ignition, vegetation and treatment conditions also influence fire behavior. Prescribed and cultural burning are not interchangeable practices, and neither means indiscriminately leaving every fire to burn. The figure is a conceptual stock balance, not a calibrated forest model.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-minsky]: Hyman P. Minsky, *Stabilizing an Unstable Economy* (1986). \"Stability is destabilizing\" is the usual summary of his financial instability hypothesis.",
+    "after": "[^v2-cd-minsky]: Hyman P. Minsky, *Stabilizing an Unstable Economy* (1986); \"[The Financial Instability Hypothesis](https://www.levyinstitute.org/pubs/wp74.pdf),\" Levy Economics Institute Working Paper 74 (1992), especially the movement from hedge to speculative and Ponzi finance during prosperity. \"Stability is destabilizing\" is the customary summary, not a claim that every stable condition causes a crisis.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-vaughan]: Diane Vaughan, *The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA* (1996), which named the normalization of deviance; Report of the Presidential Commission on the Space Shuttle Challenger Accident (1986), chapter VI, on O-ring erosion and blow-by in earlier flights.",
+    "after": "[^v2-cd-vaughan]: Diane Vaughan, *The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA* (1996), on normalization of deviance; [Report of the Presidential Commission on the Space Shuttle Challenger Accident, chapter VI](https://www.nasa.gov/history/rogersrep/v1ch6.htm) (1986), on O-ring erosion, blow-by and the handling of earlier anomalies.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-northridge]: SAC Joint Venture for the Federal Emergency Management Agency, *Recommended Seismic Design Criteria for New Steel Moment-Frame Buildings* (FEMA-350, 2000), the program prompted by unexpected brittle fractures of welded beam-to-column connections in the 1994 Northridge earthquake. Verify the count of affected buildings before adding one; the joints failed in brittle ways the prevailing design assumptions hadn't anticipated, not because no one had ever tested welds.",
+    "after": "[^v2-cd-northridge]: SAC Joint Venture for FEMA, *Recommended Seismic Design Criteria for New Steel Moment-Frame Buildings* (FEMA-350, 2000), introduction. See also NIST's [seismic assessment of pre-Northridge steel moment-resisting frames](https://www.nist.gov/programs-projects/seismic-assessment-and-retrofit-pre-northridge-earthquake-panel-zones-steel-moment). Welded beam-to-column connections fractured in ways the prevailing ductile-design assumptions had not anticipated.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-la]: Independent Commission on the Los Angeles Police Department (the Christopher Commission), *Report* (July 1991), documenting a pattern of excessive force after the Rodney King beating and before the April 1992 verdict.",
+    "after": "[^v2-cd-la]: [*Report of the Independent Commission on the Los Angeles Police Department*](https://scalar.usc.edu/works/the-los-angeles-riots-christopher-and-webster-commissions-collections/media/Independent_Commission_Report.pdf) (Christopher Commission, July 1991), documenting excessive force and racial bias after the Rodney King beating and before the April 1992 verdict. The remainder interpretation is the author's; the report does not claim to supply a complete causal account of the subsequent unrest.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-heat]: Sjoukje Y. Philip et al., \"Rapid attribution analysis of the extraordinary heat wave on the Pacific coast of the US and Canada in June 2021\" (2022), *Earth System Dynamics* 13: 1689–1713 (World Weather Attribution). Lytton, British Columbia, recorded 49.6 °C on 29 June 2021, against the previous Canadian record of 45.0 °C (1937); a wildfire destroyed most of the village the next day. The attribution study concerns the heat, not the fire.",
+    "after": "[^v2-cd-heat]: Sjoukje Y. Philip et al., \"[Rapid attribution analysis of the extraordinary heat wave on the Pacific coast of the US and Canada in June 2021](https://esd.copernicus.org/articles/13/1689/2022/),\" *Earth System Dynamics* 13 (2022): 1689–1713. Lytton recorded 49.6 °C on 29 June 2021, against Canada's previous 45.0 °C record; fire destroyed most of the village the next day. Attribution concerns the heat, not the ignition or spread of that fire.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-decoherence]: Wojciech H. Zurek, \"Decoherence, einselection, and the quantum origins of the classical\" (2003), *Reviews of Modern Physics* 75: 715–775.",
+    "after": "[^v2-cd-decoherence]: Wojciech H. Zurek, \"[Decoherence, einselection, and the quantum origins of the classical](https://doi.org/10.1103/RevModPhys.75.715),\" *Reviews of Modern Physics* 75 (2003): 715–775. Which-path records suppress interference in local statistics; phase relations persist in the larger entangled state under unitary evolution. For conditional interference in selected coincidences, Yoon-Ho Kim et al., \"[A Delayed Choice Quantum Eraser](https://arxiv.org/abs/quant-ph/9903047),\" *Physical Review Letters* 84 (2000): 1–5. No usable message travels backward in time and the unsorted data do not acquire an interference fringe.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-cd-landauer]: Rolf Landauer, \"Irreversibility and heat generation in the computing process\" (1961), *IBM Journal of Research and Development* 5(3): 183–191. The minimum is $kT\\ln 2$ of heat per erased bit; the erased information ends up in the surroundings' microscopic state, beyond practical recovery.",
+    "after": "[^v2-cd-landauer]: Rolf Landauer, \"[Irreversibility and heat generation in the computing process](https://doi.org/10.1147/rd.53.0183),\" *IBM Journal of Research and Development* 5(3) (1961): 183–191; Charles H. Bennett, \"[Notes on Landauer's principle, reversible computation, and Maxwell's Demon](https://arxiv.org/abs/physics/0210005)\" (2003). Resetting an unbiased, unknown bit to a standard state while returning the device to its working condition requires at least $k_B T\\ln 2$ of heat dumped into a bath at temperature $T$ in the standard isothermal setting. Known or correlated inputs require a more specific accounting. The microscopic information statement additionally uses reversible dynamics of the full system and environment; the heat is not a readable copy of the erased bit. Neither result proves the cross-domain no-pure-forgetting conjecture.",
+    "reason": "Verify/correct citation and state the claim's applicable scope."
+  },
+  {
+    "kind": "A",
+    "before": "The quantities differ: earthquake magnitudes (or the energy they release), battle deaths, fatalities per attack and price changes. Each is heavy-tailed,",
+    "after": "The quantities differ: earthquake energy, battle deaths, fatalities per attack and large price changes can show heavy tails. Earthquake magnitude is logarithmic; the Gutenberg–Richter relation is exponential in magnitude, not a heavy-tailed magnitude distribution. These observations concern particular datasets and ranges,",
+    "reason": "Correct the magnitude/energy confusion and avoid equating a tail in price changes with a universal law for crash events."
+  },
+  {
+    "kind": "A",
+    "before": "Lewis Carroll, *Alice's Adventures in Wonderland* (1865), chapter VII, \"A Mad Tea-Party.\"",
+    "after": "Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/ebooks/11) (1865), chapter VII, \"A Mad Tea-Party\"; [*Through the Looking-Glass*](https://www.gutenberg.org/ebooks/12) (1871), chapter II, \"The Garden of Live Flowers,\" for the Red Queen's running.",
+    "reason": "Source both Carroll books and preserve the two rails' distinct literary settings."
+  }
+]
