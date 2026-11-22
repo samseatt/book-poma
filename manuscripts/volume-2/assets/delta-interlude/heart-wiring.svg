@@ -25,8 +25,8 @@
 <path d="M112 196 V275 H272" class="cause"/>
 <path d="M112 168 V140 H335 V230 H365" class="cause"/>
 <path d="M285 298 L330 358" class="cause"/>
-<text x="650" y="350" text-anchor="start" class="small" >Bundle of His</text>
-<path d="M640 342 H570 L335 355" fill="none" stroke="#777" stroke-width="2"/>
+<text x="665" y="560" text-anchor="start" class="small" >Bundle of His</text>
+<path d="M650 552 H610 V365 L335 355" fill="none" stroke="#777" stroke-width="2"/>
 <path d="M325 360 L245 460 L135 550" class="cause"/>
 <path d="M335 360 L405 460 L540 550" class="cause"/>
 <path d="M135 550 V445" class="cause"/>
@@ -41,7 +41,7 @@
 <text x="812.5" y="268.0" text-anchor="middle" class="small" >Ventricular escape: 20–40</text>
 <text x="665" y="425" text-anchor="start" class="small" >Right coronary artery</text>
 <text x="665" y="455" text-anchor="start" class="small" >AV nodal branch in most people</text>
-<path d="M705 475 V700 H35 V285 H265" class="flow"/>
+<path d="M650 420 V325 H330 L300 285" class="flow"/>
 <text x="40" y="755" text-anchor="start" class="small" >Thin arrows: electrical propagation. Thick arrow: arterial supply.</text>
 <text x="40" y="794" text-anchor="start" class="small" >An escape rhythm can follow blocked conduction even if the SA node still fires.</text>
 </svg>

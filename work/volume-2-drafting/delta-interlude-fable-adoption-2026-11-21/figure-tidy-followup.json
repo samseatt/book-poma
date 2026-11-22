@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-21",
+  "changes": [
+    {
+      "path": "manuscripts/volume-2/assets/delta-interlude/heart-wiring.svg",
+      "before_sha256": "35e421e68dcad8fe360c588891e68f01ea684cbeb06e8cb7e12864b32b3f9334",
+      "after_sha256": "f271386706c1e9c98432789499cdf8edba38bf099fa968c1fb13da428063ac77",
+      "description": "Shorter arterial-supply path to AV node; His label moved to avoid crossings."
+    },
+    {
+      "path": "manuscripts/volume-2/assets/delta-interlude/label-and-reserve-loop.svg",
+      "before_sha256": "0d666238819af7a24ee6d090bba5234c4e0ed9abf64d35e95e357a3742ccbaea",
+      "after_sha256": "528af2021fbed018a583e0b3f4380d45cb4e383184bae749527fd47680fa5461",
+      "description": "Flat inhibitory bar replaces arrowhead/minus; small legend identifies its meaning."
+    }
+  ],
+  "validation": "Both revised SVGs rendered at 700px reading width and inspected. Only these two of nine regenerated SVGs differ. Manuscript and all comments unchanged."
+}

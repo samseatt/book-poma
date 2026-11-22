@@ -45,3 +45,7 @@ The author's final steering distinguishes observations and physiological possibi
 ## Personal voice remains protected
 
 Sam clarified that restraint on causal conclusions must not flatten the personal side: drama, anger, fear, judgments and frustration remain, including toward hospitals, driving, politics and blind faith. Restored the narrator's court metaphor, congestion preference, diabetes suspicion, wrong-noun/hot-potato phrasing and “more honestly” closing question. General mechanisms and candidate causes remain distinct from individual findings. See `personal-voice-followup.json`; this supersedes any broader reading of the preceding “prosecutorial” cleanup.
+
+## Fable figure review follow-up
+
+Applied the two useful diagram tidies: a short arterial-supply path approaching the AV node from the right, with the His callout relocated; and a flat bar for the direct glucose-lowering effect, replacing the arrowhead/minus pair. Both were rendered and inspected. The seven other SVGs and the manuscript remain byte-identical. Kept all seven DIAGRAM comments and the deepening note under the standing preservation rule; some requests also contain details intentionally omitted from the compact schematics. Updated source scripts, figure hashes and `figure-tidy-followup.json`.

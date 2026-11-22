@@ -32,12 +32,13 @@
 <path d="M230 500 V430" class="hyp"/>
 <path d="M230 350 V285" class="hyp"/>
 <text x="257" y="318" text-anchor="start" class="small" >reinforces?</text>
-<path d="M920 225 H945 V755 H450 V385 H390" class="cause"/>
-<text x="420" y="368" text-anchor="start" class="head" >−</text>
+<defs><marker id="inhibit" viewBox="0 0 10 20" refX="5" refY="10" markerWidth="10" markerHeight="20" markerUnits="userSpaceOnUse" orient="auto"><path d="M5 1 V19" fill="none" stroke="#222" stroke-width="2.5"/></marker></defs>
+<path d="M920 225 H945 V755 H450 V385 H390" class="cause" style="marker-end:url(#inhibit)"/>
+<text x="250" y="732" text-anchor="middle" class="small" >Flat bar: opposes.</text>
 <text x="660" y="720" text-anchor="middle" class="small" >Direct glucose-lowering effect</text>
 <text x="660" y="750" text-anchor="middle" class="small" >opposes the loop.</text>
 <text x="250" y="692" text-anchor="middle" class="small" >R?  A possible reinforcing loop.</text>
-<text x="40" y="871" text-anchor="start" class="small" >Solid arrows: prescribing link / established drug effect.</text>
+<text x="40" y="871" text-anchor="start" class="small" >Solid links: prescribing / established drug effect.</text>
 <text x="40" y="906" text-anchor="start" class="small" >Dashed arrows: conditional links, not findings about this patient.</text>
 <text x="40" y="955" text-anchor="start" class="small" >Illness, intake, inactivity and congestion can also change reserve.</text>
 </svg>
