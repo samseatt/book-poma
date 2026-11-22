@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-21",
+  "scope": "Two author-requested Fable callbacks to Coda I, applied verbatim. Coda I and artwork unchanged.",
+  "before_sha256": "1394bd23e85aadd57dc8d3202d81d3416a2c9a2c9c772e45be43b7bbcd06780f",
+  "after_sha256": "68a9778c1b672367611423d189a6dcaeba64e5da98d5008d6af980930027eabf",
+  "changes": [
+    {
+      "kind": "D — expressly authorized callback",
+      "before": "Remainder that returns through a coupling like that returns together.",
+      "after": "Remainder that returns through a coupling like that returns together. Coda I's monsters, holding hands, were remainder that had been sent to the same place."
+    },
+    {
+      "kind": "D — expressly authorized callback",
+      "before": "the way a missing electron is a hole that moves.)",
+      "after": "the way a missing electron is a hole that moves. Coda I found a hole like that in the ladder itself, where a missing layer belonged.)"
+    }
+  ],
+  "cross_reference_check": "Coda I explicitly has the monsters holding hands and the missing layer/hole in the ladder. These additions are retrospective interpretive connections, not new scientific claims.",
+  "bookmarks_and_comments_preserved": true,
+  "validation": {
+    "passed": true,
+    "notes_resolve": 38,
+    "bookwide_note_collisions": 0,
+    "assets_resolve": true,
+    "display_equations": 1,
+    "git_diff_check": "passed"
+  }
+}
