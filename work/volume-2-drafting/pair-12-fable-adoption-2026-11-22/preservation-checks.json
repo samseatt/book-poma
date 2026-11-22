@@ -1,0 +1,18 @@
+{
+  "chapter": {
+    "footnotes": 12,
+    "all_references_resolve": true,
+    "all_incoming_comments_preserved": true,
+    "opening_before_first_section_unchanged": true,
+    "words_including_notes_comments": 7879,
+    "last_six_lines_before_notes_preserved": true
+  },
+  "interlude": {
+    "footnotes": 55,
+    "all_references_resolve": true,
+    "all_incoming_comments_preserved": true,
+    "opening_before_first_section_unchanged": true,
+    "words_including_notes_comments": 12810,
+    "last_six_lines_before_notes_preserved": true
+  }
+}

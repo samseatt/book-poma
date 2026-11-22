@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820" role="img" aria-labelledby="title desc">
+<title id="title">Gravity, clock rates, and a falling ball</title><desc id="desc">In a weak static field near Earth, identical clocks held at different heights accumulate different proper times. The higher clock runs faster. A slowly moving freely falling ball accelerates downward in these laboratory coordinates. The clock-rate gradient and Newtonian gravitational acceleration are two features of the same weak-field metric, not a claim that a clock pulls the ball.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717;font-size:24px} .head{font-size:29px;font-weight:700}.sub{font-size:25px;font-weight:700}.small{font-size:21px}.eq{font-family:Georgia,'Times New Roman',serif;font-size:27px}.muted{fill:#555}</style>
+<rect width="1000" height="820" fill="white"/>
+<text x="40" y="47" class="head" text-anchor="start">Gravity, clock rates, and a falling ball</text>
+<text x="40" y="87" class="small" text-anchor="start">Weak, static field near Earth; clocks held at fixed heights.</text>
+<path d="M68,578 L943,578" stroke="#222" stroke-width="5" fill="none"/>
+<text x="725" y="610" class="small" text-anchor="start">floor</text>
+<path d="M151,270 L414,270" stroke="#222" stroke-width="4" fill="none"/>
+<text x="301" y="301" class="small" text-anchor="start">shelf</text>
+<circle cx="227" cy="204" r="61" fill="white" stroke="#222" stroke-width="3"/>
+<path d="M227.0,163.2 L227,156" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M267.8,204.0 L275,204" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M227.0,244.8 L227,252" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M186.2,204.0 L179,204" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M227,204 L227,170" stroke="#222" stroke-width="3" fill="none"/>
+<path d="M227,204 L264,200" stroke="#222" stroke-width="3.5" fill="none"/>
+<circle cx="227" cy="204" r="3" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="227" cy="512" r="61" fill="white" stroke="#222" stroke-width="3"/>
+<path d="M227.0,471.2 L227,464" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M267.8,512.0 L275,512" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M227.0,552.8 L227,560" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M186.2,512.0 L179,512" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M227,512 L227,478" stroke="#222" stroke-width="3" fill="none"/>
+<path d="M227,512 L263,521" stroke="#222" stroke-width="3.5" fill="none"/>
+<circle cx="227" cy="512" r="3" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="316" y="185" class="sub" text-anchor="start">Higher clock</text>
+<text x="316" y="221" class="small" text-anchor="start">Runs slightly faster.</text>
+<text x="316" y="484" class="sub" text-anchor="start">Lower clock</text>
+<text x="316" y="520" class="small" text-anchor="start">Reference rate.</text>
+<path d="M99,204 L99,512" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M88,204 L111,204" stroke="#222" stroke-width="2" fill="none"/>
+<path d="M88,512 L111,512" stroke="#222" stroke-width="2" fill="none"/>
+<text x="70" y="367" class="eq" text-anchor="middle">Δh</text>
+<text x="651" y="151" class="small" text-anchor="start">A ball released with</text>
+<text x="651" y="180" class="small" text-anchor="start">horizontal velocity</text>
+<path d="M642.00,224.00 L643.94,224.03 L645.88,224.11 L647.82,224.25 L649.76,224.45 L651.70,224.70 L653.64,225.01 L655.58,225.37 L657.52,225.79 L659.46,226.27 L661.40,226.80 L663.34,227.39 L665.28,228.03 L667.22,228.73 L669.16,229.49 L671.10,230.30 L673.04,231.17 L674.98,232.09 L676.92,233.07 L678.86,234.11 L680.80,235.20 L682.74,236.35 L684.68,237.55 L686.62,238.81 L688.56,240.13 L690.50,241.50 L692.44,242.93 L694.38,244.41 L696.32,245.95 L698.26,247.55 L700.20,249.20 L702.14,250.91 L704.08,252.67 L706.02,254.49 L707.96,256.37 L709.90,258.30 L711.84,260.29 L713.78,262.33 L715.72,264.43 L717.66,266.59 L719.60,268.80 L721.54,271.07 L723.48,273.39 L725.42,275.77 L727.36,278.21 L729.30,280.70 L731.24,283.25 L733.18,285.85 L735.12,288.51 L737.06,291.23 L739.00,294.00 L740.94,296.83 L742.88,299.71 L744.82,302.65 L746.76,305.65 L748.70,308.70 L750.64,311.81 L752.58,314.97 L754.52,318.19 L756.46,321.47 L758.40,324.80 L760.34,328.19 L762.28,331.63 L764.22,335.13 L766.16,338.69 L768.10,342.30 L770.04,345.97 L771.98,349.69 L773.92,353.47 L775.86,357.31 L777.80,361.20 L779.74,365.15 L781.68,369.15 L783.62,373.21 L785.56,377.33 L787.50,381.50 L789.44,385.73 L791.38,390.01 L793.32,394.35 L795.26,398.75 L797.20,403.20 L799.14,407.71 L801.08,412.27 L803.02,416.89 L804.96,421.57 L806.90,426.30 L808.84,431.09 L810.78,435.93 L812.72,440.83 L814.66,445.79 L816.60,450.80 L818.54,455.87 L820.48,460.99 L822.42,466.17 L824.36,471.41 L826.30,476.70 L828.24,482.05 L830.18,487.45 L832.12,492.91 L834.06,498.43 L836.00,504.00" stroke="#222" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<circle cx="642" cy="224" r="8" fill="#666" stroke="#222" stroke-width="1.5"/>
+<circle cx="704.08" cy="252.672" r="8" fill="#666" stroke="#222" stroke-width="1.5"/>
+<circle cx="766.16" cy="338.688" r="8" fill="#666" stroke="#222" stroke-width="1.5"/>
+<text x="586" y="405" class="small" text-anchor="start">Falling toward</text>
+<text x="586" y="434" class="small" text-anchor="start">slower time.</text>
+<path d="M882,268 L882,341" stroke="#222" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="904" y="310" class="eq" text-anchor="start">g</text>
+<text x="40" y="667" class="eq" text-anchor="start">(Δτhigher − Δτlower) / Δτlower ≈ gΔh/c²</text>
+<text x="40" y="713" class="small" text-anchor="start">At a height difference of 1 m: about 9.4 picoseconds more per day.</text>
+<text x="40" y="744" class="small" text-anchor="start">Dial differences are exaggerated. This relation is the weak-field limit;</text>
+<text x="40" y="775" class="small" text-anchor="start">general gravity involves the full spacetime geometry.</text>
+</svg>

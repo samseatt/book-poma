@@ -1,0 +1,197 @@
+[
+  {
+    "unit": "chapter",
+    "before": "[^v2-c12-glass]: P. W. Anderson, \"Through the Glass Lightly\" (1995), *Science* 267: 1615.",
+    "after": "[^v2-c12-glass]: P. W. Anderson, \"[Through the Glass Lightly](https://doi.org/10.1126/science.267.5204.1615-e)\" (1995), *Science* 267: 1615."
+  },
+  {
+    "unit": "chapter",
+    "before": "[^v2-c12-scheffer]: Marten Scheffer et al., \"Early-warning signals for critical transitions\" (2009), *Nature* 461: 53–59; Marten Scheffer, *Critical Transitions in Nature and Society* (2009).",
+    "after": "[^v2-c12-scheffer]: Marten Scheffer et al., \"[Early-warning signals for critical transitions](https://doi.org/10.1038/nature08227)\" (2009), *Nature* 461: 53–59; Marten Scheffer, *Critical Transitions in Nature and Society* (2009)."
+  },
+  {
+    "unit": "chapter",
+    "before": "[^v2-c12-landau]: L. D. Landau, \"On the Theory of Phase Transitions\" (1937), *Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki* 7: 19–32. Landau's expansion is a mean-field description; it gives the right qualitative picture and the wrong critical exponents in three dimensions, which the renormalization group corrects. On the borrowing by particle physics, see Yoichiro Nambu's 2008 Nobel lecture and P. W. Anderson, \"Plasmons, Gauge Invariance, and Mass\" (1963), *Physical Review* 130: 439–442. The social examples are coordination conventions, offered as analogy.",
+    "after": "[^v2-c12-landau]: L. D. Landau, \"On the Theory of Phase Transitions\" (1937), *Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki* 7: 19–32. Landau's expansion is a mean-field description; it gives the right qualitative picture and the wrong critical exponents in three dimensions, which the renormalization group corrects. On the borrowing by particle physics, see Yoichiro Nambu's 2008 Nobel lecture and P. W. Anderson, \"[Plasmons, Gauge Invariance, and Mass](https://doi.org/10.1103/physrev.130.439)\" (1963), *Physical Review* 130: 439–442. The social examples are coordination conventions, offered as analogy."
+  },
+  {
+    "unit": "chapter",
+    "before": "[^v2-c12-rigidity]: P. W. Anderson, \"More Is Different\" (1972), *Science* 177: 393–396; \"generalized rigidity\" is developed in his *Basic Notions of Condensed Matter Physics* (1984), ch. 2.",
+    "after": "[^v2-c12-rigidity]: P. W. Anderson, \"[More Is Different](https://doi.org/10.1126/science.177.4047.393)\" (1972), *Science* 177: 393–396; \"generalized rigidity\" is developed in his *Basic Notions of Condensed Matter Physics* (1984), ch. 2."
+  },
+  {
+    "unit": "chapter",
+    "before": "[^v2-c12-dimension]: (Scope added 2026-11-22: the one-dimensional short-range model has no spontaneous order at any positive temperature, though it is trivially ordered at absolute zero; the two- and three-dimensional statements are for short-range interactions in zero applied field.) Ernst Ising, \"Beitrag zur Theorie des Ferromagnetismus\" (1925), *Zeitschrift für Physik* 31: 253–258; R. Peierls, \"On Ising's Model of Ferromagnetism\" (1936), *Mathematical Proceedings of the Cambridge Philosophical Society* 32: 477–481, for the boundary-cost argument in two dimensions; Lars Onsager, \"Crystal Statistics. I\" (1944), *Physical Review* 65: 117–149, for the exact solution. The statements apply to short-range interactions.",
+    "after": "[^v2-c12-dimension]: (Scope added 2026-11-22: the one-dimensional short-range model has no spontaneous order at any positive temperature, though it is trivially ordered at absolute zero; the two- and three-dimensional statements are for short-range interactions in zero applied field.) Ernst Ising, \"[Beitrag zur Theorie des Ferromagnetismus](https://doi.org/10.1007/bf02980577)\" (1925), *Zeitschrift für Physik* 31: 253–258; R. Peierls, \"[On Ising's Model of Ferromagnetism](https://doi.org/10.1017/s0305004100019174)\" (1936), *Mathematical Proceedings of the Cambridge Philosophical Society* 32: 477–481, for the boundary-cost argument in two dimensions; Lars Onsager, \"[Crystal Statistics. I](https://doi.org/10.1103/physrev.65.117)\" (1944), *Physical Review* 65: 117–149, for the exact solution. The statements apply to short-range interactions."
+  },
+  {
+    "unit": "chapter",
+    "before": "[^v2-c12-duality]: H. A. Kramers and G. H. Wannier, \"Statistics of the Two-Dimensional Ferromagnet. Part I\" (1941), *Physical Review* 60: 252–262. The duality maps the model's low-temperature behavior onto its high-temperature behavior on the dual lattice; the square lattice is its own dual, which fixes the critical temperature. Lars Onsager's exact solution followed in 1944. The mapping relates the low- and high-temperature expansions (and partition functions) on dual lattices, with domain-wall constraints; self-duality fixes the critical point on the further assumption of a single transition. It is not the line-graph construction of Chapter Φ, and it does not show that the relations within any ordered system are disordered; the institutional reading is the author's question. (AI-added 2026-11-21, revised 2026-11-22; to be verified.)",
+    "after": "[^v2-c12-duality]: H. A. Kramers and G. H. Wannier, \"[Statistics of the Two-Dimensional Ferromagnet. Part I](https://doi.org/10.1103/physrev.60.252)\" (1941), *Physical Review* 60: 252–262. The duality maps the model's low-temperature behavior onto its high-temperature behavior on the dual lattice; the square lattice is its own dual, which fixes the critical temperature. Lars Onsager's exact solution followed in 1944. The mapping relates the low- and high-temperature expansions (and partition functions) on dual lattices, with domain-wall constraints; self-duality fixes the critical point on the further assumption of a single transition. It is not the line-graph construction of Chapter Φ, and it does not show that the relations within any ordered system are disordered; the institutional reading is the author's question. <!--AI-added 2026-11-21, revised 2026-11-22; to be verified. Verified at adoption 2026-11-22; see the rung 12 source audit. -->"
+  },
+  {
+    "unit": "chapter",
+    "before": "[^v2-c12-nucleation]: Classical nucleation theory; see Pablo G. Debenedetti, *Metastable Liquids: Concepts and Principles* (1996). Here *g* is the free-energy gain per unit volume and γ the surface cost per unit area; the critical radius is 2γ/g. The theory is approximate, and real nucleation usually starts on impurities or surfaces. On the possible metastability of the Standard Model vacuum, see Giuseppe Degrassi et al., \"Higgs mass and vacuum stability in the Standard Model at NNLO\" (2012), *Journal of High Energy Physics* 08: 098; the conclusion depends on the measured Higgs and top-quark masses and on no new physics intervening.",
+    "after": "[^v2-c12-nucleation]: Classical nucleation theory; see Pablo G. Debenedetti, *Metastable Liquids: Concepts and Principles* (1996). Here *g* is the free-energy gain per unit volume and γ the surface cost per unit area; the critical radius is 2γ/g. The theory is approximate, and real nucleation usually starts on impurities or surfaces. On the possible metastability of the Standard Model vacuum, see Giuseppe Degrassi et al., \"[Higgs mass and vacuum stability in the Standard Model at NNLO](https://doi.org/10.1007/jhep08(2012)098)\" (2012), *Journal of High Energy Physics* 08: 098; the conclusion depends on the measured Higgs and top-quark masses and on no new physics intervening."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-mm]: Albert A. Michelson and Edward W. Morley, \"On the Relative Motion of the Earth and the Luminiferous Ether\" (1887), *American Journal of Science* 34: 333–345.",
+    "after": "[^v2-i12-mm]: Albert A. Michelson and Edward W. Morley, \"[On the Relative Motion of the Earth and the Luminiferous Ether](https://doi.org/10.2475/ajs.s3-34.203.333)\" (1887), *American Journal of Science* 34: 333–345."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-muons]: See, e.g., David H. Frisch and James H. Smith, \"Measurement of the Relativistic Time Dilation Using μ-Mesons\" (1963), *American Journal of Physics* 31: 342–355.",
+    "after": "[^v2-i12-muons]: See, e.g., David H. Frisch and James H. Smith, \"[Measurement of the Relativistic Time Dilation Using μ-Mesons](https://doi.org/10.1119/1.1969508)\" (1963), *American Journal of Physics* 31: 342–355."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-microscope]: Pierre Touboul et al. (MICROSCOPE Collaboration), \"MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle\" (2022), *Physical Review Letters* 129: 121102.",
+    "after": "[^v2-i12-microscope]: Pierre Touboul et al. (MICROSCOPE Collaboration), \"[MICROSCOPE Mission: Final Results of the Test of the Equivalence Principle](https://doi.org/10.1103/physrevlett.129.121102)\" (2022), *Physical Review Letters* 129: 121102."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-poundrebka]: R. V. Pound and G. A. Rebka Jr., \"Apparent Weight of Photons\" (1960), *Physical Review Letters* 4: 337–341.",
+    "after": "[^v2-i12-poundrebka]: R. V. Pound and G. A. Rebka Jr., \"[Apparent Weight of Photons](https://doi.org/10.1103/physrevlett.4.337)\" (1960), *Physical Review Letters* 4: 337–341."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-gps]: Neil Ashby, \"Relativity in the Global Positioning System\" (2003), *Living Reviews in Relativity* 6: 1.",
+    "after": "[^v2-i12-gps]: Neil Ashby, \"[Relativity in the Global Positioning System](https://doi.org/10.12942/lrr-2003-1)\" (2003), *Living Reviews in Relativity* 6: 1."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-optical]: C. W. Chou et al., \"Optical Clocks and Relativity\" (2010), *Science* 329: 1630–1633 (a height difference of about 33 centimeters); Tobias Bothwell et al., \"Resolving the gravitational redshift across a millimetre-scale atomic sample\" (2022), *Nature* 602: 420–424.",
+    "after": "[^v2-i12-optical]: C. W. Chou et al., \"[Optical Clocks and Relativity](https://doi.org/10.1126/science.1192720)\" (2010), *Science* 329: 1630–1633 (a height difference of about 33 centimeters); Tobias Bothwell et al., \"[Resolving the gravitational redshift across a millimetre-scale atomic sample](https://doi.org/10.1038/s41586-021-04349-7)\" (2022), *Nature* 602: 420–424."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-ligo]: B. P. Abbott et al. (LIGO Scientific Collaboration and Virgo Collaboration), \"Observation of Gravitational Waves from a Binary Black Hole Merger\" (2016), *Physical Review Letters* 116: 061102.",
+    "after": "[^v2-i12-ligo]: B. P. Abbott et al. (LIGO Scientific Collaboration and Virgo Collaboration), \"[Observation of Gravitational Waves from a Binary Black Hole Merger](https://doi.org/10.1103/physrevlett.116.061102)\" (2016), *Physical Review Letters* 116: 061102."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-planck]: Planck Collaboration, \"Planck 2018 results. VI. Cosmological parameters\" (2020), *Astronomy & Astrophysics* 641: A6.",
+    "after": "[^v2-i12-planck]: Planck Collaboration, \"[Planck 2018 results. VI. Cosmological parameters](https://doi.org/10.1051/0004-6361/201833910)\" (2020), *Astronomy & Astrophysics* 641: A6."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-godel]: Kurt Gödel, \"An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation\" (1949), *Reviews of Modern Physics* 21: 447–450.",
+    "after": "[^v2-i12-godel]: Kurt Gödel, \"[An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation](https://doi.org/10.1103/revmodphys.21.447)\" (1949), *Reviews of Modern Physics* 21: 447–450."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-wdw]: Bryce S. DeWitt, \"Quantum Theory of Gravity. I. The Canonical Theory\" (1967), *Physical Review* 160: 1113–1148.",
+    "after": "[^v2-i12-wdw]: Bryce S. DeWitt, \"[Quantum Theory of Gravity. I. The Canonical Theory](https://doi.org/10.1103/physrev.160.1113)\" (1967), *Physical Review* 160: 1113–1148."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-pagewootters]: Don N. Page and William K. Wootters, \"Evolution without evolution: Dynamics described by stationary observables\" (1983), *Physical Review D* 27: 2885–2892.",
+    "after": "[^v2-i12-pagewootters]: Don N. Page and William K. Wootters, \"[Evolution without evolution: Dynamics described by stationary observables](https://doi.org/10.1103/physrevd.27.2885)\" (1983), *Physical Review D* 27: 2885–2892."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-moreva]: Ekaterina Moreva et al., \"Time from quantum entanglement: an experimental illustration\" (2014), *Physical Review A* 89: 052122.",
+    "after": "[^v2-i12-moreva]: Ekaterina Moreva et al., \"[Time from quantum entanglement: an experimental illustration](https://doi.org/10.1103/physreva.89.052122)\" (2014), *Physical Review A* 89: 052122."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-superposedclock]: For example, Magdalena Zych et al., \"Quantum interferometric visibility as a witness of general relativistic proper time\" (2011), *Nature Communications* 2: 505. Check the status of current experiments before print.",
+    "after": "[^v2-i12-superposedclock]: For example, Magdalena Zych et al., \"[Quantum interferometric visibility as a witness of general relativistic proper time](https://doi.org/10.1038/ncomms1498)\" (2011), *Nature Communications* 2: 505. Check the status of current experiments before print."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-timecrystal]: Frank Wilczek, \"Quantum Time Crystals\" (2012), *Physical Review Letters* 109: 160401; J. Zhang et al., \"Observation of a discrete time crystal\" (2017), *Nature* 543: 217–220; Soonwon Choi et al., \"Observation of discrete time-crystalline order in a disordered dipolar many-body system\" (2017), *Nature* 543: 221–225.",
+    "after": "[^v2-i12-timecrystal]: Frank Wilczek, \"[Quantum Time Crystals](https://doi.org/10.1103/physrevlett.109.160401)\" (2012), *Physical Review Letters* 109: 160401; J. Zhang et al., \"[Observation of a discrete time crystal](https://doi.org/10.1038/nature21413)\" (2017), *Nature* 543: 217–220; Soonwon Choi et al., \"[Observation of discrete time-crystalline order in a disordered dipolar many-body system](https://doi.org/10.1038/nature21426)\" (2017), *Nature* 543: 221–225."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-pta]: Gabriella Agazie et al. (NANOGrav Collaboration), \"The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background\" (2023), *Astrophysical Journal Letters* 951: L8, with simultaneous results from other pulsar timing arrays.",
+    "after": "[^v2-i12-pta]: Gabriella Agazie et al. (NANOGrav Collaboration), \"[The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background](https://doi.org/10.3847/2041-8213/acdac6)\" (2023), *Astrophysical Journal Letters* 951: L8, with simultaneous results from other pulsar timing arrays."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-cronin]: J. H. Christenson, J. W. Cronin, V. L. Fitch and R. Turlay, \"Evidence for the 2π Decay of the K₂⁰ Meson\" (1964), *Physical Review Letters* 13: 138–140.",
+    "after": "[^v2-i12-cronin]: J. H. Christenson, J. W. Cronin, V. L. Fitch and R. Turlay, \"[Evidence for the 2π Decay of the K₂⁰ Meson](https://doi.org/10.1103/physrevlett.13.138)\" (1964), *Physical Review Letters* 13: 138–140."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-babar]: J. P. Lees et al. (BaBar Collaboration), \"Observation of Time-Reversal Violation in the B⁰ Meson System\" (2012), *Physical Review Letters* 109: 211801.",
+    "after": "[^v2-i12-babar]: J. P. Lees et al. (BaBar Collaboration), \"[Observation of Time-Reversal Violation in the B⁰ Meson System](https://doi.org/10.1103/physrevlett.109.211801)\" (2012), *Physical Review Letters* 109: 211801."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-thompson]: E. P. Thompson, \"Time, Work-Discipline, and Industrial Capitalism\" (1967), *Past & Present* 38: 56–97.",
+    "after": "[^v2-i12-thompson]: E. P. Thompson, \"[Time, Work-Discipline, and Industrial Capitalism](https://doi.org/10.1093/past/38.1.56)\" (1967), *Past & Present* 38: 56–97."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-kai]: Masato Nakajima et al., \"Reconstitution of Circadian Oscillation of Cyanobacterial KaiC Phosphorylation in Vitro\" (2005), *Science* 308: 414–415.",
+    "after": "[^v2-i12-kai]: Masato Nakajima et al., \"[Reconstitution of Circadian Oscillation of Cyanobacterial KaiC Phosphorylation in Vitro](https://doi.org/10.1126/science.1108451)\" (2005), *Science* 308: 414–415."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-horvath]: Steve Horvath, \"DNA methylation age of human tissues and cell types\" (2013), *Genome Biology* 14: R115. On mortality, see, e.g., Riccardo E. Marioni et al., \"DNA methylation age of blood predicts all-cause mortality in later life\" (2015), *Genome Biology* 16: 25. (Second source AI-added 2026-11-22; to be verified.)",
+    "after": "[^v2-i12-horvath]: Steve Horvath, \"[DNA methylation age of human tissues and cell types](https://doi.org/10.1186/gb-2013-14-10-r115)\" (2013), *Genome Biology* 14: R115. On mortality, see, e.g., Riccardo E. Marioni et al., \"[DNA methylation age of blood predicts all-cause mortality in later life](https://doi.org/10.1186/s13059-015-0584-6)\" (2015), *Genome Biology* 16: 25. <!--Second source AI-added 2026-11-22; to be verified. Verified at adoption 2026-11-22; see the rung 12 source audit. -->"
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-thermaltime]: Alain Connes and Carlo Rovelli, \"Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories\" (1994), *Classical and Quantum Gravity* 11: 2899–2917; Carlo Rovelli, *The Order of Time* (2018).",
+    "after": "[^v2-i12-thermaltime]: Alain Connes and Carlo Rovelli, \"[Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories](https://doi.org/10.1088/0264-9381/11/12/007)\" (1994), *Classical and Quantum Gravity* 11: 2899–2917; Carlo Rovelli, *The Order of Time* (2018)."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-causalsets]: Luca Bombelli, Joohan Lee, David Meyer and Rafael D. Sorkin, \"Space-time as a causal set\" (1987), *Physical Review Letters* 59: 521–524.",
+    "after": "[^v2-i12-causalsets]: Luca Bombelli, Joohan Lee, David Meyer and Rafael D. Sorkin, \"[Space-time as a causal set](https://doi.org/10.1103/physrevlett.59.521)\" (1987), *Physical Review Letters* 59: 521–524."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-ml]: Norman Margolus and Lev B. Levitin, \"The maximum speed of dynamical evolution\" (1998), *Physica D* 120: 188–195.",
+    "after": "[^v2-i12-ml]: Norman Margolus and Lev B. Levitin, \"[The maximum speed of dynamical evolution](https://doi.org/10.1016/s0167-2789(98)00054-2)\" (1998), *Physica D* 120: 188–195."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-jacobson]: Ted Jacobson, \"Thermodynamics of Spacetime: The Einstein Equation of State\" (1995), *Physical Review Letters* 75: 1260–1263.",
+    "after": "[^v2-i12-jacobson]: Ted Jacobson, \"[Thermodynamics of Spacetime: The Einstein Equation of State](https://doi.org/10.1103/physrevlett.75.1260)\" (1995), *Physical Review Letters* 75: 1260–1263."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-bombpulse]: Kirsty L. Spalding et al., \"Retrospective Birth Dating of Cells in Humans\" (2005), *Cell* 122: 133–143; Kirsty L. Spalding et al., \"Dynamics of Hippocampal Neurogenesis in Adult Humans\" (2013), *Cell* 153: 1219–1227.",
+    "after": "[^v2-i12-bombpulse]: Kirsty L. Spalding et al., \"[Retrospective Birth Dating of Cells in Humans](https://doi.org/10.1016/j.cell.2005.04.028)\" (2005), *Cell* 122: 133–143; Kirsty L. Spalding et al., \"[Dynamics of Hippocampal Neurogenesis in Adult Humans](https://doi.org/10.1016/j.cell.2013.05.002)\" (2013), *Cell* 153: 1219–1227."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-planckscale]: The black-hole argument for a minimum measurable length is heuristic; see Sabine Hossenfelder, \"Minimal Length Scale Scenarios for Quantum Gravity\" (2013), *Living Reviews in Relativity* 16: 2. A further technical obstacle, not discussed in the text, is that general relativity treated as an ordinary quantum field theory is not renormalizable.",
+    "after": "[^v2-i12-planckscale]: The black-hole argument for a minimum measurable length is heuristic; see Sabine Hossenfelder, \"[Minimal Length Scale Scenarios for Quantum Gravity](https://doi.org/10.12942/lrr-2013-2)\" (2013), *Living Reviews in Relativity* 16: 2. A further technical obstacle, not discussed in the text, is that general relativity treated as an ordinary quantum field theory is not renormalizable."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-clockcost]: Paul Erker et al., \"Autonomous Quantum Clocks: Does Thermodynamics Limit Our Ability to Measure Time?\" (2017), *Physical Review X* 7: 031022; A. N. Pearson et al., \"Measuring the Thermodynamic Cost of Timekeeping\" (2021), *Physical Review X* 11: 021029. The accuracy–entropy tradeoff has been shown for particular models and measured in a classical membrane clock; it is not a universal law for every clock, and dissipation by an escapement does not by itself make every counting step a logically irreversible erasure.",
+    "after": "[^v2-i12-clockcost]: Paul Erker et al., \"[Autonomous Quantum Clocks: Does Thermodynamics Limit Our Ability to Measure Time?](https://doi.org/10.1103/physrevx.7.031022)\" (2017), *Physical Review X* 7: 031022; A. N. Pearson et al., \"[Measuring the Thermodynamic Cost of Timekeeping](https://doi.org/10.1103/physrevx.11.021029)\" (2021), *Physical Review X* 11: 021029. The accuracy–entropy tradeoff has been shown for particular models and measured in a classical membrane clock; it is not a universal law for every clock, and dissipation by an escapement does not by itself make every counting step a logically irreversible erasure."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-meier]: Florian Meier et al., \"[Precision is not limited by the second law of thermodynamics](https://www.nature.com/articles/s41567-025-02929-2)\" (2025), *Nature Physics* 21: 1147–1152; [preprint](https://arxiv.org/abs/2407.07948). A theoretical model of an autonomous many-body quantum clock whose precision scales exponentially with entropy dissipation through coherent transport; it does not violate the second law. (Added 2026-11-22 at Codex's suggestion.)",
+    "after": "[^v2-i12-meier]: Florian Meier et al., \"[Precision is not limited by the second law of thermodynamics](https://www.nature.com/articles/s41567-025-02929-2)\" (2025), *Nature Physics* 21: 1147–1152; [preprint](https://arxiv.org/abs/2407.07948). A theoretical model of an autonomous many-body quantum clock whose precision scales exponentially with entropy dissipation through coherent transport; it does not violate the second law. <!--Added 2026-11-22 at Codex's suggestion. Verified at adoption 2026-11-22; see the rung 12 source audit. -->"
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-energy]: Emmy Noether, \"Invariante Variationsprobleme\" (1918), *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen*: 235–257; on local conservation, $\\nabla_\\mu T^{\\mu\\nu} = 0$, and the absence of a general, localizable gravitational energy, see Charles W. Misner, Kip S. Thorne and John Archibald Wheeler, *Gravitation* (1973), §20.4. A conserved global energy exists in special spacetimes with the appropriate time symmetry; an expanding universe in general has none. (AI-added 2026-11-22; to be verified.)",
+    "after": "[^v2-i12-energy]: Emmy Noether, \"Invariante Variationsprobleme\" (1918), *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen*: 235–257; on local conservation, $\\nabla_\\mu T^{\\mu\\nu} = 0$, and the absence of a general, localizable gravitational energy, see Charles W. Misner, Kip S. Thorne and John Archibald Wheeler, *Gravitation* (1973), §20.4. A conserved global energy exists in special spacetimes with the appropriate time symmetry; an expanding universe in general has none. <!--AI-added 2026-11-22; to be verified. Verified at adoption 2026-11-22; see the rung 12 source audit. -->"
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-tolman]: Richard C. Tolman and Paul Ehrenfest, \"Temperature Equilibrium in a Static Gravitational Field\" (1930), *Physical Review* 36: 1791–1798. Near Earth's surface the fractional temperature gradient is about $g\\Delta h/c^2$, roughly $10^{-16}$ per metre: extremely small, though not forbidden to measurement in principle. The effect follows from general relativity and thermodynamics taken together.",
+    "after": "[^v2-i12-tolman]: Richard C. Tolman and Paul Ehrenfest, \"[Temperature Equilibrium in a Static Gravitational Field](https://doi.org/10.1103/physrev.36.1791)\" (1930), *Physical Review* 36: 1791–1798. Near Earth's surface the fractional temperature gradient is about $g\\Delta h/c^2$, roughly $10^{-16}$ per metre: extremely small, though not forbidden to measurement in principle. The effect follows from general relativity and thermodynamics taken together."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-hawkingtemp]: S. W. Hawking, \"Particle Creation by Black Holes\" (1975), *Communications in Mathematical Physics* 43: 199–220. For a black hole of the Sun's mass the temperature is about sixty billionths of a kelvin. A microscopic count of black-hole entropy exists only for special cases in string theory: Andrew Strominger and Cumrun Vafa, \"Microscopic Origin of the Bekenstein–Hawking Entropy\" (1996), *Physics Letters B* 379: 99–104. The sound-wave comparison is Jacobson's own, in the paper cited in the next note.",
+    "after": "[^v2-i12-hawkingtemp]: S. W. Hawking, \"[Particle Creation by Black Holes](https://doi.org/10.1007/bf02345020)\" (1975), *Communications in Mathematical Physics* 43: 199–220. For a black hole of the Sun's mass the temperature is about sixty billionths of a kelvin. A microscopic count of black-hole entropy exists only for special cases in string theory: Andrew Strominger and Cumrun Vafa, \"[Microscopic Origin of the Bekenstein–Hawking Entropy](https://doi.org/10.1016/0370-2693(96)00345-0)\" (1996), *Physics Letters B* 379: 99–104. The sound-wave comparison is Jacobson's own, in the paper cited in the next note."
+  },
+  {
+    "unit": "interlude",
+    "before": "[^v2-i12-matterclock]: Shau-Yu Lan et al., \"A Clock Directly Linking Time to a Particle's Mass\" (2013), *Science* 339: 554–557. The interpretation of a massive particle as a clock ticking at its Compton frequency is debated; the conjecture built on it here is the author's.",
+    "after": "[^v2-i12-matterclock]: Shau-Yu Lan et al., \"[A Clock Directly Linking Time to a Particle's Mass](https://doi.org/10.1126/science.1230767)\" (2013), *Science* 339: 554–557. The interpretation of a massive particle as a clock ticking at its Compton frequency is debated; the conjecture built on it here is the author's."
+  }
+]

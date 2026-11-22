@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "label": "incoming",
+      "kind": "chapter",
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-12.md",
+      "sha256": "0cec23249209d56869c01c32b5da059cff014dd0d40b57209795141bf3e39656"
+    },
+    {
+      "label": "prior-canon",
+      "kind": "chapter",
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/12-chapter.md",
+      "sha256": "e6858e53428c44a58cce5dbb3c22572e66d1d4daf3387f457763a266d1a271de"
+    },
+    {
+      "label": "incoming",
+      "kind": "interlude",
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-12.md",
+      "sha256": "50948769ac5a8a725af39c5fca9e3969f51c7bb7988e1a4908568ed92549143e"
+    },
+    {
+      "label": "prior-canon",
+      "kind": "interlude",
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/12-interlude.md",
+      "sha256": "45e91cf4082cade7010e4641da3805b95bb7a60b80b5102daaacc72d77e4edd8"
+    }
+  ],
+  "unrelated_edit_sha256": "1ef6a339bcdeb31f84ec77dd3ca10eb0abf1637ea0d051874f10e9a7fbb2e81c"
+}

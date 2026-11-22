@@ -1,0 +1,54 @@
+Codex's packet doesn't include the manuscripts themselves, so I'll work from my two exported files, which are the versions its brief reviewed. First, a check of the figure-path convention canon uses.
+
+Now the Chapter 12 pass.
+
+Chapter 12 is done. Now Interlude 12.
+
+I've finished the final pass on rung 12 and sent both files. Every point in Codex's brief is addressed, all four figures are placed with Codex's captions and alt text, and footnotes resolve in both files. The versions Codex reviewed are saved as `*-before-codex-2026-11-22.md`, so you can compare or recover earlier wording.
+
+**What's missing from the folder:** the two manuscripts themselves. I worked from my exported files, which are the ones the brief reviewed (its word counts match). The scripts and JSON files that `FIGURES.md` and the audit refer to aren't in the zip either, but I didn't need them.
+
+**Alice (Chapter 12).** I kept the scene, the stopped hour, the cups and the question about coming round again, now worded as Carroll has it ("But what happens…", with the March Hare yawning). The four separate conjectures are folded into one lead-in paragraph, and the wager goes a step further:
+- **Success as the spender.** A system's success can preserve its outputs while it spends its ability to change the rules that produce them. The clever workaround, the heroic employee and the patch that keeps things running are exactly what remove the pressure to reorganize. "A fresh cup is another turn round the table. Changing who may interrupt the tea is a different kind of move."
+- **The research question.** Compare systems with similar outputs and similar recovery but different surviving routes for revising their rules, and see which of them reorganize after an unfamiliar disruption. The section doesn't claim novelty or an existing measure.
+- **The Carroll correction.** I no longer imply that washing the cups would restart Time. The Hatter's actual hint is that staying on good terms with Time would get you the clock back.
+- **The ending** turns the March Hare's yawn into a diagnostic: a system that changes the subject whenever the question comes round is telling us which kind it is.
+
+**Bob (Interlude 12).** I kept the wager and the chairs image, and rebuilt the middle around Codex's five points:
+- Possibilities alone have no "next" in them, so the cheapest step to a neighboring possibility is stated openly as an added hypothesis. *Cheapest* is named as the unfinished center.
+- A count of steps has to come out path-dependent, as two clocks on different paths do.
+- An arrow can't assume the low-entropy beginning it's meant to explain.
+- Margolus–Levitin sets a ceiling on change, not a guarantee of it.
+- A fork in the walk isn't an Everett branch; that question goes to Interlude 14.
+
+The section now asks one sharpened question: can one underlying relation recover both a clock's path-dependent count and the arrow, without being handed either? It ends on how the conjecture would fail. The black-hole symmetry thought survives as an explicitly open question ("which symmetry, of what description?"), so it isn't deleted.
+
+**Other substantive changes:**
+- **Chapter 12:**
+  - A paragraph on choosing the macrostate's variables, asking what would show the arrow had moved. It uses three contrasts: officeholders versus who can revise the rules, transactions versus bargaining power, throughput versus reserves.
+  - The Kramers–Wannier passage now argues that a change of variables can reveal hidden structure, rather than that ordered systems hide disorder. It's distinguished from Chapter Φ's trick.
+  - Δ's forget/exile distinction now appears as a hypothesis, with its three arrangements.
+  - Physics repairs throughout: integration, Boltzmann's constraints, free energy, rigidity, Ising at positive temperature, nucleation as a critical seed size, glass and mean field.
+- **Interlude 12:**
+  - The clock-cost section no longer claims you opened the back of the Omega.
+  - That section now summarizes what the clock models actually trade, and adds Meier et al. (2025) as the counterpoint, with exponential precision from coherence.
+  - "A record has to cost something, or it isn't one" now closes the section as your father's lesson, not as a theorem.
+  - Chapter 1's energy debt is paid in a new paragraph: energy is conserved locally but has no global total in an expanding universe.
+  - "Spending the entropy gap" now gives the arrow and points to the origin, but isn't a stopwatch.
+  - Stationary states: coherence versus mixtures.
+  - Penrose's number depends on the measure.
+  - All of the brief's smaller fixes (§7 of Codex's notes) are applied.
+
+**Improvements of my own, beyond the brief:**
+- A light callback to Chapter Φ's Alice at the Page–Wootters two-photon "little world."
+- A bit of Carroll-style whimsy in the time crystal: "tapped once a second, it answers every two seconds, and won't be talked out of it."
+- All the equations are now native Markdown math, as the brief asked.
+
+**Length.** The body grew from about 6,350 to 7,050 words in the chapter, and from 8,850 to 10,450 in the interlude. That's mostly the four figure captions, the energy paragraph and the rebuilt Bob and clock sections. I didn't trim your judgments to make room.
+
+**Notes for Codex:**
+- Three tiny label collisions in the SVGs, which I left unchanged as asked:
+  - The "T < Tc" legend touches the *f* axis label in the phase figure.
+  - The dashed horizon line crosses the "1 rₛ" label.
+  - "v = +0.6c" sits tight under "8 years" in the twin diagram.
+- New citations to verify: Noether / *Gravitation* §20.4, Marioni 2015 and the exact Carroll wording.

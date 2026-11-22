@@ -1,5 +1,7 @@
 ![](../assets/shared/chapter-arrow.png)
 
+<!-- AI-assisted: revised from Sam's draft; Sam's own lines kept wherever they survived; awaiting Sam's pass -->
+
 CHAPTER 12
 
 # The Still Arrow
@@ -8,457 +10,228 @@ CHAPTER 12
 
 *MACROSTATE*
 
-> "The arrow is motionless in each instant. How then can it move at all?" --- **Zeno of Elea**
+> "The arrow is motionless in each instant. How then can it move at all?" --- after **Zeno of Elea**
 
-In many ways I grew up as much on the land that held my feet as I did perched on a story---often dangling, with my feet up, tied. The narratives came from everywhere: painfully preserved ancestral accounts, teachers, my mother, the national scripts recited at school---and, occasionally, from our dogs, who taught without language through posture and consequence.
+In many ways, I grew up as much on a story as on the land that held my feet: perched on it, often dangling, feet up, tied. The narratives came from everywhere: painfully preserved ancestral accounts, teachers, my mother, the national scripts recited at school and, occasionally, our dogs, who taught without language, through posture and consequence.
 
-My poor mind tried---first---to force them into a single harmony; then into an elegant story of doubt and gaslighting; and finally I scratched the whole thing off and daydreamed my own. What I was daydreaming were not stories so much as escape hatches---untested paths out of whatever script I'd been handed.
+My poor mind tried first to force them into a single harmony; then into an elegant story of doubt and gaslighting; and finally, I scratched the whole thing out and daydreamed my own. What I was daydreaming weren't stories so much as escape hatches, untested paths out of whatever script I'd been handed.
 
-The official versions were always the smoothest: a land "discovered," a people "arriving," a nation "becoming." Bare-minimum mentions of the ones who were already there. The easy way to narrate a world is as a procession of arrivals; the hard way is to account for who paid the cost.
+The official versions were always the smoothest: a land "discovered," a people "arriving," a nation "becoming," with bare-minimum mention of the ones who were already there. The easy way to narrate a world is as a procession of arrivals; the hard way is to account for who paid the cost.
 
-My own ancestral stories, I was told, were real. Ontologically I'm obligated to comply; epistemologically, I take them with a grin of delta. First came the familial big bang: Abraham. Then prophets. Then lineage curves plotted on sand. This ancestor crossed one river; that one crossed another; the map fills itself in if you believe hard enough. The rivers weren't given names, but if classical Greeks were running the world they will come with the exact sounds of Amardus to Ephrates to Oxus to Hydespes.
+My own ancestral stories, I was told, were real. Ontologically, I'm obligated to comply; epistemologically, I take them with a grin of delta. First came the familial big bang: Abraham. Then the prophets. Then lineage curves plotted on sand. This ancestor crossed one river; that one crossed another; the map fills itself in if you believe hard enough. The rivers weren't given names, but if the classical Greeks had been running the world, they'd have come with the exact sounds: the Amardus, the Euphrates, the Oxus, the Hydaspes.
 
-Meanwhile I sat---jeans and sneakers---in a secular household in a late-twentieth-century city, headbanging to AC/DC through a Walkman, optionally seat-belted in a sedan. I needed to parallel-park a car, not a camel. I had no idea what practical wisdom I was supposed to extract from a life narrated as dust and caravans.
+Meanwhile, I sat in jeans and sneakers in a secular household in a late-twentieth-century city, headbanging to AC/DC through a Walkman, optionally seat-belted in a sedan. I needed to parallel-park a car, not a camel. I had no idea what practical wisdom I was supposed to extract from a life narrated as dust and caravans.
 
-Of course I'm being unfair to stories. We spent a whole volume learning that stories matter---that reality itself is turtles all the way down, and the human animal lives on narrative oxygen. But this volume is a changeup. Here, we take everything with a grain of salt---or, as I've said, with a grin of delta. Some stories are more reliable; some story-telling more honest. Story sanitization matters.
+Of course, I'm being unfair to stories. We spent a whole volume learning that stories matter, that the human animal lives on narrative oxygen, and that some of our most solid floors are made of belief. But this volume is a changeup. Here, we take everything with a grain of salt or, as I've said, with a grin of delta. Some stories are more reliable than others, and some storytelling more honest. Story sanitization matters.
 
-So I zoom out further---to humanity's grand story, the "big history" version: not family, not nation, not scripture, but the cosmically-narrated arc that pretends to be clean because it uses scientific fonts. It's sturdier. {tie it to the cold open: crossing out of Africa} It's fun-size. And it still carries the same temptation: to make the arrow look smooth.
+So I zoom out further, to humanity's grand story, the "big history" version: not family, not nation, not scripture, but the cosmically narrated arc that pretends to be clean because it uses scientific fonts. It begins, as this chapter's opening scene did, with a small band of people crossing a narrow strait out of Africa, and it's sturdier than the others. It's also fun-size. And it carries the same temptation: to make the arrow look smooth.
 
-This chapter isn't about my life in the field---that's Chapter 13. And it isn't about ideology as a cage---that's Chapter 17. This chapter is about the field itself: why the collective arrow can appear airborne and still not leave the room.
+This chapter isn't about my life in the field; that's Chapter 13. And it isn't about models as cages; that's Chapter 17. This chapter is about the field itself: why the collective arrow can appear airborne and still not leave the room.
 
 ## Zeno and the Still Frame
 
-Enter Zeno of Elea, who never met us but understood us anyway. Zeno's paradox of the arrow says that at every instant of its flight, the arrow is still---frozen in the now---and thus can never reach its target. Mathematically false, philosophically rude, historically prophetic.
+Enter Zeno of Elea, who never met us but understood us anyway. Zeno's paradox of the arrow says that at every instant of its flight, the arrow is still, frozen in the now, and so can never reach its target. Mathematically false, philosophically rude, historically prophetic.
 
-Physics answers the riddle with calculus: relax, Zeno, we have integrals now. But history is not calculus. Freeze any single moment of human civilization and it looks stalled:
+Physics answers the riddle with calculus: relax, Zeno, we have integrals now. But history isn't calculus. Freeze any single moment of human civilization, and it looks stalled: a senate arguing about minor reforms while the ice caps melt; a corporation rebranding its logo while automating away livelihoods; a school teaching children to memorize facts that expired last decade; a hospital using twenty-first-century machines to run nineteenth-century hierarchies.
 
--   a senate arguing about minor reforms while the ice caps melt,
+<!-- AI draft, 2026-11-21. -->Chapter Δ called this volume a fall toward a horizon, and Zeno's frame is the view from far away: a still photograph, taken again and again, of something that may be moving faster than it looks.<!-- End AI draft 2026-11-21. -->
 
--   a corporation rebranding its logo while automating away livelihoods,
-
--   a school teaching children to memorize facts that expired last decade,
-
--   a hospital using 21st-century machines to run 19th-century hierarchies.
-
-Each instant, the arrow is still.
-
-We comfort ourselves with the idea that, taken together, these instants add up to progress---that the integration of our collective stasis will somehow yield motion. But integration only works if the underlying function is actually changing. Much of our civilization is not a function of time; it is a function of habit.
-
-Zeno was wrong about physics. He may have been right about us.
+We comfort ourselves that, taken together, these instants add up to progress, that integrating our collective busyness will somehow yield motion. <!-- AI draft, 2026-11-22, after Codex's rung 12 brief. -->Calculus is happy to oblige, but only for the quantity you feed it. Integrate a steady velocity and you get a changing position; integrate busyness and you get a great deal of busyness. Whether anything that matters moved depends on which variable we chose to watch.<!-- End AI draft 2026-11-22. --> Much of our civilization isn't a function of time. It's a function of habit. Zeno was wrong about physics. He may have been right about us.
 
 ### Where the Ideal Story Breaks
 
-They like to tell our story as if it were a straight line: a clever ape stands up, sharpens a stick, and declares himself the protagonist of Earth. Stone to bronze, bronze to iron, iron to steam, steam to silicon---a tidy hallway of inventions, each door leading neatly to the next. A species forever moving. A story forever rising. An arrow forever flying.
+They like to tell our story as a straight line: a clever ape stands up, sharpens a stick and declares himself the protagonist of Earth. Stone to bronze, bronze to iron, iron to steam, steam to silicon: a tidy hallway of inventions, each door leading neatly to the next. It's a comforting tale, a story you can teach a child, and a story I once believed.
 
-It is a comforting tale. Clean. Linear. Destined. A story you can teach a child; a story a child might believe. A story I once believed.
+But stand with this arrow a little longer, and something strange happens. The line wobbles. The leaps shrink. The march starts limping. You begin to notice how rarely we change and how often we repeat: the same wars with different accents, the same hierarchies with different ornaments, the same fears running updated firmware. Civilization, viewed honestly, is less an arrow than a raft caught in slow water, moving, technically, but mostly because the river insists. We cross continents more easily than we cross ourselves.
 
-But stand with this arrow a little longer and something strange begins to happen. The line wobbles. The leaps shrink. The "march" starts limping. You begin to notice how rarely we change, how often we repeat---the same wars with different accents, the same hierarchies with different ornaments, the same fears wearing updated firmware.
-
-Civilization, viewed honestly, is less an arrow than a raft caught in slow water---moving, technically, but mostly because the river insists.We cross continents but not ourselves. We invent tools but not temperaments. We build empires but not exits.
-
-And beneath the glossy diagrams of progress, the deeper truth lingers: humanity has been moving for hundreds of thousands of years, but very rarely has it transformed in the way the brochure implies. The arrow moves, yes---but often in increments too small to feel, too fragile to accumulate, too easy to cancel with the next regression.
-
-We pause the arrow mid-air and ask what we've spent so long refusing to ask: not "how far have we come?" but "what keeps repeating?" Not "how fast are we going?" but "what axis are we moving on?"
-
-Because the most dangerous kind of motion is the kind that convinces you you're progressing---while you're only accelerating sideways.
+Humanity has been moving for hundreds of thousands of years, but it has rarely transformed in the way the brochure implies. The arrow moves, but often in increments too small to feel, too fragile to accumulate and too easy to cancel with the next regression. So we pause the arrow mid-air and ask what we've spent so long refusing to ask: not how far we've come, but what keeps repeating; not how fast we're going, but on what axis we're moving. The most dangerous kind of motion is the kind that convinces you you're progressing while you're only accelerating sideways.
 
 ### The Physics of the Whole
 
-When you look closely enough at a single human life, you can usually tell a story about it. A childhood. A few constraints. A wound or two. Some local incentives. A handful of memories behaving like boundary conditions. If you are generous, you call it context. If you are stern, you call it causality. Either way, the individual feels narratable.
+When you look closely enough at a single human life, you can usually tell a story about it: a childhood, a few constraints, a wound or two, some local incentives, a handful of memories behaving like boundary conditions. If you're generous, you call it context; if you're stern, you call it causality. Either way, the individual feels narratable. A civilization doesn't. It isn't a bigger person. It's closer to a material, and the place we first learned, with real precision, how materials made of countless interacting parts behave is physics.
 
-A civilization does not.
+In the nineteenth century, Ludwig Boltzmann gave the idea its foundation. The air in a room consists of something like 10²⁷ molecules, each with a position and a velocity. A complete list of those values at one instant is a **microstate**. Nobody tracks microstates. Instead, we describe the room by a handful of quantities (temperature, pressure, volume), which together define its **macrostate**. Boltzmann's insight was that a single macrostate corresponds to an astronomical number of microstates, and that, among the macrostates a system's constraints allow, the ones we observe are overwhelmingly those with the most microstates behind them, when each accessible microstate counts equally. Entropy, in his formula, is a measure of that number, $S = k_B \ln \Omega$, the relation Chapter 1 found carved on his tombstone as S = k log W.[^v2-c12-boltzmann] It is Chapter 1's head count, run inside a single world instead of across all of them: within its constraints, what we see is whatever can happen in the most ways. And it is Chapter 11's missing information. The macrostate is what you know; when the microstates are equally likely, $S/(k_B \ln 2)$ counts the yes-or-no questions still unanswered about the rest. <!-- AI draft, 2026-11-21. -->This is what Chapter Δ meant by saying that emergence forgets: the molecules go on, and the description simply stops mentioning them.<!-- End AI draft 2026-11-21. --> The microstate remains real. The macrostate becomes useful. And usefulness is no minor achievement; it's often the difference between a world one can inhabit and one that dissolves into undifferentiated complication.
 
-A civilization is not a bigger person. It is closer to a material.
+Condensed-matter physics adds the idea that matters most here: a macrostate can have a character of its own. Consider a magnet, modeled in the simplest way by the Ising model, a lattice of tiny arrows (spins) that can point up or down, each preferring to align with its neighbors, while heat jostles them at random. Above a critical temperature, the jostling wins: the spins point every which way, and the material as a whole isn't magnetized. Below it, alignment wins: most spins point the same way, and the material becomes a magnet. Physicists summarize this with an **order parameter**, here the net magnetization, which is zero in the disordered phase and nonzero in the ordered one. The spins never stop jittering. Thermal noise, local defects and misaligned patches all persist. Yet the phase is real. Motion at the small scale doesn't guarantee transformation at the large one.
 
-It has phases. It has fields. It has order parameters. It has defects. It has path dependence. It has memory. It has metastable regimes that persist long after the conditions that produced them have changed. It can be rigid without being healthy, fluid without being free, and stable without being good. It can look motionless because it is dead, or motionless because it is trapped in a basin too deep for ordinary perturbation to lift it from.
+<!-- AI draft, 2026-11-13. -->
+Why should cooling tip the balance? Because a material held at a fixed temperature, in a fixed volume, doesn't settle where its energy is lowest. It settles where a combination called the free energy is lowest:
 
-That is why the physics matters here. Not as decorative metaphor, and not because one can solve history with equations like some deranged Ministry of Thermodynamics, but because physics is the first place we learned, with real precision, that the behavior of a great many interacting parts is not merely the arithmetic sum of those parts. Wholes acquire modes. Patterns stabilize. New descriptions become necessary. The many become a condition.
+$$F = E - TS$$
 
-That is the beginning of macrostate.
+Energy *E* rewards agreement: aligned neighbors cost less. Entropy *S* rewards options: there are vastly more ways to be disordered than ordered. The temperature *T* is the exchange rate between them. Run hot, and options win. Run cold, and agreement wins. Many phases are truces between those two, and a phase transition is the truce being renegotiated.
 
-In thermodynamics you do not track every molecule in a room. You speak instead of temperature, pressure, volume, free energy, entropy---not because the molecules ceased to matter, but because after a certain scale it becomes ridiculous, and then impossible, to tell the story one particle at a time. The microstate remains real. The macrostate becomes useful. And in science, as in civilization, usefulness is not a minor achievement. It is often the difference between a world one can inhabit and one that dissolves into undifferentiated complication.
+Now look at what the cold magnet had to do. Nothing in its laws prefers up to down; the two are perfectly equivalent. But the ordered state can't be both, so the material picks one, and the whole lattice follows. Lev Landau wrote the free energy near the transition, with no field applied, in terms of the magnetization *m*:
 
-The same is true in condensed matter physics. Give me a ferromagnet and I do not need to narrate the biography of each microscopic spin to know that the material is in an ordered phase. I ask for the net magnetization---the order parameter. The spins may jitter, thermal agitation may remain, local defects may persist, and still the material as a whole has entered a state with a recognizable large-scale character. The particles are noisy. The phase is real.
+$$F(m) = a\,(T - T_c)\,m^2 + b\,m^4 \qquad (a, b > 0)$$
 
-This is one of the great insults and conveniences of physics: motion at the small scale does not guarantee transformation at the large one.
+Above the critical temperature $T_c$, the lowest point is at *m* = 0. Below it, the middle becomes a hilltop and two valleys open on either side. If the shape looks familiar, it should. It is a two-valley cousin of the hat from Chapter 1, the one the Higgs field rolled off; particle physicists borrowed the idea from magnets and superconductors, not the other way around.[^v2-c12-landau] So one important route to a phase is a broken symmetry, and then the order parameter is the record of which way it broke. (Not every phase is made this way; some keep the symmetry in question and need another account.) For a physical choice, such as a crystal's orientation, Chapter 1 called that record an address. Societies have them too: which side of the road, which alphabet, which keyboard, which founding story. Some were no better than their rivals before the choice, and a few were worse. All are nearly immovable after it.
 
-The same insult applies to us.
+Nearly immovable, because broken symmetry brings a property no single part has. Push one end of a steel rod and, a moment later, the other end moves, the push carried through it as a wave, the rod moving as a body; push one end of a column of water and it merely flows around your hand. Philip Anderson called this generalized rigidity, in the essay whose title became the motto of emergence: more is different.[^v2-c12-rigidity] A single spin that turns against an ordered magnet is pulled back by its neighbors, which make dissent costly, though never impossible. To flip the magnet, a whole region has to turn together, and the cost of that grows with the region's boundary.
 
-Civilization can be full of local activity---elections, migrations, start-ups, protests, slogans, market churn, software updates, policy announcements, wars with improved acronyms---and still remain in essentially the same broad phase. The particles dance. The field does not move. We celebrate the jitter and call it progress. We confuse agitation with transformation because the eye, like the ego, is easily impressed by motion.
+That last clause hides a condition. Ernst Ising solved his own model for a single chain of spins and found, to his disappointment, no magnet at any temperature above absolute zero: in a line, one break anywhere severs the order, and breaks are cheap. Only when each spin has neighbors on enough sides, in a sheet or a solid, does a dissenting region have to pay along a whole border, and only then can order hold.[^v2-c12-dimension] Collective order isn't only a matter of how strongly the parts agree. It depends on how many ways they are tied.
+<!-- End AI draft 2026-11-13. -->
 
-This is where the still arrow ceases to be only a philosophical joke and becomes a diagnostic proposition.
+<!-- AI draft, 2026-11-22, after Codex's rung 12 brief. -->
+And the ties can be read another way. In 1941, Hendrik Kramers and Gregory Wannier showed that the flat, two-dimensional magnet has a twin. Describe it not by its spins but by the borders between spins that disagree, and you get the same kind of model on a second lattice, whose sites sit in the squares of the first. The exchange is startling: the cold, ordered magnet corresponds to its twin running hot and disordered, and the hot magnet to a cold twin. Where the two descriptions coincide, the transition has to sit, which is how Kramers and Wannier located it exactly, years before anyone solved the model.[^v2-c12-duality] The lesson I take isn't that every ordered system hides disorder in its relationships. It's narrower and more useful: a well-chosen change of variables can expose a structure the first description hid. That makes a question worth asking of any civilization that looks frozen and orderly in its institutions. Described through its relationships instead, which phase would it report? (This isn't the road-map trick of Chapter Φ, which made roads into nodes, but it's a cousin in spirit.) The book will come back to this move.
+<!-- End AI draft 2026-11-22. -->
 
-Zeno's paradox says that the arrow is still at each instant, and therefore its motion is suspect. Physics answers him with calculus: velocity, integration, continuity, the sober machinery by which still frames become trajectories. Fair enough. But civilizations do not yield so politely. For history is not merely a sum over instants. It is a passage through energy landscapes, constraint fields, and collective regimes. The right question is not only whether the particles moved, but whether the phase changed.
+That's the insult this chapter offers the modern world. A civilization can be full of local activity (elections, migrations, start-ups, protests, slogans, market churn, software updates, wars with improved acronyms) and still remain in essentially the same broad phase. The particles dance; the order parameter doesn't move. A liquid doesn't become a crystal because its molecules try harder, and a magnet doesn't order itself because one spin improves its work ethic. Stability isn't a moral property. It's a structural one. A system can look calm because it's healthy, or because it's trapped.
 
-And phases do not change just because the parts are busy.
+Physics teaches several more lessons that civilizations would rather not learn.
 
-A liquid does not become a crystal because its molecules tried harder. A magnet does not order itself because one spin improved its work ethic. A supercooled system can sit in apparent calm until one nucleating disturbance tips the whole regime. Stability, then, is not a moral property. It is a structural one. A system can look calm because it is healthy, or because it is trapped. It can look dynamic because it is transforming, or because it is merely rattling inside the same old cage.
+**Different parts, same pattern.** Near a continuous phase transition, very different systems can share the same large-scale behavior, falling into one universality class with the same scaling laws despite different parts: the universality that Chapter 11 met in the renormalization group. Different materials share the same phase logic; different cultures can share the same coordination pathology; different technologies, the same incentive geometry. One begins to see why one empire looks so annoyingly like another, despite different flags and better phones.
 
-Condensed matter physics is especially useful here because it teaches several things modern civilization would very much prefer not to learn.
+**Change is often nonlinear.** Vary a control parameter (temperature, say) gradually, and for a long time nothing much happens. Then, near the critical point, correlations stretch across the whole system: a disturbance in one corner is felt in another, and the material becomes exquisitely sensitive. Then the phase changes, sometimes abruptly. We like to describe such moments in history as awakenings, revolutions or great acts of leadership, and sometimes they are. Often they behave more like critical phenomena: tension accumulates, buffers thin, and a perturbation that isn't large, only timely, tips the whole.
 
-First, it teaches that **different micro-realities can produce similar macro-behavior**. This is the lesson of universality. Systems with very different underlying details can fall into the same broad class near critical behavior. Different materials, same phase logic. Different cultures, same coordination pathology. Different technologies, same incentive geometry. This does not erase the differences. It simply means that once enough parts interact under comparable constraints, certain large-scale patterns recur. One begins to see why one empire can look so annoyingly like another despite different flags and better phones.
+**Stability can be provisional.** Pure water can be cooled well below its freezing point and stay liquid, supercooled, until a speck of dust or a jolt lets ice nucleate, and then it freezes almost at once. The liquid was metastable: stuck in a local minimum of its free-energy landscape, held in place not by health but by a barrier no ordinary disturbance had yet crossed. The barrier has a shape worth knowing. A seed of ice gains from its volume, where the molecules are better off, and pays for its surface, where they aren't:
 
-Second, it teaches that **order is not the absence of motion**. In an ordered phase, the microscopic world still wriggles. There is noise, thermal agitation, defects, local irregularity. Yet the macrostate remains coherent because the fluctuations do not alter the governing order parameter. This is perhaps the most useful insult Chapter 12 can offer the modern world. The existence of change does not prove the existence of progress. Local novelty does not imply large-scale reorganization. New gadgets, new interfaces, new rhetoric, new administrations, new panics, new hashtags---none of these, by themselves, tell us whether the civilization's deep variables have actually moved.
+$$\Delta G(r) = -\tfrac{4}{3}\pi r^3 g + 4\pi r^2 \gamma$$
 
-Third, it teaches that **real change is often nonlinear**. You can vary a control parameter gradually and watch nothing much happen until a threshold is crossed. Then, suddenly, a new regime appears. Correlations lengthen. Local disturbances travel farther. The system becomes sensitive in new ways. We flatter ourselves by describing such moments as awakenings, breakthroughs, revolutions, or great acts of leadership. Sometimes they are. But often they behave more like critical phenomena. Tension accumulates. Defects multiply. Buffers thin. The field approaches susceptibility. Then some perturbation---not necessarily large, only timely---tips the phase.
+For a small seed, the surface term wins, and the seed melts back. Past a critical radius, $r^* = 2\gamma/g$, the volume term wins, and it grows without further help. Call it a critical seed size: the same new order that dissolves at one size takes over at another, with nothing changed but the size.[^v2-c12-nucleation] (Physicists suspect that the vacuum of Chapter 1 may itself be a supercooled state of this kind, with a barrier so high that the wait dwarfs the age of the universe. I mention it only to say that nobody is exempt.) A civilization, too, can look normal while its trust, ecological slack, institutional competence or moral coherence are already being spent. That isn't equilibrium in the healthy sense. It's suspended failure.
 
-That means criticality is not inherently noble. It is merely dangerous and consequential.
+<!-- AI draft, 2026-11-22, after Codex's rung 12 brief. -->
+![Two routes to collective change. A continuous symmetry-breaking model loses its central minimum as temperature crosses the critical point. A metastable phase instead requires a seed large enough to cross a free-energy barrier. Both concern collective order; they are different mechanisms.](assets/12-chapter/phase-and-nucleation.svg){width=95% fig-alt="A pair of free-energy plots. The first has one minimum at zero order parameter above the transition and two nonzero minima below it. The second rises to a critical-radius barrier and then falls, separating shrinking from growing nuclei."}
+<!-- End AI draft 2026-11-22. -->
 
-Fourth, condensed matter teaches the humiliation of **metastability**. A system may look stable and yet be only provisionally so. It persists because the perturbation has not yet arrived, or because the energy barrier has not yet been crossed, or because what is holding it in place is not health but configuration. Supercooled water remains liquid until it does not. Glass remains solid while being, in some sense, arrested disorder. A civilization too can appear normal while its trust reserves, ecological slack, institutional competence, or moral coherence are already being spent. What one is seeing then is not equilibrium in the healthy sense. It is suspended failure.
+**Systems remember.** Magnetize a piece of iron, then reverse the external field, and its magnetization doesn't retrace its path; it lags, forming a loop. The phenomenon is called hysteresis, and it means the route into a state isn't the route out. It's true of magnets, ecosystems and political orders alike. You can centralize power faster than you can distribute it, degrade trust faster than you can rebuild it, and heat a planet faster than you can cool it. The old belief that time heals is, from a systems point of view, one of civilization's more sentimental superstitions.
 
-Fifth, physics teaches **hysteresis**: the system remembers. Reverse the external parameter and the internal state does not politely retrace its path. The route into a phase is not the route out. Damage leaves structure behind. This is true of materials, magnets, ecosystems, and political orders alike. You can centralize power faster than you can distribute it. You can degrade trust faster than you can rebuild it. You can heat the planet faster than you can cool it. You can turn institutions into husks faster than you can regrow competence inside them. The old fantasy that time itself heals is, from a systems point of view, one of civilization's more sentimental superstitions.
+**And some systems get stuck in disorder.** A glass is neither a clean crystal nor a free-flowing liquid. It's an amorphous solid, its molecules caught among countless local arrangements, rigid in its disorder and relaxing so slowly that, on any human timescale, it simply stays as it is. Philip Anderson, a Nobel-winning physicist, called the nature of glass perhaps the deepest unsolved problem in solid-state theory.[^v2-c12-glass] If one wanted a material analogue for modern civilization, one could do much worse: too many local optimizations, too many fragmented truths, too many institutions preserving their own metastable survival, busy and stuck at once.
 
-And then there is **glassiness**, that haunting state between order and fluidity. Not a clean crystal, not a free-flowing liquid, but a system trapped among many local minima, rigid in its disorder, unable to find a better configuration, aging, relaxing slowly, busy and stuck at once. If one wanted a condensed matter analogue for modern civilization, one could do much worse. Too many local optimizations. Too many fragmented truths. Too many institutions preserving their own metastable survival. Too many subsystems trapped in incentives no one loves enough to defend honestly, yet everyone fears disturbing. Busy rigidity. Arrested motion. A world of movement unable to reorganize.
+A macrostate, finally, isn't merely a summary of its parts. Once it emerges, it acts back on them. Temperature isn't a molecule, yet it governs what molecules can do together. Physics has an equation for this, and it's the most self-referential one I know. In the simplest approximation to the magnet, with no field applied, each spin responds to the average of its neighbors, and the average is made of spins responding the same way, so the magnetization appears on both sides:
 
-This is why I say a civilization is closer to a material than to a hero.
+$$m = \tanh\!\left(\frac{J z\, m}{k_B T}\right)$$
 
-The popular story of history wants us to think in protagonists: inventors, conquerors, founders, tyrants, reformers, visionaries, traitors, geniuses. Physics trains a colder and more useful eye. Not because persons do not matter, but because persons matter inside fields. The field biases alignment. The field shapes feasible motion. The field determines which local disturbances damp out, which amplify, which remain eccentric, and which become historical.
-
-That is the real importance of the whole.
-
-A macrostate is not merely a summary of the parts. Once it emerges, it becomes a condition acting back upon the parts. Temperature is not a molecule, yet it governs what molecules can do together. A social field is not a person, yet it constrains and channels what persons can become. A political regime is not a voter, yet it acts upon every voter as environment, signal, and limit. A civilization, once emerged, stops being only the product of its people and becomes one of the forces that makes those people legible to themselves.
-
-That is the deep bridge between physics and the rest of this volume.
-
-The point is not that human beings are particles in some crude reductionist insult. The point is that emergence creates real wholes, and real wholes generate real constraints. Once enough interactions stabilize, a field appears. Once the field appears, the parts are no longer moving in a vacuum. They are moving inside something.
-
-And that is where the still arrow truly begins.
-
-For the question is no longer whether the particles moved. They always do. The question is whether the order parameter changed. Whether the field reorganized. Whether the phase shifted. Whether the civilization crossed into a genuinely different regime, or merely decorated the old one with fresh instrumentation and better fonts.
-
-Physics does not solve history. But it does give us the first honest language for asking why the motion of the many can still add up to a frozen whole.
+Here *J* is how strongly neighbors prefer to agree and *z* is how many neighbors each spin has. When the temperature is high, the only solution is *m* = 0. Below $T_c = J z / k_B$, two more appear; the zero solution remains but becomes unstable, and the ordered ones take over. The whole holds itself up by its own bootstraps: the order exists because each part responds to it, and each part responds because it exists.[^v2-c12-meanfield] No part is in charge. Nothing outside is holding it. The average isn't a new force reaching down from above; it's a constraint the parts keep enforcing on one another. That, and not any mystery, is what it means for a macrostate to act on its parts. A political regime isn't a voter, yet it acts on every voter as environment, signal and limit. A civilization, once emerged, stops being only the product of its people and becomes one of the forces that make those people legible to themselves. Physics doesn't solve history, and no one should run a Ministry of Thermodynamics. But it gives us the first honest language for asking why the motion of the many can add up to a frozen whole: not whether the particles moved, since they always do, but whether the order parameter changed.
 
 ### From Emergence to Closure
 
-Volume I climbed the ladder of emergence. That much is already known. But now that we stand in Volume II, looking back from the diagnostic side of the mountain rather than the wonder-struck side, something else becomes visible. Those "domains" were never just topics. They were closures.
+Volume I climbed a ladder of emergences and stories, and Chapter Δ named their price: every workable domain is a selective amnesia, a closure good enough to behave like a world (Chapter 11's Alice asked what such a world needs, and answered closure and repair), which ignores enough of the storm beneath it for a higher pattern to act as if it had its own grammar. Physics forgets the biographies of its particles; biology forgets most of its molecular exactitude; a person forgets the brain's machinery and says "I"; a nation behaves as though a vast and varied society could be governed through law, territory and story. Each closure is an achievement, and each leaves a remainder. <!-- AI draft, 2026-11-21. -->Chapter Δ proposed a distinction worth carrying here, as a hypothesis rather than a law: the lower closures seem to forget their remainder, and the higher ones, the stories, exile it. Where it goes matters as much. A consequence can stay locally visible, sink into a shared place nobody watches, or sit in plain view without the power to change the rule.<!-- End AI draft 2026-11-21. --> That's why diagnosis becomes possible only after emergence: once a level has stabilized enough to function as a domain, it can begin to fail in domain-specific ways. It's also why a civilization, like a theory, can be useful and wrong in the same decade. If civilizations are closures, then much of what we call progress may simply be the maintenance of a workable phase, and much of what excites us at the particle level may leave the order parameters untouched. The question is no longer only what emerged. It's what kind of closure we've been living inside, and what it has cost us to call it a world.
 
-Not perfect closures. Not sealed vaults. Not little kingdoms operating in metaphysical independence. But workable closures---stabilized enough, coherent enough, self-reinforcing enough that a new layer of reality could be treated as if it had its own logic, its own agents, its own stories, and its own blind spots.
+## The Systems Lens: State, Phase and the Strange Stillness of the Many
 
-That is the practical meaning of emergence in this book. Not magic. Not a second creation. A closure good enough to behave like a world.
+Physics gives us the dignity of the whole. Systems thinking gives us the trouble of it. Once we leave particles and phases for hospitals, nations, markets, schools, platforms and families, we're no longer dealing with clean matter. We're dealing with systems made of incentives, delays, feedback, blind spots, norms, bottlenecks and improvisations, and with something physics never had to face: systems that interpret themselves. A hospital doesn't merely behave; it explains its behavior, excuses it, reforms it cosmetically and sometimes mistakes its dashboard for reality.
 
-At each level, some lower-order churn is bracketed, averaged over, encapsulated, or simply ignored because, for the region of interest, the higher-order pattern holds well enough without it. The price of having a world is selective amnesia. If every discipline, every organism, every institution, every act of thought had to remain equally responsible to the full turbulence beneath it, then there would be no usable world at all---only a waterfall of detail too fine to inhabit.
+This chapter's lens is the **macrostate**: what the many are doing together, whether they know it or not, the large-scale condition toward which their local motions sum, settle, oscillate or stay trapped. As in physics, it isn't just a summary. It's an environment, and it acts back on the parts. <!-- AI draft, 2026-11-21. -->Chapter Δ called that environment a *milieu*: the surround that a holon's neighbors and their arrangements make for it. The macrostate is the milieu's condition, and every holon inside it, from a cell to a citizen, lives by what that condition allows.<!-- End AI draft 2026-11-21. --> We flatter ourselves with bottom-up stories, in which better individuals add up to a better world. There's truth in that, and enough falsehood to keep the self-help industry in sturdy shoes. A traffic jam doesn't care about one driver's nobility; a recession doesn't bow to one household's budgeting discipline; a school culture can punish curiosity however many bright children enter it; a hospital can route caring, intelligent clinicians through workflows that turn prudence into delay. Donella Meadows put the principle plainly: a system's structure is the source of its behavior.[^v2-c12-meadows] In each of those cases, the individuals matter, and the field matters more than they'd like.
 
-So each turtle in Volume I was not merely a new layer. It was a new domain of permissible forgetting.
+<!-- AI draft, 2026-11-22, after Codex's rung 12 brief. -->
+One caution first, because nature doesn't hand us a macrostate. It depends on what we choose to keep. Physics keeps temperature and pressure because they're what an experiment controls; a diagnosis chooses its variables too, and the choice can hide as much as it shows. Nor is a macrostate the same thing as a phase. Temperature, the distribution of wealth or a hospital's recovery time can change a great deal without any phase transition, and a single indicator that holds steady can conceal a reorganization somewhere else. So the first diagnostic question is the one Chapter Δ asked of every closure, what it hides and what it costs, in a more exact form: what variables, at what scale and over what interval, would show that the arrow had moved? Changing the officeholders isn't the same as changing who can revise the rules. More transactions aren't the same as a different distribution of bargaining power. Steady throughput at a clinic isn't the same as intact reserves behind it. None of this makes improvement within a phase worthless; a better life inside the same regime is still a better life. It only means saying which variable we're watching before announcing that it moved.
+<!-- End AI draft 2026-11-22. -->
 
-Physics forgets the biographies of its particles and speaks instead of fields, temperatures, pressures, symmetries, and phases. Biology forgets the intimate exactitude of quantum and molecular detail often enough to permit something far stranger: the organism, a rough but persistent watch assembled by blind time and number. Psychology forgets the electrochemical hiss of the brain long enough for a personhood to stabilize---a self with motives, memory, regret, habit, aspiration, and the useful illusion that it is steering more of the ship than it likely is. Society forgets the interiority of each person long enough for a crowd, a class, a city, or a network to become legible as a thing in its own right. Politics forgets the intimate mess of society long enough to treat populations as governable masses under law, administration, and force. Ideology forgets the local motives of particular humans long enough to weather them into a collective sky of symbols, morals, loyalties, and stories that seem, from the inside, to have been there all along.
+So the lens asks a set of questions, borrowed from physics and roughened for living systems:
 
-A domain becomes a domain, then, when enough of the underlying storm can be ignored for the higher pattern to act as though it has its own grammar.
+- **What are the order parameters?** Not magnetization, but the deep variables of the social whole: how power is distributed, how truth is maintained or dissolved, how costs are externalized, how coordination happens, how steeply the future is discounted, and which fragilities are normalized as efficiency.
+- **What are the attractors?** The broad patterns a system keeps falling back into after disturbance, reform, scandal or innovation, grooves deep enough that new rhetoric simply flows into them and hardens there.
+- **What are the buffers?** Trust, slack, redundancy, public competence, shared memory, ecological margin, institutional patience: the things that make a system look stable because they quietly absorb shocks, and that are discovered, once spent, by budget committees in mourning.
+- **What's being sensed, and what's being optimized?** Chapters 15 and 18 will take these up in full. For now: a system can be exquisitely instrumented and still blind, and what it optimizes is what its behavior reveals, not what its mission statement claims.
+- **What are the timescales?** The nervous system, the quarterly report, the election, the ecological cycle and the life of infrastructure run at very different speeds, and systems turn perverse when short cycles govern long consequences.
+- **Who, if anyone, is steering?** A civilization can have immense local intelligence and still be globally unsteerable, because steering is a property of the system, not a merit badge.
 
-That is the achievement.
+Much of what a civilization calls stability is, in these terms, the work of balancing feedback: loops that damp disturbances and pull the whole back into its accustomed basin. Without them, systems would fly apart at the first insult. But the same loops can preserve a bad equilibrium as faithfully as a good one, making an unjust order resilient and a stale institution durable. A macrostate persists because incentives, beliefs, habits, infrastructures, stories and institutions keep reproducing it, even when many of the people inside it would privately prefer a different world. If a civilization were merely the sum of its intentions, sincerity would fix it; if it were merely a machine, engineering would; if it were merely a story, better myths would. It's all three at once, and it persists not because it's good, but because enough local loops keep paying rent to it.
 
-It is also the danger.
+Ecologists have learned to watch for the moment such a basin gives way. In a range of systems, from lakes turning murky to fisheries collapsing to climates shifting, the ecologist Marten Scheffer and his colleagues found that a system approaching a tipping point often shows recognizable warning signs: it recovers more and more slowly from small disturbances, its fluctuations grow larger and more correlated over time, and it may flicker between states before it settles into the new one.[^v2-c12-scheffer] Physicists call this critical slowing down. It's a useful signal near certain kinds of transition, not a universal alarm; some systems tip with no such warning. The same research found how often the new state is hard to leave: once the lake has turned, restoring the conditions under which it was clear isn't enough to clear it again. That's hysteresis, out of the textbook and into the water.
 
-Because every closure leaves a remainder.
+<!-- AI draft, 2026-11-21. -->Nassim Nicholas Taleb added a sharper warning, which Chapter Δ drew as a forest storing its fuel (Figure Δ.1): stability bought by suppressing every small disturbance can make a system more fragile, not less.[^v2-c12-taleb] Seen as macrostates, the forest's calm and an institution's are the same kind of thing. Economies protected from every small failure accumulate hidden risk; institutions protected from every small criticism lose the capacity to correct themselves, and, I suspect, their recoveries slow in a way that resembles the warning Scheffer's lakes give, though the lakes themselves don't establish it.<!-- End AI draft 2026-11-21. --> The calm is real. It's also a debt. A macrostate that looks most secure may simply be the one whose bill hasn't arrived.
 
-Every coarse-graining leaves something on the cutting-room floor. Every usable model excludes some interaction, some dependency, some contradiction, some buried variable, some edge condition that lies outside the calibration range, some lower-layer churn that "shouldn't matter"---until it does. Most of the time, the exclusion is harmless or even necessary. A biologist need not solve the Standard Model before studying a cell. An economist need not model the mitosis of a wheat cell before speaking of supply. A psychologist can do useful work without narrating every ion channel in the cortex. Closure is what makes thought possible.
+All of which makes "progress" a slippery word. It usually points to local updates: new devices, new laws, new therapies, new interfaces, new oversight bodies and new complaints about the old complaints. The lens asks the ruder question: did the update change the regime, or merely improve the performance of the same phase? Not whether things changed, since they obviously did, but whether the order parameters shifted, the attractors moved, the buffers were restored or quietly spent, and the hidden remainder acknowledged or pushed farther out of sight. Ask those questions, and the smooth civilizational arc begins to look less like a law of history than like a brochure printed by the beneficiaries of drift.
 
-But closure also creates hidden debt.
+### Why We Stayed Still
 
-For the part left out does not vanish. It remains beneath, beside, or beyond the model---quiet when the closure is holding, costly when it is not. And when it returns, it often does so in forms the higher-level story calls anomalous, irrational, pathological, or surprising, though the only true surprise is how long we expected the omission to stay polite.
+There are sophisticated explanations for our stuckness (path dependence, game theory, institutional inertia), but the simplest is that we're extremely good at adapting to systems we're extremely bad at changing. Our species evolved not for redesign but for survival inside whatever structure already exists. Drop a human into a monarchy, a market economy, a theocracy, a surveillance state or a platform ecosystem, and the default isn't revolt but adjustment: we become compliant subjects, efficient consumers, devout believers, careful self-censors or obedient users. We normalize almost anything, as long as it doesn't kill us quickly.
 
-This is why diagnosis becomes possible only after emergence. Once a level has stabilized enough to function as a domain, it can also begin to lie in domain-specific ways.
+Dietrich Dörner's players, running their simulated villages into famine, did the same thing on a small screen: they adapted brilliantly to each new number while missing the slow variables that were deciding their fate. Evolution sharpened us to detect immediate threats (snakes, strangers, storms), not slow ones like rising temperatures, eroding trust, creeping autocracy or quiet algorithmic capture. And because our individual adaptation is so impressive, it creates a collective illusion of progress. Our phones are better, so our institutions must be; our productivity is higher, so our justice must be; our tools are smarter, so our choices must be wiser. We confuse comfort with direction. An agile creature stuck in a rigid framework: that's the Still Arrow.
 
-Biology, for example, presents itself as though evolution had all the time in the world to optimize. The organism arrives looking integrated, functional, almost purposeful enough to flatter teleology. But the older story leaks. Mutation remains. Trade-offs remain. Malthus remains. Aging remains---perhaps the most humiliating reminder that evolution is not in the business of Platonic completion, only adequate continuation until the bill can be passed to someone younger. The organism is a closure. The leakage is written all over it.
+### Motion on the Wrong Axis
 
-Psychology is an even ruder case. A personhood feels, from within, like a whole. It is the domain in which "I" appears as sovereign pronoun and private weather system. Yet psychology depends utterly on scaffolds beneath it---body, brain, timing, memory, chemistry, developmental luck, social feedback---and still speaks as though it were the first mover of the story. The self is a closure that works so well from the inside that we mistake its coherence for its ultimacy. Death is one of the ways that illusion is broken: from within the psychological frame, the disappearance of personhood is almost unintelligible, which is one reason afterworlds proliferate so naturally. The closure is existentially useful. It is not complete.
+Imagine plotting our species on a graph with capability on one axis and wisdom on the other, and you might expect a gentle diagonal, wisdom rising with power. History draws something else: capability climbing steeply (fire, farming, engines, networks, artificial intelligence) while wisdom oscillates, with small gains, large regressions and occasional breakthroughs that fail to spread. Nearly all the motion runs along one axis. We can simulate galaxies but not manage parliaments, design gene therapies but not public-health cooperation, and train models with trillions of parameters while failing to agree on how to teach a kindergarten empathy. Stare only at capability, and the arrow looks magnificent. Zoom out, and it's worse than stasis: it's lopsided, and tilting. The more unbalanced the graph, the more likely our capabilities are to turn inward, hacking not just our attention but our agency. This volume is, in many ways, an inventory of the tilt.
 
-Society, too, has its closure. Once enough psychologies are connected, a social field emerges that none of the individual minds can fully see and none can wholly control. Crowds, norms, panics, reputations, fashions, moral climates, trust structures, riots, institutions---these are not merely aggregates of persons. They are patterns that act back upon persons. The closure of "society" is useful because it lets us speak of the many as though they formed a thing. The leakage is that each person remains more than the role assigned, and each hidden asymmetry, erased history, or buried wound in the network can return as unrest, fracture, or sudden moral weather.
+### The Cost of Standing Still in a Moving World
 
-Politics is more explicit still. A nation-state is a closure with uniforms. It behaves as though a vast and heterogeneous social field can be rendered governable through law, administration, territory, force, and narrative. Often enough, it can. That is why politics is not a mere illusion. But neither is it the last word. Ideology seeps through it. Economics distorts it. Biology humbles it. Technology outruns it. Sacred stories legitimate or corrode it. The nation behaves like a macrostate until some deeper variable, previously externalized or ignored, begins moving the furniture.
+In nature, stasis is usually an illusion. A glacier looks solid until it calves into the sea; a river looks constant until it changes course overnight. Our systems are no different, and the costs of the Still Arrow accumulate quietly. We treat the atmosphere as a storage unit for exhaust, then act surprised when the invoices arrive as fires, floods and heat domes. We let inequality metastasize, then feign shock when trust collapses and conspiracy fills the vacuum. We build machines for extracting attention, then medicalize the exhaustion they cause. We let incentives for outrage outcompete incentives for understanding, then hold elections in what amounts to an information storm. The danger of stasis isn't that nothing happens. It's that everything happens to us while we cling to familiar structures. We don't steer; we brace.
 
-And ideology---or collective psychology, if one wants a less flammable phrase---is perhaps the most total closure of all. It binds morals, symbols, belonging, obligation, destiny, memory, and grievance into a weather system humans can inhabit as though it were reality itself. From within such a system, its stories often appear not as one grammar among others, but as the grammar. That is what makes ideology powerful. It is also what makes it dangerous. A moral sky is one of the most necessary human closures. It is also one of the most capable of mistaking itself for the atmosphere of the universe.
+## Alice, at the Mad Hatter's Tea Party: Always Six O'Clock
 
-This is why the eleven domains of Volume I matter so much for Volume II. They were not only stages of emergence. They were also ways of seeing, ways of forgetting, and ways of being fooled.
+*The conjecture, in one line: a civilization can stop its clock without stopping its motion, and its most successful motion may be the kind that makes restarting the clock harder.*
 
-Volume I climbed them as achievements. Volume II reopens them as sites of diagnostic interest.
+<!-- Initial ideas for Sam to develop. -->
+<!-- AI draft, 2026-11-22, after Codex's rung 12 brief. -->
+When Alice arrives at the tea party, she finds the Hatter, the March Hare and the Dormouse crowded at one corner of a long table set for many. The Hatter explains that Time stopped for them after a quarrel, and it's been six o'clock ever since: always tea-time, with no time to wash the things between. So they keep moving round the table to the next clean place. "But what happens when you come to the beginning again?" Alice ventures to ask. "Suppose we change the subject," the March Hare interrupts, yawning.[^v2-c12-carroll]
 
-Not because the emergences were false. On the contrary. They are real enough to live inside. But reality at one level does not abolish remainder from below, nor contradiction from within, nor leakage from beyond calibration. Every domain has its smooth region of interest---the zone in which the closure is "good enough" to guide action. Beyond that region lie edge cases, hidden couplings, omitted variables, and the occasional more serious surprise. Not every such event deserves the title of Black Swan. Most do not. Many are simply the accumulated interest on what the closure trained itself not to see.
+It's a fine picture of a macrostate frozen in motion. Nothing at the table is still: the guests move, pour, argue, recite riddles with no answers and push the Dormouse into the teapot. But the hour never changes. Carroll doesn't say that washing up would restart Time; the Hatter's only hint is that if you kept on good terms with Time, he'd do almost anything you liked with the clock, and nobody at the table tries. The rotation works for as long as clean places last, and a table that someone kept restocking might go round forever. Meanwhile the riddle with no answer ("Why is a raven like a writing-desk?") keeps everyone pleasantly occupied. Inertia, distraction, deferred upkeep: the main sections have already made those diagnoses. Alice can take one step further.
 
-That is why a civilization, like a theory, can be both useful and wrong in the same decade.
+A system's apparent success may preserve its current outputs while it quietly spends its ability to change the rules that produce them. Picture two institutions, equally busy and equally stable, delivering the same service at the same rate and recovering from ordinary shocks equally well. One keeps its routes to correction alive: people who can interrupt, rules that can be revised, authority that can move. The other uses them up. From outside, and on their own dashboards, they look alike. The difference shows only when something unfamiliar arrives, and one of them can reorganize while the other can't.
 
-It is also why the transition from Volume I to Volume II is not a betrayal of the earlier wonder. It is its consequence. To understand emergence honestly is to understand that every emergence stabilizes by ignoring something. To build a domain is to hide a remainder. To call a world intelligible is to close a loop tightly enough that life can proceed inside it.
+The sharper turn is that the spending may be done by success itself. The most effective local adaptations, the clever workaround, the heroic employee, the patch that keeps the old system running, are exactly what remove the pressure to change the collective arrangement. Each makes the table work a little longer. Enough of them, and nobody can act except through the arrangement being questioned; even the reformers have to file their reforms on its forms. The motion isn't merely useless, then. It makes the next change of state harder. At the tea party, a fresh cup is another turn round the table. Changing who may interrupt the tea is a different kind of move.
 
-Diagnosis begins when the ignored part begins billing interest.
+So the question I'd put to the chapters ahead is whether we can tell the two kinds of activity apart before failure does it for us: activity that preserves a system's ability to reorganize, and activity that closes it off. One way to look would be to compare systems with similar outputs and similar everyday recovery but different surviving routes for revising their rules or redistributing authority, and to see which of them reorganize after a disruption none of them has met before. I don't know of a measure that does this yet, and I'm not claiming nobody has tried. But the March Hare's yawn is a clue worth keeping: a system that changes the subject whenever the question comes round is telling us which kind it is.
+<!-- End AI draft 2026-11-22. -->
 
-And that is where Chapter 12 properly starts to become impatient. If civilizations are closures, then some of what we call progress may simply be the maintenance of a workable phase. If they are macrostates, then much of what excites us at the particle level may leave the order parameter untouched. If they are built on selective forgetting, then what appears as novelty may only be fresh decoration on an old attractor.
+## B4 Echoes: The Same Stillness in Four Specimens
 
-The question is no longer only what emerged. The question is what kind of closure we have been living inside --- and what it cost us to call it a world.
+The Still Arrow would be a handsome abstraction if it didn't keep turning up in the flesh, which is why this first numbered chapter glances back at the caseboard. The same stillness, the same gap between local motion and deep reorganization, appears in all four specimens once you know how to look.
 
-## The Systems Lens: State, Phase, and the Strange Stillness of the Many
+In the **Body**, the parts are busy. Cells signal, organs compensate, drugs push on channels and receptors, clinicians intervene, charts update, monitors blink and doses change. Yet the deeper physiological regime can stay trapped in one attractor, a body compensating rather than healing, read by a healthcare machine through old labels, its treatment oscillating inside the same basin.
 
-Physics gives us the dignity of the whole. Systems thinking gives us the trouble of it.
+On the **Boulevard**, there's even more motion. Sensors scan, lidars pulse, planners plan, maps update and actuators respond, a marvel of local intelligence. And yet the deeper order parameter of the mobility regime barely shifts: civilization still assumes that bodies must be hauled through dispersed space in individual capsules to remain functional.
 
-By the time we leave the world of particles and phases and step into the world of hospitals, nations, markets, ideologies, schools, platforms, and families, we are no longer dealing with clean matter alone. We are dealing with systems made not only of entities, but of incentives, delays, feedbacks, blind spots, norms, bottlenecks, memories, and improvisations. The logic of emergence remains. The logic of closure remains. The difference is that the system has now become partially self-interpreting. It does not merely behave. It also tells stories about its behavior. It explains itself, excuses itself, hides from itself, reforms itself cosmetically, and sometimes mistakes its dashboards for reality.
+At the **Ballot**, the stillness turns theatrical. Elections turn over, parties alternate, speeches swell, doctrines pivot and scandals burn bright and go cold. But the deeper machinery of incentives, administration, finance and institutional path dependence often shifts much less than the pageantry suggests.
 
-That is why the systems lens must follow the physics lens.
+And in the **Bible**, the pattern is clearest. Commentaries multiply, reformations happen, languages shift and believers adapt, yet a sacred system can stay phase-locked for centuries, preserving the same deep enclosure while its surface learns new vocabulary, producing shelter and suffocation, charity and cage, from the same closure.
 
-Physics tells us that the many can form a real whole, that the whole can have a condition of its own, and that the motion of the parts does not guarantee a change in the state of the whole. Systems thinking takes the next step and asks: what maintains that condition? What reproduces it? What information reaches it? What does it optimize? What does it fail to notice until the cost becomes public enough to require a press conference?
+Four substrates, four costumes, one insult: the parts move, and the order parameter doesn't, or not enough, or not on the axis that matters. From here on, the caseboard will appear wherever a lens needs it, sometimes at length and sometimes not at all.
 
-This chapter's systems moniker is **macrostate**. That is the right term, because it is broad enough to preserve the insight from physics without pretending that civilization can be solved with a single borrowed equation. A macrostate is what the many are doing together, whether they know it or not. It is the large-scale condition toward which the local motions sum, settle, oscillate, or remain trapped.
+## Opportunity Signal: What Would Need to Move
 
-But a macrostate is not just a statistical summary. It is also an environment. Once it has emerged, it acts back on the parts.
+A diagnosis of macro-stasis doesn't yet tell us how to redesign a civilization. It only tells us where the stillness is hiding. So this chapter's opportunity signal has to stay disciplined: not solutions or recipes, only the broad axes along which a genuine phase shift would eventually have to occur.
 
-That is one of the deepest and most humiliating truths in all of systems thinking. We flatter ourselves with bottom-up stories. We like to imagine that the whole is merely the result of the individuals, and therefore the road to change runs through the improvement of individuals one by one. Better people, better outcomes. Better choices, better world. There is truth in that, and enough falsehood to keep every self-help industry in sturdy shoes. For once a system-scale pattern stabilizes, it begins selecting, constraining, amplifying, and exhausting the very parts that sustain it. The macrostate does not merely arise from the microstate; it governs the microstate's possibilities in return.
+<!-- AI draft, 2026-11-21. -->The axes below are different, and each needs its own variables, but Chapter Δ suggested a direction they share: away from order that holds only because it's enforced, toward order that holds because it keeps proving itself. In a macrostate, that means a phase held up by more than the local loops paying rent to it.<!-- End AI draft 2026-11-21. -->
 
-A traffic jam does not care about the private nobility of one driver. A recession does not bow before a single household's budgeting discipline. A school culture can punish curiosity no matter how many bright children enter it. A political order can metabolize reform while leaving its deep attractors intact. An ideology can turn otherwise decent people into its delivery mechanism. A hospital can route intelligent, caring clinicians through workflows that convert prudence into delay and caution into protocol. In each case the individuals matter. In each case the field matters more than they would like.
+First, a civilization would have to stop mistaking **local novelty for regime change**. New tools, leaders, interfaces, slogans and rounds of reform mean little if the underlying order parameters stay where they were. A society that wants to move has to ask, with more rigor than vanity usually allows: which deep variables have actually changed?
 
-This is where systems thinking becomes indispensable. It asks not only what the parts are, but how they are coupled.
+Second, it would have to change its **timing discipline**. Many systems stay stuck because their feedback loops are too delayed, their incentives too short and their patience too cheaply exhausted. The future is governed by institutions that discount it aggressively. A real phase transition would require a different relation to delay, buffering, consequence and the timing of generations.
 
-A system is not merely a collection. It is a pattern of interaction that produces behavior over time. That phrase matters: **behavior over time**. Not just structure, and not just parts. Behavior. A civilization is not what it says it values in one ceremonial speech. A civilization is what its institutions, incentives, constraints, and feedback loops repeatedly produce across years, generations, and shocks. That is why diagnosis must attend to dynamics as much as declarations.
+Third, it would have to revise its **objectives**. Much of what passes for modern progress is the efficient optimization of stale aims: throughput without wisdom, growth without resilience, innovation without moral calibration, convenience without depth. If the macrostate is to shift, what's being optimized must shift with it.
 
-Several questions therefore become unavoidable.
+Fourth, it would have to rethink the relation between **agency and field**. We've grown used either to blaming the particles for what the field reproduces or to absolving persons entirely in the name of structure. Neither is enough. A better civilization would need arrangements in which individual effort isn't perpetually canceled by inherited basins, and collective conditions aren't treated as weather beyond redesign.
 
-What are the **order parameters** of the social whole?\
-Not in the strict, elegant sense of magnetization in a ferromagnet, but in the rougher sense needed for living systems. How is power distributed? How is truth maintained or dissolved? How are costs externalized or internalized? How does coordination occur? What kind of future does the system discount, and at what rate? What forms of fragility are normalized as efficiency?
+Fifth, it would have to recover a more serious account of its **shared substrates**: trust, competence, ecological margin, public memory, institutional legitimacy and the other buffers without which societies mistake suspended failure for resilience.
 
-What are the **attractors**?\
-What broad patterns does the system keep falling back into even after disturbance, reform, scandal, or apparent innovation? What grooves are deep enough that new rhetoric merely flows into them and hardens there?
+And finally, it would have to take more care with the relation between **tools and judgment**. Capability has moved too far sideways from wisdom. If there's to be a future worth crossing toward, our instruments will have to become not only more powerful, but more answerable to discernment.
 
-What are the **buffers**?\
-Trust. Slack. Redundancy. Public competence. Shared memory. Ecological margin. Institutional patience. The things that make a system look stable often do so only because they absorb shocks quietly. Once spent, they are discovered retroactively and mourned with budget committees.
-
-What is being **sensed**, and how badly?\
-Systems can only correct what they can in some way register. But sensing is not the same as knowing. Indicators can be late, distorted, gamed, or morally illiterate. A system may be exquisitely instrumented and still be blind to what matters because it confuses signal with proxy and proxy with reality.
-
-What is being **optimized**?\
-Not what the system claims to seek, but what its behavior reveals. Throughput? Legibility? Prestige? Electoral survival? Quarterly return? Procedural safety? Moral purity? Narrative comfort? Once you learn to ask that question, institutions become less mysterious and more embarrassing.
-
-What is being **hidden by closure**?\
-Every domain becomes manageable by excluding detail. That is not a sin. It is cognition's version of oxygen. But systems grow dangerous when the excluded remainder begins shaping outcomes while the visible model remains too proud to admit its own partiality. Hidden variables are not merely technical inconveniences. They are often where the future enters disguised as surprise.
-
-What are the **timescales**?\
-This matters more than most modern systems are willing to concede. The human nervous system, the quarterly market, the election cycle, the ecological cycle, the infrastructure cycle, the learning cycle, the institutional memory cycle --- these do not run at the same speed. Systems become perverse when short cycles govern long consequences, when immediate reward can erase slow damage from the field of decision.
-
-And finally: who or what is **steering**, if anyone is?\
-Where is the control loop? How delayed is it? How much noise is in the feedback? What damping exists? What overshoot is normal? What authority can act, and under what lag? A civilization can have immense local intelligence and still be globally unsteerable. That is not because no one is smart enough. It is because steering itself is a systems property, not a merit badge.
-
-These questions are not all of systems thinking, but they are enough for this chapter. They let us translate the physics of wholes into a civilizational grammar.
-
-Much of what a civilization calls "stability" is, in systems terms, the work of balancing feedbacks: loops that damp perturbation, restore familiar patterns, and keep the whole from wandering too far from its accustomed basin. This is often useful. Without such negative feedbacks, systems would fly apart at the first insult. But the same stabilizing logic can also preserve bad equilibria. It can make an unjust order resilient, a stale institution durable, a brittle arrangement slow to revise, and a society strangely proud of the very mechanisms by which it remains stuck.
-
-A macrostate, then, is not only a large condition. It is a condition maintained by patterned interaction under constraints. It persists because incentives, beliefs, habits, infrastructures, stories, and institutional forms keep reproducing it. Even when they do so unhappily. Even when many of the particles --- the people, firms, offices, households, believers, users --- would privately prefer a different world.
-
-This is what makes macro-stasis so frustrating.
-
-If a civilization were merely the sum of intentions, we could fix it with enough sincerity. If it were merely a machine, we could fix it with enough engineering. If it were merely a story, we could fix it with better myths. But civilizations are awkward composite beasts: field and fiction, architecture and appetite, memory and mechanism. They persist not because they are good, but because they are reproduced. The broad condition of the whole continues because enough local loops keep paying rent to it.
-
-This is where one begins to see why "progress" can be such a misleading word. It usually points to local updates: new devices, new laws, new therapies, new interfaces, new slogans, new institutions of oversight, new forms of complaint about the old forms of complaint. But systems thinking asks the ruder question: did the update alter the regime, or merely improve the performance of the same underlying phase?
-
-That is the question Chapter 12 keeps insisting on.
-
-Not whether things changed.\
-Obviously they did.
-
-Not whether human beings moved.\
-They always do.
-
-But whether the state of the whole moved with them.
-
-Whether the order parameters shifted.\
-Whether the attractors changed.\
-Whether the buffers were restored or quietly spent.\
-Whether the control loop improved or merely accelerated.\
-Whether the hidden remainder was acknowledged or only pushed farther out of sight.
-
-Once one asks these questions, the smooth civilizational arc begins to look less like a law of history and more like a brochure printed by the beneficiaries of drift.
-
-And that brings us to the more embarrassing question.
-
-If the field is real, if the closure holds, if the macrostate acts back on the particles, then why are we so good at living inside systems we are so bad at changing?
-
-That is where we go next.
-
-**Why We Stayed Still**
-
-There are many sophisticated explanations for our stuckness --- path dependence, game theory, institutional inertia --- but the simplest one is this:
-
-We are extremely good at adapting to systems we are extremely bad at changing.
-
-Our species evolved not for redesign, but for survival *inside* whatever structure already exists.
-
-Drop a human into:
-
--   a monarchy,
-
--   a market economy,
-
--   a theocracy,
-
--   a surveillance state,
-
--   a platform ecosystem,
-
-and the default behavior is not revolt, but adjustment.
-
-We become:
-
--   compliant subjects,
-
--   efficient consumers,
-
--   devout believers,
-
--   careful self-censors,
-
--   obedient users.
-
-We normalize almost anything, as long as it doesn't kill us quickly.
-
-And because our adaptation is so impressive at the individual level, it creates a **collective illusion of progress**:
-
--   "Our phones are better; therefore our institutions must be better."
-
--   "Our productivity is higher; therefore our justice must be higher."
-
--   "Our tools are smarter; therefore our choices must be wiser."
-
-We confuse *comfort* with *direction*.
-
-Evolution sharpened us to detect immediate threats --- snakes, strangers, storms --- but not slow ones:\
-rising temperatures, eroding trust, creeping autocracy, quiet algorithmic capture.
-
-The agile creature stuck in a rigid framework:\
-that is the Still Arrow.
-
-**Motion on the Wrong Axis**
-
-If you were to plot our species on a graph with two axes:
-
--   **X-axis**: capability
-
--   **Y-axis**: wisdom
-
-you might expect a gentle diagonal ---\
-as we became more capable, we would also become wiser.
-
-History suggests something closer to this:
-
--   Our capabilities rise steeply --- fire, farming, engines, networks, AI.
-
--   Our wisdom oscillates --- small gains, big regressions, occasional breakthroughs that fail to propagate.
-
-The result is motion almost entirely along the horizontal axis.
-
-We accelerate sideways, not forward.
-
--   We can simulate galaxies but not manage parliaments.
-
--   We can design CRISPR therapies but not public health cooperation.
-
--   We can train language models with trillions of parameters but cannot agree on a kindergarten curriculum for empathy.
-
-The arrow appears dynamic if you stare only at the X-axis.
-
-Zoom out, and you see something worse than stasis: **lopsided motion.**
-
-We are not just stuck; we are tilting.
-
-The more unbalanced the graph, the more likely it is that our capabilities will eventually turn inwards --- hacking not just our attention but our agency.
-
-Part II is, in many ways, an inventory of this tilt.
-
-**The Cost of Standing Still in a Moving World**
-
-In nature, stasis is usually an illusion.\
-A glacier looks solid until it calves into the sea.\
-A cliff looks permanent until it collapses.\
-A river looks constant until it changes course overnight.
-
-Our systems are no different.\
-What looks "stable" from the inside may already be eroding from underneath.
-
-The costs of our Still Arrow accumulate quietly:
-
--   **Climate:**\
-    We treat the atmosphere as a storage unit for exhaust, then act surprised when invoices arrive in the form of fires, floods, and heat domes.
-
--   **Social Fabric:**\
-    We let inequality metastasize, then feign shock when trust collapses and conspiracy fills the vacuum.
-
--   **Mental Health:**\
-    We build attention-extraction machines and then medicalize the exhaustion they cause.
-
--   **Democracy:**\
-    We allow incentives for outrage to outcompete incentives for understanding, then hold elections in what is essentially an information storm.
-
-The danger of stasis is not that nothing happens.\
-The danger is that **everything happens to us** while we cling to familiar structures.
-
-We do not act; we react.\
-We do not steer; we brace.
-
-That is the core diagnosis of this chapter:\
-the Long Arc of Sapiens has been less of an arrow and more of a **standing target.**
-
-## B4 Echoes: the same stillness in four specimens
-
-The Still Arrow would be a handsome abstraction if it did not keep turning up in the flesh.
-
-That is why Interlude Δ matters so much, and why it is worth glancing back at it here. The B4 caseboard was not placed before Chapter 12 merely to furnish the volume with four memorable nouns. It was placed there for two reasons. First, because the same stillness, the same phase-lock, the same difference between local motion and deep reorganization, can be seen in four very different specimens once one knows how to look. Second, to see four different varieties of complex systems under nested pressure: deep cell physiology, the deep tech of self-driving, the deep state, and the deep correlates of a belief system.
-
-In **Body**, the parts are busy. Cells signal, organs compensate, drugs push on channels and receptors, clinicians intervene, charts update, monitors blink, doses change, crises flare, recoveries partial out into new baselines. From the outside there is no shortage of activity. But the deeper physiological regime may remain trapped in the same attractor: a body compensating rather than healing, a healthcare machine interpreting through old labels, a treatment sequence oscillating inside the same narrow basin of habit and protocol. The particles move. The phase resists.
-
-In **Boulevard**, there is even more motion and less excuse. Sensors scan, lidars pulse, radars sweep, planners plan, software predicts, maps update, actuators twitch, vehicles move through smartening roads under the supervision of increasingly ornate machine intelligence. It is a marvel of local motion. And yet the deeper order parameter of the mobility regime barely shifts. Civilization still assumes that bodies must be hauled through dispersed space in individualized capsules to remain functional participants in the arrangement. The technical stack grows more brilliant while the inherited movement ontology remains largely intact. The road learns to speak, and still asks the same old question.
-
-In **Ballot**, the stillness becomes more theatrical. Elections turn over, parties alternate, speeches swell, tariffs rise, doctrines pivot, scandals burn bright and go cold, administrations replace one style of certainty with another. The particles are frantic. The national machine is anything but quiet. But the macrostate --- the deeper machinery of incentives, administration, finance, force, narrative, and institutional path dependence --- often shifts much less than the pageantry suggests. The republic appears to move because politics is visible motion. The state remains largely where its attractors keep putting it.
-
-And in **Bible**, perhaps the oldest specimen of all, the pattern is clearest and cruelest. Commentaries multiply. Reformations happen. Modernity intrudes. Languages shift. Believers adapt. Institutions flex. Yet a sacred system can remain phase-locked for centuries, preserving the same deep enclosure even while its surface learns new vocabulary. The moral weather persists. The same closure continues to produce shelter and suffocation, charity and cage, belonging and boundary. Here again the many local accommodations do not necessarily add up to a new civilizational phase.
-
-That is the point of the echo. The B4 caseboard is not a detour from Chapter 12. It is its first gallery of evidence. The same stillness can inhabit: a body under treatment, a road regime under automation, a nation under electoral churn, and a sacred story under modern stress.
-
-Four substrates. Four costumes. One insult.
-
-The parts move. The order parameter does not. Or not enough. Or not on the axis that matters.
-
-That is what makes the Still Arrow more than a metaphor. It is not only a statement about civilizations in general. It is a reusable way of reading specific systems once their local busyness stops flattering us into calling it transformation.
-
-And that is why the B4 ladder belongs so early in Volume II. It gives us four worked examples of a single humiliation: that systems can continue reproducing themselves with extraordinary local energy long after they have ceased to deserve the confidence their movement inspires.
-
-**Opportunity Signal: What Would Need to Move**
-
-A diagnosis of macro-stasis does not yet tell us how to redesign a civilization. It only tells us where the stillness is hiding.
-
-So the opportunity signal of this chapter must remain disciplined. Not solutions yet. Not recipes yet. Only the broad axes along which a genuine phase shift would eventually have to occur.
-
-First, the civilization would have to stop mistaking **local novelty for regime change**. New tools, new leaders, new interfaces, new slogans, new rounds of reform --- none of these means much if the underlying order parameters remain where they were. A society that wishes to move must learn to ask, with more rigor than vanity usually allows: what deep variables have actually changed?
-
-Second, the civilization would have to alter its **timing discipline**. Many of our systems remain stuck because their feedback loops are too delayed, their incentives too short-horizon, and their patience too cheaply exhausted. The future is governed by institutions that discount it aggressively. Any serious phase transition would require a different relation to delay, buffering, consequence, and intergenerational timing.
-
-Third, the civilization would have to revise its **objective functions**. Much of what appears as modern progress is merely the efficient optimization of stale aims: throughput without wisdom, growth without resilience, innovation without moral calibration, convenience without depth. If the macrostate is to shift, what is being optimized must shift with it.
-
-Fourth, it would have to rethink the relation between **agency and field**. We have grown too accustomed either to blaming particles for what the field reproduces, or to absolving persons entirely in the name of structural critique. Neither is sufficient. A better civilization would need architectures in which individual effort is not perpetually canceled by inherited basins, and collective conditions are not treated as weather beyond redesign.
-
-Fifth, it would have to recover a more serious account of **shared substrates**: trust, competence, ecological margin, public memory, institutional legitimacy, and the other buffers without which societies mistake suspended failure for resilience.
-
-And finally, it would have to become more careful about the relation between **tools and judgment**. Capability has moved too far sideways from wisdom. If there is to be a future worth crossing toward, our instruments will have to become not only more powerful, but more answerable to discernment.
-
-That is as far as Chapter 12 should go.
-
-To say what would have to move is not yet to say how it should move, or who should move it, or by what architectures a different basin might be entered and held. That belongs later --- to design, to recipes, to a civilization willing to look at itself without brochure lighting.
-
-For now it is enough to say this:
-
-the Still Arrow is not fate.\
-It is a regime.
-
-And regimes can, under the right conditions, change.
+That's as far as this chapter should go. To say what would have to move isn't yet to say how, or who should move it, or by what arrangements a different basin might be entered and held. That belongs later, to design, and to a civilization willing to look at itself without brochure lighting. For now, it's enough to say that the Still Arrow isn't fate. It's a regime, and regimes can, under the right conditions, change.
 
 ## Toward Time: The Still Arrow Meets the Clock
 
-A macrostate is not the absence of motion. It is a pattern of motion that persists.
+A macrostate isn't the absence of motion. It's a pattern of motion that persists, which is why this chapter's companion interlude is about time. The pairing may look paradoxical: one chapter argues that civilization is still, and the next turns to clocks, entropy, biological rhythms and the machinery by which modern systems measure and regiment succession itself. But a macrostate is, in a sense, a way a system carries time inside itself, and stasis isn't outside time. It's one of time's most consequential social arrangements.
 
-That is why the companion interlude to this chapter must be Time.
+Physics already shows that time isn't a simple background: it stretches, dilates and, through entropy, gives the world its direction. Biology turns time into development, repair, circadian rhythm and aging; minds turn it into anticipation, memory, patience and dread; civilizations turn it into schedules, deadlines, logistics and the moral distribution of waiting. A species that misunderstands time will misdiagnose change: it will mistake delay for healing, speed for direction and recurrence for stability. And once such a species builds clockwork institutions and computing machines, its confusion about time becomes infrastructure.
 
-The pairing may look paradoxical at first glance. One chapter argues that civilization is still; the next interlude turns to clocks, entropy, biological rhythms, psychological duration, coordination, and the machinery by which modern systems measure and regiment succession itself. But the pairing is exact. A macrostate is, in a sense, a way a system carries time inside itself. The local parts change, oscillate, age, signal, repair, fail, and adapt; the whole remains recognizably in the same basin. Stasis is not outside time. It is one of time's most consequential social arrangements.
+So before we descend, in the next chapter, to the particle, the holon and the fragile arrow trying to move within the field, the interlude opens the clock. If civilization has frozen into a regime, the question isn't only what state it's in. It's also what kind of time it has trained itself to live by.
 
-Physics already taught us that time is not a simple background. It stretches, dilates, orders, and in the thermodynamic sense gives direction to the world by entropy's asymmetry. Biology turns time into development, repair, circadian rhythm, senescence, inheritance. Minds turn time into anticipation, boredom, dread, memory, narrative, patience, panic. Civilizations turn time into schedules, deadlines, synchronization, labor discipline, logistics, acceleration, delay, and the moral distribution of waiting.
+<!-- SOURCE NOTES: verify each before print. -->
 
-A species that misunderstands time will misdiagnose change. It will mistake delay for healing, speed for direction, recurrence for stability, and scheduling for wisdom. Worse, once such a species builds clockwork institutions and computational systems, its confusion about time becomes infrastructure.
+[^v2-c12-boltzmann]: Ludwig Boltzmann's statistical definition of entropy dates to the 1870s; the form S = k log W was written by Max Planck and appears on Boltzmann's grave in Vienna's Zentralfriedhof.
 
-That is why Interlude 12 opens the clock.
+[^v2-c12-glass]: P. W. Anderson, "[Through the Glass Lightly](https://doi.org/10.1126/science.267.5204.1615-e)" (1995), *Science* 267: 1615–1616.
 
-Before we descend to the next chapter --- to the particle, the agent, the fragile arrow trying to move within the field --- we must inspect the medium in which all systems behave at all. The chapter has given us the stillness of the whole. The interlude now asks what kind of creature time is, how it became technical, and how human and machine alike were strapped onto its metronomes.
+[^v2-c12-meadows]: Donella H. Meadows, *Thinking in Systems* (2008); see also "[Leverage Points: Places to Intervene in a System](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/)" (1999).
 
-Because if civilization has frozen into a regime, then the question is not only what state it is in.
+[^v2-c12-scheffer]: Marten Scheffer et al., "[Early-warning signals for critical transitions](https://doi.org/10.1038/nature08227)" (2009), *Nature* 461: 53–59; Marten Scheffer, *Critical Transitions in Nature and Society* (2009).
 
-It is also what kind of time it has trained itself to live by.
+[^v2-c12-taleb]: Nassim Nicholas Taleb, *Antifragile: Things That Gain from Disorder* (2012); Nassim Nicholas Taleb and Mark Blyth, "[The Black Swan of Cairo](https://fooledbyrandomness.com/ForeignAffairs.pdf)" (2011), *Foreign Affairs* 90(3): 33–39.
+
+[^v2-c12-carroll]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel/text/chapter-7) (1865), chapter 7, "A Mad Tea-Party."
+
+<!-- NEW SOURCE NOTES, AI draft 2026-11-13; given from memory, to be verified. -->
+
+[^v2-c12-landau]: L. D. Landau, "On the Theory of Phase Transitions" (1937), *Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki* 7: 19–32. Landau's expansion is a mean-field description; it gives the right qualitative picture and the wrong critical exponents in three dimensions, which the renormalization group corrects. On the borrowing by particle physics, see Yoichiro Nambu's [2008 Nobel lecture](https://www.nobelprize.org/prizes/physics/2008/nambu/lecture/) and P. W. Anderson, "[Plasmons, Gauge Invariance, and Mass](https://doi.org/10.1103/physrev.130.439)" (1963), *Physical Review* 130: 439–442. The social examples are coordination conventions, offered as analogy. The fixed-temperature free energy used here is Helmholtz free energy at fixed volume and particle number. A magnet's distinct orientations are physical choices; points on a Higgs gauge orbit are not distinct physical addresses.
+
+[^v2-c12-rigidity]: P. W. Anderson, "[More Is Different](https://doi.org/10.1126/science.177.4047.393)" (1972), *Science* 177: 393–396; "generalized rigidity" is developed in his *Basic Notions of Condensed Matter Physics* (1984), ch. 2.
+
+[^v2-c12-dimension]: <!-- Scope added 2026-11-22. --> The one-dimensional short-range model has no spontaneous order at any positive temperature, though it is ordered at absolute zero; the two- and three-dimensional statements are for short-range interactions in zero applied field. Ernst Ising, "[Beitrag zur Theorie des Ferromagnetismus](https://doi.org/10.1007/bf02980577)" (1925), *Zeitschrift für Physik* 31: 253–258; R. Peierls, "[On Ising's Model of Ferromagnetism](https://doi.org/10.1017/s0305004100019174)" (1936), *Mathematical Proceedings of the Cambridge Philosophical Society* 32: 477–481, for the boundary-cost argument in two dimensions; Lars Onsager, "[Crystal Statistics. I](https://doi.org/10.1103/physrev.65.117)" (1944), *Physical Review* 65: 117–149, for the exact solution.
+
+[^v2-c12-duality]: H. A. Kramers and G. H. Wannier, "[Statistics of the Two-Dimensional Ferromagnet. Part I](https://doi.org/10.1103/physrev.60.252)" (1941), *Physical Review* 60: 252–262. Lars Onsager's exact solution followed in 1944. The duality relates the low- and high-temperature expansions (and partition functions) on dual lattices, with domain-wall constraints; self-duality fixes the critical point for the square lattice on the further assumption of a single transition. See also [David Tong, *Statistical Physics*, section 5](https://davidtong.org/pdfs/teaching/statistical-physics/statphys5.pdf). It is not the line-graph construction of Chapter Φ, and it does not show that the relations within any ordered system are disordered; the institutional reading is the author's question. <!--AI-added 2026-11-21, revised 2026-11-22; to be verified. Verified at adoption 2026-11-22; see the rung 12 source audit. -->
+
+[^v2-c12-nucleation]: Classical nucleation theory; see Pablo G. Debenedetti, *Metastable Liquids: Concepts and Principles* (1996). Here *g* is the free-energy gain per unit volume and γ the surface cost per unit area; the critical radius is 2γ/g. The theory is approximate, and real nucleation usually starts on impurities or surfaces. On the possible metastability of the Standard Model vacuum, see Giuseppe Degrassi et al., "[Higgs mass and vacuum stability in the Standard Model at NNLO](https://doi.org/10.1007/jhep08(2012)098)" (2012), *Journal of High Energy Physics* 08: 098; the conclusion depends on the measured Higgs and top-quark masses and on no new physics intervening.
+
+[^v2-c12-meanfield]: The Weiss mean-field (Curie–Weiss) theory of ferromagnetism; see Nigel Goldenfeld, *Lectures on Phase Transitions and the Renormalization Group* (1992), ch. 3. Mean-field theory is an approximation: it overestimates the critical temperature and ignores fluctuations; it is used here for its self-consistent structure, which survives in better theories.

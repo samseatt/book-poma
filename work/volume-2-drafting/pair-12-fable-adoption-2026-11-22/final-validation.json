@@ -1,0 +1,41 @@
+{
+  "chapter": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/12-chapter.md",
+    "sha256": "27fa24791a6f3ed14e98aba09c9e1a1b797d9aae6edc813bf2196c2a43ec04c5",
+    "defined_notes": 12,
+    "parsed_notes": 12,
+    "html_note_backlinks": 12,
+    "display_equations": 4,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions not in first-use order; valid Markdown. Rendered numbering follows use."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "interlude": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/12-interlude.md",
+    "sha256": "eb0ec3537d602078cd55409eba3d5a8ccd00fec184aa5ac9c1741e2882675380",
+    "defined_notes": 55,
+    "parsed_notes": 55,
+    "html_note_backlinks": 55,
+    "display_equations": 8,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions not in first-use order; valid Markdown. Rendered numbering follows use."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "visual": {
+    "four_figures_inspected": true,
+    "all_twelve_display_equations_inspected": true,
+    "sample_notes_inspected": true,
+    "full_print_layout_review": false
+  },
+  "incoming_and_unrelated_files_unchanged": true,
+  "whitespace": {
+    "active_files": "passed",
+    "archival_exceptions": "Unified-diff context lines and exact prior OLD annotation whitespace intentionally preserved."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "twin_home_years": 10,
+  "twin_traveler_years": 8.0,
+  "height_1m_gain_ps_per_day": 9.42742339677926,
+  "nucleation_scaled_barrier_at_one": 1,
+  "nucleation_derivative_at_one": 0,
+  "horizon_null_slopes": {
+    "0.6": [
+      -2.2909944487358054,
+      -0.2909944487358056
+    ],
+    "1": [
+      -2.0,
+      0.0
+    ],
+    "2": [
+      -1.7071067811865475,
+      0.2928932188134524
+    ]
+  },
+  "landau_minima_lowT": [
+    -0.7071067811865475,
+    0.7071067811865475
+  ]
+}

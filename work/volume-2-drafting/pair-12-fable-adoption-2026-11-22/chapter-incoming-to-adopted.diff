@@ -1,0 +1,65 @@
+--- incoming-12-chapter.md
++++ 12-chapter.md
+@@ -65,7 +65,7 @@
+ 
+ $$F(m) = a\,(T - T_c)\,m^2 + b\,m^4 \qquad (a, b > 0)$$
+ 
+-Above the critical temperature $T_c$, the lowest point is at *m* = 0. Below it, the middle becomes a hilltop and two valleys open on either side. If the shape looks familiar, it should. It is the hat from Chapter 1, the one the Higgs field rolled off; particle physicists borrowed the idea from magnets and superconductors, not the other way around.[^v2-c12-landau] So one important route to a phase is a broken symmetry, and then the order parameter is the record of which way it broke. (Not every phase is made this way; some keep the symmetry in question and need another account.) Chapter 1 called that record an address. Societies have them too: which side of the road, which alphabet, which keyboard, which founding story. Some were no better than their rivals before the choice, and a few were worse. All are nearly immovable after it.
++Above the critical temperature $T_c$, the lowest point is at *m* = 0. Below it, the middle becomes a hilltop and two valleys open on either side. If the shape looks familiar, it should. It is a two-valley cousin of the hat from Chapter 1, the one the Higgs field rolled off; particle physicists borrowed the idea from magnets and superconductors, not the other way around.[^v2-c12-landau] So one important route to a phase is a broken symmetry, and then the order parameter is the record of which way it broke. (Not every phase is made this way; some keep the symmetry in question and need another account.) For a physical choice, such as a crystal's orientation, Chapter 1 called that record an address. Societies have them too: which side of the road, which alphabet, which keyboard, which founding story. Some were no better than their rivals before the choice, and a few were worse. All are nearly immovable after it.
+ 
+ Nearly immovable, because broken symmetry brings a property no single part has. Push one end of a steel rod and, a moment later, the other end moves, the push carried through it as a wave, the rod moving as a body; push one end of a column of water and it merely flows around your hand. Philip Anderson called this generalized rigidity, in the essay whose title became the motto of emergence: more is different.[^v2-c12-rigidity] A single spin that turns against an ordered magnet is pulled back by its neighbors, which make dissent costly, though never impossible. To flip the magnet, a whole region has to turn together, and the cost of that grows with the region's boundary.
+ 
+@@ -176,7 +176,7 @@
+ 
+ At the **Ballot**, the stillness turns theatrical. Elections turn over, parties alternate, speeches swell, doctrines pivot and scandals burn bright and go cold. But the deeper machinery of incentives, administration, finance and institutional path dependence often shifts much less than the pageantry suggests.
+ 
+-And in the **Bible**, the oldest specimen of all, the pattern is clearest. Commentaries multiply, reformations happen, languages shift and believers adapt, yet a sacred system can stay phase-locked for centuries, preserving the same deep enclosure while its surface learns new vocabulary, producing shelter and suffocation, charity and cage, from the same closure.
++And in the **Bible**, the pattern is clearest. Commentaries multiply, reformations happen, languages shift and believers adapt, yet a sacred system can stay phase-locked for centuries, preserving the same deep enclosure while its surface learns new vocabulary, producing shelter and suffocation, charity and cage, from the same closure.
+ 
+ Four substrates, four costumes, one insult: the parts move, and the order parameter doesn't, or not enough, or not on the axis that matters. From here on, the caseboard will appear wherever a lens needs it, sometimes at length and sometimes not at all.
+ 
+@@ -212,26 +212,26 @@
+ 
+ [^v2-c12-boltzmann]: Ludwig Boltzmann's statistical definition of entropy dates to the 1870s; the form S = k log W was written by Max Planck and appears on Boltzmann's grave in Vienna's Zentralfriedhof.
+ 
+-[^v2-c12-glass]: P. W. Anderson, "Through the Glass Lightly" (1995), *Science* 267: 1615.
+-
+-[^v2-c12-meadows]: Donella H. Meadows, *Thinking in Systems* (2008); see also "Leverage Points: Places to Intervene in a System" (1999).
+-
+-[^v2-c12-scheffer]: Marten Scheffer et al., "Early-warning signals for critical transitions" (2009), *Nature* 461: 53–59; Marten Scheffer, *Critical Transitions in Nature and Society* (2009).
+-
+-[^v2-c12-taleb]: Nassim Nicholas Taleb, *Antifragile: Things That Gain from Disorder* (2012); Nassim Nicholas Taleb and Mark Blyth, "The Black Swan of Cairo" (2011), *Foreign Affairs* 90(3).
+-
+-[^v2-c12-carroll]: Lewis Carroll, *Alice's Adventures in Wonderland* (1865), chapter 7, "A Mad Tea-Party."
++[^v2-c12-glass]: P. W. Anderson, "[Through the Glass Lightly](https://doi.org/10.1126/science.267.5204.1615-e)" (1995), *Science* 267: 1615–1616.
++
++[^v2-c12-meadows]: Donella H. Meadows, *Thinking in Systems* (2008); see also "[Leverage Points: Places to Intervene in a System](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/)" (1999).
++
++[^v2-c12-scheffer]: Marten Scheffer et al., "[Early-warning signals for critical transitions](https://doi.org/10.1038/nature08227)" (2009), *Nature* 461: 53–59; Marten Scheffer, *Critical Transitions in Nature and Society* (2009).
++
++[^v2-c12-taleb]: Nassim Nicholas Taleb, *Antifragile: Things That Gain from Disorder* (2012); Nassim Nicholas Taleb and Mark Blyth, "[The Black Swan of Cairo](https://fooledbyrandomness.com/ForeignAffairs.pdf)" (2011), *Foreign Affairs* 90(3): 33–39.
++
++[^v2-c12-carroll]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel/text/chapter-7) (1865), chapter 7, "A Mad Tea-Party."
+ 
+ <!-- NEW SOURCE NOTES, AI draft 2026-11-13; given from memory, to be verified. -->
+ 
+-[^v2-c12-landau]: L. D. Landau, "On the Theory of Phase Transitions" (1937), *Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki* 7: 19–32. Landau's expansion is a mean-field description; it gives the right qualitative picture and the wrong critical exponents in three dimensions, which the renormalization group corrects. On the borrowing by particle physics, see Yoichiro Nambu's 2008 Nobel lecture and P. W. Anderson, "Plasmons, Gauge Invariance, and Mass" (1963), *Physical Review* 130: 439–442. The social examples are coordination conventions, offered as analogy.
+-
+-[^v2-c12-rigidity]: P. W. Anderson, "More Is Different" (1972), *Science* 177: 393–396; "generalized rigidity" is developed in his *Basic Notions of Condensed Matter Physics* (1984), ch. 2.
+-
+-[^v2-c12-dimension]: (Scope added 2026-11-22: the one-dimensional short-range model has no spontaneous order at any positive temperature, though it is trivially ordered at absolute zero; the two- and three-dimensional statements are for short-range interactions in zero applied field.) Ernst Ising, "Beitrag zur Theorie des Ferromagnetismus" (1925), *Zeitschrift für Physik* 31: 253–258; R. Peierls, "On Ising's Model of Ferromagnetism" (1936), *Mathematical Proceedings of the Cambridge Philosophical Society* 32: 477–481, for the boundary-cost argument in two dimensions; Lars Onsager, "Crystal Statistics. I" (1944), *Physical Review* 65: 117–149, for the exact solution. The statements apply to short-range interactions.
+-
+-[^v2-c12-duality]: H. A. Kramers and G. H. Wannier, "Statistics of the Two-Dimensional Ferromagnet. Part I" (1941), *Physical Review* 60: 252–262. The duality maps the model's low-temperature behavior onto its high-temperature behavior on the dual lattice; the square lattice is its own dual, which fixes the critical temperature. Lars Onsager's exact solution followed in 1944. The mapping relates the low- and high-temperature expansions (and partition functions) on dual lattices, with domain-wall constraints; self-duality fixes the critical point on the further assumption of a single transition. It is not the line-graph construction of Chapter Φ, and it does not show that the relations within any ordered system are disordered; the institutional reading is the author's question. (AI-added 2026-11-21, revised 2026-11-22; to be verified.)
+-
+-[^v2-c12-nucleation]: Classical nucleation theory; see Pablo G. Debenedetti, *Metastable Liquids: Concepts and Principles* (1996). Here *g* is the free-energy gain per unit volume and γ the surface cost per unit area; the critical radius is 2γ/g. The theory is approximate, and real nucleation usually starts on impurities or surfaces. On the possible metastability of the Standard Model vacuum, see Giuseppe Degrassi et al., "Higgs mass and vacuum stability in the Standard Model at NNLO" (2012), *Journal of High Energy Physics* 08: 098; the conclusion depends on the measured Higgs and top-quark masses and on no new physics intervening.
++[^v2-c12-landau]: L. D. Landau, "On the Theory of Phase Transitions" (1937), *Zhurnal Eksperimental'noi i Teoreticheskoi Fiziki* 7: 19–32. Landau's expansion is a mean-field description; it gives the right qualitative picture and the wrong critical exponents in three dimensions, which the renormalization group corrects. On the borrowing by particle physics, see Yoichiro Nambu's [2008 Nobel lecture](https://www.nobelprize.org/prizes/physics/2008/nambu/lecture/) and P. W. Anderson, "[Plasmons, Gauge Invariance, and Mass](https://doi.org/10.1103/physrev.130.439)" (1963), *Physical Review* 130: 439–442. The social examples are coordination conventions, offered as analogy. The fixed-temperature free energy used here is Helmholtz free energy at fixed volume and particle number. A magnet's distinct orientations are physical choices; points on a Higgs gauge orbit are not distinct physical addresses.
++
++[^v2-c12-rigidity]: P. W. Anderson, "[More Is Different](https://doi.org/10.1126/science.177.4047.393)" (1972), *Science* 177: 393–396; "generalized rigidity" is developed in his *Basic Notions of Condensed Matter Physics* (1984), ch. 2.
++
++[^v2-c12-dimension]: <!-- Scope added 2026-11-22. --> The one-dimensional short-range model has no spontaneous order at any positive temperature, though it is ordered at absolute zero; the two- and three-dimensional statements are for short-range interactions in zero applied field. Ernst Ising, "[Beitrag zur Theorie des Ferromagnetismus](https://doi.org/10.1007/bf02980577)" (1925), *Zeitschrift für Physik* 31: 253–258; R. Peierls, "[On Ising's Model of Ferromagnetism](https://doi.org/10.1017/s0305004100019174)" (1936), *Mathematical Proceedings of the Cambridge Philosophical Society* 32: 477–481, for the boundary-cost argument in two dimensions; Lars Onsager, "[Crystal Statistics. I](https://doi.org/10.1103/physrev.65.117)" (1944), *Physical Review* 65: 117–149, for the exact solution.
++
++[^v2-c12-duality]: H. A. Kramers and G. H. Wannier, "[Statistics of the Two-Dimensional Ferromagnet. Part I](https://doi.org/10.1103/physrev.60.252)" (1941), *Physical Review* 60: 252–262. Lars Onsager's exact solution followed in 1944. The duality relates the low- and high-temperature expansions (and partition functions) on dual lattices, with domain-wall constraints; self-duality fixes the critical point for the square lattice on the further assumption of a single transition. See also [David Tong, *Statistical Physics*, section 5](https://davidtong.org/pdfs/teaching/statistical-physics/statphys5.pdf). It is not the line-graph construction of Chapter Φ, and it does not show that the relations within any ordered system are disordered; the institutional reading is the author's question. <!--AI-added 2026-11-21, revised 2026-11-22; to be verified. Verified at adoption 2026-11-22; see the rung 12 source audit. -->
++
++[^v2-c12-nucleation]: Classical nucleation theory; see Pablo G. Debenedetti, *Metastable Liquids: Concepts and Principles* (1996). Here *g* is the free-energy gain per unit volume and γ the surface cost per unit area; the critical radius is 2γ/g. The theory is approximate, and real nucleation usually starts on impurities or surfaces. On the possible metastability of the Standard Model vacuum, see Giuseppe Degrassi et al., "[Higgs mass and vacuum stability in the Standard Model at NNLO](https://doi.org/10.1007/jhep08(2012)098)" (2012), *Journal of High Energy Physics* 08: 098; the conclusion depends on the measured Higgs and top-quark masses and on no new physics intervening.
+ 
+ [^v2-c12-meanfield]: The Weiss mean-field (Curie–Weiss) theory of ferromagnetism; see Nigel Goldenfeld, *Lectures on Phase Transitions and the Renormalization Group* (1992), ch. 3. Mean-field theory is an approximation: it overestimates the critical temperature and ignores fluctuations; it is used here for its self-consistent structure, which survives in better theories.

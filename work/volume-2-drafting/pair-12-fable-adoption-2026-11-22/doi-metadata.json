@@ -1,0 +1,3508 @@
+[
+  {
+    "DOI": "10.1126/science.267.5204.1615-e",
+    "title": [
+      "Through the Glass Lightly"
+    ],
+    "author": [
+      {
+        "given": "P. W.",
+        "family": "Anderson",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1995,
+          3,
+          17
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "267",
+    "issue": "5204",
+    "page": "1615-1616",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.267.5204.1615-e",
+    "key": "glass",
+    "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.267.5204.1615-e",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1038/nature08227",
+    "title": [
+      "Early-warning signals for critical transitions"
+    ],
+    "author": [
+      {
+        "given": "Marten",
+        "family": "Scheffer",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jordi",
+        "family": "Bascompte",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "William A.",
+        "family": "Brock",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Victor",
+        "family": "Brovkin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephen R.",
+        "family": "Carpenter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2009,
+          9,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "461",
+    "issue": "7260",
+    "page": "53-59",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/nature08227",
+    "key": "scheffer",
+    "metadata_source": "https://api.crossref.org/works/10.1038%2Fnature08227",
+    "author_count": 10,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1103/physrev.130.439",
+    "title": [
+      "Plasmons, Gauge Invariance, and Mass"
+    ],
+    "author": [
+      {
+        "given": "P. W.",
+        "family": "Anderson",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1963,
+          4,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "130",
+    "issue": "1",
+    "page": "439-442",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrev.130.439",
+    "key": "anderson-mass",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRev.130.439",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1126/science.177.4047.393",
+    "title": [
+      "More Is Different"
+    ],
+    "author": [
+      {
+        "given": "P. W.",
+        "family": "Anderson",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Bell Telephone Laboratories, Murray Hill, New Jersey 07974"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1972,
+          8,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "177",
+    "issue": "4047",
+    "page": "393-396",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.177.4047.393",
+    "key": "more-is-different",
+    "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.177.4047.393",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1007/bf02980577",
+    "title": [
+      "Beitrag zur Theorie des Ferromagnetismus"
+    ],
+    "author": [
+      {
+        "given": "Ernst",
+        "family": "Ising",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1925,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Zeitschrift für Physik"
+    ],
+    "volume": "31",
+    "issue": "1",
+    "page": "253-258",
+    "article-number": null,
+    "URL": "https://doi.org/10.1007/bf02980577",
+    "key": "ising",
+    "metadata_source": "https://api.crossref.org/works/10.1007%2FBF02980577",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1017/s0305004100019174",
+    "title": [
+      "On Ising's model of ferromagnetism"
+    ],
+    "author": [
+      {
+        "given": "R.",
+        "family": "Peierls",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1936,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Mathematical Proceedings of the Cambridge Philosophical Society"
+    ],
+    "volume": "32",
+    "issue": "3",
+    "page": "477-481",
+    "article-number": null,
+    "URL": "https://doi.org/10.1017/s0305004100019174",
+    "key": "peierls",
+    "metadata_source": "https://api.crossref.org/works/10.1017%2FS0305004100019174",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrev.65.117",
+    "title": [
+      "Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition"
+    ],
+    "author": [
+      {
+        "given": "Lars",
+        "family": "Onsager",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1944,
+          2,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "65",
+    "issue": "3-4",
+    "page": "117-149",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrev.65.117",
+    "key": "onsager",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRev.65.117",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrev.60.252",
+    "title": [
+      "Statistics of the Two-Dimensional Ferromagnet. Part I"
+    ],
+    "author": [
+      {
+        "given": "H. A.",
+        "family": "Kramers",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "G. H.",
+        "family": "Wannier",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1941,
+          8,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "60",
+    "issue": "3",
+    "page": "252-262",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrev.60.252",
+    "key": "duality",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRev.60.252",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1007/jhep08(2012)098",
+    "title": [
+      "Higgs mass and vacuum stability in the Standard Model at NNLO"
+    ],
+    "author": [
+      {
+        "given": "Giuseppe",
+        "family": "Degrassi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefano",
+        "family": "Di Vita",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joan",
+        "family": "Elias-Miró",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "José R.",
+        "family": "Espinosa",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gian F.",
+        "family": "Giudice",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of High Energy Physics"
+    ],
+    "volume": "2012",
+    "issue": "8",
+    "page": null,
+    "article-number": "98",
+    "URL": "https://doi.org/10.1007/jhep08(2012)098",
+    "key": "degrassi",
+    "metadata_source": "https://api.crossref.org/works/10.1007%2FJHEP08%282012%29098",
+    "author_count": 7,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.2475/ajs.s3-34.203.333",
+    "title": [
+      "On the relative motion of the Earth and the luminiferous ether"
+    ],
+    "author": [
+      {
+        "given": "A. A.",
+        "family": "Michelson",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "E. W.",
+        "family": "Morley",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1887,
+          11,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "American Journal of Science"
+    ],
+    "volume": "s3-34",
+    "issue": "203",
+    "page": "333-345",
+    "article-number": null,
+    "URL": "https://doi.org/10.2475/ajs.s3-34.203.333",
+    "key": "mm",
+    "metadata_source": "https://api.crossref.org/works/10.2475%2Fajs.s3-34.203.333",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1119/1.1969508",
+    "title": [
+      "Measurement of the Relativistic Time Dilation Using μ-Mesons"
+    ],
+    "author": [
+      {
+        "given": "David H.",
+        "family": "Frisch",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Science Teaching Center and Department of Physics, Massachusetts Institute of Technology, Cambridge, Massachusetts"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "James H.",
+        "family": "Smith",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Science Teaching Center and Department of Physics, Massachusetts Institute of Technology, Cambridge, Massachusetts"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1963,
+          5,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "American Journal of Physics"
+    ],
+    "volume": "31",
+    "issue": "5",
+    "page": "342-355",
+    "article-number": null,
+    "URL": "https://doi.org/10.1119/1.1969508",
+    "key": "muons",
+    "metadata_source": "https://api.crossref.org/works/10.1119%2F1.1969508",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrevlett.129.121102",
+    "title": [
+      "<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mi>M</mml:mi>\n                      <mml:mi>I</mml:mi>\n                      <mml:mi>C</mml:mi>\n                      <mml:mi>R</mml:mi>\n                      <mml:mi>O</mml:mi>\n                      <mml:mi>S</mml:mi>\n                      <mml:mi>C</mml:mi>\n                      <mml:mi>O</mml:mi>\n                      <mml:mi>P</mml:mi>\n                      <mml:mi>E</mml:mi>\n                    </mml:math>\n                    Mission: Final Results of the Test of the Equivalence Principle"
+    ],
+    "author": [
+      {
+        "given": "Pierre",
+        "family": "Touboul",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gilles",
+        "family": "Métris",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8573-8068",
+        "authenticated-orcid": true,
+        "given": "Manuel",
+        "family": "Rodrigues",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joel",
+        "family": "Bergé",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alain",
+        "family": "Robert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          14
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "129",
+    "issue": "12",
+    "page": null,
+    "article-number": "121102",
+    "URL": "https://doi.org/10.1103/physrevlett.129.121102",
+    "key": "microscope",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevLett.129.121102",
+    "author_count": 48,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1103/physrevlett.4.337",
+    "title": [
+      "Apparent Weight of Photons"
+    ],
+    "author": [
+      {
+        "given": "R. V.",
+        "family": "Pound",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "G. A.",
+        "family": "Rebka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1960,
+          4,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "4",
+    "issue": "7",
+    "page": "337-341",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrevlett.4.337",
+    "key": "poundrebka",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevLett.4.337",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1126/science.177.4044.166",
+    "title": [
+      "Around-the-World Atomic Clocks: Predicted Relativistic Time Gains"
+    ],
+    "author": [
+      {
+        "given": "J. C.",
+        "family": "Hafele",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Physics, Washington University, St. Louis, Missouri 63130"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Richard E.",
+        "family": "Keating",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Time Service Division, U.S. Naval Observatory, Washington, D.C. 20390"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1972,
+          7,
+          14
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "177",
+    "issue": "4044",
+    "page": "166-168",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.177.4044.166",
+    "key": "hafele-predicted",
+    "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.177.4044.166",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1126/science.177.4044.168",
+    "title": [
+      "Around-the-World Atomic Clocks: Observed Relativistic Time Gains"
+    ],
+    "author": [
+      {
+        "given": "J. C.",
+        "family": "Hafele",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Physics, Washington University, St. Louis, Missouri 63130"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Richard E.",
+        "family": "Keating",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Time Service Division, U.S. Naval Observatory, Washington, D.C. 20390"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1972,
+          7,
+          14
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "177",
+    "issue": "4044",
+    "page": "168-170",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.177.4044.168",
+    "key": "hafele-observed",
+    "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.177.4044.168",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.12942/lrr-2003-1",
+    "title": [
+      "Relativity in the Global Positioning System"
+    ],
+    "author": [
+      {
+        "given": "Neil",
+        "family": "Ashby",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2003,
+          1,
+          28
+        ]
+      ]
+    },
+    "container-title": [
+      "Living Reviews in Relativity"
+    ],
+    "volume": "6",
+    "issue": "1",
+    "page": null,
+    "article-number": "1",
+    "URL": "https://doi.org/10.12942/lrr-2003-1",
+    "key": "gps",
+    "metadata_source": "https://api.crossref.org/works/10.12942%2Flrr-2003-1",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1126/science.1192720",
+    "title": [
+      "Optical Clocks and Relativity"
+    ],
+    "author": [
+      {
+        "given": "C. W.",
+        "family": "Chou",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Time and Frequency Division, National Institute of Standards and Technology (NIST), Boulder, CO 80305, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "D. B.",
+        "family": "Hume",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Time and Frequency Division, National Institute of Standards and Technology (NIST), Boulder, CO 80305, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "T.",
+        "family": "Rosenband",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Time and Frequency Division, National Institute of Standards and Technology (NIST), Boulder, CO 80305, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "D. J.",
+        "family": "Wineland",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Time and Frequency Division, National Institute of Standards and Technology (NIST), Boulder, CO 80305, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          9,
+          24
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "329",
+    "issue": "5999",
+    "page": "1630-1633",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.1192720",
+    "key": "optical-chou",
+    "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.1192720",
+    "author_count": 4,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1038/s41586-021-04349-7",
+    "title": [
+      "Resolving the gravitational redshift across a millimetre-scale atomic sample"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9532-1290",
+        "authenticated-orcid": false,
+        "given": "Tobias",
+        "family": "Bothwell",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Colin J.",
+        "family": "Kennedy",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alexander",
+        "family": "Aeppli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1117-8616",
+        "authenticated-orcid": false,
+        "given": "Dhruv",
+        "family": "Kedar",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "John M.",
+        "family": "Robinson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          2,
+          16
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "602",
+    "issue": "7897",
+    "page": "420-424",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/s41586-021-04349-7",
+    "key": "optical-bothwell",
+    "metadata_source": "https://api.crossref.org/works/10.1038%2Fs41586-021-04349-7",
+    "author_count": 8,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1103/physrevlett.116.061102",
+    "title": [
+      "Observation of Gravitational Waves from a Binary Black Hole Merger"
+    ],
+    "author": [
+      {
+        "given": "B. P.",
+        "family": "Abbott",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "LIGO"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "R.",
+        "family": "Abbott",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "LIGO"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "T. D.",
+        "family": "Abbott",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Louisiana State University"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M. R.",
+        "family": "Abernathy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "LIGO"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "F.",
+        "family": "Acernese",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Università di Salerno"
+          },
+          {
+            "name": "INFN"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          2,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "116",
+    "issue": "6",
+    "page": null,
+    "article-number": "061102",
+    "URL": "https://doi.org/10.1103/physrevlett.116.061102",
+    "key": "ligo",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevLett.116.061102",
+    "author_count": 1012,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1051/0004-6361/201833910",
+    "title": [
+      "<i>Planck</i>\n                    2018 results"
+    ],
+    "author": [
+      {
+        "name": "Planck Collaboration",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "N.",
+        "family": "Aghanim",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Y.",
+        "family": "Akrami",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M.",
+        "family": "Ashdown",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J.",
+        "family": "Aumont",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Astronomy &amp; Astrophysics"
+    ],
+    "volume": "641",
+    "issue": null,
+    "page": "A6",
+    "article-number": null,
+    "URL": "https://doi.org/10.1051/0004-6361/201833910",
+    "key": "planck",
+    "metadata_source": "https://api.crossref.org/works/10.1051%2F0004-6361%2F201833910",
+    "author_count": 182,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1103/revmodphys.21.447",
+    "title": [
+      "An Example of a New Type of Cosmological Solutions of Einstein's Field Equations of Gravitation"
+    ],
+    "author": [
+      {
+        "given": "Kurt",
+        "family": "Gödel",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1949,
+          7,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Reviews of Modern Physics"
+    ],
+    "volume": "21",
+    "issue": "3",
+    "page": "447-450",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/revmodphys.21.447",
+    "key": "godel",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FRevModPhys.21.447",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrev.160.1113",
+    "title": [
+      "Quantum Theory of Gravity. I. The Canonical Theory"
+    ],
+    "author": [
+      {
+        "given": "Bryce S.",
+        "family": "DeWitt",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1967,
+          8,
+          25
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "160",
+    "issue": "5",
+    "page": "1113-1148",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrev.160.1113",
+    "key": "wdw",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRev.160.1113",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrevd.27.2885",
+    "title": [
+      "Evolution without evolution: Dynamics described by stationary observables"
+    ],
+    "author": [
+      {
+        "given": "Don N.",
+        "family": "Page",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "William K.",
+        "family": "Wootters",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1983,
+          6,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review D"
+    ],
+    "volume": "27",
+    "issue": "12",
+    "page": "2885-2892",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrevd.27.2885",
+    "key": "pagewootters",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevD.27.2885",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physreva.89.052122",
+    "title": [
+      "Time from quantum entanglement: An experimental illustration"
+    ],
+    "author": [
+      {
+        "given": "Ekaterina",
+        "family": "Moreva",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giorgio",
+        "family": "Brida",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marco",
+        "family": "Gramegna",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vittorio",
+        "family": "Giovannetti",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lorenzo",
+        "family": "Maccone",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          5,
+          20
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review A"
+    ],
+    "volume": "89",
+    "issue": "5",
+    "page": null,
+    "article-number": "052122",
+    "URL": "https://doi.org/10.1103/physreva.89.052122",
+    "key": "moreva",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevA.89.052122",
+    "author_count": 6,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1038/ncomms1498",
+    "title": [
+      "Quantum interferometric visibility as a witness of general relativistic proper time"
+    ],
+    "author": [
+      {
+        "given": "Magdalena",
+        "family": "Zych",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fabio",
+        "family": "Costa",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Igor",
+        "family": "Pikovski",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Časlav",
+        "family": "Brukner",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2011,
+          10,
+          18
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Communications"
+    ],
+    "volume": "2",
+    "issue": "1",
+    "page": null,
+    "article-number": "505",
+    "URL": "https://doi.org/10.1038/ncomms1498",
+    "key": "superposedclock",
+    "metadata_source": "https://api.crossref.org/works/10.1038%2Fncomms1498",
+    "author_count": 4,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrevlett.109.160401",
+    "title": [
+      "Quantum Time Crystals"
+    ],
+    "author": [
+      {
+        "given": "Frank",
+        "family": "Wilczek",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          10,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "109",
+    "issue": "16",
+    "page": null,
+    "article-number": "160401",
+    "URL": "https://doi.org/10.1103/physrevlett.109.160401",
+    "key": "wilczek",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevLett.109.160401",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1038/nature21413",
+    "title": [
+      "Observation of a discrete time crystal"
+    ],
+    "author": [
+      {
+        "given": "J.",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P. W.",
+        "family": "Hess",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A.",
+        "family": "Kyprianidis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "P.",
+        "family": "Becker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A.",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "543",
+    "issue": "7644",
+    "page": "217-220",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/nature21413",
+    "key": "zhang",
+    "metadata_source": "https://api.crossref.org/works/10.1038%2Fnature21413",
+    "author_count": 12,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1038/nature21426",
+    "title": [
+      "Observation of discrete time-crystalline order in a disordered dipolar many-body system"
+    ],
+    "author": [
+      {
+        "given": "Soonwon",
+        "family": "Choi",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joonhee",
+        "family": "Choi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Renate",
+        "family": "Landig",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Georg",
+        "family": "Kucsko",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hengyun",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "543",
+    "issue": "7644",
+    "page": "221-225",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/nature21426",
+    "key": "choi",
+    "metadata_source": "https://api.crossref.org/works/10.1038%2Fnature21426",
+    "author_count": 14,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.3847/2041-8213/acdac6",
+    "title": [
+      "The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-5134-3925",
+        "authenticated-orcid": true,
+        "given": "Gabriella",
+        "family": "Agazie",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8935-9882",
+        "authenticated-orcid": true,
+        "given": "Akash",
+        "family": "Anumarlapudi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0638-3340",
+        "authenticated-orcid": true,
+        "given": "Anne M.",
+        "family": "Archibald",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zaven",
+        "family": "Arzoumanian",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2745-753X",
+        "authenticated-orcid": true,
+        "given": "Paul T.",
+        "family": "Baker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          6,
+          29
+        ]
+      ]
+    },
+    "container-title": [
+      "The Astrophysical Journal Letters"
+    ],
+    "volume": "951",
+    "issue": "1",
+    "page": "L8",
+    "article-number": null,
+    "URL": "https://doi.org/10.3847/2041-8213/acdac6",
+    "key": "pta",
+    "metadata_source": "https://api.crossref.org/works/10.3847%2F2041-8213%2Facdac6",
+    "author_count": 115,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1103/physrevlett.13.138",
+    "title": [
+      "Evidence for the\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mn>2</mml:mn>\n                      <mml:mi>π</mml:mi>\n                    </mml:math>\n                    Decay of the\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:mmultiscripts>\n                          <mml:mrow>\n                            <mml:mi>K</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mn>2</mml:mn>\n                          </mml:mrow>\n                          <mml:mrow/>\n                          <mml:mrow/>\n                          <mml:mrow>\n                            <mml:mn>0</mml:mn>\n                          </mml:mrow>\n                          <mml:mprescripts/>\n                        </mml:mmultiscripts>\n                      </mml:mrow>\n                    </mml:math>\n                    Meson"
+    ],
+    "author": [
+      {
+        "given": "J. H.",
+        "family": "Christenson",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J. W.",
+        "family": "Cronin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "V. L.",
+        "family": "Fitch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "R.",
+        "family": "Turlay",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1964,
+          7,
+          27
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "13",
+    "issue": "4",
+    "page": "138-140",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrevlett.13.138",
+    "key": "cronin",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevLett.13.138",
+    "author_count": 4,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrevlett.109.211801",
+    "title": [
+      "Observation of Time-Reversal Violation in the\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msup>\n                        <mml:mi>B</mml:mi>\n                        <mml:mn>0</mml:mn>\n                      </mml:msup>\n                    </mml:math>\n                    Meson System"
+    ],
+    "author": [
+      {
+        "given": "J. P.",
+        "family": "Lees",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "V.",
+        "family": "Poireau",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "V.",
+        "family": "Tisserand",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "J.",
+        "family": "Garra Tico",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "E.",
+        "family": "Grauges",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          11,
+          19
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "109",
+    "issue": "21",
+    "page": null,
+    "article-number": "211801",
+    "URL": "https://doi.org/10.1103/physrevlett.109.211801",
+    "key": "babar",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevLett.109.211801",
+    "author_count": 368,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1093/past/38.1.56",
+    "title": [
+      "TIME, WORK-DISCIPLINE, AND INDUSTRIAL CAPITALISM"
+    ],
+    "author": [
+      {
+        "given": "E. P.",
+        "family": "Thompson",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1967
+        ]
+      ]
+    },
+    "container-title": [
+      "Past and Present"
+    ],
+    "volume": "38",
+    "issue": "1",
+    "page": "56-97",
+    "article-number": null,
+    "URL": "https://doi.org/10.1093/past/38.1.56",
+    "key": "thompson",
+    "metadata_source": "https://api.crossref.org/works/10.1093%2Fpast%2F38.1.56",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1126/science.1108451",
+    "title": [
+      "Reconstitution of Circadian Oscillation of Cyanobacterial KaiC Phosphorylation in Vitro"
+    ],
+    "author": [
+      {
+        "given": "Masato",
+        "family": "Nakajima",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Division of Biological Science, Graduate School of Science, Nagoya University, and the Core Research for Evolutional Science and Technology (CREST) of the Japan Science and Technology Agency (JST), Furo-cho, Chikusa-ku, Nagoya 464-8602, Japan."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Keiko",
+        "family": "Imai",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Biological Science, Graduate School of Science, Nagoya University, and the Core Research for Evolutional Science and Technology (CREST) of the Japan Science and Technology Agency (JST), Furo-cho, Chikusa-ku, Nagoya 464-8602, Japan."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hiroshi",
+        "family": "Ito",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Biological Science, Graduate School of Science, Nagoya University, and the Core Research for Evolutional Science and Technology (CREST) of the Japan Science and Technology Agency (JST), Furo-cho, Chikusa-ku, Nagoya 464-8602, Japan."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Taeko",
+        "family": "Nishiwaki",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Biological Science, Graduate School of Science, Nagoya University, and the Core Research for Evolutional Science and Technology (CREST) of the Japan Science and Technology Agency (JST), Furo-cho, Chikusa-ku, Nagoya 464-8602, Japan."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yoriko",
+        "family": "Murayama",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Biological Science, Graduate School of Science, Nagoya University, and the Core Research for Evolutional Science and Technology (CREST) of the Japan Science and Technology Agency (JST), Furo-cho, Chikusa-ku, Nagoya 464-8602, Japan."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2005,
+          4,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "308",
+    "issue": "5720",
+    "page": "414-415",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.1108451",
+    "key": "kai",
+    "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.1108451",
+    "author_count": 8,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1186/gb-2013-14-10-r115",
+    "title": [
+      "DNA methylation age of human tissues and cell types"
+    ],
+    "author": [
+      {
+        "given": "Steve",
+        "family": "Horvath",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          12,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Genome Biology"
+    ],
+    "volume": "14",
+    "issue": "10",
+    "page": null,
+    "article-number": "3156",
+    "URL": "https://doi.org/10.1186/gb-2013-14-10-r115",
+    "key": "horvath",
+    "metadata_source": "https://api.crossref.org/works/10.1186%2Fgb-2013-14-10-r115",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1186/s13059-015-0584-6",
+    "title": [
+      "DNA methylation age of blood predicts all-cause mortality in later life"
+    ],
+    "author": [
+      {
+        "given": "Riccardo E",
+        "family": "Marioni",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sonia",
+        "family": "Shah",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Allan F",
+        "family": "McRae",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brian H",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Elena",
+        "family": "Colicino",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          1,
+          30
+        ]
+      ]
+    },
+    "container-title": [
+      "Genome Biology"
+    ],
+    "volume": "16",
+    "issue": "1",
+    "page": null,
+    "article-number": "25",
+    "URL": "https://doi.org/10.1186/s13059-015-0584-6",
+    "key": "marioni",
+    "metadata_source": "https://api.crossref.org/works/10.1186%2Fs13059-015-0584-6",
+    "author_count": 31,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1088/0264-9381/11/12/007",
+    "title": [
+      "Von Neumann algebra automorphisms and time-thermodynamics relation in generally covariant quantum theories"
+    ],
+    "author": [
+      {
+        "given": "A",
+        "family": "Connes",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "C",
+        "family": "Rovelli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1994,
+          12,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Classical and Quantum Gravity"
+    ],
+    "volume": "11",
+    "issue": "12",
+    "page": "2899-2917",
+    "article-number": null,
+    "URL": "https://doi.org/10.1088/0264-9381/11/12/007",
+    "key": "thermaltime",
+    "metadata_source": "https://api.crossref.org/works/10.1088%2F0264-9381%2F11%2F12%2F007",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrevlett.59.521",
+    "title": [
+      "Space-time as a causal set"
+    ],
+    "author": [
+      {
+        "given": "Luca",
+        "family": "Bombelli",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Joohan",
+        "family": "Lee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Meyer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rafael D.",
+        "family": "Sorkin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1987,
+          8,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "59",
+    "issue": "5",
+    "page": "521-524",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrevlett.59.521",
+    "key": "causalsets",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevLett.59.521",
+    "author_count": 4,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1016/s0167-2789(98)00054-2",
+    "title": [
+      "The maximum speed of dynamical evolution"
+    ],
+    "author": [
+      {
+        "given": "Norman",
+        "family": "Margolus",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lev B.",
+        "family": "Levitin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1998,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Physica D: Nonlinear Phenomena"
+    ],
+    "volume": "120",
+    "issue": "1-2",
+    "page": "188-195",
+    "article-number": null,
+    "URL": "https://doi.org/10.1016/s0167-2789(98)00054-2",
+    "key": "ml",
+    "metadata_source": "https://api.crossref.org/works/10.1016%2FS0167-2789%2898%2900054-2",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrevlett.75.1260",
+    "title": [
+      "Thermodynamics of Spacetime: The Einstein Equation of State"
+    ],
+    "author": [
+      {
+        "given": "Ted",
+        "family": "Jacobson",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1995,
+          8,
+          14
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "75",
+    "issue": "7",
+    "page": "1260-1263",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrevlett.75.1260",
+    "key": "jacobson",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevLett.75.1260",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1016/j.cell.2005.04.028",
+    "title": [
+      "Retrospective Birth Dating of Cells in Humans"
+    ],
+    "author": [
+      {
+        "given": "Kirsty L.",
+        "family": "Spalding",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ratan D.",
+        "family": "Bhardwaj",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bruce A.",
+        "family": "Buchholz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Henrik",
+        "family": "Druid",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jonas",
+        "family": "Frisén",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2005,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Cell"
+    ],
+    "volume": "122",
+    "issue": "1",
+    "page": "133-143",
+    "article-number": null,
+    "URL": "https://doi.org/10.1016/j.cell.2005.04.028",
+    "key": "spalding2005",
+    "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.cell.2005.04.028",
+    "author_count": 5,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1016/j.cell.2013.05.002",
+    "title": [
+      "Dynamics of Hippocampal Neurogenesis in Adult Humans"
+    ],
+    "author": [
+      {
+        "given": "Kirsty L.",
+        "family": "Spalding",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Olaf",
+        "family": "Bergmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kanar",
+        "family": "Alkass",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Samuel",
+        "family": "Bernard",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mehran",
+        "family": "Salehpour",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Cell"
+    ],
+    "volume": "153",
+    "issue": "6",
+    "page": "1219-1227",
+    "article-number": null,
+    "URL": "https://doi.org/10.1016/j.cell.2013.05.002",
+    "key": "spalding2013",
+    "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.cell.2013.05.002",
+    "author_count": 14,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.12942/lrr-2013-2",
+    "title": [
+      "Minimal Length Scale Scenarios for Quantum Gravity"
+    ],
+    "author": [
+      {
+        "given": "Sabine",
+        "family": "Hossenfelder",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          1,
+          29
+        ]
+      ]
+    },
+    "container-title": [
+      "Living Reviews in Relativity"
+    ],
+    "volume": "16",
+    "issue": "1",
+    "page": null,
+    "article-number": "2",
+    "URL": "https://doi.org/10.12942/lrr-2013-2",
+    "key": "planckscale",
+    "metadata_source": "https://api.crossref.org/works/10.12942%2Flrr-2013-2",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1103/physrevx.7.031022",
+    "title": [
+      "Autonomous Quantum Clocks: Does Thermodynamics Limit Our Ability to Measure Time?"
+    ],
+    "author": [
+      {
+        "given": "Paul",
+        "family": "Erker",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark T.",
+        "family": "Mitchison",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ralph",
+        "family": "Silva",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mischa P.",
+        "family": "Woods",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nicolas",
+        "family": "Brunner",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          8,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review X"
+    ],
+    "volume": "7",
+    "issue": "3",
+    "page": null,
+    "article-number": "031022",
+    "URL": "https://doi.org/10.1103/physrevx.7.031022",
+    "key": "erker",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevX.7.031022",
+    "author_count": 6,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1103/physrevx.11.021029",
+    "title": [
+      "Measuring the Thermodynamic Cost of Timekeeping"
+    ],
+    "author": [
+      {
+        "given": "A. N.",
+        "family": "Pearson",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Y.",
+        "family": "Guryanova",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2749-7283",
+        "authenticated-orcid": true,
+        "given": "P.",
+        "family": "Erker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9589-127X",
+        "authenticated-orcid": true,
+        "given": "E. A.",
+        "family": "Laird",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1950-2097",
+        "authenticated-orcid": true,
+        "given": "G. A. D.",
+        "family": "Briggs",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review X"
+    ],
+    "volume": "11",
+    "issue": "2",
+    "page": null,
+    "article-number": "021029",
+    "URL": "https://doi.org/10.1103/physrevx.11.021029",
+    "key": "pearson",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRevX.11.021029",
+    "author_count": 7,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1038/s41567-025-02929-2",
+    "title": [
+      "Precision is not limited by the second law of thermodynamics"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-4337-3846",
+        "authenticated-orcid": false,
+        "given": "Florian",
+        "family": "Meier",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuri",
+        "family": "Minoguchi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0001-1349-0809",
+        "authenticated-orcid": false,
+        "given": "Simon",
+        "family": "Sundelin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9324-9336",
+        "authenticated-orcid": false,
+        "given": "Tony J. G.",
+        "family": "Apollaro",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Paul",
+        "family": "Erker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Physics"
+    ],
+    "volume": "21",
+    "issue": "7",
+    "page": "1147-1152",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/s41567-025-02929-2",
+    "key": "meier",
+    "metadata_source": "https://api.crossref.org/works/10.1038%2Fs41567-025-02929-2",
+    "author_count": 7,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1103/physrev.36.1791",
+    "title": [
+      "Temperature Equilibrium in a Static Gravitational Field"
+    ],
+    "author": [
+      {
+        "given": "Richard C.",
+        "family": "Tolman",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Paul",
+        "family": "Ehrenfest",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1930,
+          12,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "36",
+    "issue": "12",
+    "page": "1791-1798",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrev.36.1791",
+    "key": "tolman",
+    "metadata_source": "https://api.crossref.org/works/10.1103%2FPhysRev.36.1791",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1007/bf02345020",
+    "title": [
+      "Particle creation by black holes"
+    ],
+    "author": [
+      {
+        "given": "S. W.",
+        "family": "Hawking",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1975,
+          8
+        ]
+      ]
+    },
+    "container-title": [
+      "Communications In Mathematical Physics"
+    ],
+    "volume": "43",
+    "issue": "3",
+    "page": "199-220",
+    "article-number": null,
+    "URL": "https://doi.org/10.1007/bf02345020",
+    "key": "hawkingtemp",
+    "metadata_source": "https://api.crossref.org/works/10.1007%2FBF02345020",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1016/0370-2693(96)00345-0",
+    "title": [
+      "Microscopic origin of the Bekenstein-Hawking entropy"
+    ],
+    "author": [
+      {
+        "given": "Andrew",
+        "family": "Strominger",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cumrun",
+        "family": "Vafa",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1996,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Physics Letters B"
+    ],
+    "volume": "379",
+    "issue": "1-4",
+    "page": "99-104",
+    "article-number": null,
+    "URL": "https://doi.org/10.1016/0370-2693(96)00345-0",
+    "key": "vafa",
+    "metadata_source": "https://api.crossref.org/works/10.1016%2F0370-2693%2896%2900345-0",
+    "author_count": 2,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1126/science.1230767",
+    "title": [
+      "A Clock Directly Linking Time to a Particle's Mass"
+    ],
+    "author": [
+      {
+        "given": "Shau-Yu",
+        "family": "Lan",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Physics, 366 Le Conte Hall MS7300, University of California, Berkeley, CA 94720, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pei-Chen",
+        "family": "Kuan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Physics, 366 Le Conte Hall MS7300, University of California, Berkeley, CA 94720, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brian",
+        "family": "Estey",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Physics, 366 Le Conte Hall MS7300, University of California, Berkeley, CA 94720, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Damon",
+        "family": "English",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Physics, 366 Le Conte Hall MS7300, University of California, Berkeley, CA 94720, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Justin M.",
+        "family": "Brown",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Physics, 366 Le Conte Hall MS7300, University of California, Berkeley, CA 94720, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "339",
+    "issue": "6119",
+    "page": "554-557",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.1230767",
+    "key": "matterclock",
+    "metadata_source": "https://api.crossref.org/works/10.1126%2Fscience.1230767",
+    "author_count": 7,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1016/j.conb.2008.06.002",
+    "title": [
+      "Human time perception and its illusions"
+    ],
+    "author": [
+      {
+        "given": "David M",
+        "family": "Eagleman",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2008,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "Current Opinion in Neurobiology"
+    ],
+    "volume": "18",
+    "issue": "2",
+    "page": "131-136",
+    "article-number": null,
+    "URL": "https://doi.org/10.1016/j.conb.2008.06.002",
+    "key": "eagleman",
+    "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.conb.2008.06.002",
+    "author_count": 1,
+    "author_list_truncated": false
+  },
+  {
+    "DOI": "10.1038/nature15759",
+    "title": [
+      "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"
+    ],
+    "author": [
+      {
+        "given": "B.",
+        "family": "Hensen",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "H.",
+        "family": "Bernien",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A. E.",
+        "family": "Dréau",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "A.",
+        "family": "Reiserer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "N.",
+        "family": "Kalb",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "526",
+    "issue": "7575",
+    "page": "682-686",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/nature15759",
+    "key": "bell-test",
+    "metadata_source": "https://api.crossref.org/works/10.1038%2Fnature15759",
+    "author_count": 19,
+    "author_list_truncated": true
+  },
+  {
+    "DOI": "10.1119/1.2830526",
+    "title": [
+      "The river model of black holes"
+    ],
+    "author": [
+      {
+        "given": "Andrew J. S.",
+        "family": "Hamilton",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Colorado JILA and Department of Astrophysical and Planetary Sciences, Box 440, , Boulder, Colorado 80309"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jason P.",
+        "family": "Lisle",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University of Colorado JILA and Department of Astrophysical and Planetary Sciences, Box 440, , Boulder, Colorado 80309"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2008,
+          6,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "American Journal of Physics"
+    ],
+    "volume": "76",
+    "issue": "6",
+    "page": "519-532",
+    "article-number": null,
+    "URL": "https://doi.org/10.1119/1.2830526",
+    "key": "river",
+    "metadata_source": "https://api.crossref.org/works/10.1119%2F1.2830526",
+    "author_count": 2,
+    "author_list_truncated": false
+  }
+]

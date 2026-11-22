@@ -1,0 +1,15 @@
+from pathlib import Path
+import urllib.request,json,concurrent.futures,time
+R=Path(__file__).resolve().parents[1]
+D={
+'glass':'10.1126/science.267.5204.1615-e','scheffer':'10.1038/nature08227','anderson-mass':'10.1103/PhysRev.130.439','more-is-different':'10.1126/science.177.4047.393','ising':'10.1007/BF02980577','peierls':'10.1017/S0305004100019174','onsager':'10.1103/PhysRev.65.117','duality':'10.1103/PhysRev.60.252','degrassi':'10.1007/JHEP08(2012)098',
+'mm':'10.2475/ajs.s3-34.203.333','muons':'10.1119/1.1969508','microscope':'10.1103/PhysRevLett.129.121102','poundrebka':'10.1103/PhysRevLett.4.337','hafele-predicted':'10.1126/science.177.4044.166','hafele-observed':'10.1126/science.177.4044.168','gps':'10.12942/lrr-2003-1','optical-chou':'10.1126/science.1192720','optical-bothwell':'10.1038/s41586-021-04349-7','ligo':'10.1103/PhysRevLett.116.061102','planck':'10.1051/0004-6361/201833910','godel':'10.1103/RevModPhys.21.447','wdw':'10.1103/PhysRev.160.1113','pagewootters':'10.1103/PhysRevD.27.2885','moreva':'10.1103/PhysRevA.89.052122','superposedclock':'10.1038/ncomms1498','wilczek':'10.1103/PhysRevLett.109.160401','zhang':'10.1038/nature21413','choi':'10.1038/nature21426','pta':'10.3847/2041-8213/acdac6','cronin':'10.1103/PhysRevLett.13.138','babar':'10.1103/PhysRevLett.109.211801','thompson':'10.1093/past/38.1.56','kai':'10.1126/science.1108451','horvath':'10.1186/gb-2013-14-10-r115','marioni':'10.1186/s13059-015-0584-6','thermaltime':'10.1088/0264-9381/11/12/007','causalsets':'10.1103/PhysRevLett.59.521','ml':'10.1016/S0167-2789(98)00054-2','jacobson':'10.1103/PhysRevLett.75.1260','spalding2005':'10.1016/j.cell.2005.04.028','spalding2013':'10.1016/j.cell.2013.05.002','planckscale':'10.12942/lrr-2013-2','erker':'10.1103/PhysRevX.7.031022','pearson':'10.1103/PhysRevX.11.021029','meier':'10.1038/s41567-025-02929-2','tolman':'10.1103/PhysRev.36.1791','hawkingtemp':'10.1007/BF02345020','vafa':'10.1016/0370-2693(96)00345-0','matterclock':'10.1126/science.1230767','eagleman':'10.1016/j.conb.2008.06.002','bell-test':'10.1038/nature15759','river':'10.1119/1.2830526'}
+def fetch(kv):
+ k,d=kv;u='https://api.crossref.org/works/'+urllib.parse.quote(d,safe='')
+ try:
+  with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'POMA-editorial-source-audit/1.0'}),timeout=20) as h:m=json.load(h)['message']
+  out={f:m.get(f) for f in ['DOI','title','author','published','container-title','volume','issue','page','article-number','URL']};out['key']=k;out['metadata_source']=u;out['author_count']=len(out.get('author') or []);out['author_list_truncated']=out['author_count']>5;out['author']=(out.get('author') or [])[:5]
+ except Exception as e:out={'key':k,'DOI':d,'error':str(e)}
+ print(k, out.get('title',out.get('error')),out.get('page'),flush=True);time.sleep(.3);return out
+with concurrent.futures.ThreadPoolExecutor(max_workers=2) as p:rows=list(p.map(fetch,D.items()))
+(R/'doi-metadata.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
