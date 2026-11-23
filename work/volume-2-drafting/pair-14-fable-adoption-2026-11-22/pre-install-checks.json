@@ -1,0 +1,65 @@
+{
+  "chapter": {
+    "footnotes": 18,
+    "references": 18,
+    "all_incoming_comments_preserved": 27,
+    "ending_preserved": true,
+    "words_incoming": 6954,
+    "words_final": 7613,
+    "display_math": 2,
+    "image_links_resolve": true,
+    "pandoc_notes": 18,
+    "pandoc_math": 3
+  },
+  "interlude": {
+    "footnotes": 53,
+    "references": 53,
+    "all_incoming_comments_preserved": 26,
+    "ending_preserved": true,
+    "words_incoming": 11246,
+    "words_final": 12671,
+    "display_math": 14,
+    "image_links_resolve": true,
+    "pandoc_notes": 53,
+    "pandoc_math": 18
+  },
+  "figures": {
+    "seed": 140022,
+    "detections": 1500,
+    "pattern": "Gaussian-aperture far field: exp(-u\u00b2/2)*(1+cos(8u)); normalized over [-3.2,3.2]",
+    "density_integral": 1.0,
+    "minimum_density": 6.407632869541446e-09,
+    "all_16_local_CHSH_values": [
+      2,
+      2,
+      -2,
+      -2,
+      2,
+      -2,
+      2,
+      -2,
+      -2,
+      2,
+      -2,
+      2,
+      -2,
+      -2,
+      2,
+      2
+    ],
+    "quantum_bound": 2.8284271247461903,
+    "Hensen_2015": {
+      "S": 2.42,
+      "conventional_uncertainty": 0.2,
+      "source": "https://arxiv.org/abs/1508.05949"
+    },
+    "Bloch_example": {
+      "theta_deg": 55,
+      "phi_deg": 48,
+      "P0": 0.786788218175523,
+      "P1": 0.21321178182447692,
+      "global_phase_quotiented": true
+    },
+    "GRW_years_at_rate_1e_minus16_s": 316880878.1402895
+  }
+}

@@ -1699,7 +1699,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/14-chapter.md",
-        "sha256": "d3ad1ffa6c279a7602af0d60dba80360baba6b8d53f967160ebc0878b2182f8b"
+        "sha256": "7037dcccdb2d4437141b3844f6065b40158c30db9958231478d1cb98d9452ecc"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 14c - The Buried Arrowhead - The Horse, the Conqueror, and the Erased.docx",
       "source_sha256_at_inventory": "e3a5e0331b971e77bd0de177ce30727a2c25f33554eca2b6de641bac1da20688",
@@ -1728,7 +1728,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/14-interlude.md",
-        "sha256": "ca91dd8b238cc2197935d9b8bf48490dea46149bd1ee75442fae77734a9e5185"
+        "sha256": "b64e23864ec847c01307543eedac5ae113de4d1cbe65befdd78c26277a567ba4"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 14i - Hidden Structure — Quantum Reality and Computation.docx",
       "source_sha256_at_inventory": "8a282f15a7ed8acab5ec92c11e435c2c86d95ba648091e877c809fa761be7310",

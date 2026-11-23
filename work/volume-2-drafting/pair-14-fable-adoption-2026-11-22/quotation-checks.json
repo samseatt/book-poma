@@ -1,0 +1,26 @@
+{
+  "carroll": {
+    "url": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+    "error": "HTTP Error 503: Service Unavailable",
+    "fallback": {
+      "chapter6": "https://en.wikisource.org/wiki/Alice%27s_Adventures_in_Wonderland_(1866)/Chapter_6",
+      "chapter8": "https://en.wikisource.org/wiki/Alice%27s_Adventures_in_Wonderland_(1866)/Chapter_8",
+      "verified": "Tail-first/grin-last passage and Alice response match. Queen orders execution; King argues a head can be beheaded."
+    }
+  },
+  "bohr": {
+    "url": "https://www.intuition.org/txt/gell1.htm",
+    "matches": [
+      {
+        "term": "dizzy",
+        "found": true,
+        "excerpt": "Gell-Mann recalls Bohr linking absence of dizziness to failure to understand quantum theory; exact opening “shocked” wording not established."
+      },
+      {
+        "term": "svimmel",
+        "found": false,
+        "excerpt": ""
+      }
+    ]
+  }
+}

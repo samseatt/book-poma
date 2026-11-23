@@ -1,0 +1,39 @@
+{
+  "seed": 140022,
+  "detections": 1500,
+  "pattern": "Gaussian-aperture far field: exp(-u\u00b2/2)*(1+cos(8u)); normalized over [-3.2,3.2]",
+  "density_integral": 1.0,
+  "minimum_density": 6.407632869541446e-09,
+  "all_16_local_CHSH_values": [
+    2,
+    2,
+    -2,
+    -2,
+    2,
+    -2,
+    2,
+    -2,
+    -2,
+    2,
+    -2,
+    2,
+    -2,
+    -2,
+    2,
+    2
+  ],
+  "quantum_bound": 2.8284271247461903,
+  "Hensen_2015": {
+    "S": 2.42,
+    "conventional_uncertainty": 0.2,
+    "source": "https://arxiv.org/abs/1508.05949"
+  },
+  "Bloch_example": {
+    "theta_deg": 55,
+    "phi_deg": 48,
+    "P0": 0.786788218175523,
+    "P1": 0.21321178182447692,
+    "global_phase_quotiented": true
+  },
+  "GRW_years_at_rate_1e_minus16_s": 316880878.1402895
+}

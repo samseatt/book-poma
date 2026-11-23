@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1050" viewBox="0 0 1000 1050" role="img" aria-labelledby="title desc">
+<title id="title">Three hidden relations</title><desc id="desc">A common cause points to X and Y; a mediator lies between X and Y; a selection variable is caused by both X and Y. Conditioning on these different positions has different consequences. The three graphs are teaching models, not fitted models of Berkeley admissions or Wald’s aircraft.</desc>
+<rect width="1000" height="1050" fill="white"/>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L12 6L0 12Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717;font-size:25px}.head{font-size:31px;font-weight:700}.sub{font-size:27px;font-weight:700}.small{font-size:23px}.eq{font-family:Georgia,'Times New Roman',serif;font-size:29px}.node{font-size:31px;font-weight:700}</style>
+<text x="40" y="50" class="head" text-anchor="start">Three hidden relations</text>
+<text x="40" y="91" class="small" text-anchor="start">The same association can come from different causal arrangements.</text>
+<text x="40" y="145" class="sub" text-anchor="start">A  A shared cause</text>
+<text x="40" y="435" class="sub" text-anchor="start">B  An intermediate step</text>
+<text x="40" y="725" class="sub" text-anchor="start">C  Selection on a common effect</text>
+<circle cx="220" cy="215" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="220" y="225" class="node" text-anchor="middle">U</text>
+<circle cx="110" cy="315" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="110" y="325" class="node" text-anchor="middle">X</text>
+<circle cx="330" cy="315" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="330" y="325" class="node" text-anchor="middle">Y</text>
+<path d="M197,236L133,293" fill="none" stroke="#222" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M243,236L307,293" fill="none" stroke="#222" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="440" y="218" class="" text-anchor="start">U helps produce both X and Y.</text>
+<text x="440" y="253" class="" text-anchor="start">Accounting for U can remove</text>
+<text x="440" y="288" class="" text-anchor="start">their shared-cause association.</text>
+<circle cx="90" cy="535" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="90" y="545" class="node" text-anchor="middle">X</text>
+<circle cx="220" cy="535" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="220" y="545" class="node" text-anchor="middle">M</text>
+<circle cx="350" cy="535" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="350" y="545" class="node" text-anchor="middle">Y</text>
+<path d="M122,535L187,535" fill="none" stroke="#222" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M252,535L317,535" fill="none" stroke="#222" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="440" y="490" class="" text-anchor="start">X acts through M to reach Y.</text>
+<text x="440" y="525" class="" text-anchor="start">Holding M fixed blocks that route;</text>
+<text x="440" y="560" class="" text-anchor="start">it changes the effect being asked about.</text>
+<circle cx="110" cy="805" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="110" y="815" class="node" text-anchor="middle">X</text>
+<circle cx="330" cy="805" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="330" y="815" class="node" text-anchor="middle">Y</text>
+<circle cx="220" cy="905" r="30" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="220" y="915" class="node" text-anchor="middle">S</text>
+<rect x="181" y="866" width="78" height="78" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M134,827L190,878" fill="none" stroke="#222" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M306,827L250,878" fill="none" stroke="#222" stroke-width="2.3" marker-end="url(#arrow)"/>
+<text x="440" y="800" class="" text-anchor="start">X and Y both help determine S.</text>
+<text x="440" y="835" class="" text-anchor="start">Selecting on S can create an</text>
+<text x="440" y="870" class="" text-anchor="start">association absent in the full sample.</text>
+<path d="M40,982L960,982" fill="none" stroke="#bbb" stroke-width="1.2"/>
+<text x="40" y="1020" class="small" text-anchor="start">Arrows are causal assumptions. A box means “conditioned on / selected.”</text>
+</svg>

@@ -1,0 +1,1709 @@
+[
+  {
+    "DOI": "10.1103/physicsphysiquefizika.1.195",
+    "title": [
+      "On the Einstein Podolsky Rosen paradox"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1964,
+          11,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physics Physique Fizika",
+      "Physics Physique физика"
+    ],
+    "volume": "1",
+    "issue": "3",
+    "page": "195-200",
+    "URL": "https://doi.org/10.1103/physicsphysiquefizika.1.195",
+    "authors": [
+      "Bell"
+    ],
+    "key": "bell"
+  },
+  {
+    "DOI": "10.1126/science.187.4175.398",
+    "title": [
+      "Sex Bias in Graduate Admissions: Data from Berkeley"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1975,
+          2,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "187",
+    "issue": "4175",
+    "page": "398-404",
+    "URL": "https://doi.org/10.1126/science.187.4175.398",
+    "authors": [
+      "Bickel",
+      "Hammel",
+      "O'Connell"
+    ],
+    "key": "berkeley"
+  },
+  {
+    "DOI": "10.1080/01621459.1984.10478038",
+    "title": [
+      "Abraham Wald's Work on Aircraft Survivability"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1984,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of the American Statistical Association"
+    ],
+    "volume": "79",
+    "issue": "386",
+    "page": "259-267",
+    "URL": "https://doi.org/10.1080/01621459.1984.10478038",
+    "authors": [
+      "Mangel",
+      "Samaniego"
+    ],
+    "key": "wald"
+  },
+  {
+    "DOI": "10.1016/j.quascirev.2018.12.004",
+    "title": [
+      "Earth system impacts of the European arrival and Great Dying in the Americas after 1492"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Quaternary Science Reviews"
+    ],
+    "volume": "207",
+    "issue": null,
+    "page": "13-36",
+    "URL": "https://doi.org/10.1016/j.quascirev.2018.12.004",
+    "authors": [
+      "Koch",
+      "Brierley",
+      "Maslin",
+      "Lewis"
+    ],
+    "key": "koch"
+  },
+  {
+    "DOI": "10.1111/j.1467-8306.1992.tb01965.x",
+    "title": [
+      "The Pristine Myth: The Landscape of the Americas in 1492"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1992,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Annals of the Association of American Geographers"
+    ],
+    "volume": "82",
+    "issue": "3",
+    "page": "369-385",
+    "URL": "https://doi.org/10.1111/j.1467-8306.1992.tb01965.x",
+    "authors": [
+      "Denevan"
+    ],
+    "key": "denevan"
+  },
+  {
+    "DOI": "10.1007/bf01351864",
+    "title": [
+      "Versuch einer Theorie der ?-Strahlen. I"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1934,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Zeitschrift f�r Physik"
+    ],
+    "volume": "88",
+    "issue": "3-4",
+    "page": "161-177",
+    "URL": "https://doi.org/10.1007/bf01351864",
+    "authors": [
+      "Fermi"
+    ],
+    "key": "fermi"
+  },
+  {
+    "DOI": "10.1103/physrevd.11.2856",
+    "title": [
+      "Infrared singularities and massive fields"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1975,
+          5,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review D"
+    ],
+    "volume": "11",
+    "issue": "10",
+    "page": "2856-2861",
+    "URL": "https://doi.org/10.1103/physrevd.11.2856",
+    "authors": [
+      "Appelquist",
+      "Carazzone"
+    ],
+    "key": "decoupling"
+  },
+  {
+    "DOI": "10.1016/0378-4371(79)90223-1",
+    "title": [
+      "Phenomenological Lagrangians"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1979,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "Physica A: Statistical Mechanics and its Applications"
+    ],
+    "volume": "96",
+    "issue": "1-2",
+    "page": "327-340",
+    "URL": "https://doi.org/10.1016/0378-4371(79)90223-1",
+    "authors": [
+      "Weinberg"
+    ],
+    "key": "weinberg"
+  },
+  {
+    "DOI": "10.1007/bf01397477",
+    "title": [
+      "Zur Quantenmechanik der Sto�vorg�nge"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1926,
+          12
+        ]
+      ]
+    },
+    "container-title": [
+      "Zeitschrift f�r Physik"
+    ],
+    "volume": "37",
+    "issue": "12",
+    "page": "863-867",
+    "URL": "https://doi.org/10.1007/bf01397477",
+    "authors": [
+      "Born"
+    ],
+    "key": "born"
+  },
+  {
+    "DOI": "10.1512/iumj.1957.6.56050",
+    "title": [
+      "Measures on the Closed Subspaces of a Hilbert Space"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1957
+        ]
+      ]
+    },
+    "container-title": [
+      "Indiana University Mathematics Journal"
+    ],
+    "volume": "6",
+    "issue": "4",
+    "page": "885-893",
+    "URL": "https://doi.org/10.1512/iumj.1957.6.56050",
+    "authors": [
+      "Gleason"
+    ],
+    "key": "gleason"
+  },
+  {
+    "DOI": "10.1103/physrev.47.777",
+    "title": [
+      "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1935,
+          5,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "47",
+    "issue": "10",
+    "page": "777-780",
+    "URL": "https://doi.org/10.1103/physrev.47.777",
+    "authors": [
+      "Einstein",
+      "Podolsky",
+      "Rosen"
+    ],
+    "key": "epr"
+  },
+  {
+    "DOI": "10.1103/physrevlett.23.880",
+    "title": [
+      "Proposed Experiment to Test Local Hidden-Variable Theories"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1969,
+          10,
+          13
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "23",
+    "issue": "15",
+    "page": "880-884",
+    "URL": "https://doi.org/10.1103/physrevlett.23.880",
+    "authors": [
+      "Clauser",
+      "Horne",
+      "Shimony",
+      "Holt"
+    ],
+    "key": "chsh"
+  },
+  {
+    "DOI": "10.1007/bf00417500",
+    "title": [
+      "Quantum generalizations of Bell's inequality"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1980,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Letters in Mathematical Physics"
+    ],
+    "volume": "4",
+    "issue": "2",
+    "page": "93-100",
+    "URL": "https://doi.org/10.1007/bf00417500",
+    "authors": [
+      "Cirel'son"
+    ],
+    "key": "tsirelson"
+  },
+  {
+    "DOI": "10.1038/nature15759",
+    "title": [
+      "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "526",
+    "issue": "7575",
+    "page": "682-686",
+    "URL": "https://doi.org/10.1038/nature15759",
+    "authors": [
+      "Hensen",
+      "Bernien",
+      "Dréau",
+      "Reiserer",
+      "Kalb"
+    ],
+    "key": "hensen"
+  },
+  {
+    "DOI": "10.1103/physrevlett.115.250401",
+    "title": [
+      "Significant-Loophole-Free Test of Bell’s Theorem with Entangled Photons"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          12,
+          16
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "115",
+    "issue": "25",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physrevlett.115.250401",
+    "authors": [
+      "Giustina",
+      "Versteegh",
+      "Wengerowsky",
+      "Handsteiner",
+      "Hochrainer"
+    ],
+    "key": "giustina"
+  },
+  {
+    "DOI": "10.1103/physrevlett.115.250402",
+    "title": [
+      "Strong Loophole-Free Test of Local Realism"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          12,
+          16
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "115",
+    "issue": "25",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physrevlett.115.250402",
+    "authors": [
+      "Shalm",
+      "Meyer-Scott",
+      "Christensen",
+      "Bierhorst",
+      "Wayne"
+    ],
+    "key": "shalm"
+  },
+  {
+    "DOI": "10.1007/bf00708656",
+    "title": [
+      "On the interpretation of measurement in quantum theory"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1970
+        ]
+      ]
+    },
+    "container-title": [
+      "Foundations of Physics"
+    ],
+    "volume": "1",
+    "issue": "1",
+    "page": "69-76",
+    "URL": "https://doi.org/10.1007/bf00708656",
+    "authors": [
+      "Zeh"
+    ],
+    "key": "zeh"
+  },
+  {
+    "DOI": "10.1063/1.881293",
+    "title": [
+      "Decoherence and the Transition from Quantum to Classical"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1991,
+          10,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physics Today"
+    ],
+    "volume": "44",
+    "issue": "10",
+    "page": "36-44",
+    "URL": "https://doi.org/10.1063/1.881293",
+    "authors": [
+      "Zurek"
+    ],
+    "key": "zurek"
+  },
+  {
+    "DOI": "10.1038/44348",
+    "title": [
+      "Wave–particle duality of C60 molecules"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1999,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "401",
+    "issue": "6754",
+    "page": "680-682",
+    "URL": "https://doi.org/10.1038/44348",
+    "authors": [
+      "Arndt",
+      "Nairz",
+      "Vos-Andreae",
+      "Keller",
+      "van der Zouw"
+    ],
+    "key": "c60"
+  },
+  {
+    "DOI": "10.1038/s41567-019-0663-9",
+    "title": [
+      "Quantum superposition of molecules beyond 25 kDa"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          9,
+          23
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Physics"
+    ],
+    "volume": "15",
+    "issue": "12",
+    "page": "1242-1245",
+    "URL": "https://doi.org/10.1038/s41567-019-0663-9",
+    "authors": [
+      "Fein",
+      "Geyer",
+      "Zwick",
+      "Kiałka",
+      "Pedalino"
+    ],
+    "key": "largemolecules"
+  },
+  {
+    "DOI": "10.1007/bf01491891",
+    "title": [
+      "Die gegenw�rtige Situation in der Quantenmechanik"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1935,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "Die Naturwissenschaften"
+    ],
+    "volume": "23",
+    "issue": "48",
+    "page": "807-812",
+    "URL": "https://doi.org/10.1007/bf01491891",
+    "authors": [
+      "Schr�dinger"
+    ],
+    "key": "cat"
+  },
+  {
+    "DOI": "10.1063/1.2810963",
+    "title": [
+      "What's Wrong with this Pillow?"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1989,
+          4,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physics Today"
+    ],
+    "volume": "42",
+    "issue": "4",
+    "page": "9-11",
+    "URL": "https://doi.org/10.1063/1.2810963",
+    "authors": [
+      "David Mermin"
+    ],
+    "key": "mermin"
+  },
+  {
+    "DOI": "10.1103/revmodphys.29.454",
+    "title": [
+      "\"Relative State\" Formulation of Quantum Mechanics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1957,
+          7,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Reviews of Modern Physics"
+    ],
+    "volume": "29",
+    "issue": "3",
+    "page": "454-462",
+    "URL": "https://doi.org/10.1103/revmodphys.29.454",
+    "authors": [
+      "Everett"
+    ],
+    "key": "everett"
+  },
+  {
+    "DOI": "10.1103/physrev.85.166",
+    "title": [
+      "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables. I"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1952,
+          1,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "85",
+    "issue": "2",
+    "page": "166-179",
+    "URL": "https://doi.org/10.1103/physrev.85.166",
+    "authors": [
+      "Bohm"
+    ],
+    "key": "bohm1"
+  },
+  {
+    "DOI": "10.1103/physrev.85.180",
+    "title": [
+      "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables. II"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1952,
+          1,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "85",
+    "issue": "2",
+    "page": "180-193",
+    "URL": "https://doi.org/10.1103/physrev.85.180",
+    "authors": [
+      "Bohm"
+    ],
+    "key": "bohm2"
+  },
+  {
+    "DOI": "10.1103/physrevlett.97.154101",
+    "title": [
+      "Single-Particle Diffraction and Interference at a Macroscopic Scale"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2006,
+          10,
+          13
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "97",
+    "issue": "15",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physrevlett.97.154101",
+    "authors": [
+      "Couder",
+      "Fort"
+    ],
+    "key": "droplets"
+  },
+  {
+    "DOI": "10.1038/437208a",
+    "title": [
+      "Walking and orbiting droplets"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2005,
+          9,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "437",
+    "issue": "7056",
+    "page": "208-208",
+    "URL": "https://doi.org/10.1038/437208a",
+    "authors": [
+      "Couder",
+      "Protière",
+      "Fort",
+      "Boudaoud"
+    ],
+    "key": "walkers"
+  },
+  {
+    "DOI": "10.1103/physrevd.34.470",
+    "title": [
+      "Unified dynamics for microscopic and macroscopic systems"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1986,
+          7,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review D"
+    ],
+    "volume": "34",
+    "issue": "2",
+    "page": "470-491",
+    "URL": "https://doi.org/10.1103/physrevd.34.470",
+    "authors": [
+      "Ghirardi",
+      "Rimini",
+      "Weber"
+    ],
+    "key": "grw"
+  },
+  {
+    "DOI": "10.1038/s41567-020-1008-4",
+    "title": [
+      "Underground test of gravity-related wave function collapse"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          9,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Physics"
+    ],
+    "volume": "17",
+    "issue": "1",
+    "page": "74-78",
+    "URL": "https://doi.org/10.1038/s41567-020-1008-4",
+    "authors": [
+      "Donadi",
+      "Piscicchia",
+      "Curceanu",
+      "Diósi",
+      "Laubenstein"
+    ],
+    "key": "gransasso"
+  },
+  {
+    "DOI": "10.1038/nphys2309",
+    "title": [
+      "On the reality of the quantum state"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          5,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Physics"
+    ],
+    "volume": "8",
+    "issue": "6",
+    "page": "475-478",
+    "URL": "https://doi.org/10.1038/nphys2309",
+    "authors": [
+      "Pusey",
+      "Barrett",
+      "Rudolph"
+    ],
+    "key": "pbr"
+  },
+  {
+    "DOI": "10.1126/science.1136303",
+    "title": [
+      "Experimental Realization of Wheeler's Delayed-Choice Gedanken Experiment"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2007,
+          2,
+          16
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "315",
+    "issue": "5814",
+    "page": "966-968",
+    "URL": "https://doi.org/10.1126/science.1136303",
+    "authors": [
+      "Jacques",
+      "Wu",
+      "Grosshans",
+      "Treussart",
+      "Grangier"
+    ],
+    "key": "jacques"
+  },
+  {
+    "DOI": "10.1063/1.523304",
+    "title": [
+      "The Zeno’s paradox in quantum theory"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1977,
+          4,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Mathematical Physics"
+    ],
+    "volume": "18",
+    "issue": "4",
+    "page": "756-763",
+    "URL": "https://doi.org/10.1063/1.523304",
+    "authors": [
+      "Misra",
+      "Sudarshan"
+    ],
+    "key": "zeno"
+  },
+  {
+    "DOI": "10.1103/physreva.41.2295",
+    "title": [
+      "Quantum Zeno effect"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1990,
+          3,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review A"
+    ],
+    "volume": "41",
+    "issue": "5",
+    "page": "2295-2300",
+    "URL": "https://doi.org/10.1103/physreva.41.2295",
+    "authors": [
+      "Itano",
+      "Heinzen",
+      "Bollinger",
+      "Wineland"
+    ],
+    "key": "itano"
+  },
+  {
+    "DOI": "10.1146/annurev-biophys-032116-094545",
+    "title": [
+      "The Radical-Pair Mechanism of Magnetoreception"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          7,
+          5
+        ]
+      ]
+    },
+    "container-title": [
+      "Annual Review of Biophysics"
+    ],
+    "volume": "45",
+    "issue": "1",
+    "page": "299-344",
+    "URL": "https://doi.org/10.1146/annurev-biophys-032116-094545",
+    "authors": [
+      "Hore",
+      "Mouritsen"
+    ],
+    "key": "birds"
+  },
+  {
+    "DOI": "10.1073/pnas.1702261114",
+    "title": [
+      "Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          7,
+          25
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the National Academy of Sciences"
+    ],
+    "volume": "114",
+    "issue": "32",
+    "page": "8493-8498",
+    "URL": "https://doi.org/10.1073/pnas.1702261114",
+    "authors": [
+      "Duan",
+      "Prokhorenko",
+      "Cogdell",
+      "Ashraf",
+      "Stevens"
+    ],
+    "key": "photosynthesis"
+  },
+  {
+    "DOI": "10.1109/sfcs.1994.365700",
+    "title": [
+      "Algorithms for quantum computation: discrete logarithms and factoring"
+    ],
+    "published": null,
+    "container-title": [
+      "Proceedings 35th Annual Symposium on Foundations of Computer Science"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "124-134",
+    "URL": "https://doi.org/10.1109/sfcs.1994.365700",
+    "authors": [
+      "Shor"
+    ],
+    "key": "shor"
+  },
+  {
+    "DOI": "10.1145/237814.237866",
+    "title": [
+      "A fast quantum mechanical algorithm for database search"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1996
+        ]
+      ]
+    },
+    "container-title": [
+      "Proceedings of the twenty-eighth annual ACM symposium on Theory of computing  - STOC '96"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "212-219",
+    "URL": "https://doi.org/10.1145/237814.237866",
+    "authors": [
+      "Grover"
+    ],
+    "key": "grover"
+  },
+  {
+    "DOI": "10.1007/bf02650179",
+    "title": [
+      "Simulating physics with computers"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1982,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "International Journal of Theoretical Physics"
+    ],
+    "volume": "21",
+    "issue": "6-7",
+    "page": "467-488",
+    "URL": "https://doi.org/10.1007/bf02650179",
+    "authors": [
+      "Feynman"
+    ],
+    "key": "feynman"
+  },
+  {
+    "DOI": "10.1103/physreva.52.r2493",
+    "title": [
+      "Scheme for reducing decoherence in quantum computer memory"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1995,
+          10,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review A"
+    ],
+    "volume": "52",
+    "issue": "4",
+    "page": "R2493-R2496",
+    "URL": "https://doi.org/10.1103/physreva.52.r2493",
+    "authors": [
+      "Shor"
+    ],
+    "key": "qec"
+  },
+  {
+    "DOI": "10.1038/s41586-024-08449-y",
+    "title": [
+      "Quantum error correction below the surface code threshold"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          12,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "638",
+    "issue": "8052",
+    "page": "920-926",
+    "URL": "https://doi.org/10.1038/s41586-024-08449-y",
+    "authors": [
+      null,
+      "Acharya",
+      "Abanin",
+      "Aghababaie-Beni",
+      "Aleiner"
+    ],
+    "key": "willow"
+  },
+  {
+    "DOI": "10.1103/revmodphys.20.367",
+    "title": [
+      "Space-Time Approach to Non-Relativistic Quantum Mechanics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1948,
+          4,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Reviews of Modern Physics"
+    ],
+    "volume": "20",
+    "issue": "2",
+    "page": "367-387",
+    "URL": "https://doi.org/10.1103/revmodphys.20.367",
+    "authors": [
+      "Feynman"
+    ],
+    "key": "pathintegral"
+  },
+  {
+    "DOI": "10.1103/physreva.84.012311",
+    "title": [
+      "Informational derivation of quantum theory"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2011,
+          7,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review A"
+    ],
+    "volume": "84",
+    "issue": "1",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physreva.84.012311",
+    "authors": [
+      "Chiribella",
+      "D’Ariano",
+      "Perinotti"
+    ],
+    "key": "purification"
+  },
+  {
+    "DOI": "10.1023/b:fopl.0000032475.18334.0e",
+    "title": [
+      "Why Occam’S Razor"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2004,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Foundations of Physics Letters"
+    ],
+    "volume": "17",
+    "issue": "3",
+    "page": "255-266",
+    "URL": "https://doi.org/10.1023/b:fopl.0000032475.18334.0e",
+    "authors": [
+      "Standish"
+    ],
+    "key": "standish"
+  },
+  {
+    "DOI": "10.22331/q-2020-07-20-301",
+    "title": [
+      "Law without law: from observer states to physics via algorithmic information theory"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          7,
+          20
+        ]
+      ]
+    },
+    "container-title": [
+      "Quantum"
+    ],
+    "volume": "4",
+    "issue": null,
+    "page": "301",
+    "URL": "https://doi.org/10.22331/q-2020-07-20-301",
+    "authors": [
+      "Müller"
+    ],
+    "key": "muller"
+  },
+  {
+    "DOI": "10.1088/1367-2630/17/3/033002",
+    "title": [
+      "The lesson of causal discovery algorithms for quantum correlations: causal explanations of Bell-inequality violations require fine-tuning"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "New Journal of Physics"
+    ],
+    "volume": "17",
+    "issue": "3",
+    "page": "033002",
+    "URL": "https://doi.org/10.1088/1367-2630/17/3/033002",
+    "authors": [
+      "Wood",
+      "Spekkens"
+    ],
+    "key": "finetuning"
+  },
+  {
+    "DOI": "10.1103/physrevlett.121.080403",
+    "title": [
+      "Cosmic Bell Test Using Random Measurement Settings from High-Redshift Quasars"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          20
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "121",
+    "issue": "8",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physrevlett.121.080403",
+    "authors": [
+      "Rauch",
+      "Handsteiner",
+      "Hochrainer",
+      "Gallicchio",
+      "Friedman"
+    ],
+    "key": "cosmicbell"
+  },
+  {
+    "DOI": "10.1038/s41586-018-0085-3",
+    "title": [
+      "Challenging local realism with human choices"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          5
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "557",
+    "issue": "7704",
+    "page": "212-216",
+    "URL": "https://doi.org/10.1038/s41586-018-0085-3",
+    "authors": [
+      null
+    ],
+    "key": "bigbell"
+  },
+  {
+    "DOI": "10.1512/iumj.1968.17.17004",
+    "title": [
+      "The Problem of Hidden Variables in Quantum Mechanics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1967
+        ]
+      ]
+    },
+    "container-title": [
+      "Indiana University Mathematics Journal"
+    ],
+    "volume": "17",
+    "issue": "1",
+    "page": "59-87",
+    "URL": "https://doi.org/10.1512/iumj.1968.17.17004",
+    "authors": [
+      "Kochen",
+      "Specker"
+    ],
+    "key": "ks"
+  },
+  {
+    "DOI": "10.1103/revmodphys.38.447",
+    "title": [
+      "On the Problem of Hidden Variables in Quantum Mechanics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1966,
+          7,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Reviews of Modern Physics"
+    ],
+    "volume": "38",
+    "issue": "3",
+    "page": "447-452",
+    "URL": "https://doi.org/10.1103/revmodphys.38.447",
+    "authors": [
+      "BELL"
+    ],
+    "key": "bell1966"
+  },
+  {
+    "DOI": "10.1038/nature13460",
+    "title": [
+      "Contextuality supplies the ‘magic’ for quantum computation"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "510",
+    "issue": "7505",
+    "page": "351-355",
+    "URL": "https://doi.org/10.1038/nature13460",
+    "authors": [
+      "Howard",
+      "Wallman",
+      "Veitch",
+      "Emerson"
+    ],
+    "key": "magic"
+  },
+  {
+    "DOI": "10.1126/science.adf7553",
+    "title": [
+      "Schrödinger cat states of a 16-microgram mechanical oscillator"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          21
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "380",
+    "issue": "6642",
+    "page": "274-278",
+    "URL": "https://doi.org/10.1126/science.adf7553",
+    "authors": [
+      "Bild",
+      "Fadel",
+      "Yang",
+      "von Lüpke",
+      "Martin"
+    ],
+    "key": "heavycat"
+  },
+  {
+    "DOI": "10.1103/physrevlett.119.240401",
+    "title": [
+      "Spin Entanglement Witness for Quantum Gravity"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          13
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "119",
+    "issue": "24",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physrevlett.119.240401",
+    "authors": [
+      "Bose",
+      "Mazumdar",
+      "Morley",
+      "Ulbricht",
+      "Toroš"
+    ],
+    "key": "bose"
+  },
+  {
+    "DOI": "10.1103/physrevlett.119.240402",
+    "title": [
+      "Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          13
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "119",
+    "issue": "24",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physrevlett.119.240402",
+    "authors": [
+      "Marletto",
+      "Vedral"
+    ],
+    "key": "marletto"
+  },
+  {
+    "DOI": "10.1038/s41567-020-0990-x",
+    "title": [
+      "A strong no-go theorem on the Wigner’s friend paradox"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          8,
+          17
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Physics"
+    ],
+    "volume": "16",
+    "issue": "12",
+    "page": "1199-1205",
+    "URL": "https://doi.org/10.1038/s41567-020-0990-x",
+    "authors": [
+      "Bong",
+      "Utreras-Alarcón",
+      "Ghafari",
+      "Liang",
+      "Tischler"
+    ],
+    "key": "friend"
+  },
+  {
+    "DOI": "10.1103/physrevd.23.357",
+    "title": [
+      "Statistical distance and Hilbert space"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1981,
+          1,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review D"
+    ],
+    "volume": "23",
+    "issue": "2",
+    "page": "357-362",
+    "URL": "https://doi.org/10.1103/physrevd.23.357",
+    "authors": [
+      "Wootters"
+    ],
+    "key": "wootters"
+  },
+  {
+    "DOI": "10.1126/science.1190545",
+    "title": [
+      "Ruling Out Multi-Order Interference in Quantum Mechanics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          7,
+          23
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "329",
+    "issue": "5990",
+    "page": "418-421",
+    "URL": "https://doi.org/10.1126/science.1190545",
+    "authors": [
+      "Sinha",
+      "Couteau",
+      "Jennewein",
+      "Laflamme",
+      "Weihs"
+    ],
+    "key": "tripleslit"
+  },
+  {
+    "DOI": "10.1038/s41586-021-04160-4",
+    "title": [
+      "Quantum theory based on real numbers can be experimentally falsified"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "600",
+    "issue": "7890",
+    "page": "625-629",
+    "URL": "https://doi.org/10.1038/s41586-021-04160-4",
+    "authors": [
+      "Renou",
+      "Trillo",
+      "Weilenmann",
+      "Le",
+      "Tavakoli"
+    ],
+    "key": "realqt"
+  },
+  {
+    "DOI": "10.1103/physrevlett.128.040403",
+    "title": [
+      "Ruling Out Real-Valued Standard Formalism of Quantum Theory"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          24
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "128",
+    "issue": "4",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physrevlett.128.040403",
+    "authors": [
+      "Chen",
+      "Wang",
+      "Liu",
+      "Wang",
+      "Ying"
+    ],
+    "key": "realexp1"
+  },
+  {
+    "DOI": "10.1103/physrevlett.128.040402",
+    "title": [
+      "Testing Real Quantum Theory in an Optical Quantum Network"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          1,
+          24
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "128",
+    "issue": "4",
+    "page": null,
+    "URL": "https://doi.org/10.1103/physrevlett.128.040402",
+    "authors": [
+      "Li",
+      "Mao",
+      "Weilenmann",
+      "Tavakoli",
+      "Chen"
+    ],
+    "key": "realexp2"
+  },
+  {
+    "DOI": "10.1038/299802a0",
+    "title": [
+      "A single quantum cannot be cloned"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1982,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "299",
+    "issue": "5886",
+    "page": "802-803",
+    "URL": "https://doi.org/10.1038/299802a0",
+    "authors": [
+      "Wootters",
+      "Zurek"
+    ],
+    "key": "nocloning"
+  },
+  {
+    "DOI": "10.1016/0375-9601(82)90084-6",
+    "title": [
+      "Communication by EPR devices"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1982,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "Physics Letters A"
+    ],
+    "volume": "92",
+    "issue": "6",
+    "page": "271-272",
+    "URL": "https://doi.org/10.1016/0375-9601(82)90084-6",
+    "authors": [
+      "Dieks"
+    ],
+    "key": "dieks"
+  },
+  {
+    "DOI": "10.1103/physrevlett.70.1895",
+    "title": [
+      "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1993,
+          3,
+          29
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "70",
+    "issue": "13",
+    "page": "1895-1899",
+    "URL": "https://doi.org/10.1103/physrevlett.70.1895",
+    "authors": [
+      "Bennett",
+      "Brassard",
+      "Crépeau",
+      "Jozsa",
+      "Peres"
+    ],
+    "key": "teleport"
+  },
+  {
+    "DOI": "10.1007/1-4020-2597-1",
+    "title": [
+      "Amazonian Dark Earths"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": [],
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "URL": "https://doi.org/10.1007/1-4020-2597-1",
+    "authors": [],
+    "key": "terrapreta"
+  }
+]

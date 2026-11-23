@@ -1,0 +1,1129 @@
+[
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Popular adaptation, not a verbatim translation",
+    "before": "--- **Dinos Christianopoulos**",
+    "after": "--- **after Dinos Christianopoulos**[^v2-c14-seeds]"
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "The army went beyond Hydaspes to Hyphasis",
+    "before": "They say the eastern horizon of Alexander's empire was drawn on the banks of the Hydaspes,",
+    "after": "On Alexander's eastern campaign lay the Hydaspes,"
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Avoid anachronistic collective steel armament",
+    "before": "with its steel, its discipline",
+    "after": "with its iron, its discipline"
+  },
+  {
+    "unit": "chapter",
+    "kind": "C-author-preservation",
+    "reason": "Recover prior canonical voice",
+    "before": "Alexander on Bucephalus, the horse as legend's vehicle.",
+    "after": "Alexander on Bucephalus, the horse as legend's vehicle, glory as a method of carving your name into foreign soil."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Separate legend from ancient accounts",
+    "before": "as if myth could become infrastructure.",
+    "after": "as if myth could become infrastructure.[^v2-c14-bucephalus]"
+  },
+  {
+    "unit": "chapter",
+    "kind": "C-author-preservation",
+    "reason": "Recover original playful phrasing",
+    "before": "the wind under my own wings",
+    "after": "the wind beneath my own flap"
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Planck quantized oscillator energy elements; Einstein light quanta came later",
+    "before": "In 1900 Max Planck found that he could fit the glow of hot objects only by assuming that light of frequency ν is given off in lumps of energy",
+    "after": "In 1900 Max Planck fitted the glow of hot objects by counting the energy of oscillators of frequency ν in portions of size"
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Avoid assigning Einstein’s light-quantum claim to Planck",
+    "before": "and nothing in between. He thought of it as a mathematical trick and spent years trying to get rid of it.",
+    "after": "He hoped to recover a classical explanation and spent years trying. Einstein would make the bolder move of treating light itself as quanta.[^v2-c14-planck]"
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Scope the decoupling approximation",
+    "before": "Whatever lies at some deep energy scale *M* shows up at an ordinary energy *E* in only two ways:",
+    "after": "When heavy physics decouples, what lies at a deep energy scale *M* shows up at an ordinary energy *E* in two familiar ways:"
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "The displayed relation includes coupling as well as mass",
+    "before": "Fermi's constant turned out to be that particle's mass seen from a long way off:",
+    "after": "Fermi's constant turned out to carry that particle's mass and coupling seen from a long way off:"
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Bell also rules out stochastic locally causal models; settings independence matters",
+    "before": "have ruled out any hidden layer that is both local and determinate in the way classical intuition hopes.",
+    "after": "have ruled out a locally causal hidden layer, provided the measurement settings are statistically independent of it."
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Original Berkeley paper does not say every department favors women",
+    "before": "But department by department, women were admitted at equal or slightly higher rates.",
+    "after": "But accounting for the departments people applied to reversed the aggregate result slightly; individual departments did not all favor women."
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Do not teach a mediator/sorting variable as a strict common cause",
+    "before": "Statisticians call this Simpson's paradox, and it's a confounder at its most theatrical.",
+    "after": "Statisticians call this Simpson's paradox. Here the sorting variable is department choice, not a cause of the applicant's sex: adjusting for it changes the question, and doesn't settle whether earlier barriers steered the choices."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Causal graphs can explicitly include latent variables; no direct edge does not imply confounding",
+    "before": "In that picture, a hidden confounder is a node nobody drew, visible only as an arrow-shaped puzzle, a correlation between two things with no line between them. The undrawn node is the problem, and it's usually a relation: something that touches both ends.",
+    "after": "In that picture, an omitted common cause is a node nobody drew, leaving an arrow-shaped puzzle: two things move together, and the drawing can't account for it. The undrawn node matters through a relation: it touches both ends."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Fix the actual location of the experiment",
+    "before": "Bell's experiments, below, found the strangest answer:",
+    "after": "Bell's experiments, in the interlude, found the strangest answer:"
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Wald’s analysis is probabilistic, not a literal binary map of absent holes",
+    "before": "The armor belonged where the returning planes had no holes, because planes hit there hadn't returned.",
+    "after": "Fewer holes in a region could be the warning: planes hit there were less likely to return. The surviving holes alone couldn't tell you where the plane was safest to leave unarmored."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Isolation is suggestive evidence, not a unique historical reconstruction",
+    "before": "Their isolation tells us what must have happened to the peoples who once lived outside it, who weren't spared the frontier's reach.",
+    "after": "Their isolation can be a clue to what happened to peoples who weren't spared the frontier's reach, though it cannot tell their whole history for them."
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Franklin passage concerns upbringing and childhood captives",
+    "before": "colonists who had lived among Native peoples, even those taken captive, often refused to return,",
+    "after": "colonists taken young and raised among Native peoples often refused to stay when brought back,"
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Retrospective rationalization is part of Taleb’s definition; fat tail is not the definition",
+    "before": "Taleb's Black Swan is the event that lives there: rare, extreme and, before it happens, unpredictable from the model in use.",
+    "after": "Taleb's Black Swan can live there: an event outside the observer's expectations, with extreme impact, made to look explainable after it happens."
+  },
+  {
+    "unit": "chapter",
+    "kind": "A",
+    "reason": "Carroll chapter VIII: Queen orders it; King argues a head can be beheaded",
+    "before": "when the King orders the Cat beheaded",
+    "after": "when the Queen orders the Cat beheaded"
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Keep wager; state testing controls in a note",
+    "before": "Keep the provenance with the verdict, so that when only the grin is left, someone can still find the cat.",
+    "after": "Keep the provenance with the verdict, so that when only the grin is left, someone can still find the cat.[^v2-c14-tailtest]"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Preserve remembered slide; flag paraphrase attribution in note",
+    "before": "\"Anyone who is not shocked by quantum theory has not understood it.\"",
+    "after": "\"Anyone who is not shocked by quantum theory has not understood it.\"[^v2-i14-bohrquote]"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Classical waves also have complex amplitudes; the quantum probability calculus is the distinction",
+    "before": "and at its heart is one idea that has no classical counterpart. Physics doesn't assign probabilities to outcomes directly.",
+    "after": "and at its heart is a departure from classical probability. Quantum physics doesn't assign probabilities to outcomes directly."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Allow mixed states and general projective outcomes",
+    "before": "The complete description of a quantum system is its **state**, written as a vector, |ψ⟩, in an abstract space called a Hilbert space. Each possible outcome of a measurement corresponds to a direction in that space,",
+    "after": "A quantum system has a **state**, and a pure state is written as a vector, |ψ⟩, in an abstract space called a Hilbert space. For the sharp measurements considered here, the distinct outcomes correspond to orthogonal directions or subspaces,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Gleason dimension and noncontextuality conditions",
+    "before": "for systems with three or more possible outcomes, the Born rule is the only consistent way to assign probabilities to the directions of a Hilbert space.",
+    "after": "in Hilbert spaces of dimension three or more, the Born rule is the only way to assign probabilities consistently across all the possible measurement bases."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Time-translation condition for energy conservation",
+    "before": "In classical mechanics, the total energy of a closed system is conserved,",
+    "after": "For a closed classical system whose laws have no explicit time dependence, total energy is conserved,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "General Hamiltonians need not have this form",
+    "before": "simply the sum of the kinetic energy, *T*,",
+    "after": "in the simple particle model here, the sum of the kinetic energy, *T*,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Stationarity requires time-independent Hamiltonian",
+    "before": "A state of definite energy, under this equation,",
+    "after": "For a time-independent Hamiltonian, a state of definite energy"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Bound is not a guaranteed rate; consistent with I12",
+    "before": "the more energy a state has above its lowest, the faster its parts' phases can drift apart, and the faster it can become something distinguishably different.",
+    "after": "more mean energy above the ground state permits a higher speed ceiling for distinguishable change; it doesn't force the state to change."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Example scale depends on trajectory",
+    "before": "Its action is a few hundred joule-seconds,",
+    "after": "For an ordinary throw, its action can be a few hundred joule-seconds,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Absolute action is not generally small for electrons; differences govern interference",
+    "before": "For an electron, *S*/ħ is a small number,",
+    "after": "For an electron in a suitable apparatus, differences in *S*/ħ between relevant paths can be small,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Wick rotation/positive measure is conditional; ħ is not physically temperature",
+    "before": "Rotate time onto the imaginary axis, and the spinning arrows turn into plain positive weights; the quantum sum over histories becomes, line for line, the statistical mechanics of Chapter 12, with Planck's constant sitting where temperature sat.",
+    "after": "Where an imaginary-time rotation gives a positive measure, the spinning arrows turn into plain weights; the quantum sum over histories takes the statistical form of Chapter 12, with action over ħ where energy over temperature sat."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Preserve thesis line; bound-state scope in note",
+    "before": "Quantization is what possibility looks like when it's bounded.\n",
+    "after": "Quantization is what possibility looks like when it's bounded.[^v2-i14-confinement]\n"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Specify measurement basis",
+    "before": "But the two results always agree:",
+    "after": "Measured in that same 0/1 basis, the two results always agree:"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Entangled subsystems have reduced mixed states",
+    "before": "Neither particle has a state of its own; only the pair does.",
+    "after": "Neither particle has a pure state of its own; only the pair does."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Measurement independence and stochastic models",
+    "before": "then a few lines of algebra show that S can never exceed 2 in size. That's Bell's inequality, and it holds for *any* theory of hidden instructions that respects locality, however clever.",
+    "after": "and if the settings are statistically independent of those hidden instructions, then a few lines of algebra show that S can never exceed 2 in size. That's Bell's inequality, and it also holds for locally causal models with probabilistic instructions, however clever."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Do not misstate Bell as determinism/realism versus locality",
+    "before": "Not randomness, and not hidden variables of every kind, but the combination of the two assumptions Bell used: that outcomes are fixed in advance by properties the particles carry (sometimes called realism), and that nothing travels faster than light to coordinate them (locality). At least one must go.",
+    "after": "Not randomness, and not hidden variables of every kind, but local causality together with statistical independence between the settings and the variables that would explain the results. Prewritten answers are the simplest illustration, not a separate assumption that randomness can rescue. At least one part of that combination must go."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Cosmic constraint does not follow from the volunteer experiment",
+    "before": "A conspiracy remains logically possible. It would have had to be arranged before the Earth existed.",
+    "after": "A conspiracy remains logically possible. Under the quasar experiment's assumptions, that shared cause would have to reach back before the Earth existed."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Not every interaction records relevant information",
+    "before": "Each interaction entangles the system's state with the state of some piece of the environment, which carries away a record,",
+    "after": "An interaction can entangle the system's state with the state of some piece of the environment, which carries away a record,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Partial decoherence and reversibility of ideal erasure",
+    "before": "If those states are distinguishable, the overlap is zero, the interference term vanishes and the stripes disappear. Nothing has collapsed. The which-path information has simply leaked into the world, and once it's out, the two possibilities can no longer interfere.",
+    "after": "As those states become more distinguishable, their overlap shrinks; if they're perfectly distinguishable, it is zero, the interference term vanishes and the stripes disappear. Nothing has collapsed. The which-path information has simply leaked into the world, and without recovering or erasing that record, the electron alone can no longer show the interference."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Collapse theories explicitly predict different experiments",
+    "before": "Every interpretation of quantum mechanics agrees on the predictions. Each one uses the same Schrödinger equation and the same Born rule, and none can yet be distinguished from the others by any experiment that has been done.",
+    "after": "Interpretations that retain standard quantum dynamics agree on its predictions: they use the same Schrödinger equation and Born rule. Physical-collapse theories, which we will meet below, change the dynamics and can be tested against them."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Do not invent a question/interview for an essay quote",
+    "before": "Asked how he interpreted the theory, the physicist David Mermin once summarized",
+    "after": "The physicist David Mermin once summarized"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Observer is not alive/dead along with cat",
+    "before": "Schrödinger's cat is alive in one branch and dead in another, and so is the observer who opens the box: there are two observers,",
+    "after": "Schrödinger's cat is alive in one branch and dead in another, and the observer branches with it: there are two observers,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "2005 walkers paper has four authors, not the 2006 pair",
+    "before": "In 2005, Yves Couder and Emmanuel Fort found",
+    "after": "In 2005, Yves Couder and colleagues found"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Original GRW rate 10^-16/s is roughly 317 million years",
+    "before": "about once in a hundred million years for a single particle.",
+    "after": "about once in a few hundred million years for a single particle."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Continuity alone does not reconstruct quantum mechanics",
+    "before": "In 2001 Lucien Hardy showed that quantum theory and ordinary probability part company at a single requirement:",
+    "after": "Within his five-axiom framework, Lucien Hardy showed in 2001 that quantum theory and ordinary probability part company at a single requirement:"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Purification alone is not sufficient",
+    "before": "rebuilt quantum theory in 2011 from a principle they call purification:",
+    "after": "rebuilt quantum theory in 2011 using five other informational requirements and a principle they call purification:"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Wootters optimization and sampling conditions; not a count of discrete states",
+    "before": "He found that this count of distinguishable steps is exactly the angle between the two states in Hilbert space, provided the coordinates are the square roots of the probabilities.",
+    "after": "With the best measurement and a common sampling scale, the statistical distance becomes the angle between the two pure states in Hilbert space; square roots of probabilities supply the coordinates."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "All paths coexist; expansion contains pairwise cross terms",
+    "before": "The Born rule implies that paths interfere two at a time and never in threes;",
+    "after": "The Born rule gives pairwise interference terms, with no irreducible three-way term;"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Exact Zeno freeze is a limit",
+    "before": "if you measure an unstable quantum system frequently enough, you can prevent it from changing at all:",
+    "after": "in the ideal limit of arbitrarily frequent suitable measurements, you can prevent an unstable quantum system from changing at all:"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Finite experiment suppresses transitions",
+    "before": "demonstrated it with trapped ions, freezing their transition between energy levels by observing them repeatedly.",
+    "after": "demonstrated it with trapped ions, suppressing their transition between energy levels by observing them repeatedly."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Bands arise from periodicity, not mere confinement",
+    "before": "a direct consequence of confined waves; doping silicon",
+    "after": "a consequence of electron waves in a periodic lattice; doping silicon"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "All biochemistry already relies on quantum physics",
+    "before": "Biology may use quantum effects too, though here the evidence is thinner,",
+    "after": "Biology may exploit quantum effects in less obvious ways too, though here the evidence is thinner,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Mixed states fill Bloch ball; quotient global phase",
+    "before": "a qubit's possible states form the surface of a sphere,",
+    "after": "a qubit's pure states, with an overall phase ignored, form the surface of a sphere,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Holevo bound concerns accessible encoded information; dense coding exception",
+    "before": "*n* qubits can never deliver more than *n* ordinary bits to anyone who measures them.",
+    "after": "without pre-shared entanglement, a message encoded in *n* qubits can convey no more than *n* ordinary bits of information to its reader."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "No-cloning does not ban copying known/orthogonal states",
+    "before": "Quantum information can't be copied at all, so as it stands it can't become a fact.",
+    "after": "An arbitrary unknown quantum state can't be copied, so its full state can't become a fact by being broadcast."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Phase affects probabilities in other measurement bases",
+    "before": "without changing any probability.",
+    "after": "without changing the probabilities in the 0/1 basis."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Best general classical factoring is subexponential; avoid unqualified exponential comparison",
+    "before": "factors large numbers exponentially faster than any known classical method,",
+    "after": "factors large numbers in polynomial time, far faster than any known classical method for general integers,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "RSA and elliptic-curve/DH mechanisms distinct",
+    "before": "which relies on factoring being hard,",
+    "after": "whose public-key schemes rely on factoring or related problems such as discrete logarithms being hard,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Distance not generally number of physical qubits; noise assumptions",
+    "before": "A theorem guarantees that if physical errors are below a certain threshold, adding more physical qubits per logical qubit drives the logical error rate down exponentially.",
+    "after": "Below a threshold, and with the noise and control conditions of fault tolerance satisfied, larger codes can drive the logical error rate down exponentially in their code distance."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Earlier 2023 scaling existed; Willow strengthened sustained result",
+    "before": "on which enlarging an error-correcting code did reduce the logical error rate for the first time, crossing below that threshold.",
+    "after": "on which successively larger surface codes gave sustained below-threshold error suppression."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Specific cryptographic target and resource estimate",
+    "before": "the job of breaking the internet's most common encryption at under a million noisy qubits running for about a week,",
+    "after": "the job of factoring a 2048-bit RSA key at under a million noisy qubits running for less than a week,"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Avoid dismissing niche useful quantum simulations or promising current benchmarks",
+    "before": "the useful advantage, on a problem someone actually needs solved, is still ahead.",
+    "after": "broadly useful, fault-tolerant advantage remains the larger goal."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Keep the wager while removing an invalid attribution of sufficiency to Hardy",
+    "before": "Adjacent moves that lose nothing are, by Hardy's result, the signature of amplitudes. So phase isn't an extra ingredient. It is what a possibility has to carry if it's going to change smoothly into its neighbor and be able to come back.",
+    "after": "Hardy's result gives me a direction, not the derivation: can those lossless neighboring moves earn his other axioms too? If they can, phase needn't be an extra ingredient. It could be what a possibility has to carry to change smoothly into its neighbor and be able to come back."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Same conditional Euclidean correspondence in Bob",
+    "before": "rotate time onto the imaginary axis, and each path's spinning arrow turns into a plain positive weight.",
+    "after": "where the rotation onto imaginary time admits a positive measure, each path's spinning arrow turns into a plain weight."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Compare energy scales not bare temperature",
+    "before": "Planck's constant sits exactly where temperature sat, as the exchange rate between cost and likelihood.",
+    "after": "Planck's constant plays the role that thermal energy, $k_B T$, played, as the exchange rate between cost and likelihood."
+  },
+  {
+    "unit": "interlude",
+    "kind": "A",
+    "reason": "Natural-log cost is per nat; retain the image with correct conversion",
+    "before": "and ħ is the price of a bit of story.",
+    "after": "and ħ is the price of a nat of story, or ħ ln 2 for a bit."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: bell",
+    "before": "[^v2-c14-bell]: John S. Bell, \"On the Einstein Podolsky Rosen Paradox\" (1964), *Physics* 1: 195–200; Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger).",
+    "after": "[^v2-c14-bell]: John S. Bell, [\"On the Einstein Podolsky Rosen Paradox\"](https://doi.org/10.1103/physicsphysiquefizika.1.195) (1964), *Physics* 1: 195–200; Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger)."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: berkeley",
+    "before": "[^v2-c14-berkeley]: P. J. Bickel, E. A. Hammel and J. W. O'Connell, \"Sex Bias in Graduate Admissions: Data from Berkeley\" (1975), *Science* 187: 398–404.",
+    "after": "[^v2-c14-berkeley]: P. J. Bickel, E. A. Hammel and J. W. O'Connell, [\"Sex Bias in Graduate Admissions: Data from Berkeley\"](https://doi.org/10.1126/science.187.4175.398) (1975), *Science* 187: 398–404."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: wald",
+    "before": "[^v2-c14-wald]: Abraham Wald's analysis for the Statistical Research Group at Columbia University (1943); see Marc Mangel and Francisco J. Samaniego, \"Abraham Wald's Work on Aircraft Survivability\" (1984), *Journal of the American Statistical Association* 79: 259–267.",
+    "after": "[^v2-c14-wald]: Abraham Wald's analysis for the Statistical Research Group at Columbia University (1943); see Marc Mangel and Francisco J. Samaniego, [\"Abraham Wald's Work on Aircraft Survivability\"](https://doi.org/10.1080/01621459.1984.10478038) (1984), *Journal of the American Statistical Association* 79: 259–267."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: koch",
+    "before": "[^v2-c14-koch]: Alexander Koch, Chris Brierley, Mark M. Maslin and Simon L. Lewis, \"Earth system impacts of the European arrival and Great Dying in the Americas after 1492\" (2019), *Quaternary Science Reviews* 207: 13–36. The hypothesis remains debated.",
+    "after": "[^v2-c14-koch]: Alexander Koch, Chris Brierley, Mark M. Maslin and Simon L. Lewis, [\"Earth system impacts of the European arrival and Great Dying in the Americas after 1492\"](https://doi.org/10.1016/j.quascirev.2018.12.004) (2019), *Quaternary Science Reviews* 207: 13–36. The hypothesis remains debated."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: denevan",
+    "before": "[^v2-c14-denevan]: William M. Denevan, \"The Pristine Myth: The Landscape of the Americas in 1492\" (1992), *Annals of the Association of American Geographers* 82(3): 369–385.",
+    "after": "[^v2-c14-denevan]: William M. Denevan, [\"The Pristine Myth: The Landscape of the Americas in 1492\"](https://doi.org/10.1111/j.1467-8306.1992.tb01965.x) (1992), *Annals of the Association of American Geographers* 82(3): 369–385."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: fermi",
+    "before": "[^v2-c14-fermi]: E. Fermi, \"Versuch einer Theorie der β-Strahlen. I\" (1934), *Zeitschrift für Physik* 88: 161–177; the W boson was observed by the UA1 and UA2 collaborations at CERN in 1983. On effective theories and the decoupling of heavy physics, see Thomas Appelquist and J. Carazzone, \"Infrared singularities and massive fields\" (1975), *Physical Review D* 11: 2856–2861, and Steven Weinberg, \"Phenomenological Lagrangians\" (1979), *Physica A* 96: 327–340. Fermi's theory violates unitarity at a few hundred GeV; the W mass is about 80 GeV.",
+    "after": "[^v2-c14-fermi]: E. Fermi, [\"Versuch einer Theorie der β-Strahlen. I\"](https://doi.org/10.1007/bf01351864) (1934), *Zeitschrift für Physik* 88: 161–177; the W boson was observed by the UA1 and UA2 collaborations at CERN in 1983. On effective theories and the decoupling of heavy physics, see Thomas Appelquist and J. Carazzone, [\"Infrared singularities and massive fields\"](https://doi.org/10.1103/physrevd.11.2856) (1975), *Physical Review D* 11: 2856–2861, and Steven Weinberg, [\"Phenomenological Lagrangians\"](https://doi.org/10.1016/0378-4371(79)90223-1) (1979), *Physica A* 96: 327–340. Fermi's theory violates unitarity at a few hundred GeV; the W mass is about 80 GeV."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: born",
+    "before": "[^v2-i14-born]: Max Born, \"Zur Quantenmechanik der Stoßvorgänge\" (1926), *Zeitschrift für Physik* 37: 863–867; Nobel Prize in Physics 1954.",
+    "after": "[^v2-i14-born]: Max Born, [\"Zur Quantenmechanik der Stoßvorgänge\"](https://doi.org/10.1007/bf01397477) (1926), *Zeitschrift für Physik* 37: 863–867; Nobel Prize in Physics 1954."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: gleason",
+    "before": "[^v2-i14-gleason]: Andrew M. Gleason, \"Measures on the Closed Subspaces of a Hilbert Space\" (1957), *Journal of Mathematics and Mechanics* 6: 885–893.",
+    "after": "[^v2-i14-gleason]: Andrew M. Gleason, [\"Measures on the Closed Subspaces of a Hilbert Space\"](https://doi.org/10.1512/iumj.1957.6.56050) (1957), *Journal of Mathematics and Mechanics* 6: 885–893."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: epr",
+    "before": "[^v2-i14-epr]: A. Einstein, B. Podolsky and N. Rosen, \"Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?\" (1935), *Physical Review* 47: 777–780.",
+    "after": "[^v2-i14-epr]: A. Einstein, B. Podolsky and N. Rosen, [\"Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?\"](https://doi.org/10.1103/physrev.47.777) (1935), *Physical Review* 47: 777–780."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: chsh",
+    "before": "[^v2-i14-chsh]: John F. Clauser, Michael A. Horne, Abner Shimony and Richard A. Holt, \"Proposed Experiment to Test Local Hidden-Variable Theories\" (1969), *Physical Review Letters* 23: 880–884.",
+    "after": "[^v2-i14-chsh]: John F. Clauser, Michael A. Horne, Abner Shimony and Richard A. Holt, [\"Proposed Experiment to Test Local Hidden-Variable Theories\"](https://doi.org/10.1103/physrevlett.23.880) (1969), *Physical Review Letters* 23: 880–884."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: tsirelson",
+    "before": "[^v2-i14-tsirelson]: The quantum maximum, 2√2, is known as Tsirelson's bound: B. S. Cirel'son, \"Quantum generalizations of Bell's inequality\" (1980), *Letters in Mathematical Physics* 4: 93–100.",
+    "after": "[^v2-i14-tsirelson]: The quantum maximum, 2√2, is known as Tsirelson's bound: B. S. Cirel'son, [\"Quantum generalizations of Bell's inequality\"](https://doi.org/10.1007/bf00417500) (1980), *Letters in Mathematical Physics* 4: 93–100."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: loopholefree",
+    "before": "[^v2-i14-loopholefree]: B. Hensen et al., \"Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres\" (2015), *Nature* 526: 682–686; Marissa Giustina et al. (2015) and Lynden K. Shalm et al. (2015), *Physical Review Letters* 115: 250401 and 250402. Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger).",
+    "after": "[^v2-i14-loopholefree]: B. Hensen et al., [\"Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres\"](https://doi.org/10.1038/nature15759) (2015), *Nature* 526: 682–686; [Marissa Giustina et al. (2015)](https://doi.org/10.1103/PhysRevLett.115.250401) and [Lynden K. Shalm et al. (2015)](https://doi.org/10.1103/PhysRevLett.115.250402), *Physical Review Letters* 115: 250401 and 250402. Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger)."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: decoherence",
+    "before": "[^v2-i14-decoherence]: H. Dieter Zeh, \"On the interpretation of measurement in quantum theory\" (1970), *Foundations of Physics* 1: 69–76; Wojciech H. Zurek, \"Decoherence and the Transition from Quantum to Classical\" (1991), *Physics Today* 44(10): 36–44.",
+    "after": "[^v2-i14-decoherence]: H. Dieter Zeh, [\"On the interpretation of measurement in quantum theory\"](https://doi.org/10.1007/BF00708656) (1970), *Foundations of Physics* 1: 69–76; Wojciech H. Zurek, [\"Decoherence and the Transition from Quantum to Classical\"](https://doi.org/10.1063/1.881293) (1991), *Physics Today* 44(10): 36–44."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: largemolecules",
+    "before": "[^v2-i14-largemolecules]: Markus Arndt et al., \"Wave–particle duality of C60 molecules\" (1999), *Nature* 401: 680–682; Yaakov Y. Fein et al., \"Quantum superposition of molecules beyond 25 kDa\" (2019), *Nature Physics* 15: 1242–1245.",
+    "after": "[^v2-i14-largemolecules]: Markus Arndt et al., [\"Wave–particle duality of C60 molecules\"](https://doi.org/10.1038/44348) (1999), *Nature* 401: 680–682; Yaakov Y. Fein et al., [\"Quantum superposition of molecules beyond 25 kDa\"](https://doi.org/10.1038/s41567-019-0663-9) (2019), *Nature Physics* 15: 1242–1245."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: cat",
+    "before": "[^v2-i14-cat]: Erwin Schrödinger, \"Die gegenwärtige Situation in der Quantenmechanik\" (1935), *Naturwissenschaften* 23: 807–812.",
+    "after": "[^v2-i14-cat]: Erwin Schrödinger, [\"Die gegenwärtige Situation in der Quantenmechanik\"](https://doi.org/10.1007/bf01491891) (1935), *Naturwissenschaften* 23: 807–812."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: mermin",
+    "before": "[^v2-i14-mermin]: N. David Mermin, \"What's Wrong with this Pillow?\" (1989), *Physics Today* 42(4): 9; Mermin has said he coined the phrase, which is often misattributed to Feynman.",
+    "after": "[^v2-i14-mermin]: N. David Mermin, [\"What's Wrong with this Pillow?\"](https://doi.org/10.1063/1.2810963) (1989), *Physics Today* 42(4): 9; Mermin has said he coined the phrase, which is often misattributed to Feynman."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: everett",
+    "before": "[^v2-i14-everett]: Hugh Everett III, \"'Relative State' Formulation of Quantum Mechanics\" (1957), *Reviews of Modern Physics* 29: 454–462.",
+    "after": "[^v2-i14-everett]: Hugh Everett III, [\"'Relative State' Formulation of Quantum Mechanics\"](https://doi.org/10.1103/revmodphys.29.454) (1957), *Reviews of Modern Physics* 29: 454–462."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: bohm",
+    "before": "[^v2-i14-bohm]: David Bohm, \"A Suggested Interpretation of the Quantum Theory in Terms of 'Hidden' Variables. I and II\" (1952), *Physical Review* 85: 166–193.",
+    "after": "[^v2-i14-bohm]: David Bohm, [\"A Suggested Interpretation of the Quantum Theory in Terms of 'Hidden' Variables. I\"](https://doi.org/10.1103/PhysRev.85.166) and [II](https://doi.org/10.1103/PhysRev.85.180) (1952), *Physical Review* 85: 166–193."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: droplets",
+    "before": "[^v2-i14-droplets]: Yves Couder and Emmanuel Fort, \"Single-Particle Diffraction and Interference at a Macroscopic Scale\" (2006), *Physical Review Letters* 97: 154101; see also John W. M. Bush, \"Pilot-Wave Hydrodynamics\" (2015), *Annual Review of Fluid Mechanics* 47: 269–292.",
+    "after": "[^v2-i14-droplets]: Yves Couder and Emmanuel Fort, [\"Single-Particle Diffraction and Interference at a Macroscopic Scale\"](https://doi.org/10.1103/physrevlett.97.154101) (2006), *Physical Review Letters* 97: 154101; see also John W. M. Bush, \"Pilot-Wave Hydrodynamics\" (2015), *Annual Review of Fluid Mechanics* 47: 269–292."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: grw",
+    "before": "[^v2-i14-grw]: G. C. Ghirardi, A. Rimini and T. Weber, \"Unified dynamics for microscopic and macroscopic systems\" (1986), *Physical Review D* 34: 470–491.",
+    "after": "[^v2-i14-grw]: G. C. Ghirardi, A. Rimini and T. Weber, [\"Unified dynamics for microscopic and macroscopic systems\"](https://doi.org/10.1103/physrevd.34.470) (1986), *Physical Review D* 34: 470–491."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: gransasso",
+    "before": "[^v2-i14-gransasso]: Sandro Donadi et al., \"Underground test of gravity-related wave function collapse\" (2021), *Nature Physics* 17: 74–78.",
+    "after": "[^v2-i14-gransasso]: Sandro Donadi et al., [\"Underground test of gravity-related wave function collapse\"](https://doi.org/10.1038/s41567-020-1008-4) (2021), *Nature Physics* 17: 74–78."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: pbr",
+    "before": "[^v2-i14-pbr]: Matthew F. Pusey, Jonathan Barrett and Terry Rudolph, \"On the reality of the quantum state\" (2012), *Nature Physics* 8: 475–478.",
+    "after": "[^v2-i14-pbr]: Matthew F. Pusey, Jonathan Barrett and Terry Rudolph, [\"On the reality of the quantum state\"](https://doi.org/10.1038/nphys2309) (2012), *Nature Physics* 8: 475–478."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: jacques",
+    "before": "[^v2-i14-jacques]: Vincent Jacques et al., \"Experimental Realization of Wheeler's Delayed-Choice Gedanken Experiment\" (2007), *Science* 315: 966–968.",
+    "after": "[^v2-i14-jacques]: Vincent Jacques et al., [\"Experimental Realization of Wheeler's Delayed-Choice Gedanken Experiment\"](https://doi.org/10.1126/science.1136303) (2007), *Science* 315: 966–968."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: zeno",
+    "before": "[^v2-i14-zeno]: B. Misra and E. C. G. Sudarshan, \"The Zeno's paradox in quantum theory\" (1977), *Journal of Mathematical Physics* 18: 756–763.",
+    "after": "[^v2-i14-zeno]: B. Misra and E. C. G. Sudarshan, [\"The Zeno's paradox in quantum theory\"](https://doi.org/10.1063/1.523304) (1977), *Journal of Mathematical Physics* 18: 756–763."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: itano",
+    "before": "[^v2-i14-itano]: Wayne M. Itano et al., \"Quantum Zeno effect\" (1990), *Physical Review A* 41: 2295–2300.",
+    "after": "[^v2-i14-itano]: Wayne M. Itano et al., [\"Quantum Zeno effect\"](https://doi.org/10.1103/physreva.41.2295) (1990), *Physical Review A* 41: 2295–2300."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: birds",
+    "before": "[^v2-i14-birds]: P. J. Hore and Henrik Mouritsen, \"The Radical-Pair Mechanism of Magnetoreception\" (2016), *Annual Review of Biophysics* 45: 299–344; the hypothesis remains under active investigation.",
+    "after": "[^v2-i14-birds]: P. J. Hore and Henrik Mouritsen, [\"The Radical-Pair Mechanism of Magnetoreception\"](https://doi.org/10.1146/annurev-biophys-032116-094545) (2016), *Annual Review of Biophysics* 45: 299–344; the hypothesis remains under active investigation."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: photosynthesis",
+    "before": "[^v2-i14-photosynthesis]: For a critical review, see Hong-Guang Duan et al., \"Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer\" (2017), *PNAS* 114: 8493–8498.",
+    "after": "[^v2-i14-photosynthesis]: For a critical review, see Hong-Guang Duan et al., [\"Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer\"](https://doi.org/10.1073/pnas.1702261114) (2017), *PNAS* 114: 8493–8498."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: shor",
+    "before": "[^v2-i14-shor]: Peter W. Shor, \"Algorithms for quantum computation: discrete logarithms and factoring\" (1994), Proceedings of the 35th Annual Symposium on Foundations of Computer Science; Lov K. Grover, \"A fast quantum mechanical algorithm for database search\" (1996), STOC.",
+    "after": "[^v2-i14-shor]: Peter W. Shor, [\"Algorithms for quantum computation: discrete logarithms and factoring\"](https://doi.org/10.1109/sfcs.1994.365700) (1994), Proceedings of the 35th Annual Symposium on Foundations of Computer Science; Lov K. Grover, [\"A fast quantum mechanical algorithm for database search\"](https://doi.org/10.1145/237814.237866) (1996), STOC."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: feynman",
+    "before": "[^v2-i14-feynman]: Richard P. Feynman, \"Simulating Physics with Computers\" (1982), *International Journal of Theoretical Physics* 21: 467–488, from a 1981 lecture.",
+    "after": "[^v2-i14-feynman]: Richard P. Feynman, [\"Simulating Physics with Computers\"](https://doi.org/10.1007/bf02650179) (1982), *International Journal of Theoretical Physics* 21: 467–488, from a 1981 lecture."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: qec",
+    "before": "[^v2-i14-qec]: Peter W. Shor, \"Scheme for reducing decoherence in quantum computer memory\" (1995), *Physical Review A* 52: R2493–R2496.",
+    "after": "[^v2-i14-qec]: Peter W. Shor, [\"Scheme for reducing decoherence in quantum computer memory\"](https://doi.org/10.1103/physreva.52.r2493) (1995), *Physical Review A* 52: R2493–R2496."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: willow",
+    "before": "[^v2-i14-willow]: Google Quantum AI, \"Quantum error correction below the surface code threshold\" (2025), *Nature* 638: 920–926, announced December 2024.",
+    "after": "[^v2-i14-willow]: Google Quantum AI, [\"Quantum error correction below the surface code threshold\"](https://doi.org/10.1038/s41586-024-08449-y) (2025), *Nature* 638: 920–926, announced December 2024."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: pathintegral",
+    "before": "[^v2-i14-pathintegral]: R. P. Feynman, \"Space-Time Approach to Non-Relativistic Quantum Mechanics\" (1948), *Reviews of Modern Physics* 20: 367–387; Richard P. Feynman, *QED: The Strange Theory of Light and Matter* (1985), for the arrows. The \"totalitarian principle\" is commonly attributed to Gell-Mann and echoes a line of T. H. White. The classical path makes the action stationary, which is not always a minimum.",
+    "after": "[^v2-i14-pathintegral]: R. P. Feynman, [\"Space-Time Approach to Non-Relativistic Quantum Mechanics\"](https://doi.org/10.1103/revmodphys.20.367) (1948), *Reviews of Modern Physics* 20: 367–387; Richard P. Feynman, *QED: The Strange Theory of Light and Matter* (1985), for the arrows. The \"totalitarian principle\" is commonly attributed to Gell-Mann and echoes a line of T. H. White. The classical path makes the action stationary, which is not always a minimum."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: purification",
+    "before": "[^v2-i14-purification]: Giulio Chiribella, Giacomo Mauro D'Ariano and Paolo Perinotti, \"Informational derivation of quantum theory\" (2011), *Physical Review A* 84: 012311.",
+    "after": "[^v2-i14-purification]: Giulio Chiribella, Giacomo Mauro D'Ariano and Paolo Perinotti, [\"Informational derivation of quantum theory\"](https://doi.org/10.1103/physreva.84.012311) (2011), *Physical Review A* 84: 012311."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: twocensuses",
+    "before": "[^v2-i14-twocensuses]: Russell K. Standish, \"Why Occam's Razor\" (2004), *Foundations of Physics Letters* 17: 255–266, and *Theory of Nothing* (2006); Markus P. Müller, \"Law without law: from observer states to physics via algorithmic information theory\" (2020), *Quantum* 4: 301. Both are research proposals, not established derivations of the Born rule.",
+    "after": "[^v2-i14-twocensuses]: Russell K. Standish, [\"Why Occam's Razor\"](https://doi.org/10.1023/B:FOPL.0000032475.18334.0e) (2004), *Foundations of Physics Letters* 17: 255–266, and *Theory of Nothing* (2006); Markus P. Müller, [\"Law without law: from observer states to physics via algorithmic information theory\"](https://doi.org/10.22331/q-2020-07-20-301) (2020), *Quantum* 4: 301. Both are research proposals, not established derivations of the Born rule."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: finetuning",
+    "before": "[^v2-i14-finetuning]: Christopher J. Wood and Robert W. Spekkens, \"The lesson of causal discovery algorithms for quantum correlations: causal explanations of Bell-inequality violations require fine-tuning\" (2015), *New Journal of Physics* 17: 033002.",
+    "after": "[^v2-i14-finetuning]: Christopher J. Wood and Robert W. Spekkens, [\"The lesson of causal discovery algorithms for quantum correlations: causal explanations of Bell-inequality violations require fine-tuning\"](https://doi.org/10.1088/1367-2630/17/3/033002) (2015), *New Journal of Physics* 17: 033002."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: cosmicbell",
+    "before": "[^v2-i14-cosmicbell]: Dominik Rauch et al., \"Cosmic Bell Test Using Random Measurement Settings from High-Redshift Quasars\" (2018), *Physical Review Letters* 121: 080403; The BIG Bell Test Collaboration, \"Challenging local realism with human choices\" (2018), *Nature* 557: 212–216. Such experiments constrain, and cannot exclude, \"superdeterministic\" models in which settings and hidden variables are correlated from the outset.",
+    "after": "[^v2-i14-cosmicbell]: Dominik Rauch et al., [\"Cosmic Bell Test Using Random Measurement Settings from High-Redshift Quasars\"](https://doi.org/10.1103/physrevlett.121.080403) (2018), *Physical Review Letters* 121: 080403; The BIG Bell Test Collaboration, [\"Challenging local realism with human choices\"](https://doi.org/10.1038/s41586-018-0085-3) (2018), *Nature* 557: 212–216. Such experiments constrain, and cannot exclude, \"superdeterministic\" models in which settings and hidden variables are correlated from the outset."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: ks",
+    "before": "[^v2-i14-ks]: Simon Kochen and E. P. Specker, \"The Problem of Hidden Variables in Quantum Mechanics\" (1967), *Journal of Mathematics and Mechanics* 17: 59–87; J. S. Bell, \"On the Problem of Hidden Variables in Quantum Mechanics\" (1966), *Reviews of Modern Physics* 38: 447–452. The theorem applies to systems with three or more distinguishable states.",
+    "after": "[^v2-i14-ks]: Simon Kochen and E. P. Specker, [\"The Problem of Hidden Variables in Quantum Mechanics\"](https://doi.org/10.1512/iumj.1968.17.17004) (1967), *Journal of Mathematics and Mechanics* 17: 59–87; J. S. Bell, [\"On the Problem of Hidden Variables in Quantum Mechanics\"](https://doi.org/10.1103/revmodphys.38.447) (1966), *Reviews of Modern Physics* 38: 447–452. The theorem applies to systems with three or more distinguishable states."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: magic",
+    "before": "[^v2-i14-magic]: Mark Howard, Joel Wallman, Victor Veitch and Joseph Emerson, \"Contextuality supplies the 'magic' for quantum computation\" (2014), *Nature* 510: 351–355. The result concerns one model of fault-tolerant computation (magic-state distillation with qudits of odd prime dimension).",
+    "after": "[^v2-i14-magic]: Mark Howard, Joel Wallman, Victor Veitch and Joseph Emerson, [\"Contextuality supplies the 'magic' for quantum computation\"](https://doi.org/10.1038/nature13460) (2014), *Nature* 510: 351–355. The result concerns one model of fault-tolerant computation (magic-state distillation with qudits of odd prime dimension)."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: heavycat",
+    "before": "[^v2-i14-heavycat]: Marius Bild et al., \"Schrödinger cat states of a 16-microgram mechanical oscillator\" (2023), *Science* 380: 274–278. The superposed states differ by a displacement far smaller than an atom.",
+    "after": "[^v2-i14-heavycat]: Marius Bild et al., [\"Schrödinger cat states of a 16-microgram mechanical oscillator\"](https://doi.org/10.1126/science.adf7553) (2023), *Science* 380: 274–278. The superposed states differ by a displacement far smaller than an atom."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: gravent",
+    "before": "[^v2-i14-gravent]: Sougato Bose et al., \"Spin Entanglement Witness for Quantum Gravity\" (2017), *Physical Review Letters* 119: 240401; C. Marletto and V. Vedral, \"Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity\" (2017), *Physical Review Letters* 119: 240402. The experiment has not yet been performed, and what exactly a positive result would establish is debated.",
+    "after": "[^v2-i14-gravent]: Sougato Bose et al., [\"Spin Entanglement Witness for Quantum Gravity\"](https://doi.org/10.1103/physrevlett.119.240401) (2017), *Physical Review Letters* 119: 240401; C. Marletto and V. Vedral, [\"Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity\"](https://doi.org/10.1103/physrevlett.119.240402) (2017), *Physical Review Letters* 119: 240402. The experiment has not yet been performed, and what exactly a positive result would establish is debated."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: friend",
+    "before": "[^v2-i14-friend]: Kok-Wei Bong et al., \"A strong no-go theorem on the Wigner's friend paradox\" (2020), *Nature Physics* 16: 1199–1205; see also Daniela Frauchiger and Renato Renner, \"Quantum theory cannot consistently describe the use of itself\" (2018), *Nature Communications* 9: 3711. The experiment used a photon's path as a stand-in for the \"friend\"; whether such a system counts as an observer is part of what is at issue.",
+    "after": "[^v2-i14-friend]: Kok-Wei Bong et al., [\"A strong no-go theorem on the Wigner's friend paradox\"](https://doi.org/10.1038/s41567-020-0990-x) (2020), *Nature Physics* 16: 1199–1205; see also Daniela Frauchiger and Renato Renner, \"Quantum theory cannot consistently describe the use of itself\" (2018), *Nature Communications* 9: 3711. The experiment used a photon's path as a stand-in for the \"friend\"; whether such a system counts as an observer is part of what is at issue."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: wootters",
+    "before": "[^v2-i14-wootters]: W. K. Wootters, \"Statistical distance and Hilbert space\" (1981), *Physical Review D* 23: 357–362.",
+    "after": "[^v2-i14-wootters]: W. K. Wootters, [\"Statistical distance and Hilbert space\"](https://doi.org/10.1103/physrevd.23.357) (1981), *Physical Review D* 23: 357–362."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: tripleslit",
+    "before": "[^v2-i14-tripleslit]: Urbasi Sinha et al., \"Ruling Out Multi-Order Interference in Quantum Mechanics\" (2010), *Science* 329: 418–421, following a proposal by Rafael Sorkin.",
+    "after": "[^v2-i14-tripleslit]: Urbasi Sinha et al., [\"Ruling Out Multi-Order Interference in Quantum Mechanics\"](https://doi.org/10.1126/science.1190545) (2010), *Science* 329: 418–421, following a proposal by Rafael Sorkin."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: realqt",
+    "before": "[^v2-i14-realqt]: Marc-Olivier Renou et al., \"Quantum theory based on real numbers can be experimentally falsified\" (2021), *Nature* 600: 625–629; Ming-Cheng Chen et al. (2022), *Physical Review Letters* 128: 040403; Zheng-Da Li et al. (2022), *Physical Review Letters* 128: 040402. The result assumes that independent sources are described by independent states.",
+    "after": "[^v2-i14-realqt]: Marc-Olivier Renou et al., [\"Quantum theory based on real numbers can be experimentally falsified\"](https://doi.org/10.1038/s41586-021-04160-4) (2021), *Nature* 600: 625–629; [Ming-Cheng Chen et al. (2022)](https://doi.org/10.1103/PhysRevLett.128.040403), *Physical Review Letters* 128: 040403; [Zheng-Da Li et al. (2022)](https://doi.org/10.1103/PhysRevLett.128.040402), *Physical Review Letters* 128: 040402. The result assumes that independent sources are described by independent states."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: nocloning",
+    "before": "[^v2-i14-nocloning]: W. K. Wootters and W. H. Zurek, \"A single quantum cannot be cloned\" (1982), *Nature* 299: 802–803; D. Dieks, \"Communication by EPR devices\" (1982), *Physics Letters A* 92: 271–272; Charles H. Bennett et al., \"Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels\" (1993), *Physical Review Letters* 70: 1895–1899.",
+    "after": "[^v2-i14-nocloning]: W. K. Wootters and W. H. Zurek, [\"A single quantum cannot be cloned\"](https://doi.org/10.1038/299802a0) (1982), *Nature* 299: 802–803; D. Dieks, [\"Communication by EPR devices\"](https://doi.org/10.1016/0375-9601(82)90084-6) (1982), *Physics Letters A* 92: 271–272; Charles H. Bennett et al., [\"Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels\"](https://doi.org/10.1103/physrevlett.70.1895) (1993), *Physical Review Letters* 70: 1895–1899."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "New source note: seeds",
+    "before": "",
+    "after": "[^v2-c14-seeds]: The epigraph uses the familiar collective adaptation of Christianopoulos’s singular seed image, not a literal translation. See AX Mina (An Xiao Mina), [“On the Origins of ‘They Tried to Bury Us, They Didn’t Know We Were Seeds’”](https://hyperallergic.com/449930/on-the-origins-of-they-tried-to-bury-us-they-didnt-know-we-were-seeds/) (2018). The precise Greek edition and translator of this adapted wording remain to be established; “after” preserves that distinction."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "New source note: bucephalus",
+    "before": "",
+    "after": "[^v2-c14-bucephalus]: Arrian, [*Anabasis of Alexander*](https://www.hellenicaworld.com/Greece/Literature/Arrian/en/TheAnabasisOfAlexander.html), V.19 and V.25–29, places Bucephalus’s death at the Hydaspes but the army’s later refusal to advance at the Hyphasis. Plutarch, *Alexander* 61, reports competing accounts of wounds and old age. The villager’s grave is the author’s recollection of a local legend, not an identified archaeological site."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "New source note: planck",
+    "before": "",
+    "after": "[^v2-c14-planck]: Max Planck, [“Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum”](https://www.ub.edu/hcub/hfq/sites/default/files/planck-energieverteilung.pdf) (1900), *Verhandlungen der Deutschen Physikalischen Gesellschaft* 2: 237–245, counts oscillator energy in elements hν. Einstein’s [1905 light-quantum paper](https://doi.org/10.1002/andp.19053220607) makes the further claim about radiation itself. “Energy is a rate” remains this book’s phase-rate reading, not a replacement of the energy–frequency relation."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: fermi",
+    "before": "[^v2-c14-fermi]: E. Fermi, [\"Versuch einer Theorie der β-Strahlen. I\"](https://doi.org/10.1007/bf01351864) (1934), *Zeitschrift für Physik* 88: 161–177; the W boson was observed by the UA1 and UA2 collaborations at CERN in 1983. On effective theories and the decoupling of heavy physics, see Thomas Appelquist and J. Carazzone, [\"Infrared singularities and massive fields\"](https://doi.org/10.1103/physrevd.11.2856) (1975), *Physical Review D* 11: 2856–2861, and Steven Weinberg, [\"Phenomenological Lagrangians\"](https://doi.org/10.1016/0378-4371(79)90223-1) (1979), *Physica A* 96: 327–340. Fermi's theory violates unitarity at a few hundred GeV; the W mass is about 80 GeV.",
+    "after": "[^v2-c14-fermi]: E. Fermi, [\"Versuch einer Theorie der β-Strahlen. I\"](https://doi.org/10.1007/bf01351864) (1934), *Zeitschrift für Physik* 88: 161–177; the W boson was observed by the UA1 and UA2 collaborations at CERN in 1983. On effective theories and the decoupling of heavy physics, see Thomas Appelquist and J. Carazzone, [\"Infrared singularities and massive fields\"](https://doi.org/10.1103/physrevd.11.2856) (1975), *Physical Review D* 11: 2856–2861, and Steven Weinberg, [\"Phenomenological Lagrangians\"](https://doi.org/10.1016/0378-4371(79)90223-1) (1979), *Physica A* 96: 327–340. Fermi's theory violates unitarity at a few hundred GeV; the W mass is about 80 GeV. The proportionality is in units with ħ = c = 1. Decoupling assumes a low-energy expansion with the appropriate light degrees of freedom; logarithms, thresholds and non-decoupling effects qualify the schematic powers of E/M. The size of an anomaly alone does not uniquely identify a hidden scale or mechanism."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: bell",
+    "before": "[^v2-c14-bell]: John S. Bell, [\"On the Einstein Podolsky Rosen Paradox\"](https://doi.org/10.1103/physicsphysiquefizika.1.195) (1964), *Physics* 1: 195–200; Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger).",
+    "after": "[^v2-c14-bell]: John S. Bell, [\"On the Einstein Podolsky Rosen Paradox\"](https://doi.org/10.1103/physicsphysiquefizika.1.195) (1964), *Physics* 1: 195–200; Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger). The locality claim assumes statistical independence of the chosen measurement settings from the underlying variables. It covers stochastic as well as deterministic locally causal models; it does not rule out all possible common-cause accounts after those assumptions are relaxed."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: berkeley",
+    "before": "[^v2-c14-berkeley]: P. J. Bickel, E. A. Hammel and J. W. O'Connell, [\"Sex Bias in Graduate Admissions: Data from Berkeley\"](https://doi.org/10.1126/science.187.4175.398) (1975), *Science* 187: 398–404.",
+    "after": "[^v2-c14-berkeley]: P. J. Bickel, E. A. Hammel and J. W. O'Connell, [\"Sex Bias in Graduate Admissions: Data from Berkeley\"](https://doi.org/10.1126/science.187.4175.398) (1975), *Science* 187: 398–404. The paper reports few individually significant departmental biases, in both directions. Pooling after accounting for department favored women slightly. Department choice is not a cause of sex, so this is an aggregation/selection lesson rather than a clean common-cause diagram; the authors also discuss earlier social constraints on women’s choices."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: pearl",
+    "before": "[^v2-c14-pearl]: Judea Pearl, *Causality* (2000); Judea Pearl and Dana Mackenzie, *The Book of Why* (2018).",
+    "after": "[^v2-c14-pearl]: Judea Pearl, [*Causality*](https://doi.org/10.1017/CBO9780511803161), 2nd ed. (2009; first ed. 2000); Judea Pearl and Dana Mackenzie, *The Book of Why* (2018). Directed graphs state causal assumptions rather than proving them from associations. Confounders, mediators and selection variables have different roles; a latent variable can be explicitly represented even when it cannot be measured."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: wald",
+    "before": "[^v2-c14-wald]: Abraham Wald's analysis for the Statistical Research Group at Columbia University (1943); see Marc Mangel and Francisco J. Samaniego, [\"Abraham Wald's Work on Aircraft Survivability\"](https://doi.org/10.1080/01621459.1984.10478038) (1984), *Journal of the American Statistical Association* 79: 259–267.",
+    "after": "[^v2-c14-wald]: Abraham Wald's analysis for the Statistical Research Group at Columbia University (1943); see Marc Mangel and Francisco J. Samaniego, [\"Abraham Wald's Work on Aircraft Survivability\"](https://doi.org/10.1080/01621459.1984.10478038) (1984), *Journal of the American Statistical Association* 79: 259–267. The familiar armor story summarizes a quantitative inference about differential survival, not proof that any specified region had literally no returned hits. Inference requires assumptions about exposure, damage and the aircraft that were not observed."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: taleb",
+    "before": "[^v2-c14-taleb]: Nassim Nicholas Taleb, *The Black Swan* (2007), on \"silent evidence,\" citing Cicero, *De Natura Deorum*.",
+    "after": "[^v2-c14-taleb]: Nassim Nicholas Taleb, *The Black Swan* (2007), on “silent evidence”; the Diagoras anecdote appears in Cicero, [*De Natura Deorum* III.89](https://www.perseus.tufts.edu/hopper/text?doc=Cic.+N.+D.+3.89). It concerns the absent drowned, not a measured estimate of prayer’s effect."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: terrapreta",
+    "before": "[^v2-c14-terrapreta]: On Amazonian Dark Earths, see, e.g., Johannes Lehmann et al. (eds.), *Amazonian Dark Earths: Origin, Properties, Management* (2003).",
+    "after": "[^v2-c14-terrapreta]: Johannes Lehmann et al. (eds.), [*Amazonian Dark Earths: Origin, Properties, Management*](https://doi.org/10.1007/1-4020-2597-1) (2003). Human-made soils and managed landscapes complicate the untouched-wilderness picture; isolation alone cannot establish the fate or former practices of a particular people."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: franklin",
+    "before": "[^v2-c14-franklin]: Benjamin Franklin, letter to Peter Collinson, 9 May 1753. See also Sebastian Junger, *Tribe* (2016).",
+    "after": "[^v2-c14-franklin]: Benjamin Franklin, [letter to Peter Collinson, 9 May 1753](https://founders.archives.gov/documents/Franklin/01-04-02-0173), on children raised across the colonial/Indigenous divide. This is Franklin’s situated testimony and generalization, not a controlled comparison of well-being or a description of every Indigenous society."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: carroll",
+    "before": "[^v2-c14-carroll]: Lewis Carroll, *Alice's Adventures in Wonderland* (1865), chapters 6 and 8.",
+    "after": "[^v2-c14-carroll]: Lewis Carroll, [*Alice’s Adventures in Wonderland*](https://www.gutenberg.org/files/11/11-h/11-h.htm) (1865), VI, “Pig and Pepper,” and VIII, “The Queen’s Croquet-Ground.” The Queen orders the execution; the King argues that anything with a head can be beheaded. The tail and grin supply the author’s conjecture, not Carroll’s own account of archives."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "New source note: tailtest",
+    "before": "",
+    "after": "[^v2-c14-tailtest]: A test would have to distinguish process never recorded from process recorded and later lost, and compare records with similar media, retention rules, access and retrieval. Otherwise “process fades first” could merely restate an archive’s deliberate selection. Differential loss, and its effect on later diagnosis, remain hypotheses."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: neptune",
+    "before": "[^v2-c14-neptune]: Neptune was found by Johann Galle at Berlin on September 23, 1846, from Le Verrier's prediction; John Couch Adams made a similar calculation independently. On Vulcan, see Thomas Levenson, *The Hunt for Vulcan* (2015).",
+    "after": "[^v2-c14-neptune]: Neptune was found by Johann Galle, assisted by Heinrich d’Arrest, in Berlin on 23 September 1846, close to Le Verrier’s predicted position; Adams made an independent calculation. See [Observatoire de Paris, “The discovery of Neptune”](https://observatoiredeparis.psl.eu/the-discovery-of-neptune.html). Vulcan’s failure and Mercury’s relativistic perihelion correction illustrate a change of frame rather than one more planet; see Thomas Levenson, *The Hunt for Vulcan* (2015)."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "New source note: bohrquote",
+    "before": "",
+    "after": "[^v2-i14-bohrquote]: The opening preserves the wording the author remembers putting on his slide. The “shocked” sentence is a common paraphrase, not a verified verbatim Bohr quotation. Murray Gell-Mann recalls Bohr’s “dizzy” formulation in his [Caltech oral history](https://digital.archives.caltech.edu/collections/OralHistories/OH_Gell-Mann_M/OH_Gell-Mann_M.pdf). The audience’s complementarity is a teaching analogy, not an uncertainty relation."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: gleason",
+    "before": "[^v2-i14-gleason]: Andrew M. Gleason, [\"Measures on the Closed Subspaces of a Hilbert Space\"](https://doi.org/10.1512/iumj.1957.6.56050) (1957), *Journal of Mathematics and Mechanics* 6: 885–893.",
+    "after": "[^v2-i14-gleason]: Andrew M. Gleason, [\"Measures on the Closed Subspaces of a Hilbert Space\"](https://doi.org/10.1512/iumj.1957.6.56050) (1957), *Journal of Mathematics and Mechanics* 6: 885–893. The theorem assumes additive, normalized, noncontextual probabilities on the projectors of a real or complex Hilbert space of dimension at least three. It does not derive that space from possibility alone. Mixed states require density operators; generalized measurements need a broader account than the projective examples used here."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: loopholefree",
+    "before": "[^v2-i14-loopholefree]: B. Hensen et al., [\"Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres\"](https://doi.org/10.1038/nature15759) (2015), *Nature* 526: 682–686; [Marissa Giustina et al. (2015)](https://doi.org/10.1103/PhysRevLett.115.250401) and [Lynden K. Shalm et al. (2015)](https://doi.org/10.1103/PhysRevLett.115.250402), *Physical Review Letters* 115: 250401 and 250402. Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger).",
+    "after": "[^v2-i14-loopholefree]: B. Hensen et al., [\"Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres\"](https://doi.org/10.1038/nature15759) (2015), *Nature* 526: 682–686; [Marissa Giustina et al. (2015)](https://doi.org/10.1103/PhysRevLett.115.250401) and [Lynden K. Shalm et al. (2015)](https://doi.org/10.1103/PhysRevLett.115.250402), *Physical Review Letters* 115: 250401 and 250402. Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger). Figure I14.2 uses Hensen’s reported S = 2.42 ± 0.20, with the published conventional uncertainty, rather than invented results near the quantum maximum. The paper’s memory-aware local-realist test gave p ≤ 0.039; that test is distinct from reading a Gaussian error bar."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: nosignal",
+    "before": "[^v2-i14-nosignal]: This is the no-communication (or no-signaling) theorem.",
+    "after": "[^v2-i14-nosignal]: For a bipartite state, a local trace-preserving operation on one side leaves the other side’s reduced state unchanged. Conditioning on selected outcomes requires communicating which outcomes were selected. This is why entanglement correlations do not provide a controllable faster-than-light signal."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: decoherence",
+    "before": "[^v2-i14-decoherence]: H. Dieter Zeh, [\"On the interpretation of measurement in quantum theory\"](https://doi.org/10.1007/BF00708656) (1970), *Foundations of Physics* 1: 69–76; Wojciech H. Zurek, [\"Decoherence and the Transition from Quantum to Classical\"](https://doi.org/10.1063/1.881293) (1991), *Physics Today* 44(10): 36–44.",
+    "after": "[^v2-i14-decoherence]: H. Dieter Zeh, [\"On the interpretation of measurement in quantum theory\"](https://doi.org/10.1007/BF00708656) (1970), *Foundations of Physics* 1: 69–76; Wojciech H. Zurek, [\"Decoherence and the Transition from Quantum to Classical\"](https://doi.org/10.1063/1.881293) (1991), *Physics Today* 44(10): 36–44. Partial environmental distinguishability reduces visibility continuously. In an isolated ideal experiment, access to the joint state can restore interference; practical macroscopic irreversibility is not a fundamental collapse. “Exile” is the book’s interpretation of this dispersal."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "New source note: confinement",
+    "before": "",
+    "after": "[^v2-i14-confinement]: Confinement explains discrete bound-state spectra. It is not a general derivation of every quantum feature: intrinsic spin, field quantization and continua need their own account. Atomic orbitals here use the one-electron picture; many-electron atoms also require interactions and antisymmetry."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: survey",
+    "before": "[^v2-i14-survey]: Elizabeth Gibney, \"Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows\" (2025), *Nature*. Check the figures before print.",
+    "after": "[^v2-i14-survey]: Elizabeth Gibney, [“Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows”](https://www.nature.com/articles/d41586-025-02342-y) (2025), *Nature* 643: 1175–1179. The survey had 1,101 usable responses, about 7% of those invited; it reports this responding sample, not a census of all physicists."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: droplets",
+    "before": "[^v2-i14-droplets]: Yves Couder and Emmanuel Fort, [\"Single-Particle Diffraction and Interference at a Macroscopic Scale\"](https://doi.org/10.1103/physrevlett.97.154101) (2006), *Physical Review Letters* 97: 154101; see also John W. M. Bush, \"Pilot-Wave Hydrodynamics\" (2015), *Annual Review of Fluid Mechanics* 47: 269–292.",
+    "after": "[^v2-i14-droplets]: Yves Couder and Emmanuel Fort, [\"Single-Particle Diffraction and Interference at a Macroscopic Scale\"](https://doi.org/10.1103/physrevlett.97.154101) (2006), *Physical Review Letters* 97: 154101; see also John W. M. Bush, \"Pilot-Wave Hydrodynamics\" (2015), *Annual Review of Fluid Mechanics* 47: 269–292. The first walking-droplet report is Y. Couder, S. Protière, E. Fort and A. Boudaoud, [“Walking and orbiting droplets”](https://doi.org/10.1038/437208a) (2005), *Nature* 437: 208. The diffraction/interference paper followed in 2006. The driven fluid apparatus is an analogy, not a local model reproducing Bell violations."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: grw",
+    "before": "[^v2-i14-grw]: G. C. Ghirardi, A. Rimini and T. Weber, [\"Unified dynamics for microscopic and macroscopic systems\"](https://doi.org/10.1103/physrevd.34.470) (1986), *Physical Review D* 34: 470–491.",
+    "after": "[^v2-i14-grw]: G. C. Ghirardi, A. Rimini and T. Weber, [\"Unified dynamics for microscopic and macroscopic systems\"](https://doi.org/10.1103/physrevd.34.470) (1986), *Physical Review D* 34: 470–491. The original example rate, 10⁻¹⁶ s⁻¹ per constituent, corresponds to about 317 million years. Amplification concerns a superposition whose differing mass configurations are correlated across many constituents; no claim is made that every particle in a real cat is mutually entangled in every degree of freedom."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: gransasso",
+    "before": "[^v2-i14-gransasso]: Sandro Donadi et al., [\"Underground test of gravity-related wave function collapse\"](https://doi.org/10.1038/s41567-020-1008-4) (2021), *Nature Physics* 17: 74–78.",
+    "after": "[^v2-i14-gransasso]: Sandro Donadi et al., [\"Underground test of gravity-related wave function collapse\"](https://doi.org/10.1038/s41567-020-1008-4) (2021), *Nature Physics* 17: 74–78. Published online in September 2020, with the 2021 volume date. The excluded case is the natural, parameter-free Diósi–Penrose model tested in that paper, not all gravitational-collapse proposals."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: pbr",
+    "before": "[^v2-i14-pbr]: Matthew F. Pusey, Jonathan Barrett and Terry Rudolph, [\"On the reality of the quantum state\"](https://doi.org/10.1038/nphys2309) (2012), *Nature Physics* 8: 475–478.",
+    "after": "[^v2-i14-pbr]: Matthew F. Pusey, Jonathan Barrett and Terry Rudolph, [\"On the reality of the quantum state\"](https://doi.org/10.1038/nphys2309) (2012), *Nature Physics* 8: 475–478. The result excludes overlap between the underlying-state distributions of distinct pure quantum states under preparation independence. It does not identify the wave function with a literal field in ordinary space, nor select an interpretation."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: hardy",
+    "before": "[^v2-i14-hardy]: Lucien Hardy, \"Quantum Theory From Five Reasonable Axioms\" (2001), arXiv:quant-ph/0101012. Continuity is one of five axioms in Hardy's framework. The link from \"adjacent, lossless moves in possibility space\" to that axiom is the author's conjecture, not Hardy's claim.",
+    "after": "[^v2-i14-hardy]: Lucien Hardy, [“Quantum Theory From Five Reasonable Axioms”](https://arxiv.org/abs/quant-ph/0101012) (2001). Continuity of reversible transformations is one of five axioms; dropping continuity yields classical probability within that framework. Neither neighboring steps nor absence of an outside implies those axioms or reversibility by itself. That additional bridge is Bob’s wager."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: purification",
+    "before": "[^v2-i14-purification]: Giulio Chiribella, Giacomo Mauro D'Ariano and Paolo Perinotti, [\"Informational derivation of quantum theory\"](https://doi.org/10.1103/physreva.84.012311) (2011), *Physical Review A* 84: 012311.",
+    "after": "[^v2-i14-purification]: Giulio Chiribella, Giacomo Mauro D'Ariano and Paolo Perinotti, [\"Informational derivation of quantum theory\"](https://doi.org/10.1103/physreva.84.012311) (2011), *Physical Review A* 84: 012311. [Author’s preprint](https://arxiv.org/abs/1011.6451). Purification singles out quantum theory within the class defined by five other postulates; it is not sufficient on its own. A pure whole can have mixed parts without being a collection of definite local properties."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: wootters",
+    "before": "[^v2-i14-wootters]: W. K. Wootters, [\"Statistical distance and Hilbert space\"](https://doi.org/10.1103/physrevd.23.357) (1981), *Physical Review D* 23: 357–362.",
+    "after": "[^v2-i14-wootters]: W. K. Wootters, [\"Statistical distance and Hilbert space\"](https://doi.org/10.1103/physrevd.23.357) (1981), *Physical Review D* 23: 357–362. Statistical distance optimizes distinguishability over measurements and uses a sampling convention. For pure states the resulting angle is arccos|⟨ψ|φ⟩|. This is not a literal finite tally of all intervening possibilities, and the result alone does not derive complex phases from positive probabilities."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: realqt",
+    "before": "[^v2-i14-realqt]: Marc-Olivier Renou et al., [\"Quantum theory based on real numbers can be experimentally falsified\"](https://doi.org/10.1038/s41586-021-04160-4) (2021), *Nature* 600: 625–629; [Ming-Cheng Chen et al. (2022)](https://doi.org/10.1103/PhysRevLett.128.040403), *Physical Review Letters* 128: 040403; [Zheng-Da Li et al. (2022)](https://doi.org/10.1103/PhysRevLett.128.040402), *Physical Review Letters* 128: 040402. The result assumes that independent sources are described by independent states.",
+    "after": "[^v2-i14-realqt]: Marc-Olivier Renou et al., [\"Quantum theory based on real numbers can be experimentally falsified\"](https://doi.org/10.1038/s41586-021-04160-4) (2021), *Nature* 600: 625–629; [Ming-Cheng Chen et al. (2022)](https://doi.org/10.1103/PhysRevLett.128.040403), *Physical Review Letters* 128: 040403; [Zheng-Da Li et al. (2022)](https://doi.org/10.1103/PhysRevLett.128.040402), *Physical Review Letters* 128: 040402. The result assumes that independent sources are described by independent states. The tests retain the usual tensor-product composition and independent-source assumptions. A real-number reformulation with extra shared structure falls outside that comparison. “It’s in the world” is the author’s reading of the operational constraint, not a claim that every mathematically equivalent real encoding is impossible."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: gravent",
+    "before": "[^v2-i14-gravent]: Sougato Bose et al., [\"Spin Entanglement Witness for Quantum Gravity\"](https://doi.org/10.1103/physrevlett.119.240401) (2017), *Physical Review Letters* 119: 240401; C. Marletto and V. Vedral, [\"Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity\"](https://doi.org/10.1103/physrevlett.119.240402) (2017), *Physical Review Letters* 119: 240402. The experiment has not yet been performed, and what exactly a positive result would establish is debated.",
+    "after": "[^v2-i14-gravent]: Sougato Bose et al., [\"Spin Entanglement Witness for Quantum Gravity\"](https://doi.org/10.1103/physrevlett.119.240401) (2017), *Physical Review Letters* 119: 240401; C. Marletto and V. Vedral, [\"Gravitationally Induced Entanglement between Two Massive Particles is Sufficient Evidence of Quantum Effects in Gravity\"](https://doi.org/10.1103/physrevlett.119.240402) (2017), *Physical Review Letters* 119: 240402. The experiment has not yet been performed, and what exactly a positive result would establish is debated. The entanglement inference assumes that gravity is the local mediator and that other entangling interactions have been excluded. It would constrain classical mediator descriptions under those assumptions; it would not by itself identify a complete quantum theory of spacetime."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: friend",
+    "before": "[^v2-i14-friend]: Kok-Wei Bong et al., [\"A strong no-go theorem on the Wigner's friend paradox\"](https://doi.org/10.1038/s41567-020-0990-x) (2020), *Nature Physics* 16: 1199–1205; see also Daniela Frauchiger and Renato Renner, \"Quantum theory cannot consistently describe the use of itself\" (2018), *Nature Communications* 9: 3711. The experiment used a photon's path as a stand-in for the \"friend\"; whether such a system counts as an observer is part of what is at issue.",
+    "after": "[^v2-i14-friend]: Kok-Wei Bong et al., [\"A strong no-go theorem on the Wigner's friend paradox\"](https://doi.org/10.1038/s41567-020-0990-x) (2020), *Nature Physics* 16: 1199–1205; see also Daniela Frauchiger and Renato Renner, \"Quantum theory cannot consistently describe the use of itself\" (2018), *Nature Communications* 9: 3711. The experiment used a photon's path as a stand-in for the \"friend\"; whether such a system counts as an observer is part of what is at issue. The theorem assumes quantum evolution controllable at the scale assigned to the observer. It constrains a conjunction of assumptions; it does not experimentally select relational quantum mechanics or establish the book’s ontology of witnessed facts."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: zeno",
+    "before": "[^v2-i14-zeno]: B. Misra and E. C. G. Sudarshan, [\"The Zeno's paradox in quantum theory\"](https://doi.org/10.1063/1.523304) (1977), *Journal of Mathematical Physics* 18: 756–763.",
+    "after": "[^v2-i14-zeno]: B. Misra and E. C. G. Sudarshan, [\"The Zeno's paradox in quantum theory\"](https://doi.org/10.1063/1.523304) (1977), *Journal of Mathematical Physics* 18: 756–763. Exact freezing is an ideal limit. Finite measurement sequences suppress the appropriate transitions; changing measurement intervals or the spectral environment can instead enhance decay. The Still Arrow comparison is an analogy."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: holevo",
+    "before": "[^v2-i14-holevo]: A. S. Holevo, \"Bounds for the quantity of information transmitted by a quantum communication channel\" (1973), *Problems of Information Transmission* 9: 177–183.",
+    "after": "[^v2-i14-holevo]: A. S. Holevo, [“Bounds for the quantity of information transmitted by a quantum communication channel”](https://www.mathnet.ru/eng/ppi903) (1973), *Problems of Information Transmission* 9: 177–183. The bound concerns accessible classical information in the transmitted quantum system without prior shared entanglement. Dense coding can transmit two classical bits per sent qubit by consuming shared entanglement. Arbitrarily precise amplitude parameters are not an accessible store of that many classical bits."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: nocloning",
+    "before": "[^v2-i14-nocloning]: W. K. Wootters and W. H. Zurek, [\"A single quantum cannot be cloned\"](https://doi.org/10.1038/299802a0) (1982), *Nature* 299: 802–803; D. Dieks, [\"Communication by EPR devices\"](https://doi.org/10.1016/0375-9601(82)90084-6) (1982), *Physics Letters A* 92: 271–272; Charles H. Bennett et al., [\"Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels\"](https://doi.org/10.1103/physrevlett.70.1895) (1993), *Physical Review Letters* 70: 1895–1899.",
+    "after": "[^v2-i14-nocloning]: W. K. Wootters and W. H. Zurek, [\"A single quantum cannot be cloned\"](https://doi.org/10.1038/299802a0) (1982), *Nature* 299: 802–803; D. Dieks, [\"Communication by EPR devices\"](https://doi.org/10.1016/0375-9601(82)90084-6) (1982), *Physics Letters A* 92: 271–272; Charles H. Bennett et al., [\"Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels\"](https://doi.org/10.1103/physrevlett.70.1895) (1993), *Physical Review Letters* 70: 1895–1899. The prohibition concerns an arbitrary unknown state from a set that can include nonorthogonal states. Known orthogonal states can be copied; classical pointer records can be broadcast. The teleportation protocol also needs its two-bit classical message, so it cannot signal faster than light."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: shor",
+    "before": "[^v2-i14-shor]: Peter W. Shor, [\"Algorithms for quantum computation: discrete logarithms and factoring\"](https://doi.org/10.1109/sfcs.1994.365700) (1994), Proceedings of the 35th Annual Symposium on Foundations of Computer Science; Lov K. Grover, [\"A fast quantum mechanical algorithm for database search\"](https://doi.org/10.1145/237814.237866) (1996), STOC.",
+    "after": "[^v2-i14-shor]: Peter W. Shor, [\"Algorithms for quantum computation: discrete logarithms and factoring\"](https://doi.org/10.1109/sfcs.1994.365700) (1994), Proceedings of the 35th Annual Symposium on Foundations of Computer Science; Lov K. Grover, [\"A fast quantum mechanical algorithm for database search\"](https://doi.org/10.1145/237814.237866) (1996), STOC. Shor also solves discrete logarithms, threatening elliptic-curve schemes as well as RSA. The best known classical general factoring algorithms are subexponential, not polynomial. Grover’s square-root result counts oracle queries; constructing or loading the oracle can dominate the cost."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: pqc",
+    "before": "[^v2-i14-pqc]: NIST published FIPS 203, 204 and 205, its first post-quantum cryptography standards, in August 2024.",
+    "after": "[^v2-i14-pqc]: NIST, [approval of FIPS 203, 204 and 205](https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips), 13 August 2024: ML-KEM key establishment, ML-DSA signatures and SLH-DSA signatures. Interlude 17 owns the fuller security discussion."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: qec",
+    "before": "[^v2-i14-qec]: Peter W. Shor, [\"Scheme for reducing decoherence in quantum computer memory\"](https://doi.org/10.1103/physreva.52.r2493) (1995), *Physical Review A* 52: R2493–R2496.",
+    "after": "[^v2-i14-qec]: Peter W. Shor, [\"Scheme for reducing decoherence in quantum computer memory\"](https://doi.org/10.1103/physreva.52.r2493) (1995), *Physical Review A* 52: R2493–R2496. Threshold claims require suitable error rates, locality/correlation bounds and reliable control and decoding. In a surface code, error suppression is exponential in code distance, while the number of physical qubits grows roughly as its square. Error syndromes reveal faults without reading the protected logical amplitudes."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: willow",
+    "before": "[^v2-i14-willow]: Google Quantum AI, [\"Quantum error correction below the surface code threshold\"](https://doi.org/10.1038/s41586-024-08449-y) (2025), *Nature* 638: 920–926, announced December 2024.",
+    "after": "[^v2-i14-willow]: Google Quantum AI, [\"Quantum error correction below the surface code threshold\"](https://doi.org/10.1038/s41586-024-08449-y) (2025), *Nature* 638: 920–926, announced December 2024. The earlier [2023 surface-code scaling experiment](https://doi.org/10.1038/s41586-022-05434-1) already showed a modest improvement from distance three to five. Willow demonstrated sustained suppression across increasing distances, with a reported factor 2.14 ± 0.02 per distance increase of two."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: rsa",
+    "before": "[^v2-i14-rsa]: Craig Gidney, \"How to factor 2048 bit RSA integers with less than a million noisy qubits\" (2025), arXiv:2505.15917, against an estimate of about twenty million in Gidney and Ekerå (2019). Both are resource estimates for hardware that does not yet exist.",
+    "after": "[^v2-i14-rsa]: Craig Gidney, [“How to factor 2048 bit RSA integers with less than a million noisy qubits”](https://arxiv.org/abs/2505.15917) (2025). The estimate assumes specified gate errors, cycle times and connectivity. It exchanges time as well as algorithmic improvements for fewer qubits: the earlier Gidney–Ekerå estimate was about twenty million qubits and eight hours, not the same runtime. Neither is an achieved attack."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: majorana",
+    "before": "[^v2-i14-majorana]: Microsoft announced its \"Majorana 1\" chip in February 2025; the evidence for topological qubits has been disputed. Check the current status before print.",
+    "after": "[^v2-i14-majorana]: Microsoft Azure Quantum et al., [“Interferometric single-shot parity measurement in InAs–Al hybrid devices”](https://doi.org/10.1038/s41586-024-08445-2) (2025), *Nature* 638: 651–655, and its peer-review file. The measured parity readout is narrower than establishing protected topological qubits; the Nature editors explicitly distinguish the paper’s evidence from the public Majorana claim. This account retains Volume II’s pre-March-2026 horizon."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: pathintegral",
+    "before": "[^v2-i14-pathintegral]: R. P. Feynman, [\"Space-Time Approach to Non-Relativistic Quantum Mechanics\"](https://doi.org/10.1103/revmodphys.20.367) (1948), *Reviews of Modern Physics* 20: 367–387; Richard P. Feynman, *QED: The Strange Theory of Light and Matter* (1985), for the arrows. The \"totalitarian principle\" is commonly attributed to Gell-Mann and echoes a line of T. H. White. The classical path makes the action stationary, which is not always a minimum.",
+    "after": "[^v2-i14-pathintegral]: R. P. Feynman, [\"Space-Time Approach to Non-Relativistic Quantum Mechanics\"](https://doi.org/10.1103/revmodphys.20.367) (1948), *Reviews of Modern Physics* 20: 367–387; Richard P. Feynman, *QED: The Strange Theory of Light and Matter* (1985), for the arrows. The \"totalitarian principle\" is commonly attributed to Gell-Mann and echoes a line of T. H. White. The classical path makes the action stationary, which is not always a minimum. The displayed sum is schematic: the continuum expression requires a measure, normalization and limiting prescription. The equal-arrow picture is appropriate to the simple real-action path-integral example, not a universal finite counting rule. The relevant classical-limit quantity is the variation of action in units of ħ; several stationary histories can contribute."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: euclidean",
+    "before": "[^v2-i14-euclidean]: A. Zee, *Quantum Field Theory in a Nutshell*, 2nd ed. (2010), on the Euclidean path integral and its correspondence with statistical mechanics. The correspondence maps ħ to $k_B T$ formally; real-time amplitudes are not probabilities, and the cost reading holds only in the rotated form.",
+    "after": "[^v2-i14-euclidean]: A. Zee, *Quantum Field Theory in a Nutshell*, 2nd ed. (2010), on Euclidean path integrals. The positive-weight reading applies only when analytic continuation and a positive measure are available; sign problems and complex actions obstruct it. Here p is a normalized weight or density relative to that measure, not a real-time path probability. S_E/ħ resembles E/(k_B T), but ħ is not a physical temperature: thermal quantum calculations have imaginary-time extent ħ/(k_B T). Natural logarithms count nats; one bit gives ħ ln 2. Bob’s cost/gradient interpretation remains an additional conjecture."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: twocensuses",
+    "before": "[^v2-i14-twocensuses]: Russell K. Standish, [\"Why Occam's Razor\"](https://doi.org/10.1023/B:FOPL.0000032475.18334.0e) (2004), *Foundations of Physics Letters* 17: 255–266, and *Theory of Nothing* (2006); Markus P. Müller, [\"Law without law: from observer states to physics via algorithmic information theory\"](https://doi.org/10.22331/q-2020-07-20-301) (2020), *Quantum* 4: 301. Both are research proposals, not established derivations of the Born rule.",
+    "after": "[^v2-i14-twocensuses]: Russell K. Standish, [\"Why Occam's Razor\"](https://doi.org/10.1023/B:FOPL.0000032475.18334.0e) (2004), *Foundations of Physics Letters* 17: 255–266, and *Theory of Nothing* (2006); Markus P. Müller, [\"Law without law: from observer states to physics via algorithmic information theory\"](https://doi.org/10.22331/q-2020-07-20-301) (2020), *Quantum* 4: 301. Both are research proposals, not established derivations of the Born rule. [Standish’s preprint](https://arxiv.org/abs/physics/0001020) and [Müller’s paper](https://quantum-journal.org/papers/q-2020-07-20-301/) are distinct frameworks. Positive recipe weights do not automatically yield destructive interference or a Born measure. A derivation would need an explicit common sample space, measure and composition rule; “collapse would embarrass all four” is a research warning, not four already specified falsification tests."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: wallace",
+    "before": "[^v2-i14-wallace]: David Wallace, *The Emergent Multiverse* (2012).",
+    "after": "[^v2-i14-wallace]: David Wallace, [*The Emergent Multiverse: Quantum Theory according to the Everett Interpretation*](https://academic.oup.com/book/25622) (2012), especially its emergence and probability arguments. The decision-theoretic Born-rule argument is an argument within Everettian assumptions, not an interpretation-independent experimental selection."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Verified source and scoped claim: wheeler",
+    "before": "[^v2-i14-wheeler]: John Archibald Wheeler, \"The 'Past' and the 'Delayed-Choice' Double-Slit Experiment\" (1978), in A. R. Marlow (ed.), *Mathematical Foundations of Quantum Theory*.",
+    "after": "[^v2-i14-wheeler]: John Archibald Wheeler, [“The ‘Past’ and the ‘Delayed-Choice’ Double-Slit Experiment”](https://www.sciencedirect.com/science/article/pii/B9780124732506500066) (1978), in A. R. Marlow (ed.), *Mathematical Foundations of Quantum Theory*, pp. 9–48. The later experiment below tests the predicted dependence on the final arrangement, not a controllable rewriting of the past."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Place requested grayscale figure",
+    "before": "The quantum description is this.",
+    "after": "![An electron source and two slits feed a screen of individual simulated detections; accumulated counts follow an interference distribution.](assets/14-interlude/double-slit.svg)\n\n*Figure I14.1 — Dots first, stripes later. Illustrative detections sampled from a two-slit far-field distribution; the curves compare coherent paths, path information retained, and one slit alone. These are calculated patterns, not experimental data.*\n\nThe quantum description is this."
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Place requested grayscale figure",
+    "before": "Clauser and Stuart Freedman made the first test",
+    "after": "<!-- DIAGRAM implementation, 2026-11-22: the original request above is preserved; one sourced Hensen et al. result replaces the proposed unsourced cluster near 2√2. -->\n\n![A Bell-test source supplies two independently selected measurements; a scale compares the local bound, one measured result and the quantum limit.](assets/14-interlude/chsh.svg)\n\n*Figure I14.2 — A bound that nature can cross. The example is Hensen et al.’s 2015 result, S = 2.42 ± 0.20, not the ideal quantum limit. The local bound assumes both local causality and independence of settings from hidden variables.*\n\nClauser and Stuart Freedman made the first test"
+  },
+  {
+    "unit": "interlude",
+    "kind": "B",
+    "reason": "Place requested grayscale figure",
+    "before": "The power comes with more than one qubit.",
+    "after": "![The Bloch sphere maps a pure qubit to a direction, with polar angle controlling measurement probabilities and azimuth controlling relative phase.](assets/14-interlude/bloch-sphere.svg)\n\n*Figure I14.3 — One qubit, two angles. Pure states lie on the surface; mixed states fill the interior. Opposite points are orthogonal states. The overall phase is absent because it changes no measurement probability.*\n\nThe power comes with more than one qubit."
+  },
+  {
+    "unit": "chapter",
+    "kind": "B",
+    "reason": "Clarify confounding versus mediation and selection with a causal diagram",
+    "before": "From there it's a short step to **latent state**",
+    "after": "![Three causal graphs distinguish a shared cause, an intermediate step and a common effect selected into a sample.](assets/14-chapter/three-hidden-relations.svg)\n\n*Figure 14.1 — Three ways the visible relation can mislead. Arrows are causal assumptions, not correlations measured from data. Controlling for a shared cause, blocking an intermediate step and selecting on a common effect answer different questions.*\n\nFrom there it's a short step to **latent state**"
+  }
+]

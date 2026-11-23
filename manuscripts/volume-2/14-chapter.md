@@ -1,5 +1,7 @@
 ![](../assets/shared/chapter-arrow.png)
 
+<!-- AI-assisted: revised from Sam's draft; Sam's own lines kept wherever they survived; awaiting Sam's pass -->
+
 CHAPTER 14
 
 # The Buried Arrowhead
@@ -8,442 +10,208 @@ CHAPTER 14
 
 *CONFOUNDER*
 
-> *"They tried to bury us. They didn't know we were seeds."* --- **Dinos Christianopoulos**
+> *"They tried to bury us. They didn't know we were seeds."* --- **after Dinos Christianopoulos**[^v2-c14-seeds]
 
-They say the eastern horizon of Alexander's empire was drawn on the banks of the Hydaspes---where a river met a monsoon, and ambition tried to pretend it was destiny. On one bank, the Macedonian camp: steel, discipline, the mathematics of conquest. On the other, King Porus, war elephants, and a battlefield swollen into mud and confusion. It wasn't a clean clash of heroes. It was a brutal geometry of bodies---horse, man, river, fear---where even victory would come out limping.
+On Alexander's eastern campaign lay the Hydaspes, where a river met a monsoon and ambition tried to pass itself off as destiny. On one bank stood the Macedonian camp, with its iron, its discipline and its mathematics of conquest; on the other, King Porus, his war elephants and a battlefield swollen into mud. It was a brutal geometry of bodies, horse, man, river and fear, from which even victory came out limping.
 
-And somewhere in that storm rides the part the world remembers: Alexander on Bucephalus, the horse as legend's vehicle, glory as a method of carving your name into foreign soil. The story says the horse fell there---wounded, exhausted, spent in the final charge. The story says they carried the body back across the river and marked a grave. The story says a settlement rose around that marker, as if myth itself can become infrastructure.
+Somewhere in that storm rides the part the world remembers: Alexander on Bucephalus, the horse as legend's vehicle, glory as a method of carving your name into foreign soil. The story says the horse fell there, wounded and spent in the final charge, that they carried his body back across the river and marked a grave, and that a town rose around the marker, as if myth could become infrastructure.[^v2-c14-bucephalus] I don't need every detail pinned to the map for the point to hold. The point is the mechanism: a conqueror's narrative becomes the official coordinate system, perhaps fine-tuned later by another inspirational figure, and everything local begins to orbit it.
 
-I don't need every detail to be perfectly pinned to the map for the point to hold. The point is the mechanism: a conqueror's narrative becomes the official coordinate system, and perhaps then fine-tuned again by another inspirational figure, and everything local begins to orbit it.
+Centuries later, history repeated itself at a smaller scale. Another man arrived, my great-great-grandfather, not with cavalry but with a book. He didn't conquer the way Alexander did. He conquered the way ideologies do, by overwriting: renaming, and installing a new story where older ones had guided the calendar and the conscience.
 
-Centuries later---history repeating at a smaller scale---another man arrived. My great-great grandfather. Not with cavalry and metal, but with a book. He didn't conquer the way Alexander did. He conquered the way ideologies do: by overwriting. By renaming. By installing a new story in the place where old ones used to guide the calendar and the conscience.
+More recently still, I found myself there as a teenager, traveling with my grandmother. An old villager who showed me around our lands of inheritance pointed to a spot: "That's where the horse is buried," he said, Alexander's horse, adding something in his own folksy way about the old local legend. Standing there, I didn't know what was being erased and rewritten again. It was surreal, like taking that first Fokker flight in reverse, not back into childhood but into a buried layer of myself. The same woman I had once left behind was beside me now, older, walking me toward a place she carried more as memory than as home. It was familiar in blood and foreign in lived experience, for both of us.
 
-And then---more recent still---I found myself there as a teenager, traveling with my grandmother. An old villager, the man who took me on a tour of our lands of inheritance, pointed at a spot: "that's where the horse is buried." Alexander's horse, he added in his own folksy manner, something about the old, local legend. At that exact moment and place, I didn't know what was being erased and rewritten again.
-
-It was surreal. Like taking that first Fokker flight in reverse---not back into childhood, but back into a buried layer of myself. The same woman I had once left behind was now beside me, older, walking me toward a place she carried more as memory than as home. It was a different planet for both of us: familiar in blood, foreign in lived experience.
-
-Standing there, with the river at a stone's throw and the weight of competing narratives pressing on the soil, I could feel the chapter's thesis before I had words for it: The story you inherit is not the whole story. The story you're told is not the whole story. And the story you can easily see is often the least important one.
-
-Beneath every arrow's flight are hidden grooves---confounders in the statistical sense, undercurrents in the human sense: erased languages, buried wisdom, silenced minorities, forgotten agreements, missing records, missing visits, missing selves. In ways I don't bother to acknowledge, that ether accounted for some of the wind beneath my own flap; that day I eerily felt it.
-
-This chapter is about those buried arrowheads---the variables we don't measure, the histories we don't index, the layers we pave over and then wonder why the surface behaves strangely. If avatars are the surfaces we present, buried arrowheads are the hidden variables that steer us anyway.
+With the river a stone's throw away and competing narratives pressing on the soil, I could feel this chapter's thesis before I had words for it. The story you inherit isn't the whole story. The story you're told isn't the whole story. And the story you can easily see is often the least important one. Beneath every arrow's flight run hidden grooves, confounders in the statistical sense and undercurrents in the human sense: erased languages, buried wisdom, silenced minorities, forgotten agreements, missing records, missing selves. In ways I rarely acknowledge, that buried ether accounted for some of the wind beneath my own flap. That day, I felt it, eerily.
 
 ### The Surface Story and the Undercity
 
-Every civilization keeps two maps.
+Every civilization keeps two maps. One it shows to children, diplomats, investors, pilgrims, recruits and itself when morale is low: the surface story of clean arrows, founding moments, official virtues and progress by chapter heading, in which a conqueror civilizes, a faith uplifts, a market allocates and a technology liberates. It isn't always false, which is what makes it useful. It's simply flatter than the ground it stands on. The other map is older, denser and less willing to behave. It's the undercity: buried routes, erased names, displaced costs, overwritten languages, omitted motives and the causal debris of one regime laid down under the next. The undercity isn't the opposite of the official world. It's what the official world is built on.
 
-One is the map it shows to children, diplomats, investors, pilgrims, recruits, and itself when morale is low. This is the surface story: clean arrows, founding moments, official virtues, noble lineages, progress by chapter heading. It is the story in which a conqueror civilizes, a faith uplifts, a nation matures, a market allocates, a technology liberates, a family protects, a life advances. It is not always false. That is what makes it useful. It is simply flatter than the ground on which it stands.
+A city makes the point literally. Walk a modern street, and you might think you understand the place from what's visible: traffic, towers, storefronts, crime statistics. But beneath the asphalt lie pipes, cables, sewers, footings, older street grids, buried rivers, forgotten neighborhoods and older injustices hardened into property lines. Diagnose only the visible, and you get a story that sounds responsible while remaining wrong in the expensive places.
 
-The other map is older, denser, and less willing to behave. It lies beneath the streets, beneath the archives, beneath the sanctioned memory of things. It is the undercity: buried routes, broken foundations, erased names, hidden rails, displaced costs, overwritten languages, omitted motives, inconvenient variables, and the causal debris of one regime laid down under the next. The undercity is what the surface story requires in order to seem tidy. It is not the opposite of the official world. It is what the official world is built on top of.
+My father knew that better than anyone I've met. By the time I was about ten, he had moved from highways to planning towns and building housing, and he sometimes took me along to his construction sites. I liked watching the dug-up lots, perhaps for the glimpse they gave of what's usually unseen. Pipes and iron lay strewn around, as on any building site, and he talked with his engineers and contractors about foundations, drainage (again), how far the trees should stand from the foundation so their roots wouldn't find it, the shuttering for the concrete roofs, the windows and the exits. Much of the rest, he seemed content to leave to the contractors. What worried him most was whatever would be buried again: the parts no one would ever see once the house was finished, and on which everything else would depend. As I grew older, I stopped going along, though I'd still glimpse his work on visits to his office, or at a ribbon-cutting or two. Then, in my late teens, I did what teenagers do, and relegated my father from my life's foundation to its undercity, a habit I regret now. I flew away. Eventually, I came back to him, in British Columbia and then, more fully, in Calgary. History works the same way, and so do institutions, families, nations and disciplines. We tell stories at the level of the road. Reality has a strange habit of sending us invoices from the tunnels.
 
-This chapter begins there.
+What gets buried doesn't become inert. It keeps shaping the surface, only now in ways the official story can't explain. The road cracks "unexpectedly." The policy backfires. The patient doesn't fit the protocol. The nation keeps producing the same fracture under different slogans. That's why buried things so often return not as recognized causes but as anomalies, wearing labels like "irrational behavior," "cultural factors," "mysterious decline," "unexpected resistance" or "historical grievance," the phrases by which a civilization admits that its explanation is incomplete while still trying to sound in charge of the room.
 
-The opening vignette already gave us the pattern in miniature. Alexander's horse, whether exactly where the legend says or not, matters here not as archaeology but as mechanism: conquest arrives, installs a coordinate system, and the local world begins to orbit the new story. Centuries later, another inheritance arrives with scripture rather than cavalry, but the mechanism rhymes: overwrite, rename, normalize, and call the new layer destiny. Then a boy arrives, much later still, and is shown the place where the horse is said to be buried, not yet understanding that the deeper lesson is not about the horse at all. It is about what happens when one story takes the surface and another is pushed below it.
+<!-- AI draft, 2026-11-22. -->
+Chapter Δ gave this a vocabulary, and this chapter puts it to work. Emergence forgets; stories exile. A model that leaves out molecular jiggles has forgotten something that will rarely matter at its scale. A conqueror's history, a price or a protocol has exiled something: moved a cost onto another place or people, or closed the channel through which the difference could have spoken. Chapter Δ called what's left out the remainder. This chapter follows the remainder underground, to where it keeps working as a cause the surface can't name.
+<!-- End AI draft 2026-11-22. -->
 
-That is the real subject of the chapter. Not only buried peoples, though they matter. Not only buried cultures, though they matter. Not only buried motives, missing records, and erased stewardships, though all of these matter. The deeper subject is more diagnostic: **how clean stories are manufactured by paving over causal structure**.
-
-A city is a good place to begin because cities do not let us keep the illusion pure for very long. Walk a modern street and you may think you understand the place from what is visible: traffic, towers, wealth gradients, zoning, storefront vacancy, crime statistics, pedestrian flow. But beneath the asphalt lie pipes, ducts, cables, sewers, footings, older street grids, buried riverbeds, forgotten neighborhoods, and often older injustices hardened into property lines. The visible city behaves the way it does partly because of what is on the surface and partly because of what was buried there long enough to become infrastructure. Diagnose only the visible and you get a story that sounds responsible while remaining wrong in the expensive places.
-
-History works the same way. So do institutions, so do families, so do nations, and so do disciplines.
-
-The surface story is always tempted toward heroics because heroics are legible. They give us protagonists, dates, declarations, victories, reforms, transitions of power, and the soothing fiction that causality travels in the forward direction of the official timeline. The undercity is less cooperative. It contains what was omitted because it complicated the line: the conquered who were renamed into silence, the local knowledge treated as superstition until catastrophe rediscovers it, the minority whose absence from the archive later poses as evidence of irrelevance, the hidden incentive under the public virtue, the variable left out because the model was prettier without it.
-
-This is why the chapter needs a surface-story section before it gets to physics and systems. We are not merely preparing a metaphor. We are naming a civilizational habit. We tell stories at the level of the road. Reality keeps billing us from the tunnels.
-
-Official history is one form of this. Family history is another. Personal biography is another. A résumé is a surface story. So is a nation's founding myth. So is a school's mission statement. So is the clean public version of a religion that has already forgotten which old gods it buried to make room for itself. The tidy account is often what allows a system to keep moving socially while remaining causally half-blind.
-
-And the half-blindness matters.
-
-Because what gets buried does not become inert. It continues to shape the behavior of the surface, only now in ways the official story is poorly equipped to explain. The road cracks "unexpectedly." The institution behaves strangely. The policy backfires. The patient does not fit the protocol. The nation keeps producing the same fracture under different slogans. The descendants inherit a map whose smoothness depends on what their ancestors learned not to name.
-
-This is why buried things so often return not as recognized causes, but as anomalies. They show up as "irrational behavior," "cultural factors," "mysterious decline," "polarization," "unexpected resistance," "historical grievance," "noncompliance," "market surprise," "identity politics," "social distrust," or some other phrase by which a civilization admits that its explanation is incomplete while still trying to sound in charge of the room.
-
-That admission is the threshold of Chapter 14. For before we ask what signals a system can sense well or badly, we have to ask a prior and more embarrassing question: **what if the most important part of the explanation was paved over before the measurement even began?**
-
-That is what the undercity names.
-
-Not conspiracy. Not mysticism. Not a license to romanticize everything forgotten as wiser than everything remembered. Simply this: the visible story is often an effective theory built on top of omitted structure. And when the omitted structure keeps acting, the story becomes less an explanation than a disguise.
-
-So the chapter will proceed in the order the problem demands. First, the surface story and the undercity. Then the physics of hidden structure. Then the systems lens of confounders, latent state, coarse-graining, and buried rails. And only then the human examples: conquest, memory, erased stewardship, hidden incentives, displaced harms, and the many ways a civilization punishes what it first chose not to index.
-
-Because the deepest blindness is not a failure of attention. It is a failure of the frame. And a frame becomes dangerous the moment it begins treating what it buried as though it were never there.
+<!-- PLACEHOLDER (Sam), updated 2026-11-22: "Between the Lines." Sam's hidden anti-story thread, perhaps a ghost story of the paths not taken: alternate scenarios, personal or collective, that didn't happen (what if I had done that; what if Europeans hadn't settled North America), or an underlying reality whose signals were or are suppressed. It can lean on the chapter's quantum thread (Bell; the buried layer that changes what "cause" means), which Interlude 14 hones. Suggested home: here, after the undercity, or woven through the vignette. -->
 
 ### The Physics of What Is Hidden
 
-Physics has often advanced not by explaining what was obvious, but by discovering that the obvious was only the surface.
+Physics has often advanced not by explaining what was obvious, but by discovering that the obvious was only the surface. Classical physics earned its authority honestly: without it, there would be no bridges, no clocks and no civilization sturdy enough to misdiagnose itself. But it also taught a habit of modern thought, that whatever works in the visible regime may call itself the whole truth.
 
-The world first presents itself as a smooth story. Objects move. Causes precede effects. Light travels. Heat spreads. Bodies fall. Metals conduct. At the scale of everyday life, the surface story is not merely convenient; it is indispensable. Without it, there would be no bridges, no clocks, no artillery, no engineering, no civilization sturdy enough to misdiagnose itself. Classical physics earned its authority honestly.
+Then the surface story began to crack, at its edges. The glow of hot objects (blackbody radiation) refused to follow the classical prediction. Light knocked electrons out of metals in ways that depended on its color rather than its brightness. Atoms gave off light only at sharp, discrete colors. Mercury's orbit drifted slightly where Newton had promised obedience. And the Michelson–Morley experiment failed to find the ether through which light was supposed to travel. The old map didn't fail everywhere. It failed under strain, in regimes where its smoothness had been hiding a deeper structure. Quantum mechanics and relativity weren't born from a taste for strangeness; nature sent invoices from beyond the boundaries of the effective theory. You don't go looking for an undercity until the pavement starts lying.
 
-But classical physics also taught one of the great habits of modern thought: that what works in the visible regime is tempted to call itself the whole truth.
+<!-- AI draft, 2026-11-13. -->
+The first repair was one line long. In 1900 Max Planck fitted the glow of hot objects by counting the energy of oscillators of frequency ν in portions of size
 
-Then the surface story began to crack.
+$$E = h\nu$$
 
-Blackbody radiation refused to behave. The photoelectric effect misbehaved. Atomic spectra arrived not as smooth continuums but as discrete insults. Mercury's perihelion drifted where Newton had promised greater obedience. The Michelson--Morley experiment gave no comforting ether. The old map did not fail everywhere. It failed at the edges, under strain, in regimes where the convenient smoothness had been hiding a deeper structure. That is usually how buried things first return: not as immediate revolution, but as anomalies the reigning story would prefer to treat as clerical errors.
+He hoped to recover a classical explanation and spent years trying. Einstein would make the bolder move of treating light itself as quanta.[^v2-c14-planck] It was the first brick of the undercity showing through the pavement: Chapter 1's point that energy is a rate, and comes counted.
+<!-- End AI draft 2026-11-13. -->
 
-This is the first lesson of hidden structure. You do not go looking for an undercity unless the pavement starts lying.
+Physicists call a theory that works within its range, while ignoring what lies below, an effective theory. Newton isn't useless because Einstein arrived, and thermodynamics didn't become false when statistical mechanics explained its undercarriage. An effective theory is a bargain with the world: enough truth to act, not enough to relax. The humiliation comes when institutions remember the first half of the bargain and forget the second.
 
-Quantum mechanics was not born because physicists had a mystical preference for uncertainty. It was forced upon them because the visible account stopped being enough. Relativity did not appear because Newton had been a fool. It appeared because the effective theory had boundaries, and nature eventually sent invoices from beyond them. The surface was real enough to navigate. It was not fundamental enough to finish the explanation.
+<!-- AI draft, 2026-11-13. -->
+Physics has since made the bargain precise, and the precision is worth borrowing. When heavy physics decouples, what lies at a deep energy scale *M* shows up at an ordinary energy *E* in two familiar ways: folded invisibly into a handful of constants you measure and then take for granted, and as small corrections that grow like powers of *E*/*M*. So a surface constant can be a buried structure in disguise. In 1934 Enrico Fermi described radioactive decay with a single number, $G_F$, the strength of an interaction happening at a point, and it worked beautifully. Half a century later the point turned out to be a particle, the W, and Fermi's constant turned out to carry that particle's mass and coupling seen from a long way off:
 
-That distinction matters enormously here. For what physics learned, and often unwillingly, was that a system can be well described at one level while being governed by structure it does not itself reveal cleanly at that level. The higher story remains usable. The lower story remains active. Between them lies the dangerous territory of overconfidence.
+$$G_F \propto \frac{g^2}{M_W^2}$$
 
-One way to name that territory is **coarse-graining**. Coarse-graining is one of science's great acts of disciplined forgetting. You cannot track every molecule in a gas, every atom in a crystal, every degree of freedom in a turbulent fluid. So you summarize. You move to pressure, temperature, viscosity, phase, free energy, conductivity. You throw away detail in order to preserve structure relevant to the scale of the question. Without this, there is no physics of wholes, only an infinite bookkeeping crisis. {What's so captivating to me is that nature seems to be capable of acting on its own nuanced coarse graining that create many emergent symmetry breaking phases.}
+The theory had even said where to dig. Fermi's description goes haywire at a few hundred times the mass of a proton, and the W was found below that, in 1983.[^v2-c14-fermi] Three things follow for anyone who works with models. The constants in your model are the first place to look for what you've buried. The size of your anomalies tells you how deep it lies. And an effective theory carries its own date of expiry, written into its equations for whoever checks. <!-- AI draft, 2026-11-22. -->Chapter Δ's Alice wagered that this kind of absorption is exile rather than forgetting: the small scales aren't gone, only parked where no experiment at the old energies could visit. Fermi's constant is the cleanest case I know of an exile coming home.<!-- End AI draft 2026-11-22. -->
 
-But every coarse-graining has a price. What is left out does not disappear. It becomes hidden structure, latent possibility, or future anomaly. Most of the time this is acceptable. It is why effective theories exist. You can build aircraft with Newtonian mechanics and a few corrections. You do not need quantum field theory to pour concrete. But the discarded detail remains discarded only within a regime. Change the scale, the temperature, the speed, the precision, the geometry, the degree of coupling, and what was safely ignored can become decisive.
+An anomaly doesn't say which kind of burial you're dealing with, though, and astronomy keeps the classic pair. In the 1840s Uranus was straying from its predicted path. Urbain Le Verrier assumed Newton was right and something was missing, calculated where the missing thing must be, and Neptune was found within a degree of the spot in a single night. Encouraged, he applied the same reasoning to Mercury's drift and predicted another planet, Vulcan, inside Mercury's orbit. Astronomers searched for half a century. There was no Vulcan. The frame itself was wrong, and the repair was general relativity.[^v2-c14-neptune] The same symptom, and opposite diagnoses: a missing variable in one case, a mistaken model in the other. (The dark matter of Interlude 13 is this century's version of the question, and it's still open. So is the oddest anomaly of all, the impossibly tidy beginning that Interlude 12 called the best candidate for a confounder hole in all of physics.)
+<!-- End AI draft 2026-11-13. -->
 
-That is why effective theories are both triumphant and humiliating. They are true enough---until they aren't.
+The phrase *hidden variables* needs care, because physics uses it with more discipline than everyday culture does. In the everyday sense, a hidden variable is simply something relevant that isn't in your model. In quantum physics, it names a sharper question: whether the randomness of quantum measurements merely reflects our ignorance of some deeper, determinate layer. In 1964, John Bell showed that this question could be tested, and experiments since, recognized with the 2022 Nobel Prize in Physics, have ruled out a locally causal hidden layer, provided the measurement settings are statistically independent of it.[^v2-c14-bell] In the language this chapter is about to introduce: the correlations between such particles have no local confounder. Interlude 14 will take that story properly. Here, its lesson is enough: sometimes the buried layer isn't just a finer version of the surface. Sometimes it changes what "cause" even means, and hiddenness is not merely missing data, but a mismatch between the questions the surface knows how to ask and the structure of what's actually there.
 
-Newton is not useless because Einstein arrived. Classical electrodynamics is not trash because quantum electrodynamics is deeper. Thermodynamics did not become false because statistical mechanics explained more of its undercarriage. An effective theory is a bargain with the world: enough truth to act, not enough truth to relax. The humiliation comes when institutions forget the second half of the bargain. They inherit a model that worked in one regime, build systems and confidence around it, and then continue applying it after the regime has changed. Physics calls that a breakdown of approximation. Civilization often calls it common sense.
+Several principles follow. What's omitted for convenience may later become causally central. A model can be impressively useful and still be shallow. Anomaly is often the first public appearance of buried structure. The choice of what to count, measure or distinguish is never innocent: Chapter 12 asked which variables would show the arrow had moved, and this chapter adds that the variable left out may be the one moving it. And the undercity isn't obliged to confirm the intuitions of the surface. Civilization tends to the opposite habit: it wants hidden causes to be simple, local and flattering to what's already on the dashboard, and its erased histories to stay decorative.
 
-Then there are **hidden variables**, a phrase that must be handled carefully, because physics uses it with more discipline than ordinary culture does. In the statistical and everyday sense, a hidden variable is simply something relevant that is not currently in your model. In quantum foundations, the phrase carries sharper stakes: whether the indeterminacy we see reflects merely our ignorance of a deeper deterministic substrate, or whether the world itself resists that kind of completion. Bell's theorem, and the experiments that followed, made at least one thing brutally clear: if one wants hidden variables of a local classical sort, nature is not in a cooperative mood. The underlayer is not obligated to preserve the intuitions of the surface.
+### The Systems Lens: Hidden Variables, Confounders and Buried Rails
 
-That is the second lesson of hidden structure. The buried layer is not always just more of the same. Sometimes it changes what "cause" even means.
+If Chapter 12 taught us to look at the whole, and Chapter 13 at the part, this chapter introduces a more humiliating possibility: even when you can see both, you may not know what's causing what. Systems hide things not only by being large but by being layered. The lens of this chapter is the **confounder**, and more broadly, hidden structure: latent state, omitted variables, selection effects, erased memory, and buried rails that keep shaping outcomes long after official narratives have paved them over.
 
-At the classical surface, causality flatters us. One event produces another in a tidy sequence. Force, motion. Collision, response. Push, movement. But as one descends into quantum description, the familiar furniture becomes harder to keep arranged. Measurement is not simply passive viewing. Noncommuting observables mean that the order and kind of question matter. Entanglement means that correlations can be real without fitting the old story of separate local properties carried around like private luggage. The basis one chooses---what one measures, how one measures, what distinction one insists on making---changes what becomes legible.
+A **confounder** is a variable that influences both what you think is the cause and what you observe as the effect, making the visible relationship look stronger, weaker or even reversed. The classic illustration comes from the University of California, Berkeley, in 1973. Overall, men applying to graduate school were admitted at noticeably higher rates than women, which looked like discrimination. But accounting for the departments people applied to reversed the aggregate result slightly; individual departments did not all favor women. The hidden variable was which departments people applied to: women more often applied to the most competitive ones, with low admission rates for everyone.[^v2-c14-berkeley] The aggregate pointed one way; the parts pointed the other. Statisticians call this Simpson's paradox. Here the sorting variable is department choice, not a cause of the applicant's sex: adjusting for it changes the question, and doesn't settle whether earlier barriers steered the choices. In life, confounders are less theatrical and more tragic. A student's "poor performance" is blamed on laziness when hunger, sleep, language or fear are shaping both the behavior and the score. A patient's "noncompliance" is blamed on attitude when cognition, cost, polypharmacy or institutional confusion are the rails underneath. <!-- AI draft, 2026-11-22. -->In Chapter Δ's terms, a confounder is very often a piece of the milieu mistaken for a property of the holon: the department, not the applicant; the hunger, not the student.<!-- End AI draft 2026-11-22. -->
 
-This should be unsettling far beyond physics. Because it means that hiddenness is not always merely absence of data. Sometimes it is a mismatch between the questions the surface knows how to ask and the structure of what is actually there.
+The computer scientist Judea Pearl, who won the Turing Award for his work on causal reasoning, gave the problem its modern tools: diagrams that make explicit which variables influence which, and a mathematics for telling when a correlation in the data can be read as a cause and when it can't.[^v2-c14-pearl] His central lesson is that data alone never settle a causal question; you need a model of how the data came to be, including what's missing from them. <!-- AI draft, 2026-11-22. -->Pearl's models are drawings: each variable a node, each influence an arrow. In that picture, an omitted common cause is a node nobody drew, leaving an arrow-shaped puzzle: two things move together, and the drawing can't account for it. The undrawn node matters through a relation: it touches both ends.<!-- End AI draft 2026-11-22. -->
 
-That is why the chapter must insist on the physics first. Not because civilization is quantum, nor because empire can be solved by wavefunctions, but because physics gives us the cleanest available example of a world in which the visible level is serviceable, the deeper level is real, and the transition between them is neither morally nor intellectually trivial.
+<!-- AI draft, 2026-11-22. -->This book has been using the word loosely since Chapter 1, which called the gaps in our explanations *confounder holes*: places where a pattern may be pointing toward something our account leaves out. They've piled up along the way. The universe's tidy beginning, which Interlude 12 ranked first among them. The beauty of a savanna view, which Chapter 10 read as a proxy for the life-support we don't see. Carbon dating, which works for life because life is made of carbon. This chapter is where the loose word meets its strict sense, and the difference matters. A confounder, strictly, is a common cause, and some holes will turn out to be one. Others will turn out to be a selection effect, a mistaken frame or nothing at all. Bell's experiments, in the interlude, found the strangest answer: correlations with no local confounder anywhere.
+<!-- End AI draft 2026-11-22. -->
 
-Several principles follow.
+Missingness itself is a hidden variable. During the Second World War, the statistician Abraham Wald was asked where to add armor to bombers, based on where returning planes had been hit. He pointed out that the planes being studied were the ones that came back; the holes showed where a plane could be hit and survive. Fewer holes in a region could be the warning: planes hit there were less likely to return. The surviving holes alone couldn't tell you where the plane was safest to leave unarmored.[^v2-c14-wald] Nassim Taleb tells an older version of the same story: shown paintings of sailors who had prayed and survived shipwrecks, the philosopher Diagoras asked where the paintings were of those who had prayed and drowned.[^v2-c14-taleb] Taleb calls it silent evidence. (Interlude 13's Bob read the particle zoo the same way, as the holes in reality that came back to us.) Histories, archives and résumés are full of it: they record the survivors, and then the survivors' stories pass for the whole. Physics has a deeper version of the same humility, which Interlude 14 will take up: in quantum mechanics, the outcome we call real is the one a measurement registers, and the act of measuring is part of what makes it so. What isn't registered, at any scale, rarely makes it into the story.
 
-First, what is omitted for convenience may later become causally central.
+![Three causal graphs distinguish a shared cause, an intermediate step and a common effect selected into a sample.](assets/14-chapter/three-hidden-relations.svg)
 
-Second, a model can be impressively useful and still be ontologically shallow.
+*Figure 14.1 — Three ways the visible relation can mislead. Arrows are causal assumptions, not correlations measured from data. Controlling for a shared cause, blocking an intermediate step and selecting on a common effect answer different questions.*
 
-Third, anomaly is often the first public appearance of buried structure.
+From there it's a short step to **latent state**, the internal condition a system's visible outputs don't reveal, and to **omitted variable bias**, which isn't only that your estimate is off but that your story becomes confident in the wrong way, as the visible variables carry explanatory weight they don't deserve. Policy follows; institutions organize around it; careers are built on it. Causality in such systems is networked, not merely sequential: some conditions set the stage, some trigger the event, some amplify it and some damp it.
 
-Fourth, the choice of basis---what is counted, what is measured, what distinction is allowed to matter---is never innocent.
+Every useful model leaves something out, which isn't a vice but the condition of thought. But what's omitted becomes **coarse-graining debt**, and in human systems the debt is compounded by **erasure**. <!-- AI draft, 2026-11-22. -->Chapter Δ separated three ways of leaving something out: detail that will never matter at this scale, a cost moved somewhere else and a channel closed so the difference can't speak. Coarse-graining debt is what happens when the first quietly turns into the second or third.<!-- End AI draft 2026-11-22. --> Civilizations don't only fail to observe relevant variables; they bury them. Archives burn. Languages disappear. Local ecological knowledge is dismissed as folklore until a catastrophe rediscovers it under a grant proposal. And once causal memory is stripped out, recurrence starts to masquerade as surprise.
 
-And fifth, the undercity is not always waiting politely to confirm the intuitions of the surface.
+One warning belongs here. Teach people that hidden variables exist, and some become intoxicated by invisibility itself: every failure becomes a plot, every anomaly proof of puppeteers. That isn't what this chapter endorses. Hidden structure isn't a magic explanation. It's an admission of incompleteness, and the disciplined response to it is better measurement, better models and more humility, not better conspiracy theories.
 
-This last point is why quantum computing belongs naturally as the interlude to this chapter. Quantum mechanics is not merely a chapter in the history of weirdness. It is a disciplined reminder that hidden structure can be both more powerful and less intuitive than the regime above it. Quantum computing then takes that buried strangeness and turns it into machinery: superposition, interference, entanglement, basis choice, decoherence, error correction. It is the machine-side exemplar of this chapter's insult. The world below the visible is not just there. It can be harnessed---if one first stops demanding that it resemble the children's-book version of causality.
-
-Civilization suffers from the opposite habit. It keeps demanding that the buried resemble the official narrative. It wants hidden causes to be simple, local, and flattering to what is already on the dashboard. It wants omitted structure to appear only as a minor correction. It wants erased histories to remain inert. It wants the forgotten to remain decorative. It wants its effective theories to last forever. And when the anomaly arrives---political, ecological, medical, social, epistemic---it prefers to call reality irrational rather than admit that the model had been living on borrowed confidence.
-
-Physics offers no moral cure for this. But it does offer epistemic discipline.
-
--   Do not assume the visible is the whole.
-
--   Do not assume the deeper layer is just a finer version of your current map.
-
--   Do not mistake usefulness for completion.
-
--   Do not call anomaly noise too early.
-
--   And do not forget that what you chose to leave out may be exactly what returns to govern the story.
-
-That is the physics of what is hidden.
-
-The next step is to translate that humiliation into systems language: confounders, latent state, omitted variable bias, erased memory, buried rails, and the many ways a civilization becomes the victim of the very simplifications that first made it manageable.
-
-### The Systems Lens: Hidden Variables, Confounders, and Buried Rails
-
-If Chapter 12 taught us to look at the whole, and Chapter 13 taught us to look at the part, Chapter 14 introduces a more humiliating possibility: even when you can see both, you may still not know what is causing what.
-
-That is where diagnosis becomes dangerous. Systems do not only hide things by being large. They hide things by being layered. They contain variables you are not measuring, relationships you are not modeling, histories you have erased, and mechanisms that remain dormant until the moment your confident explanation turns into nonsense. The most important cause in the room may not be absent in the metaphysical sense. It may simply be absent from the frame.
-
-This chapter's systems lens is therefore the lens of **hidden structure**:\
-hidden variables, confounders, latent state, omitted contexts, selection effects, erased memory, and buried causal rails that go on shaping outcomes long after official narratives have paved over them.
-
-The confounder is the simplest place to begin. In statistics, a confounder is a variable that influences both what you think is the cause and what you observe as the effect, thereby making the visible relationship look cleaner or stronger than it really is. In life, that is not a technical nuisance. It is a recurring tragedy.
-
-A student's "poor performance" may be attributed to laziness when hunger, sleep deprivation, language mismatch, fear, or family instability are also shaping both the classroom behavior and the score. A patient's "noncompliance" may be blamed on attitude when cognition, timing, finances, polypharmacy, loneliness, or institutional confusion are the real rails underneath the surface story. A nation's "backwardness" may be narrated as some intrinsic defect when extraction, imposed borders, erased institutions, and the long afterlife of conquest are shaping both the present condition and the way that condition is interpreted. The confounder is the revenge of the omitted. It is what returns after the model has already gone to print.
-
-From confounders we move to **latent state**. A system's visible outputs rarely tell the whole story of its internal condition. Something is going on underneath. The system has more state than you can currently observe. You see a child smiling in the wrong place; you do not see newness, fear, misunderstanding, or a temperament the setting cannot read. You see a market crash; you do not see the years of leverage, model herding, and incentive drift that made the crash legible only after it became unavoidable. You see a conquest, a city, a dominant language, a winning institution; you do not see the buried peoples, suppressed practices, and overwritten ecologies still shaping what can and cannot happen on the surface. The visible event is real. It is simply underdetermined by what you can currently see.
-
-This is why **omitted variable bias** matters so much beyond statistics textbooks. It is not only that your estimate is off. It is that your story becomes confident in the wrong way. Once a relevant variable is omitted, the visible variables begin carrying explanatory weight they do not deserve. A clean narrative appears. Policy follows. Institutions organize around it. Careers are built on it. Then reality keeps misbehaving. Civilizations are full of such errors. They measure unemployment but not despair, GDP but not depletion, test scores but not curiosity, engagement but not compulsion, election outcomes but not information contamination. The model becomes elegant precisely where it becomes dangerous.
-
-That is why causality in systems is rarely a neat arrow. **Causality is networked, not merely sequential.** Something happening earlier does not make it the whole cause of what came later. Systems complicate causality because causes are distributed, effects are delayed, feedback loops reverse direction, and many variables move together. Some conditions set the stage. Some trigger the event. Some amplify it. Some damp it. Some determine who pays. Some remain hidden long enough that the final narrative forgets they ever existed. We like stories with one cause because they are narratively efficient. Reality usually prefers teams.
-
-This leads to one of the chapter's more useful ideas: **coarse-graining debt**.
-
-Every useful model leaves something out. That is not a vice. It is the condition of thought. No hospital, ministry, market, archive, or human mind can model the world at full detail. So we compress. We abstract. We summarize. We choose a resolution and declare everything below it noise, substrate, or "for later." But the omitted structure does not disappear. It becomes debt. It sits beneath the map, inert enough to ignore until one day it is not. A protocol built around average bodies meets a body whose hidden context matters. A policy built around visible incentives runs into a buried history it never priced. An institution built on an effective theory continues past the regime in which that theory was "true enough." At that point the coarse-graining that once enabled action begins charging interest. That is coarse-graining debt.
-
-In human systems, the debt is often intensified by **erasure**.
-
-This is where Chapter 14 becomes more than a chapter about technical hiddenness. Civilizations do not merely fail to observe relevant variables. They often bury them actively. Archives burn. Languages disappear. Local ecological knowledge is dismissed as folklore until catastrophe rediscovers it under a grant proposal. Structural violence gets renamed as history. Colonization becomes development. Extraction becomes growth. The hidden variable is not just missing from the dataset. It is pushed below the floorboards of legitimacy. That matters because buried causes do not become harmless. They become ghost infrastructure. A forgotten trauma still shapes the family. A suppressed people still shapes the land. A silenced epistemology still narrows the solution-space available to a later civilization. Erasure is therefore not only a moral offense. It is a systems distortion. It strips causal memory out of the world.
-
-And once causal memory is stripped out, recurrence starts to masquerade as surprise.
-
-The same fracture reappears and the system calls it unexpected. The same distrust returns and the state calls it irrational. The same ecological mismanagement produces the same fire or flood and the planners call it anomalous. A hidden rail keeps steering the present, but because it is no longer included in the official narrative, its effects arrive wearing the costume of unpredictability. This is one of the central humiliations of diagnosis: much of what appears mysterious is merely the unpaid return of what a system trained itself not to remember.
-
-At this point a warning is necessary. Once you teach people that hidden variables exist, some become intoxicated by invisibility itself. Every failure becomes a plot. Every anomaly becomes proof of puppeteers. Every buried rail becomes an invitation to myth. That is not what this chapter is endorsing. Hidden structure is not a magic explanation. It is an admission of incompleteness. The disciplined response to hidden variables is not paranoia. It is better inference, stronger memory, better instruments, more plural records, and a higher tolerance for saying, "I do not yet know what is doing the work here." The confounder is a warning against overconfidence, not a license for fantasy.
-
-That warning also clarifies why this chapter must come **before** the signal chapter.
-
-Chapter 15 will ask what a system senses badly, what leaks into observable channels, what gets read as noise, and how proxies deform attention. But this chapter has to come first because observability presumes something prior: that the relevant structure is at least in principle inside the frame. Chapter 14 asks the more embarrassing question. What if the thing most shaping the outcome is not merely weakly signaled, but structurally obscured? What if the signal is not missing because the sensor is poor, but because the frame buried the variable before measurement even began? A society can have dashboards and still erase history. A hospital can have monitors and still miss the confounder. A market can have prices and still hide extraction. A culture can have archives and still strip causal memory from what it cannot metabolize morally. So the order matters. First the buried rails; then the quality of the signals they produce.
-
-This gives the chapter its diagnostic type.
-
-A buried arrowhead is not simply a hidden thing. It is a distinct failure pattern:\
-latent state the surface model does not capture; omitted causality that leaves the visible story underdescribed; coarse-graining debt that turns yesterday's simplification into today's blind spot; erasure that strips memory from the causal chain; and false closure, where the explanation feels complete long before diagnosis is. The arrowhead is buried not because it vanished, but because the body formed around it. Institutions do this. Empires do this. Families do this. Disciplines do this. Selves do this.
-
-That is the systems lens of Chapter 14.
-
-With it in hand, the chapter can now descend where the title promised it would: from conquest to ancestry, from erased cultures to erased motives, from buried histories to hidden variables in medicine, markets, memory, and power. It can ask not only what happened, but what had to be omitted for the visible account to look so smooth.
-
-And it can make one uncomfortable lesson unavoidable:
-
-not all blindness is a failure of attention.
-
-Sometimes it is a failure of the frame itself.
+That's also why this chapter comes before the one on observability. Chapter 15 will ask what a system senses badly, and how it confuses signal and noise. But observability presumes that the relevant structure is at least in principle inside the frame. This chapter asks the more embarrassing question: what if the thing most shaping the outcome isn't weakly signaled, but was never admitted to the frame at all? Not all blindness is a failure of attention. Sometimes it's a failure of the frame itself.
 
 ## Burial Across the Human Ladder
 
-Burial is not a single act. It is a repeated civilizational method.
-
-A people can be buried by conquest, a watershed by development, a causal variable by a model, a patient by a protocol, a labor cost by a supply chain, a motive by a family myth, a whole line of possible futures by the simple administrative decision not to index what was lost. What changes from domain to domain is not the logic, but the substrate. The undercity remains. Only the paving material differs.
-
-This is why the buried arrowhead matters across the whole ladder of human life. Once a civilization learns to operate by surface story, it begins producing hidden structure everywhere at once. Some of it is historical. Some ecological. Some institutional. Some economic. Some intimate. All of it returns eventually, not always as revelation, but as friction, recurrence, anomaly, and cost.
+Burial isn't a single act. It's a repeated civilizational method. A people can be buried by conquest, a watershed by development, a variable by a model, a patient by a protocol, a cost by a supply chain, a motive by a family myth. What changes from domain to domain isn't the logic but the material.
 
 ### History and Conquest
 
-The oldest surface story is victory.
+The oldest surface story is victory. Conquest arrives with a map and leaves with a legend: a rider crosses a river, a city falls, a dynasty begins, a scripture spreads, a language gains prestige, and a line is drawn across land that belonged to many smaller and more entangled truths. What disappears first isn't always the people. It's the authority of their version. A place is renamed; a calendar is displaced; a shrine is absorbed, rededicated or mocked into folklore. After enough generations, the overwrite becomes ordinary reality. History thereby becomes a coarse-graining machine that compresses in favor of the winner. Archives, monuments and curricula survive selectively, and the result is not only moral injury but causal amputation: whole branches of the civilizational decision tree, with their institutions, ecological adjustments and ways of living, cut away.
 
-Conquest always arrives with a map and leaves with a legend. A rider crosses a river, a city falls, a banner rises, a dynasty begins, a scripture spreads, a language gains prestige, a line is drawn across land that previously belonged to many smaller and more entangled truths. The visible story is then curated around the victor's motion. Who advanced. Who submitted. Who brought order. Who founded. Who civilized. The conqueror becomes the coordinate system.
+I felt that amputation most sharply not in the land of my ancestors but in the one I moved to. When I arrived in the United States, I saw, as expected, people of European and African descent, and people from nearly everywhere else. What I didn't see were the people whose continent it had been, and their absence set off a quiet, persistent alarm. Where were they? I knew the history. I knew about the reservations, too, but on the map they were just pink patches, like the blackout zones on a phone company's coverage map. When I visited some of them later, I was ashamed to have arrived on their land before they'd had the chance to arrive on it themselves.
 
-What disappears first is not always the people themselves. It is the authority of their version.
+The first time I truly met that history, though, was on a bench on the Beer Can side of Wells Street in Milwaukee, near Murphy's Law. An older Native man sitting there looked me over and made me an offer: I looked like them, he said, and he could adopt me, if I paid him some money. I think he meant it might lower my tuition. The first half of it was one of the best compliments the New World ever paid me, and not only because of the legends I'd read in schoolbooks far from America. It held a kind of kinship, an empathy for a predicament I could feel. What was jarring was the second half, and the acceptance in his voice, as if his situation were simply part of a cosmic pattern. I'd have loved for him to adopt me, though only symbolically, to be included, if only in spirit, in the aura of that great heritage and its lost stewardship. Above ground, it read like an elegy, delivered as a sales pitch.
 
-A place is renamed. A local calendar is displaced by an imported one. A shrine is absorbed, rededicated, or mocked into folklore. A lineage once rooted in the soil becomes administratively real only insofar as it can be translated into the conquering story. Then, after enough generations, the overwrite becomes ordinary reality and the prior layer is treated as quaint, obscure, rebellious, primitive, or irrelevant. A civilization has buried something successfully when later descendants can stand on top of it and mistake the local legend for a minor curiosity rather than evidence of a larger erasure.
+Later, I learned the larger shape of the burial, and it had to be read between the lines, the way hidden things always must. The peoples living in the depths of the Amazon today are different from those living just outside it. To an outsider, that boundary looks like a cultural curiosity. Read it the way Abraham Wald read his bombers, though, and it becomes evidence. The distinct cultures preserved inside the deep canopy are the survivors, the planes that came back. Their isolation can be a clue to what happened to peoples who weren't spared the frontier's reach, though it cannot tell their whole history for them.
 
-This is what makes history such a dangerous coarse-graining machine. It does not merely compress. It often compresses in favor of the winner. The archives survive selectively. The monuments endure selectively. The curriculum narrates selectively. The result is not merely moral injury. It is causal amputation. Once a people's memory is flattened into the victor's story, later generations lose access not only to grievance, but to alternative explanations of how the present came to be.
+The scale of what was buried is still coming into view. Epidemics and conquest after 1492 killed perhaps nine-tenths of the Indigenous population of the Americas, tens of millions of people, within about a century.[^v2-c14-greatdying] So much farmland and managed forest returned to wild growth that some scientists believe the regrowing vegetation drew enough carbon from the atmosphere to contribute to the cooling of the Little Ice Age.[^v2-c14-koch] The "untouched wilderness" that later settlers admired, the geographer William Denevan argued, was partly a "pristine myth": a landscape that had been shaped by people for millennia, emptied by catastrophe and then mistaken for nature.[^v2-c14-denevan] In the Amazon itself, patches of dark, fertile soil, *terra preta*, made by people over centuries from charcoal, pottery and refuse, still enrich the ground, buried stewardship in the most literal sense.[^v2-c14-terrapreta]
 
-That lost dimensionality matters.
-
-Because buried cultures are not simply human scenery. They carry institutional experiments, ecological adjustments, social constraints, metaphysical disciplines, and historical counterfactuals. To erase them is to erase branches of the civilizational decision tree. When later societies confront crisis, they then experience their own missing memory as surprise.
+And there's a quieter remainder I find hard to name: a strange sense of emptiness, as if something that once lived here had been content in a way we've since forgotten how to be. That's my intuition, not a finding, and I hold it loosely. But it has an odd historical echo. In 1753, Benjamin Franklin observed that colonists taken young and raised among Native peoples often refused to stay when brought back, while Native people raised among the colonists rarely chose to stay.[^v2-c14-franklin] Whatever else that tells us, it suggests that what was buried included not only knowledge but ways of being well.
 
 ### Ecology and Stewardship
 
-One of the most expensive things conquest buries is stewardship.
-
-A river valley, a forest, a grassland, a coastline, a fire regime, a migratory corridor --- these are not only physical spaces. They are also long-running conversations between human practice and nonhuman process. Many Indigenous and local societies developed knowledge that was not "scientific" in the laboratory-modern sense, but was empirical in the older and often more demanding sense: it was paid for in repeated contact with land, weather, scarcity, timing, and consequence. Burn here, not there. Rotate this crop, leave that patch. Harvest at this interval, not that one. Read the water this way. Let that species return before taking more. Build with this rhythm, travel by that one.
-
-Such knowledge is easy to patronize after it has been stripped from sovereignty and reduced to anecdote.
-
-But the systems point is sharper. When stewardship knowledge is buried, what disappears is not just cultural dignity. It is feedback intelligence. A civilization loses local sensors, local memory, local counterexamples, and locally evolved dampers against ecological overshoot. Later, when flood, fire, soil loss, fisheries collapse, heat, or hydrological instability arrive, the official system often treats them as unprecedented. They are sometimes not unprecedented at all. They are simply re-entering a field that buried the practices once used to notice and modulate them.
-
-This is why the ecological loss is diagnostic as well as moral. A civilization that erases local stewardship narrows its own solution-space. It moves from a plural memory of land-management strategies to a monoculture of confidence, usually administered from farther away and with worse timing. The buried variable, in this case, is not only a past injustice. It is a missing regulator in the present.
+One of the most expensive things conquest buries is stewardship. A river valley, a forest, a fire regime or a migratory corridor isn't only a physical space but a long-running conversation between human practice and natural process. Many Indigenous and local societies developed knowledge of such conversations over generations: when to burn, what to leave, how to read a season. Stripped of sovereignty, that knowledge is easily patronized as anecdote. But when it's buried, what disappears is feedback intelligence: local sensors, local memory and locally evolved dampers against ecological overshoot. Later, when the fires, floods and fishery collapses come, a civilization meets them as surprises, having narrowed its own repertoire to a monoculture of confidence administered from farther away and with worse timing.
 
 ### Institutions and Medicine
 
-Institutions bury differently. They bury by standardization.
+Institutions bury differently: by standardization. No hospital, school or court can operate if every person remains infinitely particular, so persons become categories, workflows, thresholds and scores. That's necessary, and it produces hidden variables with frightening efficiency. The moment a body becomes a label, whatever the label doesn't capture drops below the floorboards. A protocol built around average bodies meets a body shaped by age, polypharmacy, low reserve or a cascade already in motion, and the omitted context becomes decisive.
 
-No hospital can operate if every patient remains infinitely particular. No school can function if every child is treated as a separate species. No court, no ministry, no large organization can survive without compressing persons into administratively tractable units. Protocol, category, workflow, guideline, threshold, score, diagnosis --- these are institutional coarse-grainings. They make action possible.
-
-They also produce hidden variables with frightening efficiency.
-
-The moment a body becomes a label, anything not well-captured by the label begins dropping below the floorboards. A protocol built around average bodies meets a body shaped by age, timing, polypharmacy, low reserve, unusual physiology, family circumstance, or a cascade already in motion, and the omitted context becomes decisive. The institution has not exactly failed to look. It has looked through a frame too coarse for the reality it is handling.
-
-This is one reason medicine furnishes such clear examples of Chapter 14's distinction between buried substrate and missed signal.
-
-Sometimes the problem is a **missed signal**: a weight recorded incorrectly, a worsening trend not acted upon, a lab change not rechecked soon enough, a deteriorating condition treated as noise until the next day. That belongs more properly to the signal chapter.
-
-But often the prior problem is deeper. The body has already been coarse-grained too aggressively. The physician sees hyperglycemia and lands on a protocol label before asking what hidden physiological sequence produced the number. The clinician sees cough plus image plus frailty and lands on a familiar diagnosis before reopening the buried rails beneath the presentation. A monitor speaks in measurements; the omitted mechanism keeps doing the actual work.
-
-That is why protocols can be both necessary and dangerous. They are effective theories of institutional care. They are true enough until they are not. And when they are not, what is left out --- the hidden physiology, the unusual timing, the cross-coupled variable the protocol does not honor --- becomes the arrowhead buried in the patient's course.
-
-Institutions therefore do not simply bury history. They bury causality into their own workflows.
+The Body case shows two kinds of failure, and they're worth keeping apart. Sometimes the problem is a missed signal: a weight recorded wrongly, a trend not acted on, a lab change not rechecked. That belongs to the next chapter. But often the prior problem is deeper: the body has already been coarse-grained too aggressively. A clinician sees a high glucose and lands on a label before asking what sequence produced the number; sees a cough, an X-ray and frailty and lands on a familiar diagnosis before reopening the possibilities. Protocols are effective theories of institutional care, true enough until they aren't, and when they aren't, the buried physiology becomes the arrowhead lodged in the case.
 
 ### Economy and Supply Chains
 
-Modern economies specialize in burying the cost of one place inside the comfort of another.
-
-A price is one of civilization's great compression tricks. It takes labor, energy, extraction, transport, waste, risk, ecological damage, legal asymmetry, bargaining power, geography, and time, and tries to render them commensurable in one number. This is often useful. It is also a magnificent invitation to moral invisibility.
-
-The farther a supply chain runs, the more elegant the surface story becomes. The shelf is stocked. The package arrives. The interface is frictionless. The market has "delivered." But the displaced harms --- poisoned watershed, underpaid labor, exhausted soil, chemically burdened worker, stripped forest, hidden warehouse injury, emissions exiled into someone else's sky --- remain active beneath the price. They have not vanished. They have been exported from the visible moral frame.
-
-This is where externalities belong both here and later.
-
-Here, because externalities are one of the clearest forms of buried causality: a system functions smoothly on its visible surface because it has relocated part of its real cost into domains it refuses to count properly. That is Chapter 14 territory.
-
-Later, in the commons chapter, externalities return as shared-substrate damage. There the question becomes not what was buried in the explanation, but what shared world was consumed by the burial. The two chapters meet at the seam.
-
-Supply chains teach the broader lesson well. The more distance a system inserts between action and consequence, the easier it becomes to tell a flattering story about efficiency. Extraction becomes "input." Dispossession becomes "development." Waste becomes "downstream." The undercity here is often geographic. Harm remains real precisely because it has been moved somewhere the surface story does not have to look at directly.
-
-This is moral invisibility by logistical design.
+Modern economies specialize in burying the cost of one place inside the comfort of another. A price compresses labor, energy, extraction, transport, waste, risk and damage into a single number, which is useful and a magnificent invitation to moral invisibility. The longer a supply chain runs, the more elegant its surface: the shelf is stocked, the package arrives. The poisoned watershed, the underpaid worker and the exhausted soil remain real, only farther away. Externalities are one of the clearest forms of buried causality: a system runs smoothly on its surface because it has relocated part of its real cost into places it refuses to count. Extraction becomes "input," dispossession becomes "development," waste becomes "downstream." Chapter 19 will return to the same costs as damage to the commons; here, the point is how they vanish from the explanation.
 
 ### Identity and Biography
 
-The most intimate burial happens in the self.
-
-Families do it first. They curate the usable story. Who was strong. Who sacrificed. Who was difficult. Who is not to be mentioned. What happened and what was only implied. Which injury was folded into "that was just how things were." Which humiliation became discipline. Which coercion became duty. Which rupture became personality. By the time a person begins narrating his own life, he is often already speaking through several prior acts of familial coarse-graining.
-
-Then institutions add their own layers. The transcript. The résumé. The file. The profile. The diagnosis. The legal status. The public version. The respectable version. The version fit for immigration, employment, marriage, religion, scholarship, therapy, LinkedIn, or nostalgia. Each one useful. Each one incomplete. Each one achieved partly by omitting alternative motives, aborted paths, buried capacities, unindexed griefs, invisible constraints, and the version of the self that could have existed under another field.
-
-This is why biography is so often a bad causal model. It summarizes the visible path and calls it the life. It prefers milestones to conditions, outcomes to omitted alternatives, legibility to truth. The hidden variables are not only the traumas or secrets underneath. They are also the roads not taken because they were never made available at all --- the unrealized counterfactuals stripped from the story before the person ever got to call them choices.
-
-Buried motives matter here too. A decision justified publicly as prudence may have been fear, shame, dependency, debt, loyalty, exhaustion, or a compromise with a field the self could not yet afford to resist. Later the person inherits his own compression and begins calling the surface story identity.
-
-That is one reason this chapter sits before the observability chapter. Before asking what a system can read, we have to ask what the system --- and the self --- first trained itself not to store.
-
-### What Burial Costs
-
-Across the ladder, the pattern repeats.
-
-History buries defeated coordinate systems.\
-Ecology buries stewardships and long memory.\
-Institutions bury physiology beneath workflow.\
-Economies bury cost through distance and price.\
-Biography buries motive, wound, and unrealized possibility beneath narrative convenience.
-
-Different domains. Same insult.
-
-What is buried keeps acting.\
-What is erased keeps shaping.\
-What is omitted returns as anomaly.
-
-That is why Chapter 14 cannot be only a plea for remembrance. It must also be a chapter of causal repair. To unbury is not merely to honor the forgotten. It is to restore dimensionality to explanation. It is to recover missing variables, lost counterfactuals, hidden regulators, displaced costs, and the memory without which systems go on mistaking recurrence for surprise.
-
-And that is where the chapter next has to go:
-
-not only that things were buried,\
-but why buried things keep coming back.
+The most intimate burial happens in the self. Families do it first, curating the usable story: who was strong, who sacrificed, who isn't to be mentioned, which injury was folded into "that was just how things were." Institutions add their own layers: the transcript, the résumé, the file, the diagnosis, the legal status, the version fit for immigration, employment, marriage or LinkedIn. Each is useful; each is incomplete. Buried motives matter too: a decision justified publicly as prudence may have been fear, shame, debt or loyalty. Later, a person inherits his own compression and begins calling the surface story his identity.
 
 ## Why Buried Things Return
 
-What is buried does not become harmless.
+What's buried doesn't become harmless. Every surface story makes that error, assuming that what has been omitted has also been neutralized. Buried things return as surprise: an outcome called unprecedented, though the buried rails had been steering toward it for years. They return as anomaly, a signal that looks "noisy," a population that doesn't behave as the policy said it would. They return as recurrence, the same fracture under a new slogan, the same distrust under a new administration. They return as fracture, when a surface that looked stable cracks along lines everyone had learned not to name. And they return as what institutions love to call irrationality: when a model has hidden too much, reality starts to look irrational to the model.
 
-That is the error every surface story makes. It assumes that what has been omitted has also been neutralized, that what has been overwritten has ceased to act, that what has been pushed below the model has politely agreed to remain there. But buried variables are not inert. They continue shaping the surface long after the official story has declared them settled, irrelevant, or too expensive to remember. They return not because history is mystical, but because systems do not stop being affected by what they stopped measuring.
+Taleb's work offers one more kind of hiddenness, buried not in the past but in the shape of chance itself. Many of our models assume the world is what he calls Mediocristan, where outcomes cluster around an average and extremes are vanishingly rare, like human heights: no one is ten times taller than average. But much of the world lives in Extremistan, where a single event can outweigh everything that came before it, like wealth, book sales, pandemics or market crashes. Statisticians call such distributions fat-tailed: the rare extremes, buried in the tails, carry much of the total, and models built for thin tails underestimate them systematically.[^v2-c14-fattails] Taleb's Black Swan can live there: an event outside the observer's expectations, with extreme impact, made to look explainable after it happens.
 
-This is why buried things so often re-enter in forms the clean model cannot explain.
+But not every buried variable is a Black Swan. <!-- AI draft, 2026-11-22. -->Chapter Δ called most of this book's upheavals gray swans: improbable and consequential, and entirely imaginable to anyone who had looked where the remainder was kept. Most buried variables are of that more embarrassing kind: neglected causes, omitted contexts and displaced costs that anyone with decent curiosity and a working conscience could have considered sooner. And Chapter Δ's other warning applies with full force underground: buried things return together when they were buried together, in one sink, behind one barrier, under one shared exposure or one rule that makes everyone react at once.<!-- End AI draft 2026-11-22. -->
 
-They return as **surprise**. A society built on a simplified story meets an outcome it calls unprecedented, though the buried rails had been steering toward it for years. A medical team meets a body that fails to behave according to protocol, and calls the case complex as though complexity had just been invented that morning. A market shudders under a stress everyone insists no one could have seen, though the hidden leverage, displaced costs, and false assumptions had been compounding quietly all along.
+So buried things return expensively. A buried people returns as unresolved grievance and broken legitimacy; a buried stewardship, as ecological overshoot; a buried mechanism, as failed treatment; a buried labor condition, as a supply shock; a buried family truth, as a life organized around symptoms it can't name. What was hidden was never absent. It was simply made to live in the wrong category. The practical meaning of burial isn't silence. It's latency.
 
-They return as **anomaly**. Something does not fit the dashboard. The signal looks "noisy." The historical reaction appears "irrational." The population does not behave as the policy model said it should. The patient worsens despite appropriate treatment. The conquered keep haunting the map. The explanation still sounds respectable, but its confidence begins to curdle.
+## Alice and the Cheshire Cat: A Grin Without a Cat
 
-They return as **recurrence**. The fracture comes back under a new slogan. The same distrust appears in a new administration. The same ecological mismanagement produces the same fire or flood under a more modern planning language. The same family pattern reproduces itself in children who swore they would live otherwise. Systems that have buried causal memory often experience repetition as if it were bad luck, when it is more often a buried pattern reasserting itself.
+*The conjecture, in one line: a buried cause can vanish from view while its effect stays on, smiling, and a civilization can spend centuries arguing with the grin.*
 
-They return as **fracture**. A surface that looked stable cracks along lines everyone had learned not to name. A nation that appeared cohesive discovers that buried asymmetries were load-bearing. A religious or ideological order that seemed morally complete splits where its hidden contradictions had long been accumulating pressure. A labor regime that looked efficient reveals, all at once, that its smoothness depended on invisible breakage elsewhere.
+<!-- Initial ideas for Sam to develop. -->
+<!-- AI draft, 2026-11-22. -->
+The Cheshire Cat appears and vanishes at will, and once, to oblige Alice, it vanishes slowly, "beginning with the end of the tail, and ending with the grin, which remained some time after the rest of it had gone." "Well! I've often seen a cat without a grin," thought Alice, "but a grin without a cat! It's the most curious thing I ever saw in all my life!" Later, when the Queen orders the Cat beheaded, only its head appears in the air, and the court falls into an argument about whether you can cut off a head when there's no body to cut it from.[^v2-c14-carroll]
 
-They return as what institutions love to call **"irrationality."** This is one of the most revealing words in the chapter. When a model has hidden too much, reality begins to look irrational to the model. People become "unreasonable." Behavior becomes "cultural." Reactions become "emotional." Resistance becomes "unexpected." In many cases the irrationality is not in the people or the system being observed. It is in the explanatory frame that buried what mattered and then acted surprised when its own story failed to predict the result.
+The obvious reading is the right one as far as it goes. The grin is the confounder's signature: an effect that persists after its cause has left the picture, a grievance whose origin was erased from the curriculum, a health pattern whose cause left the chart. And the court's argument is false closure in costume: an institution facing a buried cause argues about jurisdiction instead of causation, and the grin goes on grinning. Alice can take one more step, though, because of the order in which the Cat disappears.
 
-So buried things return not because the world is dramatic, but because causal structure has memory.
+It doesn't vanish all at once. It fades from the tail forward, and the grin goes last. The tail is the part that trails behind, the part connected to where the Cat came from. The grin is the part that faces the observer. My wager is that burial usually runs in that order. What a record keeps longest is what faced the recorder: the outcome, the verdict, the price, the face in the photograph. What it loses first is what faced away: the provenance, the mechanism, the sequence that produced the outcome. So a civilization inherits grins. Grievances without histories, symptoms without mechanisms, prices without costs, labels without the reasoning that once justified them. Each is real. Each is the last part of something whose tail has already gone.
 
-Physics taught us one version of this. An omitted lower layer does not cease to matter just because an effective theory works well in a smooth regime. Once the regime changes, the buried structure becomes active again --- not as mystical revenge, but as the return of what was always doing work beneath the approximation. Civilization does the same thing with culture, institutions, land, supply chains, incentives, bodies, and biographies. It runs on effective theories until the regime changes, then wonders why the old nouns no longer purchase reality.
-
-This is where Taleb belongs, carefully.
-
-Not every buried variable is a Black Swan. Most are not. Many are simply neglected causes, omitted contexts, or displaced costs that should have been thought about earlier by anyone with decent curiosity and a working conscience. But hidden structure is one reason systems can look robust while actually being fragile. A system may appear stable because the variables that would reveal its brittleness have been pushed out of view, offloaded onto another geography, another people, another budget line, another generation, another organ, another database, another archive. The omission creates the appearance of smoothness. Then one day the buried cause returns with non-linear force and the same system calls itself shocked.
-
-That is not always a Black Swan in Taleb's strict sense. Often it is something more embarrassing: a failure of memory, frame, or moral accounting masquerading as surprise.
-
-But Taleb's deeper warning still helps: systems that suppress or externalize sources of fragility often become more breakable precisely while appearing more efficient, more streamlined, more under control. Hidden structure matters not only because it distorts explanation, but because it can make risk look lower than it is until the omitted variable re-enters as rupture.
-
-This is why buried things return so expensively.
-
-They do not merely correct the story. They expose the cost of having preferred the surface in the first place.
-
-A buried people returns as unresolved grievance and broken legitimacy.\
-A buried stewardship returns as ecological overshoot.\
-A buried physiological mechanism returns as failed treatment.\
-A buried labor condition returns as supply shock or social exhaustion.\
-A buried family truth returns as a life organized around symptoms it cannot name.
-
-What was hidden was never absent.\
-It was simply made to live in the wrong category.
-
-The surface story calls it noise, nuisance, irrationality, local exception, unfortunate legacy, side effect, externality, or anecdote. The deeper diagnosis recognizes something else: the omitted variable has resumed control of the explanation.
-
-And once that happens often enough, a civilization begins to live in a peculiar state of self-inflicted bewilderment. It keeps encountering the world as though the world were betraying it, when in fact it is mostly being confronted by the things it first trained itself not to count.
-
-That is the practical meaning of burial.
-
-Not silence.\
-Latency.
+If that's right, it's testable, at least in principle. Take any long-lived archive, a hospital's charts, a court's records, a nation's curriculum, and ask how fast its records of outcomes decay compared with its records of process. The wager predicts that process fades first, and that the anomalies a system can't explain will linger longest where its process records faded fastest. I don't know that anyone has measured this. But it suggests an unglamorous remedy, which the opportunity below will pick up: record the tail. Keep the provenance with the verdict, so that when only the grin is left, someone can still find the cat.[^v2-c14-tailtest]
+<!-- End AI draft 2026-11-22. -->
 
 ## The Cost of False Closure
 
-A system begins governing badly the moment its explanation feels complete before its diagnosis is.
+A system begins governing badly the moment its explanation feels complete before its diagnosis is. That's false closure, one of the oldest and most expensive habits of intelligent beings. We want the story to finish, the chart to settle, the diagnosis to land on a noun. A false closure needn't be wholly wrong, which is what makes it dangerous: it says enough to justify confidence and too little to justify action. A conqueror's history becomes false closure when it treats the conquered as background rather than as continuing structure; a medical label, when the protocol begins before the mechanism has been honestly reopened; an economic model, when price stands in for cost; a family story, when harmony is bought by making one wound unnameable.
 
-That is false closure.
-
-It is one of the oldest and most expensive habits of intelligent beings. We want the story to finish. We want the chart to settle. We want the diagnosis to land on a noun. We want the event to become a cause, the cause to become a policy, the policy to become a speech, and the speech to become a feeling that the matter is now in hand. Closure is administratively beautiful. It is also often how error hardens into infrastructure.
-
-A false closure does not have to be wholly wrong. That is what makes it dangerous. It may be partly true, locally useful, even operationally necessary for a while. The problem is not that it says nothing real. The problem is that it says **enough** to halt inquiry while too much of the causal chain remains unaccounted for.
-
-A conqueror's version of history becomes false closure when it treats the conquered as background rather than as continuing structure.\
-A national myth becomes false closure when it narrates legitimacy while omitting the terms of burial beneath it.\
-A medical label becomes false closure when the protocol begins before the mechanism has been honestly reopened.\
-An economic model becomes false closure when price stands in for cost and the missing remainder is treated as irrelevant because it lives elsewhere.\
-A family story becomes false closure when harmony is purchased by making one wound unnameable.
-
-In each case, the problem is not only moral. It is practical. Once a model closes falsely, it begins to govern falsely. It allocates attention badly. It chooses the wrong levers. It misreads resistance. It mistakes recurrence for anomaly. It interprets the world through a frame that has already hidden the reason the world keeps refusing to behave.
-
-That is why false closure is more dangerous than open ignorance.
-
-Open ignorance can still learn. False closure has already filed the paperwork.
-
-It is also why so many modern systems seem strangely confident right up to the moment they become absurd. The hospital has a protocol. The state has a dashboard. The market has a model. The institution has a mission statement. The platform has engagement data. The empire has a civilizing story. The family has its silence. All of them possess enough closure to keep acting. None may possess enough truth to act well.
-
-So the cost of false closure is not only that reality is misdescribed.
-
-It is that bad description becomes action.
-
-And action, once repeated under institutional protection, becomes structure. A wrong label becomes a treatment pathway. A buried history becomes a curriculum. A displaced harm becomes a business model. An omitted people becomes a permanent blind spot in governance. A half-true story becomes the official architecture within which later generations must improvise their lives.
-
-That is why Chapter 14 matters so much.
-
-Because burial by itself is not the whole danger. Burial becomes truly dangerous when it is sealed over by explanation --- when the system stops saying, *something is missing here*, and begins saying, *nothing important is missing here*. That is the moment diagnosis ends too early and governance begins too confidently.
-
-False closure is therefore not just an intellectual flaw.
-
-It is the administrative form of denial.
-
-And once it takes hold, the buried arrowhead does what buried arrowheads do. It remains lodged in the body while the body forms around it, until one day the system begins limping for reasons it insists it cannot explain.
+Once a model closes falsely, it begins to govern falsely. It allocates attention badly, chooses the wrong levers, misreads resistance and mistakes recurrence for anomaly. That's why false closure is more dangerous than open ignorance: open ignorance can still learn, but false closure has already filed the paperwork. And action, repeated under institutional protection, becomes structure. A wrong label becomes a treatment pathway; a buried history becomes a curriculum; a displaced harm becomes a business model. False closure is the administrative form of denial. Then the buried arrowhead does what buried arrowheads do: it stays lodged in the body while the body forms around it, until one day the system starts limping for reasons it insists it can't explain.
 
 ## Opportunity Signal: Unbury the Substrate
 
-A chapter like this cannot end by merely instructing us to "remember better." Memory matters, but memory alone is not method.
+A chapter like this can't end by telling us to remember better. Memory matters, but memory alone isn't a method. The opportunity signal here isn't nostalgia. It's diagnostic infrastructure: a civilization better at preserving causal depth.
 
-The opportunity signal here is not nostalgia. It is diagnostic infrastructure.
+That begins with **provenance**, the cat's tail: knowing where stories, data, claims and records came from, what was kept, what was edited and what was dropped, and by whom. A civilization that can't track provenance will keep mistaking polished narratives for complete ones. It continues with **archival resilience**, since what isn't preserved becomes causally invisible, whether it's a family's story, a public record, Indigenous knowledge of a landscape, an institution's memory or a scientific anomaly. Then comes **plural record-keeping**: a single dominant narrative is administratively convenient and diagnostically dangerous, and the more accounts a civilization keeps, the more cross-checks it has. Then **retrieval**: truth that exists somewhere, in a buried folder, a forgotten language or the memory of a dying witness, does no good unless it can be found, connected and brought back into the explanation. <!-- AI draft, 2026-11-22. -->Chapter Δ's Alice ended on the kinder corollary of exile: what's moved more often than destroyed can sometimes be found again, wherever its traces still lie within reach. Retrieval is the craft of reaching them before they fade.<!-- End AI draft 2026-11-22. --> And finally, **diagnostic humility**, the institutional habit of asking, before confidence hardens into policy, what's missing from the frame, which variables were never measured, which costs were moved out of sight and whose knowledge was set aside.
 
-If hidden variables, erased memories, displaced harms, and buried rails keep distorting our explanations, then a better civilization would have to become better at **preserving causal depth**. It would have to resist the temptation to govern from the surface story alone. It would have to build systems that are less proud of their clean summaries and more disciplined about what those summaries leave out.
-
-That begins with **provenance**. We need to know where stories, data, claims, and records came from; what was preserved, what was edited, what was dropped, and by whom. A civilization that cannot track provenance will keep mistaking polished narrative for truth.
-
-It continues with **archival resilience**. What is not preserved becomes causally invisible. This is true of family stories, public records, Indigenous stewardship knowledge, institutional memory, software histories, scientific anomalies, and digital traces alike. Archives are not only cultural treasure houses. They are anti-amnesia devices.
-
-Then comes **plural record-keeping**. A single dominant narrative is administratively convenient and diagnostically dangerous. The more a civilization can preserve multiple accounts, multiple local memories, multiple ways of indexing what happened, the less likely it is to confuse the victor's summary with the whole of reality. This is not relativism. It is dimensionality.
-
-Then comes **retrieval**. It is not enough for truth to exist somewhere in a buried folder, a forgotten language, a sealed archive, or the memory of a dying witness. If buried structure cannot be found, connected, compared, and brought back into the field of explanation, it remains morally moving and operationally useless. The future belongs partly to systems that can recover what older systems were content to misplace.
-
-And finally, there is **diagnostic humility** itself --- the institutional habit of asking, before confidence hardens into policy: What is missing from this frame? What variables were never measured? What costs were moved out of sight? What erased knowledge, buried injury, or omitted timescale might still be doing the work here?
-
-That habit is not glamorous. It does not cut ribbons. It does not fit nicely into campaign slogans or quarterly earnings language. But without it, every redesign is built on the same old pavement.
-
-To unbury the substrate, then, is not to worship the buried.
-
-It is to restore dimensionality to explanation.\
-To widen the causal frame.\
-To make space for memory, missingness, and hidden structure before the anomaly arrives with a larger invoice.
-
-That is as far as Chapter 14 should go.
-
-Not yet a recipe.\
-Not yet a new architecture.\
-Only this much: a civilization that keeps paving over its undercities will keep mistaking its own buried rails for fate.
+That habit isn't glamorous; it doesn't cut ribbons. But without it, every redesign is built on the same old pavement. To unbury the substrate isn't to worship the buried. It's to restore dimensionality to explanation, before the anomaly arrives with a larger invoice. That's as far as this chapter should go: a civilization that keeps paving over its undercities will keep mistaking its own buried rails for fate.
 
 ## Toward Quantum, Toward Signal
 
-If the undercity of civilization teaches us that surface stories depend on what they bury, then the next interlude takes us to the one place in modern knowledge where hidden structure ceased to be metaphor and became law.
+If the undercity of civilization teaches us that surface stories depend on what they bury, the next interlude goes to the one place in modern knowledge where hidden structure stopped being a metaphor and became law. Interlude 14 turns to quantum reality, not because society is secretly a wave function, but because quantum mechanics remains our sharpest lesson in what happens when the visible regime stops being the whole: a world where superposition, interference and entanglement are real, measurable and, in the hands of engineers, the parts of a new kind of computer.
 
-Interlude 14 turns to quantum reality.
+The chapter after that returns to a more immediate embarrassment. Once we admit that hidden structure exists, another question follows: what counts as a signal? What leaks from the buried layer to the surface, and what does a system sense well, badly or not at all? First the buried rails; then the quality of the signals they send.
 
-Not because society is secretly a wavefunction, and not because the book has suddenly developed a taste for fashionable mystification, but because quantum mechanics remains our sharpest lesson in what happens when the visible regime stops being the whole story. There, hiddenness is not merely negligence or archival failure. It is built into the structure of measurement, basis, superposition, uncertainty, entanglement, and the awkward fact that deeper layers of reality are not obligated to preserve the intuitions of the surface. Quantum computing then becomes the technological counterpart of that insult: a machine built not on the children's-book version of matter, but on the buried one.
+<!-- SOURCE NOTES: verify each before print. -->
 
-So the interlude goes below the pavement.
+[^v2-c14-bell]: John S. Bell, ["On the Einstein Podolsky Rosen Paradox"](https://doi.org/10.1103/physicsphysiquefizika.1.195) (1964), *Physics* 1: 195–200; Nobel Prize in Physics 2022 (Alain Aspect, John F. Clauser and Anton Zeilinger). The locality claim assumes statistical independence of the chosen measurement settings from the underlying variables. It covers stochastic as well as deterministic locally causal models; it does not rule out all possible common-cause accounts after those assumptions are relaxed.
 
-But the chapter after that returns to a more immediate embarrassment.
+[^v2-c14-berkeley]: P. J. Bickel, E. A. Hammel and J. W. O'Connell, ["Sex Bias in Graduate Admissions: Data from Berkeley"](https://doi.org/10.1126/science.187.4175.398) (1975), *Science* 187: 398–404. The paper reports few individually significant departmental biases, in both directions. Pooling after accounting for department favored women slightly. Department choice is not a cause of sex, so this is an aggregation/selection lesson rather than a clean common-cause diagram; the authors also discuss earlier social constraints on women’s choices.
 
-For once we admit that hidden structure exists, another question follows naturally: **what, then, counts as a signal?** What leaks from the buried layer into the surface? What does the system sense well, badly, or not at all? What is drowned in noise, mistaken for proxy, misread by a dashboard, or ignored because it arrives in the wrong basis?
+[^v2-c14-pearl]: Judea Pearl, [*Causality*](https://doi.org/10.1017/CBO9780511803161), 2nd ed. (2009; first ed. 2000); Judea Pearl and Dana Mackenzie, *The Book of Why* (2018). Directed graphs state causal assumptions rather than proving them from associations. Confounders, mediators and selection variables have different roles; a latent variable can be explicitly represented even when it cannot be measured.
 
-That is the work of Chapter 15.
+[^v2-c14-wald]: Abraham Wald's analysis for the Statistical Research Group at Columbia University (1943); see Marc Mangel and Francisco J. Samaniego, ["Abraham Wald's Work on Aircraft Survivability"](https://doi.org/10.1080/01621459.1984.10478038) (1984), *Journal of the American Statistical Association* 79: 259–267. The familiar armor story summarizes a quantitative inference about differential survival, not proof that any specified region had literally no returned hits. Inference requires assumptions about exposure, damage and the aircraft that were not observed.
 
-This chapter has argued that not all blindness is a failure of attention. Sometimes the frame itself has buried what matters. The next chapter asks what happens when something does try to show itself --- and the system, even then, still fails to read the sign.
+[^v2-c14-taleb]: Nassim Nicholas Taleb, *The Black Swan* (2007), on “silent evidence”; the Diagoras anecdote appears in Cicero, [*De Natura Deorum* III.89](https://www.perseus.tufts.edu/hopper/text?doc=Cic.+N.+D.+3.89). It concerns the absent drowned, not a measured estimate of prayer’s effect.
 
-So the sequence is exact.
+[^v2-c14-greatdying]: Estimates of the population decline vary widely; see, e.g., Alexander Koch et al. (2019), below, and Charles C. Mann, *1491* (2005).
 
-First, the buried rails.\
-Then, the quality of the signals they produce.
+[^v2-c14-koch]: Alexander Koch, Chris Brierley, Mark M. Maslin and Simon L. Lewis, ["Earth system impacts of the European arrival and Great Dying in the Americas after 1492"](https://doi.org/10.1016/j.quascirev.2018.12.004) (2019), *Quaternary Science Reviews* 207: 13–36. The hypothesis remains debated.
 
-We descend now to the hidden physics beneath the world's smooth face. And when we return, we will ask why, even after truth begins leaking upward, so many systems still cannot tell signal from noise.
+[^v2-c14-denevan]: William M. Denevan, ["The Pristine Myth: The Landscape of the Americas in 1492"](https://doi.org/10.1111/j.1467-8306.1992.tb01965.x) (1992), *Annals of the Association of American Geographers* 82(3): 369–385.
+
+[^v2-c14-terrapreta]: Johannes Lehmann et al. (eds.), [*Amazonian Dark Earths: Origin, Properties, Management*](https://doi.org/10.1007/1-4020-2597-1) (2003). Human-made soils and managed landscapes complicate the untouched-wilderness picture; isolation alone cannot establish the fate or former practices of a particular people.
+
+[^v2-c14-franklin]: Benjamin Franklin, [letter to Peter Collinson, 9 May 1753](https://founders.archives.gov/documents/Franklin/01-04-02-0173), on children raised across the colonial/Indigenous divide. This is Franklin’s situated testimony and generalization, not a controlled comparison of well-being or a description of every Indigenous society.
+
+[^v2-c14-carroll]: Lewis Carroll, [*Alice’s Adventures in Wonderland*](https://www.gutenberg.org/files/11/11-h/11-h.htm) (1865), VI, “Pig and Pepper,” and VIII, “The Queen’s Croquet-Ground.” The Queen orders the execution; the King argues that anything with a head can be beheaded. The tail and grin supply the author’s conjecture, not Carroll’s own account of archives.
+
+[^v2-c14-fattails]: Nassim Nicholas Taleb, *The Black Swan* (2007); *Statistical Consequences of Fat Tails* (2020).
+
+<!-- NEW SOURCE NOTES, AI draft 2026-11-13; given from memory, to be verified. -->
+
+[^v2-c14-fermi]: E. Fermi, ["Versuch einer Theorie der β-Strahlen. I"](https://doi.org/10.1007/bf01351864) (1934), *Zeitschrift für Physik* 88: 161–177; the W boson was observed by the UA1 and UA2 collaborations at CERN in 1983. On effective theories and the decoupling of heavy physics, see Thomas Appelquist and J. Carazzone, ["Infrared singularities and massive fields"](https://doi.org/10.1103/physrevd.11.2856) (1975), *Physical Review D* 11: 2856–2861, and Steven Weinberg, ["Phenomenological Lagrangians"](https://doi.org/10.1016/0378-4371(79)90223-1) (1979), *Physica A* 96: 327–340. Fermi's theory violates unitarity at a few hundred GeV; the W mass is about 80 GeV. The proportionality is in units with ħ = c = 1. Decoupling assumes a low-energy expansion with the appropriate light degrees of freedom; logarithms, thresholds and non-decoupling effects qualify the schematic powers of E/M. The size of an anomaly alone does not uniquely identify a hidden scale or mechanism.
+
+[^v2-c14-neptune]: Neptune was found by Johann Galle, assisted by Heinrich d’Arrest, in Berlin on 23 September 1846, close to Le Verrier’s predicted position; Adams made an independent calculation. See [Observatoire de Paris, “The discovery of Neptune”](https://observatoiredeparis.psl.eu/the-discovery-of-neptune.html). Vulcan’s failure and Mercury’s relativistic perihelion correction illustrate a change of frame rather than one more planet; see Thomas Levenson, *The Hunt for Vulcan* (2015).
+
+[^v2-c14-seeds]: The epigraph uses the familiar collective adaptation of Christianopoulos’s singular seed image, not a literal translation. See AX Mina (An Xiao Mina), [“On the Origins of ‘They Tried to Bury Us, They Didn’t Know We Were Seeds’”](https://hyperallergic.com/449930/on-the-origins-of-they-tried-to-bury-us-they-didnt-know-we-were-seeds/) (2018). The precise Greek edition and translator of this adapted wording remain to be established; “after” preserves that distinction.
+
+[^v2-c14-bucephalus]: Arrian, [*Anabasis of Alexander*](https://www.hellenicaworld.com/Greece/Literature/Arrian/en/TheAnabasisOfAlexander.html), V.19 and V.25–29, places Bucephalus’s death at the Hydaspes but the army’s later refusal to advance at the Hyphasis. Plutarch, *Alexander* 61, reports competing accounts of wounds and old age. The villager’s grave is the author’s recollection of a local legend, not an identified archaeological site.
+
+[^v2-c14-planck]: Max Planck, [“Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum”](https://www.ub.edu/hcub/hfq/sites/default/files/planck-energieverteilung.pdf) (1900), *Verhandlungen der Deutschen Physikalischen Gesellschaft* 2: 237–245, counts oscillator energy in elements hν. Einstein’s [1905 light-quantum paper](https://doi.org/10.1002/andp.19053220607) makes the further claim about radiation itself. “Energy is a rate” remains this book’s phase-rate reading, not a replacement of the energy–frequency relation.
+
+[^v2-c14-tailtest]: A test would have to distinguish process never recorded from process recorded and later lost, and compare records with similar media, retention rules, access and retrieval. Otherwise “process fades first” could merely restate an archive’s deliberate selection. Differential loss, and its effect on later diagnosis, remain hypotheses.
+
+<!-- SOURCE AUDIT, 2026-11-22: local repairs, verification limits and preservation decisions recorded in work/volume-2-drafting/pair-14-fable-adoption-2026-11-22. Earlier source/AI/DIAGRAM comments retained as editorial history. -->

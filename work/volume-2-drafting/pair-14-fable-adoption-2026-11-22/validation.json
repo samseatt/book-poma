@@ -1,0 +1,47 @@
+{
+  "chapter": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/14-chapter.md",
+    "sha256": "7037dcccdb2d4437141b3844f6065b40158c30db9958231478d1cb98d9452ecc",
+    "defined_notes": 18,
+    "note_references": 18,
+    "parsed_notes": 18,
+    "html_note_backlinks": 18,
+    "display_equations": 2,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "interlude": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/14-interlude.md",
+    "sha256": "b64e23864ec847c01307543eedac5ae113de4d1cbe65befdd78c26277a567ba4",
+    "defined_notes": 53,
+    "note_references": 53,
+    "parsed_notes": 53,
+    "html_note_backlinks": 53,
+    "display_equations": 14,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "scope": {
+    "units": [
+      "v2-14-chapter",
+      "v2-14-interlude"
+    ],
+    "figures": 4,
+    "source_notes": 71,
+    "display_equations": 16,
+    "bookwide_note_collisions": 0,
+    "all_source_snapshots_preserved": true,
+    "source_provenance_unchanged": true,
+    "incoming_comments_and_endings_preserved": true,
+    "childhood_recovery_only_per_final_author_instruction": true,
+    "first_use_note_order_warning": "Retained source-note groups are historical; Pandoc numbers by reading order."
+  }
+}
