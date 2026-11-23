@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+<title id="title">A particle and its milieu</title><desc id="desc">A classical Brownian particle in a double-well potential. On the left, motion up the well is opposed by the potential force and by drag, with independent random kicks shown schematically. On the right, the four terms of the Langevin equation are identified. A barrier height is measured from a well bottom to the peak. Thermal escape increases exponentially in rarity with barrier height divided by kBT, within Kramers assumptions.</desc>
+<rect width="1000" height="760" fill="white"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717;font-size:24px}.head{font-size:30px;font-weight:700}.sub{font-size:26px;font-weight:700}.small{font-size:22px}.symbol{font-size:38px;font-weight:700}.eq{font-family:Georgia,'Times New Roman',serif;font-size:28px}</style>
+<text x="40" y="48" class="head" text-anchor="start">A particle and its milieu</text>
+<text x="40" y="88" class="small" text-anchor="start">One classical model; four contributions to motion.</text>
+<text x="40" y="140" class="sub" text-anchor="start">A  A landscape, not empty space</text>
+<path d="M79.90,295.04L81.50,303.95L83.10,312.48L84.70,320.65L86.30,328.46L87.90,335.92L89.50,343.04L91.11,349.82L92.71,356.28L94.31,362.41L95.91,368.22L97.51,373.73L99.11,378.94L100.71,383.85L102.31,388.47L103.91,392.81L105.51,396.87L107.11,400.67L108.71,404.20L110.32,407.48L111.92,410.50L113.52,413.29L115.12,415.83L116.72,418.14L118.32,420.23L119.92,422.10L121.52,423.75L123.12,425.20L124.72,426.44L126.32,427.49L127.92,428.35L129.52,429.02L131.13,429.52L132.73,429.84L134.33,429.99L135.93,429.97L137.53,429.80L139.13,429.48L140.73,429.01L142.33,428.40L143.93,427.65L145.53,426.77L147.13,425.76L148.73,424.63L150.34,423.38L151.94,422.02L153.54,420.55L155.14,418.98L156.74,417.31L158.34,415.54L159.94,413.69L161.54,411.75L163.14,409.73L164.74,407.63L166.34,405.47L167.94,403.23L169.54,400.93L171.15,398.57L172.75,396.16L174.35,393.69L175.95,391.18L177.55,388.62L179.15,386.02L180.75,383.39L182.35,380.72L183.95,378.03L185.55,375.31L187.15,372.57L188.75,369.80L190.36,367.03L191.96,364.24L193.56,361.44L195.16,358.64L196.76,355.84L198.36,353.03L199.96,350.23L201.56,347.44L203.16,344.66L204.76,341.89L206.36,339.13L207.96,336.40L209.56,333.68L211.17,330.99L212.77,328.32L214.37,325.69L215.97,323.08L217.57,320.51L219.17,317.97L220.77,315.47L222.37,313.01L223.97,310.59L225.57,308.22L227.17,305.89L228.77,303.62L230.38,301.39L231.98,299.21L233.58,297.09L235.18,295.03L236.78,293.02L238.38,291.07L239.98,289.18L241.58,287.35L243.18,285.59L244.78,283.89L246.38,282.26L247.98,280.70L249.58,279.20L251.19,277.77L252.79,276.42L254.39,275.14L255.99,273.93L257.59,272.79L259.19,271.73L260.79,270.74L262.39,269.83L263.99,269.00L265.59,268.24L267.19,267.56L268.79,266.96L270.40,266.44L272.00,266.00L273.60,265.64L275.20,265.36L276.80,265.16L278.40,265.04L280.00,265.00L281.60,265.04L283.20,265.16L284.80,265.36L286.40,265.64L288.00,266.00L289.60,266.44L291.21,266.96L292.81,267.56L294.41,268.24L296.01,269.00L297.61,269.83L299.21,270.74L300.81,271.73L302.41,272.79L304.01,273.93L305.61,275.14L307.21,276.42L308.81,277.77L310.42,279.20L312.02,280.70L313.62,282.26L315.22,283.89L316.82,285.59L318.42,287.35L320.02,289.18L321.62,291.07L323.22,293.02L324.82,295.03L326.42,297.09L328.02,299.21L329.62,301.39L331.23,303.62L332.83,305.89L334.43,308.22L336.03,310.59L337.63,313.01L339.23,315.47L340.83,317.97L342.43,320.51L344.03,323.08L345.63,325.69L347.23,328.32L348.83,330.99L350.44,333.68L352.04,336.40L353.64,339.13L355.24,341.89L356.84,344.66L358.44,347.44L360.04,350.23L361.64,353.03L363.24,355.84L364.84,358.64L366.44,361.44L368.04,364.24L369.64,367.03L371.25,369.80L372.85,372.57L374.45,375.31L376.05,378.03L377.65,380.72L379.25,383.39L380.85,386.02L382.45,388.62L384.05,391.18L385.65,393.69L387.25,396.16L388.85,398.57L390.46,400.93L392.06,403.23L393.66,405.47L395.26,407.63L396.86,409.73L398.46,411.75L400.06,413.69L401.66,415.54L403.26,417.31L404.86,418.98L406.46,420.55L408.06,422.02L409.66,423.38L411.27,424.63L412.87,425.76L414.47,426.77L416.07,427.65L417.67,428.40L419.27,429.01L420.87,429.48L422.47,429.80L424.07,429.97L425.67,429.99L427.27,429.84L428.87,429.52L430.48,429.02L432.08,428.35L433.68,427.49L435.28,426.44L436.88,425.20L438.48,423.75L440.08,422.10L441.68,420.23L443.28,418.14L444.88,415.83L446.48,413.29L448.08,410.50L449.68,407.48L451.29,404.20L452.89,400.67L454.49,396.87L456.09,392.81L457.69,388.47L459.29,383.85L460.89,378.94L462.49,373.73L464.09,368.22L465.69,362.41L467.29,356.28L468.89,349.82L470.50,343.04L472.10,335.92L473.70,328.46L475.30,320.65L476.90,312.48L478.50,303.95L480.10,295.04" fill="none" stroke="#222" stroke-width="4"/>
+<path d="M65,470L495,470" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="490" y="505" class="eq" text-anchor="start">x</text>
+<path d="M65,470L65,206" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="43" y="196" class="eq" text-anchor="start">U</text>
+<path d="M135,430L285,430" fill="none" stroke="#777" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M280,430L280,265" fill="none" stroke="#777" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="292" y="356" class="eq" text-anchor="start">ΔE</text>
+<circle cx="185.75" cy="374.97146875000004" r="10" fill="white" stroke="#222" stroke-width="1.5"/>
+<path d="M199.75,351.97146875000004L253.75,351.97146875000004" fill="none" stroke="#222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="230.75" y="335.97146875000004" class="eq" text-anchor="start">v</text>
+<path d="M173.75,394.97146875000004L117.75,394.97146875000004" fill="none" stroke="#222" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="83" y="231" class="small" text-anchor="start">drag +</text>
+<text x="83" y="258" class="small" text-anchor="start">slope force</text>
+<path d="M199.75,393.97146875000004l17,18l-13,13l18,19" fill="none" stroke="#222" stroke-width="1.7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<text x="211" y="515" class="small" text-anchor="start">random kicks</text>
+<text x="535" y="140" class="sub" text-anchor="start">B  What the equation retains</text>
+<text x="535" y="199" class="eq" text-anchor="start">m dv/dt = −γv − dU/dx + ξ(t)</text>
+<text x="542" y="245" class="eq" text-anchor="start">m dv/dt</text>
+<text x="542" y="273" class="small" text-anchor="start">inertia: response to net force</text>
+<text x="542" y="312" class="eq" text-anchor="start">−γv</text>
+<text x="542" y="340" class="small" text-anchor="start">drag: opposes velocity</text>
+<text x="542" y="379" class="eq" text-anchor="start">−dU/dx</text>
+<text x="542" y="407" class="small" text-anchor="start">slope: pulls toward lower U</text>
+<text x="542" y="446" class="eq" text-anchor="start">ξ(t)</text>
+<text x="542" y="474" class="small" text-anchor="start">noise: unresolved collisions</text>
+<path d="M40,535L960,535" fill="none" stroke="#aaa" stroke-width="1.5"/>
+<text x="40" y="576" class="eq" text-anchor="start">The fluid both resists and kicks:  D = kBT / γ.</text>
+<text x="40" y="621" class="eq" text-anchor="start">For a high barrier in thermal equilibrium:  τ ∝ exp(ΔE / kBT).</text>
+<text x="40" y="677" class="small" text-anchor="start">The curve is an illustrative potential, U ∝ (x² − 1)²; no measured data.</text>
+<text x="40" y="710" class="small" text-anchor="start">A social analogy needs its own variables. This is not a fitted model of a life.</text>
+</svg>

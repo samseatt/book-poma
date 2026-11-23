@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1280" viewBox="0 0 1000 1280" role="img" aria-labelledby="title desc">
+<title id="title">The Standard Model: identities by their numbers</title><desc id="desc">Three generations of quarks and leptons, beside gauge bosons and a separate Higgs card. Each card gives mass, electric charge in units of e and spin in units of hbar. Neutrino flavor states are mixtures of mass eigenstates and do not have individual definite masses. Rounded mass values from PDG 2024; quark masses use the conventions of that source.</desc>
+<rect width="1000" height="1280" fill="white"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717;font-size:24px}.head{font-size:30px;font-weight:700}.sub{font-size:26px;font-weight:700}.small{font-size:22px}.symbol{font-size:38px;font-weight:700}.eq{font-family:Georgia,'Times New Roman',serif;font-size:28px}</style>
+<text x="36" y="48" class="head" text-anchor="start">The Standard Model: identities by their numbers</text>
+<text x="36" y="87" class="small" text-anchor="start">Mass m • electric charge q (in e) • spin s (in ℏ)</text>
+<text x="145" y="132" class="sub" text-anchor="middle">I</text>
+<text x="375" y="132" class="sub" text-anchor="middle">II</text>
+<text x="605" y="132" class="sub" text-anchor="middle">III</text>
+<text x="845" y="132" class="sub" text-anchor="middle">Gauge bosons</text>
+<rect x="40" y="155" width="210" height="158" fill="#ececec" stroke="#888" stroke-width="1.5"/>
+<text x="55" y="199" class="symbol" text-anchor="start">u</text>
+<text x="55" y="230" class="small" text-anchor="start">up</text>
+<text x="55" y="262" class="small" text-anchor="start">m: 2.2 MeV/c²</text>
+<text x="55" y="294" class="small" text-anchor="start">q: +2/3     s: ½</text>
+<rect x="270" y="155" width="210" height="158" fill="#ececec" stroke="#888" stroke-width="1.5"/>
+<text x="285" y="199" class="symbol" text-anchor="start">c</text>
+<text x="285" y="230" class="small" text-anchor="start">charm</text>
+<text x="285" y="262" class="small" text-anchor="start">m: 1.27 GeV/c²</text>
+<text x="285" y="294" class="small" text-anchor="start">q: +2/3     s: ½</text>
+<rect x="500" y="155" width="210" height="158" fill="#ececec" stroke="#888" stroke-width="1.5"/>
+<text x="515" y="199" class="symbol" text-anchor="start">t</text>
+<text x="515" y="230" class="small" text-anchor="start">top</text>
+<text x="515" y="262" class="small" text-anchor="start">m: 172.6 GeV/c²</text>
+<text x="515" y="294" class="small" text-anchor="start">q: +2/3     s: ½</text>
+<rect x="740" y="155" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="755" y="199" class="symbol" text-anchor="start">g</text>
+<text x="755" y="230" class="small" text-anchor="start">gluon × 8</text>
+<text x="755" y="262" class="small" text-anchor="start">m: 0</text>
+<text x="755" y="294" class="small" text-anchor="start">q: 0     s: 1</text>
+<rect x="40" y="329" width="210" height="158" fill="#ececec" stroke="#888" stroke-width="1.5"/>
+<text x="55" y="373" class="symbol" text-anchor="start">d</text>
+<text x="55" y="404" class="small" text-anchor="start">down</text>
+<text x="55" y="436" class="small" text-anchor="start">m: 4.7 MeV/c²</text>
+<text x="55" y="468" class="small" text-anchor="start">q: −1/3     s: ½</text>
+<rect x="270" y="329" width="210" height="158" fill="#ececec" stroke="#888" stroke-width="1.5"/>
+<text x="285" y="373" class="symbol" text-anchor="start">s</text>
+<text x="285" y="404" class="small" text-anchor="start">strange</text>
+<text x="285" y="436" class="small" text-anchor="start">m: 93.5 MeV/c²</text>
+<text x="285" y="468" class="small" text-anchor="start">q: −1/3     s: ½</text>
+<rect x="500" y="329" width="210" height="158" fill="#ececec" stroke="#888" stroke-width="1.5"/>
+<text x="515" y="373" class="symbol" text-anchor="start">b</text>
+<text x="515" y="404" class="small" text-anchor="start">bottom</text>
+<text x="515" y="436" class="small" text-anchor="start">m: 4.18 GeV/c²</text>
+<text x="515" y="468" class="small" text-anchor="start">q: −1/3     s: ½</text>
+<rect x="740" y="329" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="755" y="373" class="symbol" text-anchor="start">γ</text>
+<text x="755" y="404" class="small" text-anchor="start">photon</text>
+<text x="755" y="436" class="small" text-anchor="start">m: 0</text>
+<text x="755" y="468" class="small" text-anchor="start">q: 0     s: 1</text>
+<rect x="40" y="503" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="55" y="547" class="symbol" text-anchor="start">e</text>
+<text x="55" y="578" class="small" text-anchor="start">electron</text>
+<text x="55" y="610" class="small" text-anchor="start">m: 0.511 MeV/c²</text>
+<text x="55" y="642" class="small" text-anchor="start">q: −1     s: ½</text>
+<rect x="270" y="503" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="285" y="547" class="symbol" text-anchor="start">μ</text>
+<text x="285" y="578" class="small" text-anchor="start">muon</text>
+<text x="285" y="610" class="small" text-anchor="start">m: 105.7 MeV/c²</text>
+<text x="285" y="642" class="small" text-anchor="start">q: −1     s: ½</text>
+<rect x="500" y="503" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="515" y="547" class="symbol" text-anchor="start">τ</text>
+<text x="515" y="578" class="small" text-anchor="start">tau</text>
+<text x="515" y="610" class="small" text-anchor="start">m: 1.777 GeV/c²</text>
+<text x="515" y="642" class="small" text-anchor="start">q: −1     s: ½</text>
+<rect x="740" y="503" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="755" y="547" class="symbol" text-anchor="start">Z</text>
+<text x="755" y="578" class="small" text-anchor="start">Z boson</text>
+<text x="755" y="610" class="small" text-anchor="start">m: 91.2 GeV/c²</text>
+<text x="755" y="642" class="small" text-anchor="start">q: 0     s: 1</text>
+<rect x="40" y="677" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="55" y="721" class="symbol">ν<tspan baseline-shift="sub" font-size="25px">e</tspan></text>
+<text x="55" y="752" class="small" text-anchor="start">e neutrino</text>
+<text x="55" y="784" class="small" text-anchor="start">mixed masses</text>
+<text x="55" y="816" class="small" text-anchor="start">q: 0     s: ½</text>
+<rect x="270" y="677" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="285" y="721" class="symbol">ν<tspan baseline-shift="sub" font-size="25px">μ</tspan></text>
+<text x="285" y="752" class="small" text-anchor="start">μ neutrino</text>
+<text x="285" y="784" class="small" text-anchor="start">mixed masses</text>
+<text x="285" y="816" class="small" text-anchor="start">q: 0     s: ½</text>
+<rect x="500" y="677" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="515" y="721" class="symbol">ν<tspan baseline-shift="sub" font-size="25px">τ</tspan></text>
+<text x="515" y="752" class="small" text-anchor="start">τ neutrino</text>
+<text x="515" y="784" class="small" text-anchor="start">mixed masses</text>
+<text x="515" y="816" class="small" text-anchor="start">q: 0     s: ½</text>
+<rect x="740" y="677" width="210" height="158" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="755" y="721" class="symbol" text-anchor="start">W±</text>
+<text x="755" y="752" class="small" text-anchor="start">W bosons</text>
+<text x="755" y="784" class="small" text-anchor="start">m: 80.4 GeV/c²</text>
+<text x="755" y="816" class="small" text-anchor="start">q: ±1     s: 1</text>
+<text x="40" y="882" class="small" text-anchor="start">Fermions: quarks above; leptons below. Antiparticles not shown.</text>
+<rect x="40" y="914" width="910" height="105" fill="#ededed" stroke="#888" stroke-width="1.5"/>
+<text x="60" y="961" class="symbol" text-anchor="start">H</text>
+<text x="116" y="955" class="sub" text-anchor="start">Higgs boson</text>
+<text x="116" y="990" class="small" text-anchor="start">m: 125.2 GeV/c²       q: 0       s: 0</text>
+<text x="40" y="1060" class="small" text-anchor="start">Neutrino flavors are mixtures of three mass states, not three fixed masses.</text>
+<text x="40" y="1092" class="small" text-anchor="start">Oscillations require at least two nonzero masses; their origin needs physics</text>
+<text x="40" y="1124" class="small" text-anchor="start">beyond the minimal Standard Model.</text>
+<text x="40" y="1156" class="small" text-anchor="start">Quarks carry color. Their quoted masses depend on a specified scheme</text>
+<text x="40" y="1188" class="small" text-anchor="start">and scale; they are not masses measured for isolated free quarks.</text>
+<text x="40" y="1220" class="small" text-anchor="start">All masses are rounded (PDG 2024). Box size does not represent mass.</text>
+</svg>

@@ -1,0 +1,102 @@
+--- incoming/13-chapter.md
++++ adopted/13-chapter.md
+@@ -10,7 +10,7 @@
+ 
+ *MICROSTATE*
+ 
+-> *"Time is the substance I am made of. Time is a river that carries me along, but I am the river; it is a tiger that devours me, but I am the tiger."* --- **Jorge Luis Borges**
++> *"Time is the substance I am made of. Time is a river that carries me along, but I am the river; it is a tiger that devours me, but I am the tiger."* --- **Jorge Luis Borges**, adapted translation[^v2-c13-borges]
+ 
+ The plane took off on schedule. Nothing dramatic happened, and yet everything did.
+ 
+@@ -84,15 +84,19 @@
+ Purcell drew a stranger conclusion still. In that world, any motion that retraces itself gets you exactly nowhere. A scallop that opens and closes its shell, however hard and however fast, ends each cycle where it began. Only a stroke that differs on the way back from the way out, like the turn of a corkscrew, makes headway. And with no coasting, a body moves only for as long as something pushes it, which is what Aristotle believed about everything until Newton corrected him. In thick enough media, Aristotle was right.
+ <!-- End AI draft 2026-11-13. -->
+ 
+-Structured media shape motion further. An electron in a crystal doesn't roam empty space. The repeating pattern of the lattice determines which energies it may have, in bands separated by forbidden gaps, and how easily it moves, as if its mass had changed; physicists call the result its effective mass. Whether a material conducts or insulates depends not on the electron but on the architecture it's moving through. (Interlude 1 showed the limiting case: through a perfect lattice, an electron passes as if nothing were there.) And disorder can stop motion altogether. In 1958, Philip Anderson showed that in a sufficiently irregular landscape, waves that should spread can instead become localized, trapped by interference among their own scattered paths, unable to propagate however long you wait.[^v2-c13-anderson]
++Structured media shape motion further. An electron in a crystal doesn't roam empty space. The repeating pattern of the lattice determines which energies it may have, in bands separated by forbidden gaps, and how easily it moves, as if its mass had changed; physicists call the result its effective mass. Whether a material conducts or insulates depends not on the electron but on the architecture it's moving through. (Interlude 1 showed the limiting case: a perfectly periodic lattice alone does not scatter an electron resistively.) And disorder can stop motion altogether. In 1958, Philip Anderson showed that in a sufficiently irregular landscape, waves that should spread can instead become localized, trapped by interference among their own scattered paths, unable to propagate however long you wait.[^v2-c13-anderson]
+ 
+ <!-- AI draft, 2026-11-13. -->
+-Physicists fold nearly all of this into a single line, written by Paul Langevin in 1908 for a particle of mass *m* moving at velocity *v* through a landscape *U*:[^v2-c13-langevin]
++Physicists fold the classical drag and jitter into a single line, following Paul Langevin in 1908 for a particle of mass *m* moving at velocity *v* through a landscape *U*:[^v2-c13-langevin]
+ 
+ $$m\,\frac{dv}{dt} = -\gamma v - \frac{dU}{dx} + \xi(t)$$
+ 
+-Every term is a character in this chapter. On the left is inertia, the particle's own tendency to keep doing what it was doing. Then drag, the medium's tax. Then the slope of the landscape, with its wells and its barriers. And last the noise ξ, the blows nobody ordered. Of all the terms in that line, only the first, its inertia, belongs to the particle alone. The rest say where it finds itself.
++Every term is a character in this chapter. On the left is inertia, the particle's own tendency to keep doing what it was doing. Then drag, the medium's tax. Then the slope of the landscape, with its wells and its barriers. And last the noise ξ, the blows nobody ordered. The first gives the particle its inertia; the rest describe its dealings with where it finds itself.
+ <!-- End AI draft 2026-11-13. -->
++
++![A classical Brownian particle in a double-well potential, with the terms controlling its motion.](assets/13-chapter/particle-and-milieu.svg)
++
++*Figure 13.1. The particle and its milieu. Drag, landscape and noise shape a trajectory; the same fluid both resists motion and supplies thermal kicks. This physical model is the chapter’s analogy, not a calculation of anyone’s life.*
+ 
+ Three lessons follow. Trajectory is never only a property of the moving thing; it's also a property of the field, medium, geometry and noise it moves through, of its milieu, as Chapter Δ put it. The same entity behaves differently in different environments: change the potential, the temperature, the friction or the disorder, and the path changes with it. And constant local movement doesn't imply meaningful displacement.
+ 
+@@ -146,14 +150,14 @@
+ 
+ The creatures are wet with Alice's tears, a remainder shed by one of them that soaked them all. The race does dry them; its local function works. And it's paid for, prizes and all, by the one whose remainder flooded the hall, out of her own pocket, with her own property handed back to her as an honor. That's my wager: a system often processes the costs it has pushed down onto its holons through rituals that look like participation and merit, and the ritual hides the transfer. The unpaid overtime returns as an award for dedication. The family that absorbed a crisis is thanked for its resilience. The thimble comes back with a speech.
+ 
+-If that's right, there's a simple test to apply to any race where everybody wins: follow the comfits. In a race that goes somewhere, positions differ at the end, and the differences predict what happens next. In a caucus-race, everyone ends where they began, a little drier, and the prizes are drawn from the runners' own slack: their time, their savings, their health, their goodwill. A system that rewards its members mostly with what they already owned is drying them off, not moving them. I don't know that anyone has measured where a system's rewards come from in quite that way. But the Dodo's thimble is a good place to start looking.
++If that's right, there's a simple test to apply to any race where everybody wins: follow the comfits. In a race that goes somewhere, positions differ at the end, and the differences predict what happens next. In a caucus-race, everyone ends where they began, a little drier, and the prizes are drawn from the runners' own slack: their time, their savings, their health, their goodwill. A system that rewards its members mostly with what they already owned is drying them off, not moving them.[^v2-c13-comfits] I don't know that anyone has measured where a system's rewards come from in quite that way. But the Dodo's thimble is a good place to start looking.
+ <!-- End AI draft 2026-11-22. -->
+ 
+ ## Low Slack, High Consequence
+ 
+ Fragility is what happens when there isn't enough room between a disturbance and a collapse. For a civilization, that room might be energy reserves, ecological margin or public trust. For a life, it's something more intimate and usually less visible: slack, one of the great hidden variables of human freedom. Slack is the margin that lets a person absorb an error without being rewritten by it. It makes experiments possible, refusal survivable, honesty affordable and recovery plausible. It may look like money, but it's also time, health, family that can take you in, a passport that doesn't need explaining, or simply enough reserve that one bad month is only a bad month.
+ 
+-Without slack, every perturbation becomes large. A missed paycheck stops being arithmetic and becomes architecture; a delayed decision becomes an immigration event; a relationship's end becomes a housing crisis; a medical misreading becomes years. The psychologist Eldar Shafir and the economist Sendhil Mullainathan found that scarcity of any kind, money, time or both, also consumes mental bandwidth: people short on resources are absorbed by the immediate shortage, tunnel toward it and have less attention left for everything else, which makes further mistakes more likely.[^v2-c13-scarcity] Scarcity isn't just a condition. It's a cognitive tax, and it makes lives look morally worse than they are, because the cost of being wrong is grossly nonlinear in a narrow corridor.
++Without slack, every perturbation becomes large. A missed paycheck stops being arithmetic and becomes architecture; a delayed decision becomes an immigration event; a relationship's end becomes a housing crisis; a medical misreading becomes years. One influential account of scarcity is that a shortage of money or time can also consume mental bandwidth: people short on resources are absorbed by the immediate shortage, tunnel toward it and have less attention left for everything else, which makes further mistakes more likely.[^v2-c13-scarcity] Scarcity isn't just a condition. It's a cognitive tax, and it makes lives look morally worse than they are, because the cost of being wrong is grossly nonlinear in a narrow corridor.
+ 
+ Low slack also makes systems look innocent. When enough people live near the edge of their margins, the social world begins to harvest their adaptation as though it were free. Institutions grow accustomed to private elasticity, and then everyone uses flattering words for the result: flexibility, grit, agility, resilience. Some of that language describes genuine virtues. Much of it describes the successful extraction of human buffer. A robust life can absorb disturbance and remain itself; a fragile one can absorb only by becoming narrower. That's one reason the modern individual so often feels both active and exhausted: the arrow flies, but too much of the flight is spent on compensation rather than direction. The question isn't only whether the individual can move. It's whether the cost of movement has been made absurdly private.
+ 
+@@ -180,27 +184,32 @@
+ Identity, then, isn't only who one is. It's also what a surrounding order can parse. So the next interlude turns to identity: what makes a particle the same particle, an organism the same organism and a person the same person through constant change, and what happens when personal identity enters technological systems, where a life becomes a record that can be copied, flattened, scored, sold or mistaken for the thing itself. If this chapter has been about the arrow moving through the field, the interlude asks what marks the arrow as itself.
+ 
+ <!-- SOURCE NOTES: verify each before print. -->
+-
+-[^v2-c13-brownian]: Albert Einstein, "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen" (1905), *Annalen der Physik* 17: 549–560; confirmed experimentally by Jean Perrin (1908–1909).
+-
+-[^v2-c13-purcell]: E. M. Purcell, "Life at Low Reynolds Number" (1977), *American Journal of Physics* 45: 3–11.
+-
+-[^v2-c13-anderson]: P. W. Anderson, "Absence of Diffusion in Certain Random Lattices" (1958), *Physical Review* 109: 1492–1505.
+-
+-[^v2-c13-sen]: Amartya Sen, *Development as Freedom* (1999).
+-
+-[^v2-c13-simon]: Herbert A. Simon, "A Behavioral Model of Rational Choice" (1955), *Quarterly Journal of Economics* 69: 99–118; "Rational choice and the structure of the environment" (1956), *Psychological Review* 63: 129–138.
+-
+-[^v2-c13-merton]: Robert K. Merton, "The Matthew Effect in Science" (1968), *Science* 159: 56–63.
++<!-- Source review completed 2026-11-22; evidence and qualifications in work/volume-2-drafting/pair-13-fable-adoption-2026-11-22/SOURCE_AUDIT.md. Original request retained as provenance. -->
++
++[^v2-c13-brownian]: Albert Einstein, "[Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen](https://doi.org/10.1002/andp.19053220806)" (1905), *Annalen der Physik* 17: 549–560; confirmed experimentally by Jean Perrin (1908–1909). Here x is displacement from the starting point and D is the diffusion coefficient. The formula describes free, unbiased diffusion after the short inertial regime, not every lag time or a particle confined in a well.
++
++[^v2-c13-purcell]: E. M. Purcell, "[Life at Low Reynolds Number](https://doi.org/10.1119/1.10903)" (1977), *American Journal of Physics* 45: 3–11. The coasting estimate is about 0.1 ångström for his example bacterium. The scallop theorem assumes negligible inertia and a Newtonian fluid; the Aristotle line is an analogy about that limit, not a replacement for Newtonian mechanics. [Lecture text](https://courses.washington.edu/biomechs/Purcell.pdf).
++
++[^v2-c13-anderson]: P. W. Anderson, "[Absence of Diffusion in Certain Random Lattices](https://doi.org/10.1103/PhysRev.109.1492)" (1958), *Physical Review* 109: 1492–1505.
++
++[^v2-c13-sen]: Amartya Sen, *Development as Freedom* (1999). See also Sen’s own [account of capabilities and enabling conditions](https://www.ikedacenter.org/resources/amartya-sen-shares-his-theory-development-freedom).
++
++[^v2-c13-simon]: Herbert A. Simon, "[A Behavioral Model of Rational Choice](https://doi.org/10.2307/1884852)" (1955), *Quarterly Journal of Economics* 69: 99–118; "[Rational choice and the structure of the environment](https://doi.org/10.1037/h0042769)" (1956), *Psychological Review* 63: 129–138.
++
++[^v2-c13-merton]: Robert K. Merton, "[The Matthew Effect in Science](https://doi.org/10.1126/science.159.3810.56)" (1968), *Science* 159: 56–63.
+ 
+ [^v2-c13-taleb]: Nassim Nicholas Taleb, *Antifragile* (2012).
+ 
+-[^v2-c13-carroll]: Lewis Carroll, *Alice's Adventures in Wonderland* (1865), chapter 3, "A Caucus-Race and a Long Tale."
+-
+-[^v2-c13-scarcity]: Sendhil Mullainathan and Eldar Shafir, *Scarcity: Why Having Too Little Means So Much* (2013).
++[^v2-c13-carroll]: Lewis Carroll, *Alice's Adventures in Wonderland* (1865), chapter 3, "A Caucus-Race and a Long Tale." [Chapter III](https://www.gutenberg.org/cache/epub/19033/pg19033-images.html): approximately half an hour of running dries the creatures; Alice supplies the comfits and receives her own thimble. The diagnosis of compensatory rewards is this book’s reading, not a claim about Carroll’s intention.
++
++[^v2-c13-scarcity]: Sendhil Mullainathan and Eldar Shafir, *Scarcity: Why Having Too Little Means So Much* (2013). See Anandi Mani et al., [“Poverty Impedes Cognitive Function”](https://doi.org/10.1126/science.1238041), *Science* 341 (2013): 976–980. The broader account should not be read as a settled universal effect: Peter Szecsi and Barnabas Szaszi’s [2024 meta-analysis of financial-scarcity cues](https://doi.org/10.1525/collabra.122943) found limited and inconsistent evidence, with a small overall estimate. This narrows the cognitive claim; it does not make the material cost of having no buffer disappear.
+ 
+ <!-- NEW SOURCE NOTES, AI draft 2026-11-13; given from memory, to be verified. -->
+ 
+-[^v2-c13-bachelier]: Louis Bachelier, "Théorie de la spéculation" (1900), *Annales scientifiques de l'École Normale Supérieure* 17: 21–86. The relation between diffusion, temperature and drag is the Einstein (or Einstein–Smoluchowski) relation, an early instance of the fluctuation–dissipation theorem; it holds for a particle in thermal equilibrium with its medium. Its use for social systems is analogy, except where, as with prices, the same mathematics has been applied directly.
+-
+-[^v2-c13-langevin]: Paul Langevin, "Sur la théorie du mouvement brownien" (1908), *Comptes rendus de l'Académie des sciences* 146: 530–533. The exponential waiting time is the Arrhenius–Kramers escape rate; see H. A. Kramers, "Brownian motion in a field of force and the diffusion model of chemical reactions" (1940), *Physica* 7: 284–304.
++[^v2-c13-bachelier]: Louis Bachelier, "[Théorie de la spéculation](https://doi.org/10.24033/asens.476)" (1900), *Annales scientifiques de l'École Normale Supérieure* 17: 21–86. The relation between diffusion, temperature and drag is the Einstein (or Einstein–Smoluchowski) relation, an early instance of the fluctuation–dissipation theorem; it holds for a particle in thermal equilibrium with its medium. Its use for social systems is analogy, except where, as with prices, the same mathematics has been applied directly.
++
++[^v2-c13-langevin]: Paul Langevin, "Sur la théorie du mouvement brownien" (1908), *Comptes rendus de l'Académie des sciences* 146: 530–533. The exponential waiting time is the Arrhenius–Kramers escape rate; see H. A. Kramers, "[Brownian motion in a field of force and the diffusion model of chemical reactions](https://doi.org/10.1016/S0031-8914(40)90098-2)" (1940), *Physica* 7: 284–304. An English translation of Langevin’s paper appears in [*American Journal of Physics* 65 (1997): 1079–1081](https://doi.org/10.1119/1.18725). The displayed equation includes an added potential; thermal white noise obeys ⟨ξ(t)ξ(t′)⟩ = 2γkBTδ(t−t′). The escape expression gives the leading high-barrier dependence; friction and well shape also enter the prefactor. None of these equilibrium relations is a law of human behavior.
++
++[^v2-c13-borges]: Jorge Luis Borges, “A New Refutation of Time” (1944–47), concluding paragraph. The epigraph retains an adapted English wording; compare the Suzanne Jill Levine translation in *Selected Non-Fictions*, ed. Eliot Weinberger (1999), p. 332, [scanned essay](https://gwern.net/doc/borges/1947-borges-anewrefutationoftime.pdf).
++
++[^v2-c13-comfits]: The proposed test is not whether members finance a collective: insurance, cooperatives and public services can turn pooled contributions into genuinely new capacity. It is whether a ritual presents the return of depleted private reserves as advancement while leaving the conditions that depleted them intact. That needs a comparison of net capacity, its distribution and later options, not merely a count of prizes or changing ranks.

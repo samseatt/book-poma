@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "label": "incoming",
+      "unit": "chapter",
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-13.md",
+      "sha256": "dd937ed6f3ef842b52a7f3024bc5b207d0fda07c37d962bdf7b8de807b183a1d",
+      "words": 5574,
+      "lines": 206
+    },
+    {
+      "label": "prior-canon",
+      "unit": "chapter",
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/13-chapter.md",
+      "sha256": "0111b025fcf168c65aa70f7459e1589161eee833a0daf3c194852ffef4156909",
+      "words": 11070,
+      "lines": 811
+    },
+    {
+      "label": "claude",
+      "unit": "chapter",
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-13.md",
+      "sha256": "b46b397e4c1a847f814aae7f1523e7c105429c576ea332ad555cd4499136140c",
+      "words": 4565,
+      "lines": 170
+    },
+    {
+      "label": "incoming",
+      "unit": "interlude",
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-13.md",
+      "sha256": "3a9cbe48faef2b8fade3bf310bf194c763dc6ea4b33073621cbff8cccc1de727",
+      "words": 8687,
+      "lines": 295
+    },
+    {
+      "label": "prior-canon",
+      "unit": "interlude",
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/13-interlude.md",
+      "sha256": "136f4a914579f8a16d01693207265805d3ef7129cff9e88e542a951646ee8f7f",
+      "words": 4728,
+      "lines": 456
+    },
+    {
+      "label": "claude",
+      "unit": "interlude",
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/interlude-13.md",
+      "sha256": "a209a6b350c2e6a6f48554dc6fcc7231d4452a798b0d67a378d838b5ff7f8aff",
+      "words": 5569,
+      "lines": 202
+    }
+  ],
+  "git_head": "a8352dd0f5f5f2dbc7549484002110255b6453f4"
+}

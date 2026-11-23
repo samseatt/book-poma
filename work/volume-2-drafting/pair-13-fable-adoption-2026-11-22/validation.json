@@ -1,0 +1,48 @@
+{
+  "chapter": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/13-chapter.md",
+    "sha256": "42ab55a1911864e159211de880d9b6b24f830397a0d2eef8cc82c92d15413702",
+    "defined_notes": 13,
+    "note_references": 13,
+    "parsed_notes": 13,
+    "html_note_backlinks": 13,
+    "display_equations": 4,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "interlude": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/13-interlude.md",
+    "sha256": "af0a1b94849e0768c63d81eea4318a49074b9c64f7ac330bc724b9c8f5e8f75e",
+    "defined_notes": 43,
+    "note_references": 44,
+    "parsed_notes": 44,
+    "html_note_backlinks": 44,
+    "display_equations": 3,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "scope": {
+    "manuscript_units": [
+      "v2-13-chapter",
+      "v2-13-interlude"
+    ],
+    "figures": 3,
+    "all_source_snapshots_preserved": true,
+    "source_provenance_unchanged": true,
+    "all_incoming_comments_preserved": true,
+    "seven_display_equations_rendered": true,
+    "first_use_note_order_warning": "Inherited source-note groups are retained; Pandoc numbers notes by first reference.",
+    "figures_visually_inspected": true,
+    "equations_visually_inspected": true,
+    "figure_regeneration_from_saved_data_identical": true,
+    "archival_whitespace_exception": "Unified-diff context markers and one preserved trailing space in prior-canon-13-interlude.md; no canonical whitespace errors."
+  }
+}

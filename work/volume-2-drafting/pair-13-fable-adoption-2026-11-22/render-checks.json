@@ -1,0 +1,20 @@
+[
+  {
+    "source": "assets/13-chapter/particle-and-milieu.svg",
+    "preview": "previews/particle-and-milieu.png",
+    "exit_code": 0,
+    "png_exists": true
+  },
+  {
+    "source": "assets/13-interlude/binding-energy.svg",
+    "preview": "previews/binding-energy.png",
+    "exit_code": 0,
+    "png_exists": true
+  },
+  {
+    "source": "assets/13-interlude/standard-model.svg",
+    "preview": "previews/standard-model.png",
+    "exit_code": 0,
+    "png_exists": true
+  }
+]

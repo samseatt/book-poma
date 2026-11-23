@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="title desc">
+<title id="title">Why fusion and fission can both release energy</title><desc id="desc">Selected nuclei plotted using NIST isotope masses. Binding energy per nucleon rises rapidly among light nuclei and peaks near iron and nickel before declining toward uranium. A separate light-nuclei panel resolves the helium-4 local peak. Lines guide the eye between selected isotopes and are not a continuous physical law.</desc>
+<rect width="1000" height="800" fill="white"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717;font-size:24px}.head{font-size:30px;font-weight:700}.sub{font-size:26px;font-weight:700}.small{font-size:22px}.symbol{font-size:38px;font-weight:700}.eq{font-family:Georgia,'Times New Roman',serif;font-size:28px}</style>
+<text x="40" y="48" class="head" text-anchor="start">Why fusion and fission can both release energy</text>
+<text x="40" y="89" class="small" text-anchor="start">Binding energy per nucleon (MeV)</text>
+<text x="65" y="145" class="sub" text-anchor="start">Light nuclei</text>
+<text x="447" y="145" class="sub" text-anchor="start">The full span</text>
+<path d="M65,542.0L380,542.0" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="52" y="549.0" class="small" text-anchor="end">0</text>
+<path d="M65,468.6666666666667L380,468.6666666666667" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="52" y="475.6666666666667" class="small" text-anchor="end">2</text>
+<path d="M65,395.33333333333337L380,395.33333333333337" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="52" y="402.33333333333337" class="small" text-anchor="end">4</text>
+<path d="M65,322.0L380,322.0" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="52" y="329.0" class="small" text-anchor="end">6</text>
+<path d="M65,248.66666666666669L380,248.66666666666669" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="52" y="255.66666666666669" class="small" text-anchor="end">8</text>
+<path d="M65,542L387,542" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M65,542L65,204" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M65.0,542L65.0,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="65.0" y="573" class="small" text-anchor="middle">0</text>
+<path d="M128.0,542L128.0,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="128.0" y="573" class="small" text-anchor="middle">4</text>
+<path d="M191.0,542L191.0,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="191.0" y="573" class="small" text-anchor="middle">8</text>
+<path d="M254.0,542L254.0,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="254.0" y="573" class="small" text-anchor="middle">12</text>
+<path d="M317.0,542L317.0,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="317.0" y="573" class="small" text-anchor="middle">16</text>
+<path d="M380.0,542L380.0,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="380.0" y="573" class="small" text-anchor="middle">20</text>
+<text x="222.5" y="611" class="small" text-anchor="middle">Mass number A</text>
+<path d="M80.75,542.00L96.50,501.22L112.25,447.67L128.00,282.62L159.50,346.48L175.25,336.43L206.75,305.04L222.50,304.58L238.25,287.98L254.00,260.39L285.50,267.89L317.00,249.54L380.00,247.48" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="80.75" cy="542.0" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="96.5" cy="501.21628764518465" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="112.25" cy="447.6683644164943" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="128.0" cy="282.6231160200384" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="159.5" cy="346.48120501510687" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="175.25" cy="336.4305563710474" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="206.75" cy="305.0354876748968" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="222.5" cy="304.5805911085796" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="238.25" cy="287.98376853519176" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="254.0" cy="260.3947229964807" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="285.5" cy="267.89414764117146" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="317.0" cy="249.53909488379145" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="380.0" cy="247.48451706008848" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="120.0" y="265.62" class="small" text-anchor="start">⁴He</text>
+<text x="109.5" y="497.2266666666667" class="small" text-anchor="start">²H</text>
+<text x="242.0" y="301.4" class="small" text-anchor="start">¹²C</text>
+<path d="M447,542.0L947,542.0" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="434" y="549.0" class="small" text-anchor="end">0</text>
+<path d="M447,468.6666666666667L947,468.6666666666667" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="434" y="475.6666666666667" class="small" text-anchor="end">2</text>
+<path d="M447,395.33333333333337L947,395.33333333333337" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="434" y="402.33333333333337" class="small" text-anchor="end">4</text>
+<path d="M447,322.0L947,322.0" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="434" y="329.0" class="small" text-anchor="end">6</text>
+<path d="M447,248.66666666666669L947,248.66666666666669" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="434" y="255.66666666666669" class="small" text-anchor="end">8</text>
+<path d="M447,542L954,542" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M447,542L447,204" fill="none" stroke="#222" stroke-width="1.5"/>
+<path d="M447.0,542L447.0,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="447.0" y="573" class="small" text-anchor="middle">0</text>
+<path d="M551.1666666666666,542L551.1666666666666,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="551.1666666666666" y="573" class="small" text-anchor="middle">50</text>
+<path d="M655.3333333333334,542L655.3333333333334,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="655.3333333333334" y="573" class="small" text-anchor="middle">100</text>
+<path d="M759.5,542L759.5,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="759.5" y="573" class="small" text-anchor="middle">150</text>
+<path d="M863.6666666666667,542L863.6666666666667,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="863.6666666666667" y="573" class="small" text-anchor="middle">200</text>
+<path d="M947.0,542L947.0,548" fill="none" stroke="#222" stroke-width="1.3"/>
+<text x="947.0" y="573" class="small" text-anchor="middle">240</text>
+<text x="697.0" y="611" class="small" text-anchor="middle">Mass number A</text>
+<path d="M449.08,542.00L451.17,501.22L453.25,447.67L455.33,282.62L459.50,346.48L461.58,336.43L465.75,305.04L467.83,304.58L469.92,287.98L472.00,260.39L476.17,267.89L480.33,249.54L488.67,247.48L497.00,239.11L505.33,232.25L513.67,230.59L530.33,228.45L563.67,219.69L576.17,219.53L580.33,221.68L622.00,222.36L634.50,222.63L697.00,230.17L722.00,232.99L742.83,235.98L776.17,241.27L822.00,247.39L857.42,251.76L880.33,253.53L930.33,262.78L942.83,264.43" fill="none" stroke="#777" stroke-width="2"/>
+<circle cx="449.0833333333333" cy="542.0" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="451.1666666666667" cy="501.21628764518465" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="453.25" cy="447.6683644164943" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="455.3333333333333" cy="282.6231160200384" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="459.5" cy="346.48120501510687" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="461.5833333333333" cy="336.4305563710474" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="465.75" cy="305.0354876748968" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="467.8333333333333" cy="304.5805911085796" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="469.9166666666667" cy="287.98376853519176" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="472.0" cy="260.3947229964807" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="476.1666666666667" cy="267.89414764117146" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="480.3333333333333" cy="249.53909488379145" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="488.6666666666667" cy="247.48451706008848" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="497.0" cy="239.10732515738283" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="505.3333333333333" cy="232.24939682266688" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="513.6666666666666" cy="230.5852575581515" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="530.3333333333334" cy="228.45220189085944" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="563.6666666666666" cy="219.68744753893554" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="576.1666666666666" cy="219.5333317093653" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="580.3333333333334" cy="221.68361127035132" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="622.0" cy="222.36029567304433" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="634.5" cy="222.63406391932477" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="697.0" cy="230.1685374497451" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="722.0" cy="232.98718882882702" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="742.8333333333333" cy="235.97893282275288" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="776.1666666666667" cy="241.26675857207817" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="822.0" cy="247.3853745267108" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="857.4166666666667" cy="251.75912143410937" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="880.3333333333333" cy="253.52683008961543" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="930.3333333333333" cy="262.78243979210635" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="942.8333333333333" cy="264.4289389755678" r="4" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="507" y="188" class="small" text-anchor="start">⁵⁶Fe</text>
+<path d="M527,195L563.6666666666666,212.68744753893554" fill="none" stroke="#222" stroke-width="1.2"/>
+<text x="641" y="188" class="small" text-anchor="start">⁶²Ni</text>
+<path d="M661,195L576.1666666666666,212.5333317093653" fill="none" stroke="#222" stroke-width="1.2"/>
+<text x="884" y="300" class="small" text-anchor="start">²³⁸U</text>
+<path d="M916,279L942.8333333333333,271.4289389755678" fill="none" stroke="#222" stroke-width="1.2"/>
+<path d="M464,451L570,365" fill="none" stroke="#222" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="479" y="483" class="small" text-anchor="start">fusion can</text>
+<text x="479" y="510" class="small" text-anchor="start">release energy</text>
+<path d="M893,377L742,342" fill="none" stroke="#222" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="717" y="414" class="small" text-anchor="start">fission can</text>
+<text x="717" y="441" class="small" text-anchor="start">release energy</text>
+<path d="M40,645L960,645" fill="none" stroke="#aaa" stroke-width="1.5"/>
+<text x="40" y="683" class="small" text-anchor="start">The vertical scale is the average energy per nucleon to dismantle a nucleus.</text>
+<text x="40" y="714" class="small" text-anchor="start">Points: selected isotopes from NIST atomic masses. Lines only guide the eye.</text>
+<text x="40" y="745" class="small" text-anchor="start">A particular reaction releases energy only if its complete products are</text>
+<text x="40" y="776" class="small" text-anchor="start">more tightly bound overall; this curve does not make every reaction favorable.</text>
+</svg>

@@ -1,0 +1,225 @@
+{
+  "source": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=&all=all&ascii=ascii2&isotype=all",
+  "method": "[Z*m(H1)+(A-Z)*m(n)-m(atom)]*c^2/A; atomic electron-binding correction neglected at plotted precision",
+  "neutron_mass_u": 1.008664916,
+  "u_c2_MeV": 931.494,
+  "data": [
+    {
+      "Z": 1,
+      "A": 1,
+      "symbol": "H",
+      "atomic_mass_u": 1.00782503223,
+      "binding_MeV_per_nucleon": 0.0
+    },
+    {
+      "Z": 1,
+      "A": 2,
+      "symbol": "D",
+      "atomic_mass_u": 2.01410177812,
+      "binding_MeV_per_nucleon": 1.1122830642222366
+    },
+    {
+      "Z": 2,
+      "A": 3,
+      "symbol": "He",
+      "atomic_mass_u": 3.0160293201,
+      "binding_MeV_per_nucleon": 2.5726809704592464
+    },
+    {
+      "Z": 2,
+      "A": 4,
+      "symbol": "He",
+      "atomic_mass_u": 4.00260325413,
+      "binding_MeV_per_nucleon": 7.073915017635316
+    },
+    {
+      "Z": 3,
+      "A": 6,
+      "symbol": "Li",
+      "atomic_mass_u": 6.0151228874,
+      "binding_MeV_per_nucleon": 5.3323307723152675
+    },
+    {
+      "Z": 3,
+      "A": 7,
+      "symbol": "Li",
+      "atomic_mass_u": 7.0160034366,
+      "binding_MeV_per_nucleon": 5.606439371698708
+    },
+    {
+      "Z": 4,
+      "A": 9,
+      "symbol": "Be",
+      "atomic_mass_u": 9.012183065,
+      "binding_MeV_per_nucleon": 6.4626685179573595
+    },
+    {
+      "Z": 5,
+      "A": 10,
+      "symbol": "B",
+      "atomic_mass_u": 10.01293695,
+      "binding_MeV_per_nucleon": 6.475074787947828
+    },
+    {
+      "Z": 5,
+      "A": 11,
+      "symbol": "B",
+      "atomic_mass_u": 11.00930536,
+      "binding_MeV_per_nucleon": 6.92771540358568
+    },
+    {
+      "Z": 6,
+      "A": 12,
+      "symbol": "C",
+      "atomic_mass_u": 12.0,
+      "binding_MeV_per_nucleon": 7.6801439182778
+    },
+    {
+      "Z": 7,
+      "A": 14,
+      "symbol": "N",
+      "atomic_mass_u": 14.00307400443,
+      "binding_MeV_per_nucleon": 7.475614155240778
+    },
+    {
+      "Z": 8,
+      "A": 16,
+      "symbol": "O",
+      "atomic_mass_u": 15.99491461957,
+      "binding_MeV_per_nucleon": 7.9762065031693234
+    },
+    {
+      "Z": 10,
+      "A": 20,
+      "symbol": "Ne",
+      "atomic_mass_u": 19.9924401762,
+      "binding_MeV_per_nucleon": 8.03224044381577
+    },
+    {
+      "Z": 12,
+      "A": 24,
+      "symbol": "Mg",
+      "atomic_mass_u": 23.985041697,
+      "binding_MeV_per_nucleon": 8.260709313889558
+    },
+    {
+      "Z": 14,
+      "A": 28,
+      "symbol": "Si",
+      "atomic_mass_u": 27.97692653465,
+      "binding_MeV_per_nucleon": 8.447743723018176
+    },
+    {
+      "Z": 16,
+      "A": 32,
+      "symbol": "S",
+      "atomic_mass_u": 31.9720711744,
+      "binding_MeV_per_nucleon": 8.49312933932314
+    },
+    {
+      "Z": 20,
+      "A": 40,
+      "symbol": "Ca",
+      "atomic_mass_u": 39.962590863,
+      "binding_MeV_per_nucleon": 8.551303584794743
+    },
+    {
+      "Z": 26,
+      "A": 56,
+      "symbol": "Fe",
+      "atomic_mass_u": 55.93493633,
+      "binding_MeV_per_nucleon": 8.790342339847212
+    },
+    {
+      "Z": 28,
+      "A": 62,
+      "symbol": "Ni",
+      "atomic_mass_u": 61.92834537,
+      "binding_MeV_per_nucleon": 8.794545498835491
+    },
+    {
+      "Z": 30,
+      "A": 64,
+      "symbol": "Zn",
+      "atomic_mass_u": 63.92914201,
+      "binding_MeV_per_nucleon": 8.735901510808601
+    },
+    {
+      "Z": 36,
+      "A": 84,
+      "symbol": "Kr",
+      "atomic_mass_u": 83.9114977282,
+      "binding_MeV_per_nucleon": 8.717446481644245
+    },
+    {
+      "Z": 40,
+      "A": 90,
+      "symbol": "Zr",
+      "atomic_mass_u": 89.9046977,
+      "binding_MeV_per_nucleon": 8.709980074927506
+    },
+    {
+      "Z": 50,
+      "A": 120,
+      "symbol": "Sn",
+      "atomic_mass_u": 119.90220163,
+      "binding_MeV_per_nucleon": 8.50449443318877
+    },
+    {
+      "Z": 54,
+      "A": 132,
+      "symbol": "Xe",
+      "atomic_mass_u": 131.9041550856,
+      "binding_MeV_per_nucleon": 8.427622122850172
+    },
+    {
+      "Z": 60,
+      "A": 142,
+      "symbol": "Nd",
+      "atomic_mass_u": 141.907729,
+      "binding_MeV_per_nucleon": 8.346029104834011
+    },
+    {
+      "Z": 64,
+      "A": 158,
+      "symbol": "Gd",
+      "atomic_mass_u": 157.9241123,
+      "binding_MeV_per_nucleon": 8.201815675306959
+    },
+    {
+      "Z": 72,
+      "A": 180,
+      "symbol": "Hf",
+      "atomic_mass_u": 179.946557,
+      "binding_MeV_per_nucleon": 8.034944331089706
+    },
+    {
+      "Z": 79,
+      "A": 197,
+      "symbol": "Au",
+      "atomic_mass_u": 196.96656879,
+      "binding_MeV_per_nucleon": 7.915660324524289
+    },
+    {
+      "Z": 82,
+      "A": 208,
+      "symbol": "Pb",
+      "atomic_mass_u": 207.9766525,
+      "binding_MeV_per_nucleon": 7.867450088465033
+    },
+    {
+      "Z": 90,
+      "A": 232,
+      "symbol": "Th",
+      "atomic_mass_u": 232.0380558,
+      "binding_MeV_per_nucleon": 7.61502436930619
+    },
+    {
+      "Z": 92,
+      "A": 238,
+      "symbol": "U",
+      "atomic_mass_u": 238.0507884,
+      "binding_MeV_per_nucleon": 7.570119846120878
+    }
+  ]
+}

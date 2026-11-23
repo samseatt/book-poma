@@ -1,0 +1,80 @@
+[
+  {
+    "key": "nist-masses",
+    "url": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?ele=&all=all&ascii=ascii2&isotype=all",
+    "bytes": 568970,
+    "sha256": "5dd0126676f844ce9ecb63258456f358e63f7f9603c07b541fd88c5448bb7341",
+    "file": "research/nist-masses.html"
+  },
+  {
+    "key": "carroll",
+    "url": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "key": "purcell",
+    "url": "https://www.damtp.cam.ac.uk/user/gold/pdfs/teaching/old_literature/Purcell1977.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "pdg-quarks",
+    "url": "https://pdg.lbl.gov/2024/tables/rpp2024-sum-quarks.pdf",
+    "bytes": 46645,
+    "sha256": "75cc38de8cc976840ba5943ff93b2a300c8d10de3378bcab337f53e1314ac53b",
+    "file": "research/pdg-quarks.pdf"
+  },
+  {
+    "key": "pdg-leptons",
+    "url": "https://pdg.lbl.gov/2024/tables/rpp2024-sum-leptons.pdf",
+    "bytes": 84479,
+    "sha256": "d64882a4d1934c1ed822c81552a401d8ff6ed57b13171e3779ada8e901f31e32",
+    "file": "research/pdg-leptons.pdf"
+  },
+  {
+    "key": "pdg-bosons",
+    "url": "https://pdg.lbl.gov/2024/tables/rpp2024-sum-gauge-higgs-bosons.pdf",
+    "bytes": 78464,
+    "sha256": "979d14c6a1e5cb3f6fcf86f9d10616df2a99d4a935f091080f260b61a652a399",
+    "file": "research/pdg-bosons.pdf"
+  },
+  {
+    "key": "pdg-neutrino",
+    "url": "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-neutrino-mixing.pdf",
+    "bytes": 2027417,
+    "sha256": "8f010a5e4ae805227a15d977badb8e2d4ddc03fd4865b0c4085665b4f35bd1d8",
+    "file": "research/pdg-neutrino.pdf"
+  },
+  {
+    "key": "feynman",
+    "url": "https://www.nobelprize.org/uploads/2018/06/feynman-lecture.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "git",
+    "url": "https://git-scm.com/book/en/v2/Git-Internals-Git-Objects",
+    "bytes": 145608,
+    "sha256": "5a606b0ab3c8664eac49fc16016ddcd9fe0b3490ffe8a33ae4d8d4bfbcf5d29b",
+    "file": "research/git.html"
+  },
+  {
+    "key": "sweeney",
+    "url": "https://dataprivacylab.org/projects/identifiability/",
+    "bytes": 3453,
+    "sha256": "8bb96223828130d502764540995b57fca41d1ac7822a248278819c9a62e42c3b",
+    "file": "research/sweeney.html"
+  },
+  {
+    "key": "muon",
+    "url": "https://arxiv.org/html/2505.21476v3",
+    "bytes": 5012107,
+    "sha256": "ea1425a8aaf4a42b0ff40b82c7713253b9250bb298fc4c2066ccdf64894a98bb",
+    "file": "research/muon.html"
+  },
+  {
+    "key": "desi",
+    "url": "https://arxiv.org/html/2503.14738v3",
+    "bytes": 1170374,
+    "sha256": "9d5bc4eabc91382fe92dedb276974f9efa1417c69c99c44d9c7665134acd975c",
+    "file": "research/desi.html"
+  }
+]

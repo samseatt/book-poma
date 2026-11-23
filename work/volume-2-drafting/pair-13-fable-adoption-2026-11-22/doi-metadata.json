@@ -1,0 +1,1322 @@
+[
+  {
+    "DOI": "10.1002/andp.19053220806",
+    "title": [
+      "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1905,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Annalen der Physik"
+    ],
+    "volume": "322",
+    "issue": "8",
+    "page": "549-560",
+    "article-number": null,
+    "URL": "https://doi.org/10.1002/andp.19053220806",
+    "authors": [
+      "Einstein"
+    ],
+    "key": "einstein"
+  },
+  {
+    "DOI": "10.1119/1.10903",
+    "title": [
+      "Life at low Reynolds number"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1977,
+          1,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "American Journal of Physics"
+    ],
+    "volume": "45",
+    "issue": "1",
+    "page": "3-11",
+    "article-number": null,
+    "URL": "https://doi.org/10.1119/1.10903",
+    "authors": [
+      "Purcell"
+    ],
+    "key": "purcell"
+  },
+  {
+    "DOI": "10.1103/physrev.109.1492",
+    "title": [
+      "Absence of Diffusion in Certain Random Lattices"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1958,
+          3,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "109",
+    "issue": "5",
+    "page": "1492-1505",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrev.109.1492",
+    "authors": [
+      "Anderson"
+    ],
+    "key": "anderson"
+  },
+  {
+    "DOI": "10.2307/1884852",
+    "title": [
+      "A Behavioral Model of Rational Choice"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1955,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "The Quarterly Journal of Economics"
+    ],
+    "volume": "69",
+    "issue": "1",
+    "page": "99",
+    "article-number": null,
+    "URL": "https://doi.org/10.2307/1884852",
+    "authors": [
+      "Simon"
+    ],
+    "key": "simon1955"
+  },
+  {
+    "DOI": "10.1037/h0042769",
+    "title": [
+      "Rational choice and the structure of the environment."
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1956
+        ]
+      ]
+    },
+    "container-title": [
+      "Psychological Review"
+    ],
+    "volume": "63",
+    "issue": "2",
+    "page": "129-138",
+    "article-number": null,
+    "URL": "https://doi.org/10.1037/h0042769",
+    "authors": [
+      "Simon"
+    ],
+    "key": "simon1956"
+  },
+  {
+    "DOI": "10.1126/science.159.3810.56",
+    "title": [
+      "The Matthew Effect in Science"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1968,
+          1,
+          5
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "159",
+    "issue": "3810",
+    "page": "56-63",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.159.3810.56",
+    "authors": [
+      "Merton"
+    ],
+    "key": "merton"
+  },
+  {
+    "DOI": "10.1126/science.1238041",
+    "title": [
+      "Poverty Impedes Cognitive Function"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          8,
+          30
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "341",
+    "issue": "6149",
+    "page": "976-980",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.1238041",
+    "authors": [
+      "Mani",
+      "Mullainathan",
+      "Shafir",
+      "Zhao"
+    ],
+    "key": "scarcity"
+  },
+  {
+    "DOI": "10.24033/asens.476",
+    "title": [
+      "Théorie de la spéculation"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1900
+        ]
+      ]
+    },
+    "container-title": [
+      "Annales scientifiques de l'École normale supérieure"
+    ],
+    "volume": "17",
+    "issue": null,
+    "page": "21-86",
+    "article-number": null,
+    "URL": "https://doi.org/10.24033/asens.476",
+    "authors": [
+      "Bachelier"
+    ],
+    "key": "bachelier"
+  },
+  {
+    "DOI": "10.1119/1.18725",
+    "title": [
+      "Paul Langevin’s 1908 paper “On the Theory of Brownian Motion” [“Sur la théorie du mouvement brownien,” C. R. Acad. Sci. (Paris)\n                    <b>146</b>\n                    , 530–533 (1908)]"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1997,
+          11,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "American Journal of Physics"
+    ],
+    "volume": "65",
+    "issue": "11",
+    "page": "1079-1081",
+    "article-number": null,
+    "URL": "https://doi.org/10.1119/1.18725",
+    "authors": [
+      "Lemons",
+      "Gythiel"
+    ],
+    "key": "langevin-translation"
+  },
+  {
+    "key": "kramers",
+    "DOI": "10.1016/S0031-8914(40)90098-2",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "DOI": "10.1103/physrev.58.716",
+    "title": [
+      "The Connection Between Spin and Statistics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1940,
+          10,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review"
+    ],
+    "volume": "58",
+    "issue": "8",
+    "page": "716-722",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrev.58.716",
+    "authors": [
+      "Pauli"
+    ],
+    "key": "spinstats"
+  },
+  {
+    "DOI": "10.1016/j.physletb.2012.08.020",
+    "title": [
+      "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Physics Letters B"
+    ],
+    "volume": "716",
+    "issue": "1",
+    "page": "1-29",
+    "article-number": null,
+    "URL": "https://doi.org/10.1016/j.physletb.2012.08.020",
+    "authors": [
+      "Aad",
+      "Abajyan",
+      "Abbott",
+      "Abdallah",
+      "Abdel Khalek"
+    ],
+    "key": "atlas"
+  },
+  {
+    "DOI": "10.1016/j.physletb.2012.08.021",
+    "title": [
+      "Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2012,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Physics Letters B"
+    ],
+    "volume": "716",
+    "issue": "1",
+    "page": "30-61",
+    "article-number": null,
+    "URL": "https://doi.org/10.1016/j.physletb.2012.08.021",
+    "authors": [
+      "Chatrchyan",
+      "Khachatryan",
+      "Sirunyan",
+      "Tumasyan",
+      "Adam"
+    ],
+    "key": "cms"
+  },
+  {
+    "DOI": "10.1038/s41586-020-2177-0",
+    "title": [
+      "Constraint on the matter–antimatter symmetry-violating phase in neutrino oscillations"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          4,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "580",
+    "issue": "7803",
+    "page": "339-344",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/s41586-020-2177-0",
+    "authors": [
+      null,
+      "Abe",
+      "Akutsu",
+      "Ali",
+      "Alt"
+    ],
+    "key": "pmns"
+  },
+  {
+    "DOI": "10.1103/physrevlett.119.161101",
+    "title": [
+      "GW170817: Observation of Gravitational Waves from a Binary Neutron Star Inspiral"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          10,
+          16
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "119",
+    "issue": "16",
+    "page": null,
+    "article-number": "161101",
+    "URL": "https://doi.org/10.1103/physrevlett.119.161101",
+    "authors": [
+      "Abbott",
+      "Abbott",
+      "Abbott",
+      "Acernese",
+      "Ackley"
+    ],
+    "key": "kilonova-gw"
+  },
+  {
+    "DOI": "10.1038/nature24453",
+    "title": [
+      "Origin of the heavy elements in binary neutron-star mergers from a gravitational-wave event"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          10,
+          16
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "551",
+    "issue": "7678",
+    "page": "80-84",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/nature24453",
+    "authors": [
+      "Kasen",
+      "Metzger",
+      "Barnes",
+      "Quataert",
+      "Ramirez-Ruiz"
+    ],
+    "key": "kilonova-nuclei"
+  },
+  {
+    "DOI": "10.1038/s41586-019-1676-3",
+    "title": [
+      "Identification of strontium in the merger of two neutron stars"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          10,
+          23
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "574",
+    "issue": "7779",
+    "page": "497-500",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/s41586-019-1676-3",
+    "authors": [
+      "Watson",
+      "Hansen",
+      "Selsing",
+      "Koch",
+      "Malesani"
+    ],
+    "key": "kilonova-sr"
+  },
+  {
+    "DOI": "10.1126/science.117.3046.528",
+    "title": [
+      "A Production of Amino Acids Under Possible Primitive Earth Conditions"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1953,
+          5,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "117",
+    "issue": "3046",
+    "page": "528-529",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.117.3046.528",
+    "authors": [
+      "Miller"
+    ],
+    "key": "miller"
+  },
+  {
+    "DOI": "10.1038/s41550-024-02472-9",
+    "title": [
+      "Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          29
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Astronomy"
+    ],
+    "volume": "9",
+    "issue": "2",
+    "page": "199-210",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/s41550-024-02472-9",
+    "authors": [
+      "Glavin",
+      "Dworkin",
+      "Alexander",
+      "Aponte",
+      "Baczynski"
+    ],
+    "key": "bennu"
+  },
+  {
+    "DOI": "10.1016/j.cell.2005.04.028",
+    "title": [
+      "Retrospective Birth Dating of Cells in Humans"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2005,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Cell"
+    ],
+    "volume": "122",
+    "issue": "1",
+    "page": "133-143",
+    "article-number": null,
+    "URL": "https://doi.org/10.1016/j.cell.2005.04.028",
+    "authors": [
+      "Spalding",
+      "Bhardwaj",
+      "Buchholz",
+      "Druid",
+      "Frisén"
+    ],
+    "key": "turnover"
+  },
+  {
+    "DOI": "10.1038/s41586-020-3010-5",
+    "title": [
+      "Global human-made mass exceeds all living biomass"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          12,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "588",
+    "issue": "7838",
+    "page": "442-444",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/s41586-020-3010-5",
+    "authors": [
+      "Elhacham",
+      "Ben-Uri",
+      "Grozovski",
+      "Bar-On",
+      "Milo"
+    ],
+    "key": "anthropomass"
+  },
+  {
+    "DOI": "10.1002/ejsp.2420010202",
+    "title": [
+      "Social categorization and intergroup behaviour"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1971,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "European Journal of Social Psychology"
+    ],
+    "volume": "1",
+    "issue": "2",
+    "page": "149-178",
+    "article-number": null,
+    "URL": "https://doi.org/10.1002/ejsp.2420010202",
+    "authors": [
+      "Tajfel",
+      "Billig",
+      "Bundy",
+      "Flament"
+    ],
+    "key": "tajfel"
+  },
+  {
+    "DOI": "10.1109/sp.2008.33",
+    "title": [
+      "Robust De-anonymization of Large Sparse Datasets"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2008,
+          5
+        ]
+      ]
+    },
+    "container-title": [
+      "2008 IEEE Symposium on Security and Privacy (sp 2008)"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "111-125",
+    "article-number": null,
+    "URL": "https://doi.org/10.1109/sp.2008.33",
+    "authors": [
+      "Narayanan",
+      "Shmatikov"
+    ],
+    "key": "netflix"
+  },
+  {
+    "DOI": "10.1103/physrevd.14.870",
+    "title": [
+      "Notes on black-hole evaporation"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1976,
+          8,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review D"
+    ],
+    "volume": "14",
+    "issue": "4",
+    "page": "870-892",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrevd.14.870",
+    "authors": [
+      "Unruh"
+    ],
+    "key": "unruh"
+  },
+  {
+    "DOI": "10.1103/revmodphys.75.715",
+    "title": [
+      "Decoherence, einselection, and the quantum origins of the classical"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2003,
+          5,
+          22
+        ]
+      ]
+    },
+    "container-title": [
+      "Reviews of Modern Physics"
+    ],
+    "volume": "75",
+    "issue": "3",
+    "page": "715-775",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/revmodphys.75.715",
+    "authors": [
+      "Zurek"
+    ],
+    "key": "pointer"
+  },
+  {
+    "DOI": "10.1007/s10714-010-1034-0",
+    "title": [
+      "Building up spacetime with quantum entanglement"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2010,
+          6,
+          19
+        ]
+      ]
+    },
+    "container-title": [
+      "General Relativity and Gravitation"
+    ],
+    "volume": "42",
+    "issue": "10",
+    "page": "2323-2329",
+    "article-number": null,
+    "URL": "https://doi.org/10.1007/s10714-010-1034-0",
+    "authors": [
+      "Van Raamsdonk"
+    ],
+    "key": "vanraamsdonk"
+  },
+  {
+    "DOI": "10.1126/science.aaz5601",
+    "title": [
+      "Fractional statistics in anyon collisions"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          4,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "368",
+    "issue": "6487",
+    "page": "173-177",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.aaz5601",
+    "authors": [
+      "Bartolomei",
+      "Kumar",
+      "Bisognin",
+      "Marguerite",
+      "Berroir"
+    ],
+    "key": "anyons-collisions"
+  },
+  {
+    "DOI": "10.1038/s41567-020-1019-1",
+    "title": [
+      "Direct observation of anyonic braiding statistics"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature Physics"
+    ],
+    "volume": "16",
+    "issue": "9",
+    "page": "931-936",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/s41567-020-1019-1",
+    "authors": [
+      "Nakamura",
+      "Liang",
+      "Gardner",
+      "Manfra"
+    ],
+    "key": "anyons-braid"
+  },
+  {
+    "DOI": "10.1038/38241",
+    "title": [
+      "Direct observation of a fractional charge"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1997,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "389",
+    "issue": "6647",
+    "page": "162-164",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/38241",
+    "authors": [
+      "de-Picciotto",
+      "Reznikov",
+      "Heiblum",
+      "Umansky",
+      "Bunin"
+    ],
+    "key": "fractional-charge"
+  },
+  {
+    "DOI": "10.1038/s41586-023-05954-4",
+    "title": [
+      "Non-Abelian braiding of graph vertices in a superconducting processor"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          5,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "Nature"
+    ],
+    "volume": "618",
+    "issue": "7964",
+    "page": "264-269",
+    "article-number": null,
+    "URL": "https://doi.org/10.1038/s41586-023-05954-4",
+    "authors": [
+      null,
+      "Andersen",
+      "Lensky",
+      "Kechedzhi",
+      "Drozdov"
+    ],
+    "key": "graph-braid"
+  },
+  {
+    "DOI": "10.2307/1968551",
+    "title": [
+      "On Unitary Representations of the Inhomogeneous Lorentz Group"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1939,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "The Annals of Mathematics"
+    ],
+    "volume": "40",
+    "issue": "1",
+    "page": "149",
+    "article-number": null,
+    "URL": "https://doi.org/10.2307/1968551",
+    "authors": [
+      "Wigner"
+    ],
+    "key": "wigner"
+  },
+  {
+    "DOI": "10.1103/physrevlett.115.072001",
+    "title": [
+      "Observation of\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:mi>J</mml:mi>\n                        <mml:mo stretchy=\"false\">/</mml:mo>\n                        <mml:mi>ψ</mml:mi>\n                        <mml:mi>p</mml:mi>\n                      </mml:mrow>\n                    </mml:math>\n                    Resonances Consistent with Pentaquark States in\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:msubsup>\n                          <mml:mrow>\n                            <mml:mi mathvariant=\"normal\">Λ</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mi>b</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mn>0</mml:mn>\n                          </mml:mrow>\n                        </mml:msubsup>\n                        <mml:mo stretchy=\"false\">→</mml:mo>\n                        <mml:mi>J</mml:mi>\n                        <mml:mo stretchy=\"false\">/</mml:mo>\n                        <mml:mi>ψ</mml:mi>\n                        <mml:msup>\n                          <mml:mrow>\n                            <mml:mi>K</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mo>−</mml:mo>\n                          </mml:mrow>\n                        </mml:msup>\n                        <mml:mi>p</mml:mi>\n                      </mml:mrow>\n                    </mml:math>\n                    Decays"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2015,
+          8,
+          12
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "115",
+    "issue": "7",
+    "page": null,
+    "article-number": "072001",
+    "URL": "https://doi.org/10.1103/physrevlett.115.072001",
+    "authors": [
+      "Aaij",
+      "Adeva",
+      "Adinolfi",
+      "Affolder",
+      "Ajaltouni"
+    ],
+    "key": "exotics"
+  },
+  {
+    "DOI": "10.1103/physrevlett.130.071801",
+    "title": [
+      "Measurement of the Electron Magnetic Moment"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          2,
+          13
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "130",
+    "issue": "7",
+    "page": null,
+    "article-number": "071801",
+    "URL": "https://doi.org/10.1103/physrevlett.130.071801",
+    "authors": [
+      "Fan",
+      "Myers",
+      "Sukra",
+      "Gabrielse"
+    ],
+    "key": "gfactor"
+  },
+  {
+    "DOI": "10.1007/bf02961314",
+    "title": [
+      "Teoria simmetrica dell’elettrone e del positrone"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1937,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "Il Nuovo Cimento"
+    ],
+    "volume": "14",
+    "issue": "4",
+    "page": "171-184",
+    "article-number": null,
+    "URL": "https://doi.org/10.1007/bf02961314",
+    "authors": [
+      "Majorana"
+    ],
+    "key": "majorana"
+  },
+  {
+    "DOI": "10.1126/science.adq9592",
+    "title": [
+      "Direct neutrino-mass measurement based on 259 days of KATRIN data"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          11
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "388",
+    "issue": "6743",
+    "page": "180-185",
+    "article-number": null,
+    "URL": "https://doi.org/10.1126/science.adq9592",
+    "authors": [
+      null,
+      "Aker",
+      "Batzler",
+      "Beglarian",
+      "Behrens"
+    ],
+    "key": "katrin"
+  },
+  {
+    "DOI": "10.1103/physrevlett.50.1395",
+    "title": [
+      "Anomalous Quantum Hall Effect: An Incompressible Quantum Fluid with Fractionally Charged Excitations"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1983,
+          5,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "50",
+    "issue": "18",
+    "page": "1395-1398",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrevlett.50.1395",
+    "authors": [
+      "Laughlin"
+    ],
+    "key": "quasi"
+  },
+  {
+    "DOI": "10.1086/150317",
+    "title": [
+      "Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1970,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "The Astrophysical Journal"
+    ],
+    "volume": "159",
+    "issue": null,
+    "page": "379",
+    "article-number": null,
+    "URL": "https://doi.org/10.1086/150317",
+    "authors": [
+      "Rubin",
+      "Ford"
+    ],
+    "key": "rubin"
+  },
+  {
+    "DOI": "10.1086/508162",
+    "title": [
+      "A Direct Empirical Proof of the Existence of Dark Matter"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2006,
+          8,
+          30
+        ]
+      ]
+    },
+    "container-title": [
+      "The Astrophysical Journal"
+    ],
+    "volume": "648",
+    "issue": "2",
+    "page": "L109-L113",
+    "article-number": null,
+    "URL": "https://doi.org/10.1086/508162",
+    "authors": [
+      "Clowe",
+      "Bradač",
+      "Gonzalez",
+      "Markevitch",
+      "Randall"
+    ],
+    "key": "bullet"
+  },
+  {
+    "DOI": "10.1051/0004-6361/201833910",
+    "title": [
+      "<i>Planck</i>\n                    2018 results"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Astronomy &amp; Astrophysics"
+    ],
+    "volume": "641",
+    "issue": null,
+    "page": "A6",
+    "article-number": null,
+    "URL": "https://doi.org/10.1051/0004-6361/201833910",
+    "authors": [
+      null,
+      "Aghanim",
+      "Akrami",
+      "Ashdown",
+      "Aumont"
+    ],
+    "key": "planck"
+  },
+  {
+    "DOI": "10.1103/physrevlett.133.191002",
+    "title": [
+      "First Indication of Solar\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:mmultiscripts>\n                          <mml:mrow>\n                            <mml:mi mathvariant=\"normal\">B</mml:mi>\n                          </mml:mrow>\n                          <mml:mprescripts/>\n                          <mml:none/>\n                          <mml:mrow>\n                            <mml:mn>8</mml:mn>\n                          </mml:mrow>\n                        </mml:mmultiscripts>\n                      </mml:mrow>\n                    </mml:math>\n                    Neutrinos via Coherent Elastic Neutrino-Nucleus Scattering with XENONnT"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "133",
+    "issue": "19",
+    "page": null,
+    "article-number": "191002",
+    "URL": "https://doi.org/10.1103/physrevlett.133.191002",
+    "authors": [
+      "Aprile",
+      "Aalbers",
+      "Abe",
+      "Ahmed Maouloud",
+      "Althueser"
+    ],
+    "key": "xenon"
+  },
+  {
+    "DOI": "10.1103/physrevlett.133.191001",
+    "title": [
+      "First Indication of Solar\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:mmultiscripts>\n                          <mml:mrow>\n                            <mml:mi mathvariant=\"normal\">B</mml:mi>\n                          </mml:mrow>\n                          <mml:mprescripts/>\n                          <mml:none/>\n                          <mml:mrow>\n                            <mml:mn>8</mml:mn>\n                          </mml:mrow>\n                        </mml:mmultiscripts>\n                      </mml:mrow>\n                    </mml:math>\n                    Neutrinos through Coherent Elastic Neutrino-Nucleus Scattering in PandaX-4T"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "133",
+    "issue": "19",
+    "page": null,
+    "article-number": "191001",
+    "URL": "https://doi.org/10.1103/physrevlett.133.191001",
+    "authors": [
+      "Bo",
+      "Chen",
+      "Chen",
+      "Chen",
+      "Cheng"
+    ],
+    "key": "pandax"
+  },
+  {
+    "DOI": "10.1103/physrevlett.38.1440",
+    "title": [
+      "<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mi>CP</mml:mi>\n                    </mml:math>\n                    Conservation in the Presence of Pseudoparticles"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1977,
+          6,
+          20
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "38",
+    "issue": "25",
+    "page": "1440-1443",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/physrevlett.38.1440",
+    "authors": [
+      "Peccei",
+      "Quinn"
+    ],
+    "key": "axion"
+  },
+  {
+    "DOI": "10.1086/161130",
+    "title": [
+      "A modification of the Newtonian dynamics as a possible alternative to the hidden mass hypothesis"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1983,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "The Astrophysical Journal"
+    ],
+    "volume": "270",
+    "issue": null,
+    "page": "365",
+    "article-number": null,
+    "URL": "https://doi.org/10.1086/161130",
+    "authors": [
+      "Milgrom"
+    ],
+    "key": "mond"
+  },
+  {
+    "DOI": "10.1103/physrevlett.117.201101",
+    "title": [
+      "Radial Acceleration Relation in Rotationally Supported Galaxies"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          11,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "117",
+    "issue": "20",
+    "page": null,
+    "article-number": "201101",
+    "URL": "https://doi.org/10.1103/physrevlett.117.201101",
+    "authors": [
+      "McGaugh",
+      "Lelli",
+      "Schombert"
+    ],
+    "key": "rar"
+  },
+  {
+    "DOI": "10.21468/scipostphys.2.3.016",
+    "title": [
+      "Emergent Gravity and the Dark Universe"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          5,
+          16
+        ]
+      ]
+    },
+    "container-title": [
+      "SciPost Physics"
+    ],
+    "volume": "2",
+    "issue": "3",
+    "page": null,
+    "article-number": "016",
+    "URL": "https://doi.org/10.21468/scipostphys.2.3.016",
+    "authors": [
+      "Verlinde"
+    ],
+    "key": "verlinde"
+  },
+  {
+    "DOI": "10.1103/revmodphys.61.1",
+    "title": [
+      "The cosmological constant problem"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          1989,
+          1,
+          1
+        ]
+      ]
+    },
+    "container-title": [
+      "Reviews of Modern Physics"
+    ],
+    "volume": "61",
+    "issue": "1",
+    "page": "1-23",
+    "article-number": null,
+    "URL": "https://doi.org/10.1103/revmodphys.61.1",
+    "authors": [
+      "Weinberg"
+    ],
+    "key": "weinberg"
+  },
+  {
+    "DOI": "10.1103/physrevlett.112.091304",
+    "title": [
+      "Sequestering the Standard Model Vacuum Energy"
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          3,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "volume": "112",
+    "issue": "9",
+    "page": null,
+    "article-number": "091304",
+    "URL": "https://doi.org/10.1103/physrevlett.112.091304",
+    "authors": [
+      "Kaloper",
+      "Padilla"
+    ],
+    "key": "kaloper"
+  }
+]
