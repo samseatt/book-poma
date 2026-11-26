@@ -6,7 +6,7 @@
 
 ## Give Claude
 
-Attach [CLAUDE_BRIEF.md](CLAUDE_BRIEF.md) and the [reviewed Fable base](inputs/fable-chapter-16.md). The brief is self-contained: it supplies the motivation, recovery wording, local repairs, current scene constraints, source links and the four figure specifications. The source's root-Claude counterpart is older/different; do not substitute it.
+Attach [CLAUDE_BRIEF.md](CLAUDE_BRIEF.md) and the [reviewed Chapter 16 base](inputs/fable-chapter-16.md). The brief is self-contained: it supplies the motivation, recovery wording, local repairs, current scene constraints, source links and the four figure specifications. It now addresses Claude as the continuing drafter and omits the resolved version-comparison discussion. The original intake comparison below remains an archival record, not a new task for Claude.
 
 ## Review performed
 
