@@ -1,0 +1,44 @@
+{
+  "logistic": {
+    "inflection_time": 4.864775372638283,
+    "N_at_inflection": 0.5,
+    "r": 0.8,
+    "N0_over_K": 0.02
+  },
+  "logistic_map": {
+    "observed_periods": {
+      "3.2": 2,
+      "3.5": 4,
+      "3.83": 3
+    },
+    "parameter_samples": 1401,
+    "transient": 2500,
+    "retained_per_sample": 160,
+    "rendered_unique_points": 55559
+  },
+  "full": {
+    "R0": 2.9999999999999996,
+    "initial_effective_R": 2.9969999999999994,
+    "peak_I": 0.30079336338074963,
+    "analytic_peak_I": 0.30079607055515784,
+    "final_I": 2.9620403746662e-05,
+    "max_mass_error": 1.3322676295501878e-15
+  },
+  "below": {
+    "R0": 0.8999999999999999,
+    "initial_effective_R": 0.8990999999999999,
+    "peak_I": 0.001,
+    "analytic_peak_I": 0.001,
+    "final_I": 5.370062465416383e-07,
+    "max_mass_error": 3.774758283725532e-15
+  },
+  "above": {
+    "R0": 1.2,
+    "initial_effective_R": 1.1987999999999999,
+    "peak_I": 0.015565784665174193,
+    "analytic_peak_I": 0.015565786283024158,
+    "final_I": 7.070736313125429e-06,
+    "max_mass_error": 3.9968028886505635e-15
+  },
+  "sir_step_halving_error": 9.94872850768047e-10
+}

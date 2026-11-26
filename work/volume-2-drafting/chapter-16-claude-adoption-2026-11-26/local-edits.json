@@ -1,0 +1,230 @@
+[
+  {
+    "kind": "B",
+    "before": "as a parameter changes, the set of stable states itself changes.",
+    "after": "as a parameter changes, the qualitative pattern of possible motion changes.",
+    "reason": "Bifurcations include changes in periodic motion, not only sets of stable fixed states."
+  },
+  {
+    "kind": "B",
+    "before": "the diverging paths stay on the same attractor",
+    "after": "the diverging paths can stay on the same attractor",
+    "reason": "Do not generalize a within-attractor illustration to every chaotic system."
+  },
+  {
+    "kind": "B",
+    "before": "a discrete version of the logistic equation",
+    "after": "a discrete-time cousin of the logistic equation",
+    "reason": "The logistic map is not the exact time-sampled solution of the continuous logistic equation."
+  },
+  {
+    "kind": "B",
+    "before": "Chaos lives in a few variables amplifying tiny differences; criticality lives in many interacting parts, poised so that a disturbance can spread across all of them.",
+    "after": "The chaos illustrated by that little equation needs only a few variables amplifying tiny differences; the sandpile needs many interacting parts, poised so that a disturbance can spread across all of them.",
+    "reason": "Distinguish these examples without falsely excluding high-dimensional chaos."
+  },
+  {
+    "kind": "B",
+    "before": "That doesn't prove any particular tail; it explains why big events are far likelier than a bell curve would suggest.",
+    "after": "That doesn't prove any particular tail; it shows how big events can become far likelier than a bell curve would suggest.",
+    "reason": "Mechanisms can produce heavy tails; their presence does not establish a particular distribution."
+  },
+  {
+    "kind": "B",
+    "before": "when a reinforcing loop meets a slow balancing loop, a threshold, a fat tail and tight coupling at once.",
+    "after": "when amplification outruns correction, often helped along by thresholds, heavy tails or tight coupling.",
+    "reason": "The diagnostic type does not require all four features simultaneously."
+  },
+  {
+    "kind": "B",
+    "before": "My father's last years were full of them.",
+    "after": "My father's last years brought those pathways painfully close. Here are the loops that need examining; how much each drove his decline is still an open question.",
+    "reason": "One economical frame for the possible patient loops, consistent with the deferred case study; preserves emotion without stacked hedges."
+  },
+  {
+    "kind": "B",
+    "before": "The backup congested his gut, and a congested gut slows the absorption of an oral diuretic, so that the drug spends less time above the level where it works; less effect meant more fluid, more fluid meant more congestion, and more congestion meant a weaker effect still.",
+    "after": "The backup congested his gut. Congestion can slow an oral diuretic's absorption enough to shorten its time above the effective threshold: less effect permits more fluid, more fluid means more congestion, and more congestion weakens the effect still.[^v2-c16-diuretic]",
+    "reason": "Absorption-rate limitation is conditional and not a measured causal sequence in this patient. Retain the full loop as physiology."
+  },
+  {
+    "kind": "A",
+    "before": "The third loop, which I traced through his records, was built by his caretakers.",
+    "after": "The third loop runs through the care itself.",
+    "reason": "The planned full records reconstruction has not been completed; do not invent completed evidence."
+  },
+  {
+    "kind": "B",
+    "before": "the regimen spilled calories in his urine; calories not replaced feed wasting; wasted muscle takes up less glucose; and the higher numbers then seemed to confirm the label.",
+    "after": "the drug sends glucose out in urine; calories not replaced feed wasting; wasted muscle leaves less tissue to take up glucose; and higher numbers can then seem to confirm the label.[^v2-c16-sglt2]",
+    "reason": "State the conditional pathway rather than unmeasured urinary loss/muscle-mediated causation. Source note includes the opposing glucose-lowering action."
+  },
+  {
+    "kind": "B",
+    "before": "big buffers make systems stable but slow and expensive, which is why efficiency-minded institutions keep shaving them, and why Chapter 13's low-slack lives and Chapter 12's metastable civilizations look calm until the first real shock.",
+    "after": "big buffers can steady systems but slow their responses and cost money, which is why efficiency-minded institutions keep shaving them, and why Chapter 13's low-slack lives and Chapter 12's metastable civilizations look calm until the first real shock.[^v2-c16-meadows]",
+    "reason": "Buffers offer capacity and time, not a universal stability guarantee; add the primary Meadows essay."
+  },
+  {
+    "kind": "B",
+    "before": "a flaming tip is usually a system that has the first without the second.",
+    "after": "a flaming tip can be a system that has the first without the second.",
+    "reason": "Do not imply that most systems in this diagnostic category sense perfectly."
+  },
+  {
+    "kind": "B",
+    "before": "the way every new branch of a well-run electrical grid comes with its own breakers rather than a phone number for the power station.",
+    "after": "the way new branches of a well-run electrical grid come with local protection rather than a phone number for the power station.",
+    "reason": "Protection can use fuses, relays and breakers; retain the joke and distributed-correction analogy."
+  },
+  {
+    "kind": "B",
+    "before": "Every expansion of the capability leaves that outside governor",
+    "after": "An expansion of the capability can leave that outside governor",
+    "reason": "Avoid claiming that external governance necessarily falls behind every expansion."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-dorner]: Dietrich Dörner, *The Logic of Failure* (1996), chapter on time and exponential development.",
+    "after": "[^v2-c16-dorner]: Dietrich Dörner, *The Logic of Failure: Recognizing and Avoiding Error in Complex Situations*, translated by Rita and Robert Kimber (1996), chapter 5, \"Time Sequences,\" especially pp. 112–114 on underestimated exponential growth. The remark about systems not pausing between meetings is the narrator's, not a quotation from Dörner.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-sterman]: Linda Booth Sweeney and John D. Sterman, \"Bathtub dynamics: initial results of a systems thinking inventory\" (2000), *System Dynamics Review* 16: 249–286; John D. Sterman and Linda Booth Sweeney, \"Understanding public complacency about climate change\" (2007), *Climatic Change* 80: 213–238.",
+    "after": "[^v2-c16-sterman]: Linda Booth Sweeney and John D. Sterman, [\"Bathtub dynamics: initial results of a systems thinking inventory\"](https://web.mit.edu/jsterman/www/Bathtub%20Dynamics.pdf) (2000), *System Dynamics Review* 16: 249–286; John D. Sterman and Linda Booth Sweeney, [\"Understanding public complacency about climate change: Adults' mental models of climate change violate conservation of matter\"](https://web.mit.edu/jsterman/www/Understanding_public.html) (2007), *Climatic Change* 80: 213–238.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-beergame]: On the \"beer game\": John D. Sterman, \"Modeling Managerial Behavior: Misperceptions of Feedback in a Dynamic Decision Making Experiment\" (1989), *Management Science* 35: 321–339; *Business Dynamics* (2000).",
+    "after": "[^v2-c16-beergame]: John D. Sterman, [\"Modeling Managerial Behavior: Misperceptions of Feedback in a Dynamic Decision Making Experiment\"](https://doi.org/10.1287/mnsc.35.3.321) (1989), *Management Science* 35: 321–339; *Business Dynamics* (2000). The ordering experiments expose underweighting of the supply line, as well as the effect of delay.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-homeostenosis]: A term of geriatric medicine for the age-related narrowing of physiological reserve. <!-- CODEX: the earlier attribution to Cannon is removed as unsupported; add a first-use citation only if one is confirmed. -->",
+    "after": "[^v2-c16-homeostenosis]: The age-related narrowing of physiological reserve. See Alan A. Cohen et al., [\"Homeostatic dysregulation proceeds in parallel in multiple physiological systems\"](https://doi.org/10.1111/acel.12402) (2015), *Aging Cell* 14: 734–744, for the concept and a multisystem investigation. <!-- CODEX: the earlier attribution to Cannon is removed as unsupported; add a first-use citation only if one is confirmed. -->",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-hallmarks]: Carlos López-Otín et al., \"Hallmarks of aging: An expanding universe\" (2023), *Cell* 186: 243–278.",
+    "after": "[^v2-c16-hallmarks]: Carlos López-Otín et al., [\"Hallmarks of aging: An expanding universe\"](https://doi.org/10.1016/j.cell.2022.11.001) (2023), *Cell* 186: 243–278.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-frailty]: Linda P. Fried et al., \"Frailty in Older Adults: Evidence for a Phenotype\" (2001), *Journal of Gerontology: Medical Sciences* 56A: M146–M156; on dysregulation across several physiological systems, Linda P. Fried et al., \"Nonlinear multisystem physiological dysregulation associated with frailty in older women\" (2009), *Journals of Gerontology A* 64: 1049–1057. These support the general spiral, not the specific loops in one patient.",
+    "after": "[^v2-c16-frailty]: Linda P. Fried et al., [\"Frailty in Older Adults: Evidence for a Phenotype\"](https://doi.org/10.1093/gerona/56.3.M146) (2001), *Journals of Gerontology A* 56: M146–M156; [\"Nonlinear multisystem physiological dysregulation associated with frailty in older women: Implications for etiology and treatment\"](https://doi.org/10.1093/gerona/glp076) (2009), *Journals of Gerontology A* 64: 1049–1057. These support the general spiral and multisystem association, not the specific causal loops in one patient.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-sir]: The model assumes a closed, well-mixed population with constant rates. W. O. Kermack and A. G. McKendrick, \"A contribution to the mathematical theory of epidemics\" (1927), *Proceedings of the Royal Society A* 115: 700–721.",
+    "after": "[^v2-c16-sir]: The model assumes a closed, well-mixed population, constant rates and no return from R to S. W. O. Kermack and A. G. McKendrick, [\"A contribution to the mathematical theory of epidemics\"](https://doi.org/10.1098/rspa.1927.0118) (1927), *Proceedings of the Royal Society A* 115: 700–721. Here $R_0=\\beta/\\gamma$ and $R_e=R_0 S/N$; the latter sets the instantaneous sign of $dI/dt$. These relations are properties of this model, not a complete description of every epidemic.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-arkhipov]: See Svetlana V. Savranskaya, \"New Sources on the Role of Soviet Submarines in the Cuban Missile Crisis\" (2005), *Journal of Strategic Studies* 28: 233–259.",
+    "after": "[^v2-c16-arkhipov]: Svetlana V. Savranskaya, \"New Sources on the Role of Soviet Submarines in the Cuban Missile Crisis\" (2005), *Journal of Strategic Studies* 28: 233–259; the National Security Archive's [document collection and Arkhipov's 1997 recollection](https://nsarchive.gwu.edu/briefing-book/russia-programs/2022-10-03/soviet-submarines-nuclear-torpedoes-cuban-missile-crisis). The episode was on 27 October 1962. The records support a dangerous misreading and Arkhipov's intervention; they do not warrant every familiar detail of a formal three-person veto story.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-petrov]: The incident occurred on 26 September 1983; see, e.g., David Hoffman, *The Dead Hand* (2009).",
+    "after": "[^v2-c16-petrov]: The incident occurred on 26 September 1983. Geoffrey Forden, Pavel Podvig and Theodore A. Postol, [\"False alarm, nuclear danger\"](https://www.armscontrol.ru/start/publications/petrov.htm) (2000), *IEEE Spectrum* 37(3): 31–39, examines the satellite geometry and Petrov's judgment; see also David Hoffman, *The Dead Hand* (2009). Petrov validated warning information; he did not personally hold the launch decision.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-carroll]: Lewis Carroll, *Alice's Adventures in Wonderland* (1865), chapters I and II (the bottle, the cake, the key and the fan).",
+    "after": "[^v2-c16-carroll]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/ebooks/11) (1865), chapters I–II: the bottle, cake, key and fan. She waits and checks; the fan's shrinking effect is discovered rather than deliberately chosen. The grid analogy and the proposed experiment belong to this book.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-adaptive]: On adaptive and robust control, Karl J. Åström and Richard M. Murray, *Feedback Systems* (2008; second edition 2021); on keeping a system within the states from which it can still be steered, Jean-Pierre Aubin, *Viability Theory* (1991); on interruptibility, the works in the off-switch note below. (AI-added; Codex to confirm the most apt passages.)",
+    "after": "[^v2-c16-adaptive]: For the control foundations, Karl J. Åström and Richard M. Murray, [*Feedback Systems*](https://authors.library.caltech.edu/records/yzs24-xsx88) (2008; second edition 2021), especially the treatment of reachability, observability and robust performance; Jean-Pierre Aubin, *Viability Theory* (1991), on trajectories that can remain within constraints; and the interruptibility papers below. These are footholds, not evidence that correction will reproduce and renew itself under open-ended growth.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-weather]: Fuqing Zhang et al., \"What Is the Predictability Limit of Midlatitude Weather?\" (2019), *Journal of the Atmospheric Sciences* 76: 1077–1091; and the 2022 study in the same journal on practical versus intrinsic predictability cited in Codex's brief. (AI-added, from memory; to be verified.)",
+    "after": "[^v2-c16-weather]: Fuqing Zhang et al., [\"What Is the Predictability Limit of Midlatitude Weather?\"](https://doi.org/10.1175/JAS-D-18-0269.1) (2019), *Journal of the Atmospheric Sciences* 76: 1077–1091. Their experiments distinguish roughly ten days of practical skill from about fifteen days under much smaller initial uncertainty. The horizon depends on scale, variable, flow and the definition of skill; it is not a cutoff for seasonal or climatic statistics.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-cannon]: The term was coined by Walter B. Cannon in the 1920s. Walter B. Cannon, \"Organization for physiological homeostasis\" (1929), *Physiological Reviews* 9: 399–431; *The Wisdom of the Body* (1932).",
+    "after": "[^v2-c16-cannon]: Walter B. Cannon, [\"Organization for physiological homeostasis\"](https://doi.org/10.1152/physrev.1929.9.3.399) (1929), *Physiological Reviews* 9: 399–431; *The Wisdom of the Body* (1932). Cannon introduced the term in the 1920s.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-verhulst]: Pierre-François Verhulst, \"Notice sur la loi que la population suit dans son accroissement\" (1838), *Correspondance mathématique et physique* 10: 113–121.",
+    "after": "[^v2-c16-verhulst]: Pierre-François Verhulst, \"Notice sur la loi que la population suit dans son accroissement\" (1838), *Correspondance mathématique et physique* 10: 113–121. In the fixed-K model, the slope of net growth with respect to N changes sign at K/2. That is the sense of \"loop dominance\" used here; the opposing terms rN and rN²/K become equal only at K.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-lorenz]: Edward N. Lorenz, \"Deterministic Nonperiodic Flow\" (1963), *Journal of the Atmospheric Sciences* 20: 130–141; James Gleick, *Chaos* (1987).",
+    "after": "[^v2-c16-lorenz]: Edward N. Lorenz, [\"Deterministic Nonperiodic Flow\"](https://doi.org/10.1175/1520-0469(1963)020%3C0130:DNF%3E2.0.CO;2) (1963), *Journal of the Atmospheric Sciences* 20: 130–141; *The Essence of Chaos* (1993), chapter 4, for his retrospective account of the 1961 restart; James Gleick, *Chaos* (1987). Exponential separation describes an initial regime before errors saturate; the attractor statistics need not lose all predictability.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-may]: The biologist Robert May: Robert M. May, \"Simple mathematical models with very complicated dynamics\" (1976), *Nature* 261: 459–467.",
+    "after": "[^v2-c16-may]: Robert M. May, [\"Simple mathematical models with very complicated dynamics\"](https://doi.org/10.1038/261459a0) (1976), *Nature* 261: 459–467. Periodic windows persist inside the chaotic parameter range; the map is a discrete population model, not the exact sampled solution of the continuous logistic differential equation.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-feigenbaum]: Mitchell J. Feigenbaum, \"Quantitative universality for a class of nonlinear transformations\" (1978), *Journal of Statistical Physics* 19: 25–52.",
+    "after": "[^v2-c16-feigenbaum]: Mitchell J. Feigenbaum, [\"Quantitative universality for a class of nonlinear transformations\"](https://doi.org/10.1007/BF01020332) (1978), *Journal of Statistical Physics* 19: 25–52. The limiting ratio of successive parameter intervals is about 4.6692 for the quadratic-maximum period-doubling universality class, not for every route to chaos. Period doubling in a physical apparatus does not by itself demonstrate this limiting ratio.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-bak]: Per Bak, Chao Tang and Kurt Wiesenfeld, \"Self-organized criticality: An explanation of the 1/f noise\" (1987), *Physical Review Letters* 59: 381–384; Per Bak, *How Nature Works* (1996).",
+    "after": "[^v2-c16-bak]: Per Bak, Chao Tang and Kurt Wiesenfeld, [\"Self-organized criticality: An explanation of the 1/f noise\"](https://doi.org/10.1103/PhysRevLett.59.381) (1987), *Physical Review Letters* 59: 381–384; Per Bak, *How Nature Works* (1996). The sandpile is an idealized, slowly driven threshold model with dissipation at its boundary; finite size cuts off the scaling range. Its success is not a demonstration that every real cascade has this mechanism or a power-law distribution.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-hofstadter]: Douglas R. Hofstadter, *I Am a Strange Loop* (2007), chapter 3, on the imagined \"careenium\"; also *Gödel, Escher, Bach* (1979).",
+    "after": "[^v2-c16-hofstadter]: Douglas R. Hofstadter, *I Am a Strange Loop* (2007), chapter 3, on the imagined \"careenium\"; also *Gödel, Escher, Bach* (1979). The [earlier careenium dialogue](https://jsomers.net/careenium.pdf) makes the clustering mechanism explicit. It is a thought experiment about levels of description, not a laboratory model of consciousness.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-flashcrash]: U.S. Commodity Futures Trading Commission and Securities and Exchange Commission, *Findings Regarding the Market Events of May 6, 2010* (2010), on the large automated sell program, high-frequency trading and the withdrawal of liquidity.",
+    "after": "[^v2-c16-flashcrash]: U.S. Commodity Futures Trading Commission and Securities and Exchange Commission staff, [*Findings Regarding the Market Events of May 6, 2010*](https://www.sec.gov/files/marketevents-report.pdf) (30 September 2010), executive summary and sections I–II, on the automated sell program, high-frequency trading and withdrawal of liquidity. This is a coupled mechanism, not a claim that automation alone caused the crash.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-offswitch]: Laurent Orseau and Stuart Armstrong, \"Safely Interruptible Agents\" (2016), UAI; Dylan Hadfield-Menell et al., \"The Off-Switch Game\" (2017), IJCAI; Nate Soares et al., \"Corrigibility\" (2015), AAAI Workshop on AI and Ethics.",
+    "after": "[^v2-c16-offswitch]: Laurent Orseau and Stuart Armstrong, [\"Safely Interruptible Agents\"](https://intelligence.org/files/Interruptibility.pdf) (2016), UAI; Dylan Hadfield-Menell et al., [\"The Off-Switch Game\"](https://arxiv.org/abs/1611.08219) (2017), IJCAI; Nate Soares et al., [\"Corrigibility\"](https://intelligence.org/files/Corrigibility.pdf) (2015), AAAI Workshop on AI and Ethics. Safe interruptibility concerns learning under defined interventions; the off-switch incentive also depends on assumptions about the human and the agent's uncertainty.",
+    "reason": "Verify source details, add direct evidence links and place technical conditions in the note."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-c16-einstein]: Albert Einstein, telegram for the Emergency Committee of Atomic Scientists, May 1946; the archival wording reads \"and we thus drift.\" Exact date and page to be checked against the digitized correspondence before print.",
+    "after": "[^v2-c16-einstein]: Albert Einstein, fundraising telegram for the Emergency Committee of Atomic Scientists, May 1946. The [Minnesota Historical Society archival scan](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/00355/pdfa/00355-00178.pdf#page=132), PDF page 132, preserves the wording \"and we thus drift.\" The telegram is signed by Einstein; its dateline ends in \"22.\" Capitalization and punctuation are normalized here.",
+    "reason": "Epigraph checked visually against signed archival telegram; exact page supplied, no unverified conventional May 24 date imposed."
+  },
+  {
+    "kind": "B",
+    "before": "And the doublings arrive in a ratio that converges to the same number, about 4.669, not only in this equation but across a whole family of systems that double their way into chaos, dripping faucets, heated fluids and electronic circuits among them: Chapter 12's universality, appearing in time rather than in space.",
+    "after": "And the doublings arrive in a ratio that converges to the same number, about 4.669, not only in this equation but across a whole family of systems that double their way into chaos: Chapter 12's universality, appearing in time rather than in space. Heated fluids and electronic circuits have yielded experimental estimates of that ratio. Even a dripping faucet can double its rhythm on the way to chaos.",
+    "reason": "Separate measured universal scaling in convection/circuits from observing period doubling in a faucet; preserve all three concrete examples."
+  },
+  {
+    "kind": "B",
+    "before": "[^v2-c16-feigenbaum]: Mitchell J. Feigenbaum, [\"Quantitative universality for a class of nonlinear transformations\"](https://doi.org/10.1007/BF01020332) (1978), *Journal of Statistical Physics* 19: 25–52. The limiting ratio of successive parameter intervals is about 4.6692 for the quadratic-maximum period-doubling universality class, not for every route to chaos. Period doubling in a physical apparatus does not by itself demonstrate this limiting ratio.",
+    "after": "[^v2-c16-feigenbaum]: Mitchell J. Feigenbaum, [\"Quantitative universality for a class of nonlinear transformations\"](https://doi.org/10.1007/BF01020332) (1978), *Journal of Statistical Physics* 19: 25–52. The limiting ratio of successive parameter intervals is about 4.6692 for the quadratic-maximum period-doubling universality class, not for every route to chaos. Period doubling in a physical apparatus does not by itself demonstrate this limiting ratio. See Paul S. Linsay, [\"Period Doubling and Chaotic Behavior in a Driven Anharmonic Oscillator\"](https://doi.org/10.1103/PhysRevLett.47.1349) (1981), *Physical Review Letters* 47: 1349–1352; A. Libchaber, C. Laroche and S. Fauve, \"Period doubling cascade in mercury, a quantitative measurement\" (1982), *Journal de Physique Lettres* 43: L211–L216; and P. Martien et al., [\"The chaotic behavior of the leaky faucet\"](https://icsabai.github.io/classes/compsimf17em/Slides2019/dripping_faucet_chaos.pdf) (1985), *Physics Letters A* 110: 399–404.",
+    "reason": "Add primary experimental sources for the three examples."
+  }
+]

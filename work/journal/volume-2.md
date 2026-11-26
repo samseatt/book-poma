@@ -175,3 +175,13 @@ Four grayscale figures are specified for the return: loop signs, logistic growth
 
 
 **Same-day handoff refresh:** Sam confirmed the Chapter 16 source history and designated Claude as the continuing drafting session. Updated the actionable brief to omit the resolved version comparison and state that the equations were typeset, not newly added. Kept the substantive drafting/recovery/diagram requests and source checks. Clarified that Body can use one economical pathway frame rather than stacked hedges while preserving the distinction between a mechanism and an established cause in this patient. Original input snapshots and comparison records remain unchanged; canon and Interlude 16 are untouched. See B-070 for the continuing workflow.
+
+## V2-024 — Chapter 16 Claude return adopted with four figures
+
+**26 November 2026 — completed.** Reviewed `claude/16-chapter.md` and its return note against the focused brief, selected Fable base and prior canon. The [adoption packet](../volume-2-drafting/chapter-16-claude-adoption-2026-11-26/README.md) preserves exact inputs, diffs, A/B local edits, source evidence and checks. No further substantive drafting round was needed.
+
+The personal opening, final Molecular Fire paragraph, all returned comments and all six selected older recoveries survive. Alice now develops the question of correction capacity reproducing and renewing itself as capability grows, using the allocated size/key/door scene. S051 records its open mechanisms and tests. Observability versus ability to act, and stability versus a worthwhile state, remain in the main seam.
+
+Local repairs distinguish bifurcations from fixed-state changes alone, the logistic map from the exact continuous solution, high-dimensional chaos from the small illustrative map, and possible heavy tails from proven distributions. The Body retains its physiological pathways and personal criticism without implying that the deferred patient-record reconstruction has already been completed. Einstein's epigraph was checked visually against the signed archival telegram (PDF page 132); references and source-note qualifications were reconciled.
+
+Installed four original grayscale SVGs under `manuscripts/volume-2/assets/16-chapter/`: loop signs, analytic logistic growth, logistic-map bifurcations and closed SIR/threshold trajectories. All were numerically checked, rendered and inspected; native equations and 27 notes parse correctly. Only Chapter 16's active-source manifest hash changes. Interlude 16, the Open, incoming provenance and publisher infrastructure remain untouched. Full print layout, bibliography migration and the optional VitalEdge case reconstruction remain separate work.

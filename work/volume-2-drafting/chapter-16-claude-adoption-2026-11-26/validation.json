@@ -1,0 +1,33 @@
+{
+  "chapter_sha256": "da95ac5c213a4533ad337fda5a2b4a3358815d447850a08ae1b0b63aef313157",
+  "words_including_notes": 9426,
+  "notes": 27,
+  "note_references": 27,
+  "comments_preserved": 13,
+  "opening_unchanged": true,
+  "ending_unchanged": true,
+  "all_six_recoveries_present_once": true,
+  "images": 5,
+  "pandoc_parse": true,
+  "math_nodes": 8,
+  "display_blocks": 3,
+  "figures": [
+    {
+      "file": "assets/feedback-loops.svg",
+      "sha256": "dd42fe6690ece718a612cca68f5f267e824e7d95604bbe85aaa3aa567766a4a0"
+    },
+    {
+      "file": "assets/logistic-growth.svg",
+      "sha256": "6d1da394c82ec7e799cc932bb25dfe774011f3d3226dab69323cac41c1e0b717"
+    },
+    {
+      "file": "assets/logistic-map.svg",
+      "sha256": "619193efccb2cec652312efaccdb94d6f648a8b79ed3059d7a613fdff7c15417"
+    },
+    {
+      "file": "assets/sir-threshold.svg",
+      "sha256": "41d85a019028e97357f5574647446bf25935f6316429513ed6e4112bd6c213f9"
+    }
+  ],
+  "source_files_unchanged": true
+}

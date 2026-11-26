@@ -1,0 +1,35 @@
+{
+  "/Users/samseatt/projects/book_poma/sam/claude/16-chapter.md": {
+    "sha256": "06b13dc27a3477101718c3323862b4a7afd61fa8f8bdaa1fbf6844d1e266753f",
+    "snapshot": "inputs/claude-16-chapter.md"
+  },
+  "/Users/samseatt/projects/book_poma/sam/claude/rung-16-chapter-return-note-for-codex.md": {
+    "sha256": "fc46d708da58e0aab27600b0ffcbb29f1a3aa2355d5866c726f23bb7c043c890",
+    "snapshot": "inputs/claude-return-note.md"
+  },
+  "/Users/samseatt/projects/book-poma/manuscripts/volume-2/16-chapter.md": {
+    "sha256": "6e0894cfdf698bcc371cfafd6f5c428c5d3da036c09f61caa81c442c97a29b2d",
+    "snapshot": "inputs/prior-canon-16-chapter.md"
+  },
+  "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-16.md": {
+    "sha256": "47f71dfdc52d65961b5b79fe16d77318b6b5bd53971ac5f299333fd22f8e6e20",
+    "snapshot": "inputs/fable-base-16-chapter.md"
+  },
+  "/Users/samseatt/projects/book-poma/work/volume-2-drafting/chapter-16-first-pass-2026-11-25/CLAUDE_BRIEF.md": {
+    "sha256": "f9faf1778dc1b68463b8148ee3cd166ecdfb31323d3eaa6e0152db256a226cdc",
+    "snapshot": "inputs/CLAUDE_BRIEF.md"
+  },
+  "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-allocations.md": {
+    "sha256": "befcbece1a9d6d41686c8f029c6d0d4c0234c9249c256c666cea55fcc8c1a2df",
+    "snapshot": "inputs/alice-bob-allocations.md"
+  },
+  "/Users/samseatt/projects/book-poma/work/manuscript-manifest.json": {
+    "sha256": "e04a937da4d8dd8fd12b5d962fbd6473e190b188c0f22203d774108f2d65edb2"
+  },
+  "/Users/samseatt/projects/book-poma/work/SPECULATION_LEDGER.md": {
+    "sha256": "1f1f4ae89c6d6fc5eed73063af949cdd2cedbd6db0f40a262ef28e526903539a"
+  },
+  "/Users/samseatt/projects/book-poma/work/journal/volume-2.md": {
+    "sha256": "237c0e590b8baf89b7b267834087005e9828169f25af414c526609d59727a8ec"
+  }
+}

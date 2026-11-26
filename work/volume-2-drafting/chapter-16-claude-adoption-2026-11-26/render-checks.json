@@ -1,0 +1,26 @@
+[
+  {
+    "file": "feedback-loops.svg",
+    "width": 1000,
+    "height": 610,
+    "rendered": true
+  },
+  {
+    "file": "logistic-growth.svg",
+    "width": 1000,
+    "height": 670,
+    "rendered": true
+  },
+  {
+    "file": "logistic-map.svg",
+    "width": 1000,
+    "height": 700,
+    "rendered": true
+  },
+  {
+    "file": "sir-threshold.svg",
+    "width": 1000,
+    "height": 780,
+    "rendered": true
+  }
+]

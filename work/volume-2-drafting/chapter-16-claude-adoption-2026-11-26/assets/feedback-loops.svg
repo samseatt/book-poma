@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="title desc"><title id="title">Two signs of feedback</title><desc id="desc">Causal links, not material flows. Population and births reinforce. Room temperature reduces the gap below a setpoint; gap increases heating; heating raises temperature. Strength and delay can change stability.</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs><rect width="1000" height="610" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#222">
+<text x="40" y="48" font-size="32" text-anchor="start" font-weight="700" fill="#222">Two signs of feedback</text>
+<text x="245" y="104" font-size="25" text-anchor="middle" font-weight="700" fill="#222">REINFORCING</text>
+<text x="750" y="104" font-size="25" text-anchor="middle" font-weight="700" fill="#222">BALANCING</text>
+<path d="M490 120 L490 475" fill="none" stroke="#ccc" stroke-width="1"/>
+<rect x="45" y="242" width="180" height="70" rx="8" fill="#f2f2f2" stroke="#555" stroke-width="1.5"/>
+<text x="135" y="285" font-size="24" text-anchor="middle" font-weight="400" fill="#222">Population</text>
+<rect x="270" y="242" width="180" height="70" rx="8" fill="#f2f2f2" stroke="#555" stroke-width="1.5"/>
+<text x="360" y="285" font-size="24" text-anchor="middle" font-weight="400" fill="#222">Births / time</text>
+<path d="M135 242 V181 H360 V235" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+<text x="382" y="218" font-size="30" text-anchor="start" font-weight="400" fill="#222">+</text>
+<path d="M360 312 V400 H135 V319" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+<text x="110" y="358" font-size="30" text-anchor="start" font-weight="400" fill="#222">+</text>
+<text x="247" y="286" font-size="30" text-anchor="middle" font-weight="700" fill="#222">R</text>
+<text x="245" y="464" font-size="23" text-anchor="middle" font-weight="400" fill="#222">More parents, more births.</text>
+<rect x="620" y="145" width="250" height="72" rx="8" fill="#f2f2f2" stroke="#555" stroke-width="1.5"/>
+<text x="745" y="188" font-size="23" text-anchor="middle" font-weight="400" fill="#222">Room temperature</text>
+<rect x="540" y="335" width="225" height="84" rx="8" fill="#f2f2f2" stroke="#555" stroke-width="1.5"/>
+<text x="652" y="368" font-size="23" text-anchor="middle" font-weight="400" fill="#222">Gap below</text>
+<text x="652" y="398" font-size="23" text-anchor="middle" font-weight="400" fill="#222">setpoint</text>
+<rect x="800" y="340" width="160" height="70" rx="8" fill="#f2f2f2" stroke="#555" stroke-width="1.5"/>
+<text x="880" y="383" font-size="23" text-anchor="middle" font-weight="400" fill="#222">Heating</text>
+<path d="M620 181 H562 V326" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+<text x="578" y="285" font-size="30" text-anchor="start" font-weight="400" fill="#222">−</text>
+<path d="M765 378 H793" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+<text x="782" y="336" font-size="28" text-anchor="middle" font-weight="400" fill="#222">+</text>
+<path d="M880 340 V181 H878" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+<text x="904" y="280" font-size="30" text-anchor="start" font-weight="400" fill="#222">+</text>
+<text x="748" y="281" font-size="30" text-anchor="middle" font-weight="700" fill="#222">B</text>
+<text x="750" y="464" font-size="23" text-anchor="middle" font-weight="400" fill="#222">A larger gap calls for more heat.</text>
+<text x="40" y="530" font-size="23" text-anchor="start" font-weight="400" fill="#222">+  Change in the same direction     −  Change in the opposite direction</text>
+<text x="40" y="566" font-size="23" text-anchor="start" font-weight="400" fill="#222">Other inputs held fixed. Loop signs alone do not guarantee stability.</text></g></svg>

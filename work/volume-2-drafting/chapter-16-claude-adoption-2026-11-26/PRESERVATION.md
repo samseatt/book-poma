@@ -1,0 +1,13 @@
+# Preservation and editorial disposition
+
+The returned chapter answers the focused brief. The proposed four familiar control-theory bullets have become one inquiry about correction reproducing and renewing itself as capability grows. It acknowledges adaptive control, viability and interruptibility, names capture/correlated blind spots, and offers a comparison that does not give one side extra resources or an omniscient judge. This is an adopted open wager, not a verified new law; S051 records the work it would need.
+
+The complete incoming personal opening is unchanged, including the bird, the wish for its rude resurrection, the parents, sister, tutor and threshold. Its memoir paragraphs also match the selected Fable base exactly. The first pass found no additional lost personal scene in the earlier canonical versions; its older comparisons remain available. No remembered detail was fabricated here.
+
+All four recommended recoveries and both optional recoveries appear exactly once: accumulated stock disguised as sudden crisis; flame/surprise/ethics/committee/new acronym; AI accelerating obsolete objectives; hearth with flame; ethicists keeping up with smoke; and systems not pausing between meetings. The last is narrator prose rather than an attributed Dörner quotation. The incoming final Molecular Fire paragraph is unchanged. All thirteen returned comments, including the nine inherited Fable comments, survive; fulfilled DIAGRAM comments remain provenance.
+
+Alice keeps the Drink Me / size–key–door scene, with the Δ tears callback. The mushroom, Rabbit's house and bottle-label discussion remain allocated elsewhere. Two narrow factual adjustments avoid making a breaker compulsory on every literal grid branch or every capability expansion necessarily defeat its regulator. Neither changes the wager, its test, humor or landing.
+
+The Body's mechanism-first and critical stance remain. The return had introduced “which I traced through his records,” although the detailed reconstruction is still deferred. That invented evidentiary implication is removed. One brief frame keeps the three loops available for examination without claiming their individual contributions to his decline were established. The absorption and calorie-loss links remain physiological possibilities; the note distinguishes a counteracting wasting loop from the drug's direct glucose-lowering effect. The “one organ and one noun” criticism stays. No protocol is used to veto the author's alternative account.
+
+No C/D voice or thesis deletion was made. Exact local A/B edits are logged separately, including source-note replacements. Broad trimming, memoir rewriting and changes to Interlude 16 were not part of this adoption.
