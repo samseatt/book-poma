@@ -14,7 +14,7 @@ Interlude Δ teaches the cases' mechanisms; numbered chapters use their systems 
 
 C12's cases have been redistributed without losing their substantive readings. C15's case wrapper and unsupported reassuring conclusions are repaired. C13, C14 and C16 retain substantial existing criticism. The earlier focused audit is recorded in V2-025; C17's completed source/recovery/figure pass and its verification limits are in V2-026 and the adoption packet.
 
-**Interlude 17 drafting:** use the [complete cybersecurity brief](handoffs/2026-11-26-interlude-17-cybersecurity-drafting-brief-for-claude.md), B-073 and V2-027. The short science/social preparation leads into sustained cybersecurity and privacy; restore the operational security architecture and keep the fleet under hostile automation. This specific allocation does not make all V2 interludes technology-heavy. Drafting and canonical adoption remain pending.
+**Interlude 17 drafting:** use the [complete cybersecurity brief](handoffs/2026-11-26-interlude-17-cybersecurity-drafting-brief-for-claude.md), B-073 and V2-027. The short science/social preparation leads into sustained cybersecurity and privacy; restore the operational security architecture and keep the fleet under hostile automation. This specific allocation does not make all V2 interludes technology-heavy. The revised return was adopted on 26 November in one pass; see V2-028 and the [adoption packet](volume-2-drafting/interlude-17-claude-adoption-2026-11-26/README.md). The original brief remains provenance. Three figures, source repairs and the permission JSON are now in canon; S053 records Bob.
 
 ## Scope and source status
 

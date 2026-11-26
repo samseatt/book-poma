@@ -797,3 +797,16 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 **Why speculative:** age, survivorship, discipline, selection and already-declining performance could produce the appearance. There is no established general measure here of how much a model says or how much dissent it allows. Institutional speech, actual predictions and coercive machinery can diverge. Flexible agreement may be learning, rhetoric or capture. Novelty has not been established by exhaustive review.
 
 **Possible test:** sample young and old models in comparable settings; independently code post-failure revision/accommodation and the treatment of challengers. Score predictions on later evidence, with evidence opportunities and resources considered. A genuine revision changes risky commitments; it need not always rule out more worlds. Compare surviving and failed institutions, control prior performance, and look for counterexamples. If older models sustain discriminating predictions and independent challengers, or the pattern is confined to prior failure, the broad wager loses. Do not make a test that diagnoses every disagreement with it as another cage.
+
+
+## S053 Nothing Worth Stealing: stolen authority without stolen agency
+
+**Location:** Interlude 17, Bob, adopted 26 November 2026.
+
+**Wager:** some valuable authority might depend on a renewable relationship with a legitimate holder, purpose and context, so copying its representation does not carry away its usable power. The larger proposal is to reduce theft's payoff while preserving the rightful holder's ability to recover, delegate, move providers, bequeath and leave. The title is a provocative direction, not an assertion that data, cars or credentials are already worthless to thieves.
+
+**Established footholds:** object capabilities, scoped and attenuated grants, proof of possession and sender-constrained tokens (RFC 9449), detailed authorization (RFC 9396), passkeys, signatures and theft-reducing immobilizers. These are existing mechanisms, not discoveries claimed by Bob. Its suggested experiment first measures these footholds; success alone would not establish the larger social proposal or its novelty.
+
+**Why speculative:** transferable evidence is not a renewable relationship, but systems still need evidence to verify relationships. A live compromised endpoint, coerced owner, colluding verifier or abused recovery channel can preserve the thief's power. Disclosed information retains value. Binding can become provider captivity, inherited exclusion or surveillance, transferring rather than eliminating the master key. The general coexistence of low theft payoff and high legitimate portability is not demonstrated here; no exhaustive novelty review has been performed.
+
+**Test and possible defeat:** compare reusable credentials with narrowly scoped, expiring, context-checked grants under matched tasks and resources. Include live-endpoint compromise, replay, coercion, recovery abuse, verifier collusion and correlated service failure. Measure unauthorized consequences alongside legitimate access, delegation, migration and recovery cost. If gains merely move a master key, deny legitimate exit or make people route around the controls, the proposal loses. Simple improvements over passwords are evidence for the mechanisms, not proof of a civilization-wide result.

@@ -220,3 +220,14 @@ Primary checks exposed local corrections: Hardy's compiler needed authority for 
 Bob keeps “Nothing Worth Stealing” and has no mandatory Looking-Glass scene. Its sharpened possibility is context-dependent value/authority that reduces the usefulness of theft while preserving legitimate portability, recovery and exit. This is a drafting proposal, not a merged claim or a proven security guarantee. The future-facing turn is brief within the main exposition; V3 receives the larger design work.
 
 The [review packet](../volume-2-drafting/interlude-17-structure-review-2026-11-26/README.md) preserves source hashes and snapshots. No manuscript, figure, manifest or speculation-ledger entry changed. The incoming note cited in the draft header was absent; the new brief does not depend on it.
+
+
+## V2-028 — Interlude 17 cybersecurity return adopted
+
+**26 November 2026 — completed in one pass.** The three 13:27 Claude returns follow the full I17 brief. Canon now moves from the preserved Wee Willie Winkie opening and a short biological/software-boundary preparation into fleet threat modeling, cryptography, permissions/delegation, operational security, privacy, hostile automation, failure/recovery and Bob. This allocation is specific to I17. I18's agreement/truth and I20's agency development remain separate.
+
+The [adoption packet](../volume-2-drafting/interlude-17-claude-adoption-2026-11-26/README.md) preserves exact inputs, prior canon, the brief, all local edits and source notes. No additional personal episode was found outside the old opening; incoming opening and ending are unchanged. The older vignette's line-breaking variants remain in the prior-canon snapshot. The border callback is supported by Interlude Δ's Ballot and Chapter 8. Cut detours remain in Claude's recovery file, not silently lost.
+
+Corrected local mechanisms and source overclaims, notably AEAD/replay, signing versus end-to-end secrecy, topic-level grants, language privacy versus security, token revocation, memory-safety/proof scope, metadata inference and zero-knowledge input truth. Repaired Mandiant's five-day denominator/outlier claim and Apple ADP withdrawal scope; kept Anthropic as attributed vendor reporting. Three grayscale SVGs and a small AWS IoT publish-permission JSON statement make the architecture visible. First-use bold terms follow I15. No new Carroll scene is allocated to Bob. S053 records its speculative extension with portability/recovery/exit constraints.
+
+Validation and access limits are recorded in the packet. The manuscript is adopted, not published; no incoming file, other manuscript or publisher configuration changed.

@@ -1,0 +1,13 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/17-interlude.md",
+  "sha256": "658dc97e0c98f2699984e33fdd34570460b6f6e3b3e470b21566a7152fce204e",
+  "defined_notes": 50,
+  "note_references": 50,
+  "parsed_notes": 50,
+  "html_note_backlinks": 50,
+  "display_equations": 0,
+  "bookwide_note_collisions": [],
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

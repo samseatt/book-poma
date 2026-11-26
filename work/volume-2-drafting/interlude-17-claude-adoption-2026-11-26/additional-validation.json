@@ -1,0 +1,31 @@
+{
+  "canonical_structure": true,
+  "opening_unchanged": true,
+  "ending_unchanged": true,
+  "incoming_comments_preserved": 13,
+  "json_statement_parses": true,
+  "pandoc_codeblock_preserved": true,
+  "diffie_hellman": {
+    "A": 8,
+    "B": 19,
+    "shared": 2
+  },
+  "svg_xml_valid": true,
+  "svg_text_bounds_overflow": [],
+  "figures_visually_inspected": true,
+  "assets": [
+    {
+      "path": "manuscripts/volume-2/assets/17-interlude/lock-and-permission.svg",
+      "sha256": "76b486dc1451cd7533f6f1b8603f0c3de38bc11a4e259fdd2094b55a043017ff"
+    },
+    {
+      "path": "manuscripts/volume-2/assets/17-interlude/surviving-recovery.svg",
+      "sha256": "4b57b5bba619f17e0cb5ff45ac5ff8fd814d2a321d0fe7f915f6c7a5c395baa0"
+    },
+    {
+      "path": "manuscripts/volume-2/assets/17-interlude/protected-fleet.svg",
+      "sha256": "0dadd3c7206360b7daf096db8b602e8dda5178cd65efc67439c8b0470ea7b9e8"
+    }
+  ],
+  "publication_build": false
+}

@@ -1,0 +1,368 @@
+[
+  {
+    "kind": "B",
+    "before": "The membrane mostly checks shape, though, which is how a virus gets in by presenting the right one, and bodies had to add a second line, an immune system that inspects what cells display and attacks what looks foreign, with false alarms of its own.",
+    "after": "The boundary is selective, not invulnerable: viruses can exploit receptors and entry machinery on its surface. Multicellular bodies also have immune systems that inspect what cells display and respond to signs of infection, with false alarms of their own.",
+    "reason": "Membranes select by more than shape; immune recognition is not simply foreignness or a literal historical second stage."
+  },
+  {
+    "kind": "A",
+    "before": "A method marked private, an undocumented interface or a button left off the screen keeps honest programmers out of the way, and does nothing to someone who calls the hidden function directly.",
+    "after": "A language may enforce private methods within its own rules. But an undocumented interface or a button left off the screen does nothing to stop someone who calls the underlying service directly.",
+    "reason": "Language access control can enforce rules; hidden UI does not authorize service calls."
+  },
+  {
+    "kind": "B",
+    "before": "and none of them should share authority.",
+    "after": "and permission for one should not automatically grant permission for the others.",
+    "reason": "Separate purpose grants without claiming all traffic needs wholly disjoint identities."
+  },
+  {
+    "kind": "B",
+    "before": "and should be impossible to forge.",
+    "after": "and needs protection against forgery.",
+    "reason": "Security goal, not impossible absolute guarantee."
+  },
+  {
+    "kind": "B",
+    "before": "which means it can't depend on them.",
+    "after": "which means it can't depend entirely on the same things.",
+    "reason": "Recovery shares some unavoidable physical dependencies."
+  },
+  {
+    "kind": "B",
+    "before": "And an automated campaign can reach all of these, many times over, in parallel.",
+    "after": "And an automated campaign can probe many of these routes in parallel.",
+    "reason": "Automation does not grant every adversary physical or insider reach."
+  },
+  {
+    "kind": "B",
+    "before": "so nobody breaks AES by guessing.",
+    "after": "so brute force is not the practical way in.",
+    "reason": "128-bit exhaustive search is impractical, not logical impossibility."
+  },
+  {
+    "kind": "A",
+    "before": "Claude Shannon had shown in 1949 that perfect secrecy is possible only with a truly random key as long as everything you'll ever send, the one-time pad.[^v2-i17-shannon] Practical systems settle for secrecy that would take longer to break than the universe will last, and when encrypted data is read, it's almost always because the key was stolen, derived from a weak password or never used at all.",
+    "after": "Claude Shannon showed in 1949 what perfect secrecy demands of the key: enough uncertainty to cover the message. The one-time pad supplies it with fresh random key material as long as the message, used only once.[^v2-i17-shannon] Practical systems settle for making a break computationally infeasible. The ordinary ways around them are less grand: steal the key, guess the weak password behind it or find where encryption was never switched on.",
+    "reason": "Perfect secrecy key entropy theorem; remove unsupported universal lifetime and breach-frequency assertions."
+  },
+  {
+    "kind": "B",
+    "before": "which no one without the key can forge for an altered message.",
+    "after": "which an attacker without the key cannot feasibly forge for an altered message.",
+    "reason": "Computational security is not absolute unforgeability."
+  },
+  {
+    "kind": "A",
+    "before": "the receiver either gets back exactly what was sent, or an error.",
+    "after": "a valid tag lets the receiver detect tampering. It still needs sequence numbers or another freshness check to reject an old, authentic message played again.",
+    "reason": "AEAD alone does not prevent replay."
+  },
+  {
+    "kind": "A",
+    "before": "An eavesdropper who saw 23, 5, 8 and 19 would have to recover one of the secret exponents, which for numbers hundreds of digits long is believed infeasible.",
+    "after": "With these toy numbers, an eavesdropper can try the exponents and find the secret almost at once. With a properly chosen large group, recovering the shared secret from the public numbers is believed infeasible for a classical computer.",
+    "reason": "CDH not proven equivalent to recovering exponent; explicitly insecure toy."
+  },
+  {
+    "kind": "B",
+    "before": "so that a reflashed or cloned box can't simply pose as its neighbor.",
+    "after": "so copying its software does not copy its identity. A compromised gateway may still misuse its own key.",
+    "reason": "Hardware key prevents easy export, not misuse by compromised firmware."
+  },
+  {
+    "kind": "A",
+    "before": "in a **managed key service** that performs encryption on request and logs every use, in a hardware module inside each gateway, and never, if anyone is paying attention, in the code or on the same disk as the data they protect.",
+    "after": "in a **managed key service** that controls and records access to keys, or in a hardware module inside each gateway. A usable key pasted into the code or stored unprotected beside its data defeats the arrangement.",
+    "reason": "Envelope encryption can store wrapped data keys with ciphertext; KMS logs API use not every local decryption."
+  },
+  {
+    "kind": "A",
+    "before": "For the fleet, the nearest equivalent would be gateways that sign their own readings, so that a compromised broker could drop them but not alter them undetected.",
+    "after": "The fleet could separately protect **end-to-end integrity** by having gateways sign their readings: a compromised broker could drop or replay them, but couldn't alter them undetected. To hide those readings from the broker as well, the gateway would encrypt their contents for the receiving service, which would hold the decryption key.",
+    "reason": "A signature gives integrity/authentication, not end-to-end confidentiality."
+  },
+  {
+    "kind": "B",
+    "before": "so secrets that must last decades are exposed already.",
+    "after": "so intercepted secrets may become readable while they still matter.",
+    "reason": "Harvest-now-decrypt-later conditional threat, not already readable ciphertext."
+  },
+  {
+    "kind": "A",
+    "before": "a short-lived, signed statement of who you are and what you may do, which services check on each request.",
+    "after": "a credential that services check on each request, often a signed statement of identity and scope, sometimes an opaque reference to a server-side record.",
+    "reason": "Not all access tokens signed, short-lived or identity statements."
+  },
+  {
+    "kind": "B",
+    "before": "Short lifetimes matter, because most tokens are **bearer** credentials,",
+    "after": "Short lifetimes matter, because many tokens are **bearer** credentials,",
+    "reason": "Avoid unsupported prevalence assertion."
+  },
+  {
+    "kind": "A",
+    "before": "which is never quite instantaneous: a self-contained token stays valid until it expires, caches remember, and a gateway that's offline can't hear that its permissions have changed.",
+    "after": "which can take time to propagate: a self-contained token without a revocation check stays valid until it expires, caches remember, and a gateway that's offline can't hear that its permissions have changed.",
+    "reason": "Revocation checks can invalidate signed tokens before expiry."
+  },
+  {
+    "kind": "B",
+    "before": "an unforgeable token naming one resource and one permitted act,",
+    "after": "an unforgeable reference or token granting specific rights to a resource,",
+    "reason": "Capabilities can permit more than one act."
+  },
+  {
+    "kind": "A",
+    "before": "The gateway in store 12 may publish only on topics beginning `pharmacy-12/` and may subscribe only to its own command topic,",
+    "after": "The gateway in store 12 may publish only to its assigned telemetry topics and receive only its own command stream,",
+    "reason": "Broad prefix would also include command topics; separate publish from command authority."
+  },
+  {
+    "kind": "B",
+    "before": "in the cloud, each service carries its own (on Amazon Web Services, a security group), admitting specific traffic from specific places.",
+    "after": "cloud workloads can have filters of their own (on Amazon Web Services, security groups), admitting specific traffic from specific places.",
+    "reason": "Security groups apply to supported resources/interfaces, not every cloud service."
+  },
+  {
+    "kind": "B",
+    "before": "the key service, which logs each use (on AWS, Secrets Manager and KMS).",
+    "after": "the key service, which logs requests to it (on AWS, Secrets Manager and KMS).",
+    "reason": "KMS audit scope; data-key cache may decrypt locally."
+  },
+  {
+    "kind": "B",
+    "before": "Roughly seven in ten serious vulnerabilities in big codebases written in C and C++ have been memory-safety errors of that kind,",
+    "after": "Microsoft and Chromium have each reported memory-safety problems accounting for roughly seven in ten of the vulnerabilities they studied,",
+    "reason": "Denominator limited to reported datasets, not all large codebases."
+  },
+  {
+    "kind": "B",
+    "before": "in languages where those mistakes can't be made at all,",
+    "after": "in memory-safe languages that block those classes of mistake,",
+    "reason": "Safe code guarantees have unsafe/FFI/runtime boundaries."
+  },
+  {
+    "kind": "B",
+    "before": "The seL4 microkernel was formally proved in 2009 to behave exactly as its specification says, under stated assumptions about its hardware and compiler.",
+    "after": "In 2009, seL4's C implementation was formally proved to match its specification, under stated assumptions about its hardware, compiler and low-level supporting code.",
+    "reason": "Precisely scoped original proof, not all versions and whole system."
+  },
+  {
+    "kind": "B",
+    "before": "about eighteen thousand organizations, including American government agencies.",
+    "after": "as many as eighteen thousand customers; some, including American government agencies, suffered follow-on intrusions.",
+    "reason": "Affected download population not confirmed exploited organizations."
+  },
+  {
+    "kind": "B",
+    "before": "Every check passed, because every check was asking a different question.",
+    "after": "The signature check passed because it was asking a different question.",
+    "reason": "Do not claim every defense check succeeded."
+  },
+  {
+    "kind": "A",
+    "before": "a patient volunteer who had spent about two years earning the trust of the xz compression project, used by nearly every Linux system, inserted a backdoor that was caught just before it spread,",
+    "after": "a contributor identity cultivated over about two years in the widely used xz compression project inserted a backdoor that reached some testing and rolling-release distributions before it was caught,",
+    "reason": "Identity not established single person; backdoor had already shipped, though not widely stable releases."
+  },
+  {
+    "kind": "A",
+    "before": "The interval between a flaw's public disclosure and its first exploitation fell from about a month on average to about five days by 2023, so patching is a race measured in days, for devices whose makers may stop shipping updates long before the devices stop cooling.",
+    "after": "Some flaws are exploited before a patch exists; others are exploited within days of its release. One widely quoted five-day average mixes those two races and removes outliers.[^v2-i17-tte] A defender cannot treat it as five days' grace, particularly for devices whose makers may stop shipping updates long before the devices stop cooling.",
+    "reason": "Mandiant metric centered on patch date and excludes 15 outliers; 47 days without exclusions."
+  },
+  {
+    "kind": "B",
+    "before": "long before the devices stop cooling.[^v2-i17-tte]",
+    "after": "long before the devices stop cooling.",
+    "reason": "Move source marker next to repaired statistic."
+  },
+  {
+    "kind": "A",
+    "before": "Every action leaves a record in **audit logs**, kept where the people and programs they describe can't edit them (on AWS, CloudTrail).",
+    "after": "**Audit logging** has to be configured to capture the actions that matter and stored where the actors it describes cannot quietly rewrite it. CloudTrail records supported AWS activity; the application and broker need records of their own.",
+    "reason": "Audit not automatic all action; CloudTrail scope and storage protection require configuration."
+  },
+  {
+    "kind": "A",
+    "before": "A watch that uploads a heart-rate summary every five minutes over a perfectly encrypted connection still reveals, by the timing and size of its uploads, when its wearer sleeps, exercises and goes somewhere without signal,",
+    "after": "A watch can upload heart-rate summaries over a perfectly encrypted connection and still leak clues through changes in its traffic or gaps in contact,",
+    "reason": "Fixed schedule alone does not reveal sleep or exercise."
+  },
+  {
+    "kind": "A",
+    "before": "If the birth date was false, the proof faithfully proves something false.",
+    "after": "If the credential contains a false birth date, the proof can establish what the credential says without establishing the person's actual age.",
+    "reason": "Sound ZK proof is not a proof of false mathematical statement."
+  },
+  {
+    "kind": "A",
+    "before": "Both are far slower than ordinary computing, both can leak through which records are touched and when, and neither stops the authorized output from revealing too much: a correctly computed average over three patients is a fairly good description of each.",
+    "after": "Both add computation or communication costs, sometimes substantial ones. Hiding inputs does not automatically hide access patterns or timing, and neither stops an authorized output from revealing too much: an average over three patients exposes the third if the recipient already knows the other two.",
+    "reason": "Costs depend on protocol; mean does not individually describe each person."
+  },
+  {
+    "kind": "A",
+    "before": "In 2025, rather than build one for the British government, Apple withdrew its strongest form of cloud encryption from its British customers, which settled the argument in the least satisfying way available: everyone in the country lost the lock, and the government didn't get the key.",
+    "after": "In February 2025, amid a reported British demand for access, Apple stopped offering Advanced Data Protection to new UK users and said existing users would have to turn it off to keep using iCloud. Its ordinary encryption and several default end-to-end protections remained. For the extra categories ADP had protected, the retreat meant putting the service back in possession of the keys.",
+    "reason": "Not everyone lost E2EE; withdrawal changed provider access and cannot imply government gained no route."
+  },
+  {
+    "kind": "B",
+    "before": "A language model has no such parser.",
+    "after": "A language model has no comparably reliable security boundary between instructions and quoted material.",
+    "reason": "Role delimiters/parsers exist but not SQL-equivalent semantic enforcement."
+  },
+  {
+    "kind": "B",
+    "before": "labels, filters and stern prompts can reduce attacks without enforcing anything;",
+    "after": "labels, filters and stern prompts can reduce attacks without establishing that boundary;",
+    "reason": "Guard controls are useful but not deterministic semantic boundary."
+  },
+  {
+    "kind": "B",
+    "before": "Every proposal is logged with what prompted it.",
+    "after": "Every proposal is logged with enough protected context to reconstruct why it was made.",
+    "reason": "Audit context should not blindly duplicate secrets."
+  },
+  {
+    "kind": "B",
+    "before": "a witness no command channel can reach.",
+    "after": "a witness outside the fleet command channel, provided its separate power and communications survive.",
+    "reason": "Independence is failure-domain scoped, not absolute inaccessibility."
+  },
+  {
+    "kind": "B",
+    "before": "the measured temperatures would climb to exactly the value requested.",
+    "after": "the measured temperatures would begin to climb toward the value requested.",
+    "reason": "Thermal control is not exact or instantaneous."
+  },
+  {
+    "kind": "B",
+    "before": "An automated intruder reads every file and tries every credential it finds,",
+    "after": "An automated intruder may search files and test credentials with tireless thoroughness,",
+    "reason": "Agents do not necessarily inspect/test everything."
+  },
+  {
+    "kind": "B",
+    "before": "A machine that reads everything will try it.",
+    "after": "A machine instructed to try everything may take the bait.",
+    "reason": "Preserve joke without universal machine behavior claim."
+  },
+  {
+    "kind": "B",
+    "before": "about 8.5 million Windows computers crashed at once,",
+    "after": "a faulty update began crashing Windows computers on a scale Microsoft estimated at 8.5 million devices,",
+    "reason": "Outage widespread but not literally simultaneous."
+  },
+  {
+    "kind": "B",
+    "before": "The fix was simple and had to be applied by hand, machine by machine, often by booting into a recovery mode;",
+    "after": "The bad file could be removed, but many machines needed hands-on recovery, often by booting into a recovery mode;",
+    "reason": "Some automated/cloud remediation possible."
+  },
+  {
+    "kind": "B",
+    "before": "including every copy of the directory that recorded its users and permissions but one,",
+    "after": "leaving only one surviving domain controller, a server holding the directory of users and permissions, according to the later reconstruction,",
+    "reason": "Attribute Ghana detail to reported reconstruction rather than verified complete inventory."
+  },
+  {
+    "kind": "B",
+    "before": "Maersk's recovery plan turned out to be a blackout.",
+    "after": "The unlikely rescue came from a blackout.",
+    "reason": "Avoid falsely claiming entire recovery plan consisted of outage while preserve irony."
+  },
+  {
+    "kind": "A",
+    "before": "A cabinet with a dead compressor keeps it only as long as someone notices.",
+    "after": "A cabinet with a dead compressor buys only the time its insulation allows; someone still has to notice and move the stock.",
+    "reason": "Stock temperature not governed by noticing."
+  },
+  {
+    "kind": "Addition",
+    "before": "**At the service.** The fleet service checks the technician's token",
+    "after": "Here is one such permission, written as an AWS IoT policy statement. The account number is a placeholder. Read it as a sentence: allow publishing this one temperature stream.[^v2-i17-policy]\n\n```json\n{\n  \"Effect\": \"Allow\",\n  \"Action\": \"iot:Publish\",\n  \"Resource\":\n    \"arn:aws:iot:us-west-2:123456789012:topic/pharmacy-12/cabinet-3/buffer\"\n}\n```\n\nThis statement grants no command publication. Connecting to the broker needs a separate permission, and the complete set of grants still matters. Nor does the statement certify that the temperature is true. It gives the gateway a place to speak, not a license to be believed.\n\n**At the service.** The fleet service checks the technician's token",
+    "reason": "Author-authorized optional code artifact makes topic-scoped authority tangible."
+  },
+  {
+    "kind": "Format",
+    "before": "5⁶ mod 23",
+    "after": "$5^6 \\bmod 23$",
+    "reason": "Native math typesetting."
+  },
+  {
+    "kind": "Format",
+    "before": "5¹⁵ mod 23",
+    "after": "$5^{15} \\bmod 23$",
+    "reason": "Native math typesetting."
+  },
+  {
+    "kind": "Format",
+    "before": "19⁶ mod 23",
+    "after": "$19^6 \\bmod 23$",
+    "reason": "Native math typesetting."
+  },
+  {
+    "kind": "Format",
+    "before": "8¹⁵ mod 23",
+    "after": "$8^{15} \\bmod 23$",
+    "reason": "Native math typesetting."
+  },
+  {
+    "kind": "A",
+    "before": "AES, chosen in 2001 through an open international competition,",
+    "after": "AES, standardized in 2001 after an open international competition,",
+    "reason": "Rijndael selected in 2000; FIPS standardized 2001."
+  },
+  {
+    "kind": "B",
+    "before": "its numbers doubling every eight and a half seconds.",
+    "after": "its numbers doubling about every eight and a half seconds in the first minute.",
+    "reason": "CAIDA estimate applies to early exponential interval."
+  },
+  {
+    "kind": "Reference",
+    "before": "Kenneth Murphy and Casey Weaver, *Janeway's Immunobiology* (9th ed., 2016),",
+    "after": "Kenneth Murphy and Casey Weaver, [*Janeway's Immunobiology*](https://www.ncbi.nlm.nih.gov/nlmcatalog/101674267) (9th ed., released 2016; cataloged 2017),",
+    "reason": "NLM metadata gives 2017; contemporaneous review dates release to 2016."
+  },
+  {
+    "kind": "Reference",
+    "before": "The estimated doubling time describes the early exponential phase;",
+    "after": "The authors' [initial report](https://www.caida.org/catalog/papers/2003_sapphire/) gives 8.5 ± 1 seconds in the first minute. The estimated doubling time describes the early exponential phase;",
+    "reason": "Exact primary source for quoted doubling number."
+  },
+  {
+    "kind": "Reference",
+    "before": "A capability need not be a bearer string: object capabilities can be protected references, and rights can be further attenuated.",
+    "after": "A capability need not be a bearer string: object capabilities can be protected references, and rights can be further attenuated. For standardized sender-constrained tokens, see [RFC 9449, DPoP](https://www.rfc-editor.org/info/rfc9449/) (2023); for structured permission details, [RFC 9396](https://www.rfc-editor.org/rfc/rfc9396.html) (2023). Neither proves an actor's intentions.",
+    "reason": "Primary grounding for claimed bindings and existing foothold of Bob."
+  },
+  {
+    "kind": "B",
+    "before": "before it was caught, by an engineer",
+    "after": "before an engineer caught it",
+    "reason": "Read-through repair: reconnect grammar after local qualification; keep the evidentiary limit in its footnote."
+  },
+  {
+    "kind": "B",
+    "before": "Since there are endlessly many possible inputs and only finitely many fingerprints,",
+    "after": "Since there are far more possible inputs than fingerprints,",
+    "reason": "Read-through repair: reconnect grammar after local qualification; keep the evidentiary limit in its footnote."
+  },
+  {
+    "kind": "B",
+    "before": "In 2017, the NotPetya attack wrecked most of the network of the shipping company Maersk, leaving only one surviving domain controller, a server holding the directory of users and permissions, according to the later reconstruction, which survived in an office in Ghana because a power outage had knocked it offline during the attack.[^v2-i17-notpetya] The unlikely rescue came from a blackout.",
+    "after": "In 2017, the NotPetya attack wrecked most of the network of the shipping company Maersk. One domain controller, a server holding its directory of users and permissions, survived in an office in Ghana: an earlier power outage had knocked it offline and out of the attack's path.[^v2-i17-notpetya] Maersk's unlikely escape hatch was a blackout.",
+    "reason": "Read-through repair: reconnect grammar after local qualification; keep the evidentiary limit in its footnote."
+  },
+  {
+    "kind": "B",
+    "before": "before an engineer caught it who noticed that logins had become half a second slower.",
+    "after": "before an engineer caught it after noticing that logins had become half a second slower.",
+    "reason": "Final grammar check: reconnect the subject of noticed."
+  }
+]

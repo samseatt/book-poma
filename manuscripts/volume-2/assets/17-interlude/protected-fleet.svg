@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1160" viewBox="0 0 1000 1160" role="img" aria-labelledby="title desc"><title id="title">The protected fleet</title><desc id="desc">Illustrative topology. Local controllers send readings over RS-485 to a store gateway. A wireless cold-room probe also reports to the gateway. The gateway and cloud broker authenticate each other; topic permissions restrict directions and destinations. Commands and signed updates return under different grants. Untrusted contractor text can reach an assistant, but its proposals must pass authorization outside the model before they reach the command service. Recovery is shown separately in Figure 17.3.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker></defs><rect width="1000" height="1160" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#222">
+<text x="40" y="50" font-size="32" text-anchor="start" font-weight="700">The protected fleet</text>
+<path d="M45 100 H105" fill="none" stroke="#333" stroke-width="3.5" marker-end="url(#arrow)"/>
+<text x="120" y="108" font-size="23" text-anchor="start" font-weight="400">Readings</text>
+<path d="M335 100 H395" fill="none" stroke="#333" stroke-width="3.5" stroke-dasharray="12 7" marker-end="url(#arrow)"/>
+<text x="410" y="108" font-size="23" text-anchor="start" font-weight="400">Commands</text>
+<path d="M660 100 H720" fill="none" stroke="#333" stroke-width="3.5" stroke-dasharray="3 7" marker-end="url(#arrow)"/>
+<text x="735" y="108" font-size="23" text-anchor="start" font-weight="400">Updates</text>
+<rect x="35" y="150" width="595" height="480" rx="7" fill="#fafafa" stroke="#777" stroke-width="1.5" stroke-dasharray="8 7"/>
+<rect x="690" y="150" width="275" height="480" rx="7" fill="#fafafa" stroke="#777" stroke-width="1.5" stroke-dasharray="8 7"/>
+<text x="55" y="185" font-size="24" text-anchor="start" font-weight="700">STORE · physically accessible</text>
+<text x="710" y="185" font-size="24" text-anchor="start" font-weight="700">FLEET SERVICES</text>
+<rect x="60" y="230" width="225" height="165" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="172.5" y="264" font-size="25" text-anchor="middle" font-weight="700">Cabinet control</text>
+<text x="172.5" y="295" font-size="23" text-anchor="middle" font-weight="400">Own probes + relay</text>
+<text x="172.5" y="326" font-size="23" text-anchor="middle" font-weight="400">Local cooling loop</text>
+<text x="172.5" y="357" font-size="23" text-anchor="middle" font-weight="400">Setpoint limits</text>
+<rect x="410" y="230" width="195" height="165" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="507.5" y="264" font-size="25" text-anchor="middle" font-weight="700">Store gateway</text>
+<text x="507.5" y="295" font-size="23" text-anchor="middle" font-weight="400">Bus supervision</text>
+<text x="507.5" y="326" font-size="23" text-anchor="middle" font-weight="400">Gateway identity</text>
+<text x="507.5" y="357" font-size="23" text-anchor="middle" font-weight="400">Topic permissions</text>
+<rect x="725" y="230" width="215" height="165" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="832.5" y="264" font-size="25" text-anchor="middle" font-weight="700">MQTT broker</text>
+<text x="832.5" y="295" font-size="23" text-anchor="middle" font-weight="400">Gateway identity</text>
+<text x="832.5" y="326" font-size="23" text-anchor="middle" font-weight="400">Topic permissions</text>
+<text x="832.5" y="357" font-size="23" text-anchor="middle" font-weight="400">No model authority</text>
+<path d="M285 268 H410" fill="none" stroke="#333" stroke-width="3.5" marker-end="url(#arrow)"/>
+<path d="M605 268 H725" fill="none" stroke="#333" stroke-width="3.5" marker-end="url(#arrow)"/>
+<path d="M410 330 H285" fill="none" stroke="#333" stroke-width="3.5" stroke-dasharray="12 7" marker-end="url(#arrow)"/>
+<path d="M725 330 H605" fill="none" stroke="#333" stroke-width="3.5" stroke-dasharray="12 7" marker-end="url(#arrow)"/>
+<path d="M410 375 H285" fill="none" stroke="#333" stroke-width="3.5" stroke-dasharray="3 7" marker-end="url(#arrow)"/>
+<path d="M725 375 H605" fill="none" stroke="#333" stroke-width="3.5" stroke-dasharray="3 7" marker-end="url(#arrow)"/>
+<text x="348" y="222" font-size="22" text-anchor="middle" font-weight="400">RS-485</text>
+<text x="665" y="222" font-size="22" text-anchor="middle" font-weight="400">TLS</text>
+<rect x="60" y="485" width="225" height="110" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="172.5" y="519" font-size="25" text-anchor="middle" font-weight="700">Cold-room probe</text>
+<text x="172.5" y="550" font-size="23" text-anchor="middle" font-weight="400">Short-range radio</text>
+<text x="172.5" y="581" font-size="23" text-anchor="middle" font-weight="400">Battery powered</text>
+<path d="M285 535 H355 V420 H505 V395" fill="none" stroke="#333" stroke-width="3.5" marker-end="url(#arrow)"/>
+<text x="375" y="477" font-size="22" text-anchor="start" font-weight="400">Readings</text>
+<rect x="725" y="485" width="215" height="110" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="832.5" y="519" font-size="25" text-anchor="middle" font-weight="700">Fleet service</text>
+<text x="832.5" y="550" font-size="23" text-anchor="middle" font-weight="400">Records + alarms</text>
+<text x="832.5" y="581" font-size="23" text-anchor="middle" font-weight="400">Command checks</text>
+<path d="M775 395 V485" fill="none" stroke="#333" stroke-width="3.5" marker-end="url(#arrow)"/>
+<path d="M880 485 V395" fill="none" stroke="#333" stroke-width="3.5" stroke-dasharray="12 7" marker-end="url(#arrow)"/>
+<text x="55" y="665" font-size="24" text-anchor="start" font-weight="400">Updates: separate grant; signed firmware verified at each target.</text>
+<text x="55" y="700" font-size="23" text-anchor="start" font-weight="400">The store gateway relays bus traffic; cabinets need no MQTT identity.</text>
+<text x="40" y="758" font-size="25" text-anchor="start" font-weight="700">UNTRUSTED CONTENT IS NOT COMMAND AUTHORITY</text>
+<rect x="45" y="800" width="240" height="110" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="165.0" y="834" font-size="25" text-anchor="middle" font-weight="700">Contractor text</text>
+<text x="165.0" y="865" font-size="23" text-anchor="middle" font-weight="400">Content to inspect</text>
+<text x="165.0" y="896" font-size="23" text-anchor="middle" font-weight="400">Not authority</text>
+<rect x="360" y="800" width="245" height="110" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="482.5" y="834" font-size="25" text-anchor="middle" font-weight="700">Assistant</text>
+<text x="482.5" y="865" font-size="23" text-anchor="middle" font-weight="400">Reads and proposes</text>
+<text x="482.5" y="896" font-size="23" text-anchor="middle" font-weight="400">Cannot apply changes</text>
+<rect x="720" y="800" width="245" height="110" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="842.5" y="834" font-size="25" text-anchor="middle" font-weight="700">Authorization</text>
+<text x="842.5" y="865" font-size="23" text-anchor="middle" font-weight="400">Outside the model</text>
+<text x="842.5" y="896" font-size="23" text-anchor="middle" font-weight="400">Scope + approval</text>
+<path d="M285 855 H360" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M605 855 H720" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M940 800 V725 H980 V455 H915 V485" fill="none" stroke="#333" stroke-width="3.5" stroke-dasharray="12 7" marker-end="url(#arrow)"/>
+<text x="650" y="946" font-size="24" text-anchor="middle" font-weight="700">Proposal ≠ permission</text>
+<rect x="360" y="1000" width="245" height="90" rx="7" fill="#f3f3f3" stroke="#777" stroke-width="1.5"/>
+<text x="482.5" y="1034" font-size="25" text-anchor="middle" font-weight="700">Technician</text>
+<text x="482.5" y="1065" font-size="23" text-anchor="middle" font-weight="400">Authenticated request</text>
+<path d="M605 1045 H840 V910" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="45" y="1130" font-size="23" text-anchor="start" font-weight="400">Only permitted actions reach the command channel. Recovery: Figure 17.3.</text>
+</g></svg>
