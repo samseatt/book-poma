@@ -14,6 +14,8 @@ Interlude Δ teaches the cases' mechanisms; numbered chapters use their systems 
 
 C12's cases have been redistributed without losing their substantive readings. C15's case wrapper and unsupported reassuring conclusions are repaired. C13, C14 and C16 retain substantial existing criticism. The earlier focused audit is recorded in V2-025; C17's completed source/recovery/figure pass and its verification limits are in V2-026 and the adoption packet.
 
+**Interlude 17 drafting:** use the [complete cybersecurity brief](handoffs/2026-11-26-interlude-17-cybersecurity-drafting-brief-for-claude.md), B-073 and V2-027. The short science/social preparation leads into sustained cybersecurity and privacy; restore the operational security architecture and keep the fleet under hostile automation. This specific allocation does not make all V2 interludes technology-heavy. Drafting and canonical adoption remain pending.
+
 ## Scope and source status
 
 The project is *The Path of Many Arrows*, with three Parts/Volumes. Volume III is the design volume. The previous session has completed 22 design packets and full drafts of all 11 numbered chapters and 11 paired interludes. Those drafts, including the updated Theta chapter/interlude, are now canonical Markdown under `manuscripts/volume-3/`. The Word files in `/Users/samseatt/projects/book_poma` and `archive/docx-originals/` are frozen provenance. Historical insertions and their bridges into the design argument were deliberately left for this session. Interludes do not require matching placeholders.

@@ -130,6 +130,8 @@ Return **one revised `17-chapter.md` and a short change note**. Preserve the vig
 
 ## 5. The remaining interlude spine, so this correction does not cause another detour
 
+**Later I17 clarification, 26 November:** the [complete cybersecurity drafting brief](2026-11-26-interlude-17-cybersecurity-drafting-brief-for-claude.md) now governs this unit’s sequence and emphasis. The table below remains the wider allocation; its I17 row is not a sufficient drafting outline.
+
 This is the agreed allocation to carry forward, not a claim that all these drafts have been reviewed or completed. Interlude 16 remains Sam's separate work. The future agreement interlude is **18**, not 17.
 
 | Interlude | Domain / specimen first | Technological continuation and distinct failure questions |

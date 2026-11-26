@@ -1,0 +1,22 @@
+[
+  {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/17-interlude-not-worthy.md",
+    "snapshot": "inputs/17-interlude-not-worthy.md",
+    "sha256": "5660ec14ef276e7adf9f476684dc8993eeb6d63576482fb00f8846fd648e801d"
+  },
+  {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/interlude-17.md",
+    "snapshot": "inputs/interlude-17.md",
+    "sha256": "cdd550e36b42a322683d6228eaa52e1efbd1113839e943f029357b3c0a3e9d7e"
+  },
+  {
+    "source": "/Users/samseatt/projects/book-poma/work/handoffs/2026-11-26-volume-ii-diagnostic-reconciliation-for-claude.md",
+    "snapshot": "inputs/2026-11-26-volume-ii-diagnostic-reconciliation-for-claude.md",
+    "sha256": "0199cfac4dd6aaa227e3f56dc9f63ee854b7c1df27bcb9bf78ff410bccd6f7d2"
+  },
+  {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-allocations.md",
+    "snapshot": "inputs/alice-bob-allocations.md",
+    "sha256": "befcbece1a9d6d41686c8f029c6d0d4c0234c9249c256c666cea55fcc8c1a2df"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-26",
+  "scope": "Structure review and drafting brief only; no canonical manuscript merge or complete source audit.",
+  "reviewed_draft_body_words_including_comments": 7447,
+  "sections": [
+    {
+      "heading": "![](../assets/shared/interlude-gear.png)",
+      "whitespace_words_including_comments": 1101
+    },
+    {
+      "heading": "## The Wisdom of Walls",
+      "whitespace_words_including_comments": 546
+    },
+    {
+      "heading": "## Thinking Like a Defender",
+      "whitespace_words_including_comments": 540
+    },
+    {
+      "heading": "## The Confused Deputy",
+      "whitespace_words_including_comments": 545
+    },
+    {
+      "heading": "## The Mathematics of Secrets",
+      "whitespace_words_including_comments": 1225
+    },
+    {
+      "heading": "## Proving Without Revealing",
+      "whitespace_words_including_comments": 283
+    },
+    {
+      "heading": "## Who Are You, and What May You Do?",
+      "whitespace_words_including_comments": 367
+    },
+    {
+      "heading": "## The Fleet Under Hostile Automation",
+      "whitespace_words_including_comments": 1017
+    },
+    {
+      "heading": "## When Boundaries Fail",
+      "whitespace_words_including_comments": 272
+    },
+    {
+      "heading": "## Securing Learning Machines",
+      "whitespace_words_including_comments": 277
+    },
+    {
+      "heading": "## Protecting Communities",
+      "whitespace_words_including_comments": 566
+    },
+    {
+      "heading": "## When Protective Boundaries Become Dangerous",
+      "whitespace_words_including_comments": 230
+    },
+    {
+      "heading": "## Bob, Through the Looking-Glass: Nothing Worth Stealing",
+      "whitespace_words_including_comments": 478
+    }
+  ],
+  "main_loss": "Older Securing the Cloud operational walkthrough substantially compressed into a fleet paragraph; useful Cryptography in practice material also thinned.",
+  "retained_subjects": [
+    "cryptography",
+    "identity and permissions",
+    "privacy",
+    "hostile automation",
+    "recovery"
+  ],
+  "missing_cited_sidecar": "rung-17-interlude-note-for-codex.md",
+  "essential_repair": "Hardy statistics authority versus debugging output; no universal requester/deputy intersection rule. Prompt injection does not inherit the parser-level SQL remedy.",
+  "canonical_manuscripts_changed": []
+}
