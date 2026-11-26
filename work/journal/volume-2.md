@@ -231,3 +231,10 @@ The [adoption packet](../volume-2-drafting/interlude-17-claude-adoption-2026-11-
 Corrected local mechanisms and source overclaims, notably AEAD/replay, signing versus end-to-end secrecy, topic-level grants, language privacy versus security, token revocation, memory-safety/proof scope, metadata inference and zero-knowledge input truth. Repaired Mandiant's five-day denominator/outlier claim and Apple ADP withdrawal scope; kept Anthropic as attributed vendor reporting. Three grayscale SVGs and a small AWS IoT publish-permission JSON statement make the architecture visible. First-use bold terms follow I15. No new Carroll scene is allocated to Bob. S053 records its speculative extension with portability/recovery/exit constraints.
 
 Validation and access limits are recorded in the packet. The manuscript is adopted, not published; no incoming file, other manuscript or publisher configuration changed.
+
+
+## V2-029 — Rung 17 figure numbering and caption follow-up
+
+**26 November 2026 — corrected after Claude's review.** C17 retains 17.1–17.2; I17 continues as 17.3–17.5. Updated the fleet's recovery cross-reference in its caption, SVG text/description and generator. Retained historical DIAGRAM comments with an explicit numbering map. All five active captions now render in italics directly from the Markdown image caption, avoiding a duplicate standalone caption in Pandoc. Prose, source notes, openings, endings and diagram geometry are unchanged; only both units' active manuscript hashes refresh.
+
+The [brief clarification for Claude](../handoffs/2026-11-26-rung-17-figure-review-for-claude.md) distinguishes asset folders from figure numbering, explains the caption rendering and identifies the correct I17 review packet. The unprovided “dulled bite” patches were not inferred. Structural checks and a focused caption/cross-reference check accompany this follow-up; no publication was requested.

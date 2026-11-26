@@ -1,0 +1,46 @@
+{
+  "scope": "Rung 17 figure numbering and captions only, 2026-11-26",
+  "checks": {
+    "unique_active_caption_numbers": [
+      "17.1",
+      "17.2",
+      "17.3",
+      "17.4",
+      "17.5"
+    ],
+    "italic_html_captions_once_each": true,
+    "protected_comments_preserved": true,
+    "prose_unchanged_except_figure_references": true,
+    "svg_valid_and_generator_reproduces_asset": true,
+    "other_two_generated_figures_unchanged": true,
+    "full_publication_build": false
+  },
+  "chapter": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/17-chapter.md",
+    "sha256": "817e355947cba1bb7a443f15de28fcda1c2b346ab290e04ebee8adb370ab096f",
+    "defined_notes": 41,
+    "note_references": 41,
+    "parsed_notes": 41,
+    "html_note_backlinks": 41,
+    "display_equations": 3,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "interlude": {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/17-interlude.md",
+    "sha256": "0e1458f6286a32ac7dcf300b110361d99ed0ec619ca76b347320327d0e169adc",
+    "defined_notes": 50,
+    "note_references": 50,
+    "parsed_notes": 50,
+    "html_note_backlinks": 50,
+    "display_equations": 0,
+    "bookwide_note_collisions": [],
+    "warnings": [],
+    "errors": [],
+    "passed": true
+  }
+}

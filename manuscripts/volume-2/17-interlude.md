@@ -81,11 +81,13 @@ What can go wrong across such lines is a short list with long consequences: info
 
 In 1975, Jerome Saltzer and Michael Schroeder set out a handful of design principles for protecting information that still guide the field.[^v2-i17-saltzer] Among them: **least privilege**, giving every user and program only the access it needs, so that a compromise does limited damage; **fail-safe defaults**, denying access unless it's explicitly granted; **economy of mechanism**, keeping protective mechanisms small and simple enough to check; **complete mediation**, checking every access, every time, rather than trusting earlier checks; and **open design**, the principle that a system's security shouldn't depend on keeping its design secret, only its keys. That last one goes back to the nineteenth-century cryptographer Auguste Kerckhoffs, and it's the opposite of my mother's method: her defense depended entirely on my not knowing how it worked.
 
+<!-- Figure numbering, 2026-11-26: active figures continue Chapter 17 as 17.3–17.5. The preserved incoming DIAGRAM comments below retain their original local labels 17.1–17.3; map those labels by adding two. -->
+
 <!-- DIAGRAM (greyscale), Figure 17.1, "The protected fleet." Introduced here; revisited in "Securing the Connected System," "The Fleet Under Hostile Automation" and "When the Guard Falls Over." Show cabinet controllers on the local RS-485 bus (and the cold-room probe on its short-range radio), the store gateway, the broker, the cloud fleet service with dashboard and alarm service, a technician, and the maintenance assistant. Distinguish telemetry (outbound), management commands (inbound) and software updates (inbound) by line style, not color. Mark authorization checks and trust boundaries; place the untrusted contractor message on the assistant's input side, not on the authorized-command side. Show local cooling inside each cabinet, an independent measurement and alarm path (separate logger with its own probe, battery and path to the pharmacist's phone; keep its power and connectivity assumptions visible) and a distinct recovery path (local port and hardware key; validated fallback firmware). -->
 
 <!-- DRAWN 2026-11-26: assets/17-interlude/protected-fleet.svg; original brief retained above. -->
 
-![Figure 17.1. The protected fleet. Readings, commands and updates share a network but need different grants. Untrusted text reaches the assistant; only separately authorized actions reach the command service. Local recovery and independent observation appear in Figure 17.3.](assets/17-interlude/protected-fleet.svg)
+![*Figure 17.3. The protected fleet. Readings, commands and updates share a network but need different grants. Untrusted text reaches the assistant; only separately authorized actions reach the command service. Local recovery and independent observation appear in Figure 17.5.*](assets/17-interlude/protected-fleet.svg)
 
 <!-- DIAGRAM (superseded by Figure 17.1 above, 2026-11-26; earlier request kept for the record): A simple threat model as a table or diagram: an asset at the center (e.g., patient records); around it, adversaries with different capabilities (curious insider, criminal, state actor); arrows showing attack paths through an "attack surface" (network, software, people, physical access); and defenses layered in rings (encryption, access control, monitoring, training). -->
 
@@ -117,7 +119,7 @@ Then there's the quantum clock that Interlude 14 set ticking. A large, error-cor
 
 <!-- DRAWN 2026-11-26: assets/17-interlude/lock-and-permission.svg; original brief retained above. -->
 
-![Figure 17.2. What the lock does, and does not, certify. Authenticated transport, permission to act and physical safety answer different questions. This is the fleet’s certificate-authenticated, ephemeral-key TLS arrangement; other modes differ.](assets/17-interlude/lock-and-permission.svg)
+![*Figure 17.4. What the lock does, and does not, certify. Authenticated transport, permission to act and physical safety answer different questions. This is the fleet’s certificate-authenticated, ephemeral-key TLS arrangement; other modes differ.*](assets/17-interlude/lock-and-permission.svg)
 
 <!-- DIAGRAM (superseded by Figure 17.2 above, 2026-11-26; the paint analogy is dropped from the prose because it doesn't survive greyscale; earlier request kept for the record): The Diffie–Hellman paint analogy. Top: a common public color shared by Alice and Bob. Each adds a private color (shown as a different shade), producing public mixtures that are exchanged across the middle, where an eavesdropper sees only the public colors. Bottom: each adds their own private color to the received mixture, arriving at the same final shared color. Beneath, the mathematical version: g, g^a mod p, g^b mod p, and (g^b)^a = (g^a)^b mod p. -->
 
@@ -220,7 +222,7 @@ For the fleet, recovery starts by deciding what "fail safe" means for this machi
 
 <!-- DRAWN 2026-11-26: assets/17-interlude/surviving-recovery.svg; original brief retained above. -->
 
-![Figure 17.3. A way back when the guard fails. Local cooling, independent observation and local recovery have different jobs. Their independence is relative to the failed central service and must be tested against shared physical dependencies.](assets/17-interlude/surviving-recovery.svg)
+![*Figure 17.5. A way back when the guard fails. Local cooling, independent observation and local recovery have different jobs. Their independence is relative to the failed central service and must be tested against shared physical dependencies.*](assets/17-interlude/surviving-recovery.svg)
 
 Much of the reason sensible defenses go unbuilt is a bill nobody wants to pay: the downtime of rehearsal, the staff to read the logs, the cost of replacing devices whose makers stopped supporting them, the capacity to respond at three in the morning. And the bill mostly lands on the wrong desk. The maker of insecure software rarely bears the cost of its failure; the buyer pays for the breach and the patient for the hospital's ransom. In 2023, the United States' national cybersecurity strategy proposed shifting liability toward the companies best placed to prevent harm, a sentence easier to write in a strategy than to pass into law.[^v2-i17-liability] Until the bill lands where the decisions are made, Chapter 16's accelerators will keep outrunning their governors, now with agents at the wheel.
 

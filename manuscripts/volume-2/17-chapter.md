@@ -107,7 +107,7 @@ Institutions do the same with people. For decades, the Catholic Church's model o
 
 <!-- DIAGRAM fulfilled, 2026-11-26: assets/17-chapter/description-length.svg; original brief retained. -->
 
-![Figure 17.1: A shorter score, not a better model. Proper MDL counts both the model and the data given the model, including noise. The dashed part is evidence excluded from the institution’s score, not a free allowance in MDL. Segment lengths are illustrative.](assets/17-chapter/description-length.svg)
+![*Figure 17.1. A shorter score, not a better model. Proper MDL counts both the model and the data given the model, including noise. The dashed part is evidence excluded from the institution’s score, not a free allowance in MDL. Segment lengths are illustrative.*](assets/17-chapter/description-length.svg)
 
 So the danger isn't that models leave things out. Chapter Δ was clear that most of what they omit stays quiet, and that simplification is a gift and not a crime. The danger is that we forget what they left out, and then treat it as though it doesn't exist.
 <!-- End AI draft 2026-11-26. -->
@@ -149,7 +149,7 @@ It's a lovely result with a warning folded inside it. A forecast that fulfills i
 
 <!-- DIAGRAM fulfilled, 2026-11-26: assets/17-chapter/forecast-fixed-point.svg; original brief retained. -->
 
-![Figure 17.2: When the forecast helps make the outcome. The solid response curve meets the dashed equality line where the published forecast and the resulting outcome agree. A crossing alone establishes neither stability, uniqueness, nor that anyone can find it; it says nothing by itself about what would happen without the forecast.](assets/17-chapter/forecast-fixed-point.svg)
+![*Figure 17.2. When the forecast helps make the outcome. The solid response curve meets the dashed equality line where the published forecast and the resulting outcome agree. A crossing alone establishes neither stability, uniqueness, nor that anyone can find it; it says nothing by itself about what would happen without the forecast.*](assets/17-chapter/forecast-fixed-point.svg)
 
 The family business continued. Merton's son, the economist Robert C. Merton, helped build, with Fischer Black and Myron Scholes, the option-pricing model that the sociologist Donald MacKenzie later studied. Once traders adopted it, prices moved closer to what the model predicted, in part because traders were using it to price and hedge them. A model, MacKenzie wrote, can be "an engine, not a camera."[^v2-c17-mackenzie] After the crash of 1987, prices drifted away from it again, and traders learned to bend the model around a "smile" it couldn't explain. Performative models are the most dangerous kind of cage, because the evidence that should test them is partly their own product.
 <!-- End AI draft 2026-11-26. -->
