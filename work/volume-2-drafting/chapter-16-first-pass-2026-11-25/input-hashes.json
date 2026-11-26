@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-25",
+  "repo_head": "3c80c0a8c3046ae2923459136dcbf1d7f73c7ddb",
+  "inputs": {
+    "fable-chapter-16.md": {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-16.md",
+      "sha256": "47f71dfdc52d65961b5b79fe16d77318b6b5bd53971ac5f299333fd22f8e6e20",
+      "bytes": 43094,
+      "words_whitespace": 6902
+    },
+    "claude-chapter-16.md": {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/chapter-16.md",
+      "sha256": "97122594b2e3a04b032851d252a35f6a3c280f268ff4cf1d1e76a77b5f18995f",
+      "bytes": 40491,
+      "words_whitespace": 6463
+    },
+    "prior-canon-16-chapter.md": {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/16-chapter.md",
+      "sha256": "6e0894cfdf698bcc371cfafd6f5c428c5d3da036c09f61caa81c442c97a29b2d",
+      "bytes": 46548,
+      "words_whitespace": 7174
+    },
+    "claude-before-dynamics.md": {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/temp/chapter-16-before-dynamics-additions.md",
+      "sha256": "2e6ab296b550870bc600982d04a8c89c3d883a37f92be2bcce0520df7a3807bb",
+      "bytes": 26376,
+      "words_whitespace": 4234
+    },
+    "claude-nov09-chapter-16.md": {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/_archive-2026-11-09/chapter-16.md",
+      "sha256": "97122594b2e3a04b032851d252a35f6a3c280f268ff4cf1d1e76a77b5f18995f",
+      "bytes": 40491,
+      "words_whitespace": 6463
+    },
+    "alice-bob-allocations.md": {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-allocations.md",
+      "sha256": "befcbece1a9d6d41686c8f029c6d0d4c0234c9249c256c666cea55fcc8c1a2df",
+      "bytes": 11022,
+      "words_whitespace": 2087
+    }
+  }
+}

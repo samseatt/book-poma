@@ -1,0 +1,23 @@
+{
+  "fable_equals_claude": false,
+  "fable_notes": {
+    "definitions": 21,
+    "references": 21,
+    "missing": [],
+    "unused": [],
+    "duplicate_definitions": []
+  },
+  "diagram_requests": [
+    "<!-- DIAGRAM (greyscale): Two causal loop diagrams side by side. Left, a reinforcing loop: \"Population\" \u2192 (+) \"Births\" \u2192 (+) \"Population,\" marked with an R. Right, a balancing loop: \"Room temperature\" \u2192 (\u2212) \"Temperature gap below setpoint\" \u2192 (+) \"Heating\" \u2192 (+) \"Room temperature,\" marked with a B. -->",
+    "<!-- DIAGRAM (greyscale): The logistic S-curve, with the early exponential phase labeled \"reinforcing loop dominant,\" the inflection point labeled \"loop dominance shifts,\" and the plateau labeled \"balancing loop dominant,\" approaching a dashed line at K. A faint exponential curve continues upward from the early phase, labeled \"what extrapolation predicts.\" -->",
+    "<!-- DIAGRAM (greyscale): The bifurcation diagram of the logistic map: horizontal axis r from about 2.5 to 4, vertical axis the long-term values of x. A single line splits into two, then four, then a cascade, then a dense chaotic band with occasional clear windows. -->",
+    "<!-- DIAGRAM (greyscale): SIR curves over time: S falling, I rising to a peak and falling, R rising to a plateau; a second panel showing infected curves for R\u2080 slightly below 1 (fading) and slightly above 1 (growing), diverging after a similar start. -->"
+  ],
+  "fable_comments": 9,
+  "fable_images": [
+    "../assets/shared/chapter-arrow.png"
+  ],
+  "inline_annotations": [],
+  "canon_annotations": [],
+  "source_rung16_note_found": []
+}
