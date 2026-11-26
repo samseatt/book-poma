@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="820" viewBox="0 0 1000 820" role="img" aria-labelledby="title desc"><title id="title">A controller closes the loop</title><desc id="desc">Cooling control uses error equal to measured temperature minus target. Proportional, integral and derivative terms are combined into bounded cooling effort; cooling lowers the physical temperature. A sensor closes the loop. Noise and delay enter measurement. Hysteresis and PID are alternative illustrative control choices.</desc><rect width="1000" height="820" fill="white"/>
+<defs><marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L11 5.5 L0 11Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;font-size:25px;fill:#171717}.head{font-size:32px;font-weight:700}.sub{font-size:27px;font-weight:700}.small{font-size:23px}.big{font-size:35px}.eq{font-family:Georgia,serif;font-size:27px}</style>
+<text x="35" y="48" class="head" text-anchor="start">A controller closes the loop</text>
+<text x="35" y="95" class="small" text-anchor="start">Illustration: a cold room with variable cooling power</text>
+<rect x="35" y="165" width="175" height="90" rx="7" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="122" y="202" class="" text-anchor="middle">Target</text>
+<text x="122" y="235" class="" text-anchor="middle">4 °C</text>
+<circle cx="275" cy="210" r="25" fill="white" stroke="#555" stroke-width="2"/>
+<text x="275" y="219" class="sub" text-anchor="middle">Σ</text>
+<path d="M210 210 L248 210" fill="none" stroke="#333" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="225" y="195" class="" text-anchor="start">−</text>
+<path d="M303 210 L350 210" fill="none" stroke="#333" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="320" y="190" class="eq" text-anchor="start">e</text>
+<rect x="350" y="130" width="405" height="225" rx="7" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="552" y="168" class="sub" text-anchor="middle">PID controller</text>
+<text x="375" y="207" class="" text-anchor="start">P  Present error: push harder</text>
+<text x="375" y="250" class="" text-anchor="start">I   Persistent error: add effort</text>
+<text x="375" y="293" class="" text-anchor="start">D  Falling fast: ease off</text>
+<path d="M755 210 L805 210" fill="none" stroke="#333" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="805" y="150" width="165" height="150" rx="7" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="887" y="187" class="" text-anchor="middle">Limit effort</text>
+<text x="887" y="226" class="" text-anchor="middle">Drive</text>
+<text x="887" y="265" class="" text-anchor="middle">compressor</text>
+<path d="M887 300 L887 465" fill="none" stroke="#333" stroke-width="4.5" marker-end="url(#arrow)"/>
+<text x="840" y="363" class="small" text-anchor="end">Cooling</text>
+<text x="840" y="396" class="small" text-anchor="end">removes</text>
+<text x="840" y="429" class="small" text-anchor="end">heat</text>
+<rect x="650" y="465" width="320" height="110" rx="7" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="810" y="509" class="" text-anchor="middle">Cold room</text>
+<text x="810" y="542" class="" text-anchor="middle">Actual temperature T</text>
+<path d="M650 520 L475 520" fill="none" stroke="#333" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="562" y="500" class="small" text-anchor="middle">Sense</text>
+<rect x="275" y="465" width="200" height="110" rx="7" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="375" y="509" class="" text-anchor="middle">Sensor</text>
+<text x="375" y="542" class="" text-anchor="middle">Reading Tₘ</text>
+<path d="M275 520 H180 V385 H275 V237" fill="none" stroke="#333" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="295" y="270" class="" text-anchor="start">+</text>
+<text x="35" y="426" class="small" text-anchor="start">Feedback</text>
+<path d="M375 405 L375 462" fill="none" stroke="#333" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="375" y="389" class="small" text-anchor="middle">Noise / delay</text>
+<text x="35" y="634" class="eq" text-anchor="start">Cooling convention: e = Tₘ − target</text>
+<text x="35" y="679" class="eq" text-anchor="start">u = Kp · e + Ki · ∫e dt + Kd · de/dt</text>
+<text x="35" y="733" class="small" text-anchor="start">A warmer room raises cooling effort; cooling lowers temperature.</text>
+<text x="35" y="766" class="small" text-anchor="start">Real controllers also need limits, filtering and checks on their timing.</text>
+</svg>

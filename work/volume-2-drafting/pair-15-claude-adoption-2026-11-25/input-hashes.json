@@ -1,0 +1,49 @@
+{
+  "git_head": "482579a5d1e51f7a0f3f7a7bdc1ea670adfafbdc",
+  "files": [
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/15-chapter.md",
+      "sha256": "ba0739fc5db408940b646b8b72b42728836fc1e6977441b1975933b2b016be1d"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/15-chapter.md",
+      "sha256": "9261c5d2193dabf7062ffacccbd81cf50e5dcfc8a5b3aa50a2ae4785e713bd46"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/chapter-15.md",
+      "sha256": "9f449bb024557f46e9cfe17b3a735fe26491b2af65232f66905a1e1d757b7e52"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/15-interlude.md",
+      "sha256": "ee42821785080ab24979c1242a99e9ab70245c55d2e5db612221dc0b622aa2ac"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/15-interlude.md",
+      "sha256": "33fb0feb8731e46ce4d088c5dfb9d375760cc1f8df0b15899cc2a46fcc425676"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-15.md",
+      "sha256": "526bbb07b94b6bb9592ceb529bd04234380c5562853b3c84fc0e96cf52a644d7"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/rung-15-return-note-for-codex.md",
+      "sha256": "c9852daf982477efd80e4e5b23395e7c4073d845e26b854f40450adc43fde18c"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/rung-15-notes-for-codex.md",
+      "sha256": "065befca0b3f42b79cb53d3ed1530e1db10b36f75ace308d38b61b6379151409"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/notes-for-codex-week-of-2026-11-19.md",
+      "sha256": "edc3936a3564110515060708f901f15be2f1e5ed04f1d36aeb19237952d1751a"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-allocations.md",
+      "sha256": "befcbece1a9d6d41686c8f029c6d0d4c0234c9249c256c666cea55fcc8c1a2df"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-duplicate-fixes-for-codex.md",
+      "sha256": "fac0a0faa264c2d7d71a4188bf3f40af491de58654dbfb7497daa221a64d8ef4"
+    }
+  ]
+}

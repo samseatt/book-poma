@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" role="img" aria-labelledby="title desc"><title id="title">Three ways evidence can fail</title><desc id="desc">Unavailable evidence requires a different observation; damaged evidence requires a reliable record path; disregarded evidence requires authority to challenge a decision. Mechanisms can overlap.</desc><rect width="1000" height="630" fill="white"/>
+<defs><marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L11 5.5 L0 11Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;font-size:25px;fill:#171717}.head{font-size:32px;font-weight:700}.sub{font-size:27px;font-weight:700}.small{font-size:23px}.big{font-size:35px}.eq{font-family:Georgia,serif;font-size:27px}</style>
+<text x="35" y="48" class="head" text-anchor="start">Three ways evidence can fail</text>
+<rect x="35" y="105" width="290" height="400" rx="7" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="180" y="150" class="sub" text-anchor="middle">UNAVAILABLE</text>
+<text x="180" y="215" class="" text-anchor="middle">One smile; several</text>
+<text x="180" y="248" class="" text-anchor="middle">possible states.</text>
+<path d="M180 270 L180 330" fill="none" stroke="#333" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="180" y="390" class="" text-anchor="middle">Ask a question.</text>
+<text x="180" y="423" class="" text-anchor="middle">Observe another trace.</text>
+<rect x="355" y="105" width="290" height="400" rx="7" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="500" y="150" class="sub" text-anchor="middle">DAMAGED</text>
+<text x="500" y="215" class="" text-anchor="middle">The diary and board</text>
+<text x="500" y="248" class="" text-anchor="middle">record different weights.</text>
+<path d="M500 270 L500 330" fill="none" stroke="#333" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="500" y="390" class="" text-anchor="middle">Check the source.</text>
+<text x="500" y="423" class="" text-anchor="middle">Repair the record path.</text>
+<rect x="675" y="105" width="290" height="400" rx="7" fill="#f5f5f5" stroke="#555" stroke-width="1.5"/>
+<text x="820" y="150" class="sub" text-anchor="middle">DISREGARDED</text>
+<text x="820" y="215" class="" text-anchor="middle">The diary is present.</text>
+<text x="820" y="248" class="" text-anchor="middle">It does not count.</text>
+<path d="M820 270 L820 330" fill="none" stroke="#333" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="820" y="390" class="" text-anchor="middle">Give the evidence</text>
+<text x="820" y="423" class="" text-anchor="middle">a route to a decision.</text>
+<text x="35" y="558" class="small" text-anchor="start">More sensors cannot mend every kind of blindness.</text>
+<text x="35" y="591" class="small" text-anchor="start">These are diagnostic questions, not mutually exclusive boxes.</text>
+</svg>

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "evidence-failures.svg",
+    "width": 1000,
+    "height": 630,
+    "rendered": true
+  },
+  {
+    "file": "accuracy-and-precision.svg",
+    "width": 1000,
+    "height": 710,
+    "rendered": true
+  },
+  {
+    "file": "connected-cabinet.svg",
+    "width": 1000,
+    "height": 1000,
+    "rendered": true
+  },
+  {
+    "file": "feedback-control.svg",
+    "width": 1000,
+    "height": 820,
+    "rendered": true
+  },
+  {
+    "file": "requested-reported-measured.svg",
+    "width": 1000,
+    "height": 850,
+    "rendered": true
+  },
+  {
+    "file": "sampling-and-aliasing.svg",
+    "width": 1000,
+    "height": 770,
+    "rendered": true
+  }
+]

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="710" viewBox="0 0 1000 710" role="img" aria-labelledby="title desc"><title id="title">Agreement is not accuracy</title><desc id="desc">Four targets separate repeatability from centering on a known reference. Broad centered scatter has an unbiased mean but individual readings may be far from the target.</desc><rect width="1000" height="710" fill="white"/>
+<defs><marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L11 5.5 L0 11Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;font-size:25px;fill:#171717}.head{font-size:32px;font-weight:700}.sub{font-size:27px;font-weight:700}.small{font-size:23px}.big{font-size:35px}.eq{font-family:Georgia,serif;font-size:27px}</style>
+<text x="35" y="48" class="head" text-anchor="start">Agreement is not accuracy</text>
+<text x="370" y="110" class="sub" text-anchor="middle">Centered on reference</text>
+<text x="770" y="110" class="sub" text-anchor="middle">Systematic offset</text>
+<text x="35" y="225" class="sub" text-anchor="start">Tight</text>
+<text x="35" y="258" class="sub" text-anchor="start">scatter</text>
+<text x="35" y="485" class="sub" text-anchor="start">Wide</text>
+<text x="35" y="518" class="sub" text-anchor="start">scatter</text>
+<circle cx="370" cy="245" r="95" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<circle cx="370" cy="245" r="62" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<circle cx="370" cy="245" r="29" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<path d="M265 245 L475 245" fill="none" stroke="#ddd" stroke-width="1"/>
+<path d="M370 140 L370 350" fill="none" stroke="#ddd" stroke-width="1"/>
+<circle cx="357" cy="240" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="367" cy="234" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="380" cy="240" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="381" cy="253" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="363" cy="258" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="371" cy="248" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="770" cy="245" r="95" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<circle cx="770" cy="245" r="62" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<circle cx="770" cy="245" r="29" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<path d="M665 245 L875 245" fill="none" stroke="#ddd" stroke-width="1"/>
+<path d="M770 140 L770 350" fill="none" stroke="#ddd" stroke-width="1"/>
+<circle cx="810" cy="240" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="820" cy="234" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="833" cy="240" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="834" cy="253" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="816" cy="258" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="824" cy="248" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="370" cy="505" r="95" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<circle cx="370" cy="505" r="62" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<circle cx="370" cy="505" r="29" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<path d="M265 505 L475 505" fill="none" stroke="#ddd" stroke-width="1"/>
+<path d="M370 400 L370 610" fill="none" stroke="#ddd" stroke-width="1"/>
+<circle cx="305" cy="487" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="335" cy="547" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="358" cy="436" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="390" cy="555" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="413" cy="468" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="419" cy="537" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="770" cy="505" r="95" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<circle cx="770" cy="505" r="62" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<circle cx="770" cy="505" r="29" fill="white" stroke="#aaa" stroke-width="1.5"/>
+<path d="M665 505 L875 505" fill="none" stroke="#ddd" stroke-width="1"/>
+<path d="M770 400 L770 610" fill="none" stroke="#ddd" stroke-width="1"/>
+<circle cx="758" cy="487" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="788" cy="547" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="811" cy="436" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="843" cy="555" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="866" cy="468" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<circle cx="872" cy="537" r="5.5" fill="#222" stroke="#222" stroke-width="1"/>
+<text x="35" y="651" class="small" text-anchor="start">A tight cluster is precise. It can still be wrong.</text>
+<text x="35" y="684" class="small" text-anchor="start">Broad centered scatter is accurate only in its average.</text>
+</svg>

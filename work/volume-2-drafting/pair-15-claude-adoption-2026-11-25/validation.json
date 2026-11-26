@@ -1,0 +1,59 @@
+{
+  "manuscripts": [
+    {
+      "unit": "chapter",
+      "sha256": "bbd2133a502be8840c4ca20e86ecea89b6f5ab2e1b090a64c8d7d16f8d962f98",
+      "words": 6531,
+      "notes": 19,
+      "comments_preserved": 21,
+      "opening_unchanged": true,
+      "ending_unchanged": true,
+      "images": 2,
+      "pandoc_parse": true,
+      "math_nodes": 1,
+      "code_blocks": 0
+    },
+    {
+      "unit": "interlude",
+      "sha256": "b0ef2167479b6813bea54285b6de7bac2018c998951a71c5c221d7e2a87d54f0",
+      "words": 11802,
+      "notes": 32,
+      "comments_preserved": 20,
+      "opening_unchanged": true,
+      "ending_unchanged": true,
+      "images": 7,
+      "pandoc_parse": true,
+      "math_nodes": 0,
+      "code_blocks": 1
+    }
+  ],
+  "figures": [
+    {
+      "file": "assets/15-chapter/evidence-failures.svg",
+      "sha256": "1a9d59550fe5530ea30c7ddd9d7f9a2d52f861d4333c746296346002013175e1"
+    },
+    {
+      "file": "assets/15-interlude/accuracy-and-precision.svg",
+      "sha256": "c44c4f34ae952127cb59e1bf35a0f824c08225ac5e6ff2d41b276fd0e9fc3c0c"
+    },
+    {
+      "file": "assets/15-interlude/connected-cabinet.svg",
+      "sha256": "f19d31b9d43a419c68f2778c79a3cf3d919a52beb78ac47a28246b4cdb747dec"
+    },
+    {
+      "file": "assets/15-interlude/feedback-control.svg",
+      "sha256": "64e2c5ac5c0bc21c008cc6a46b7c322cf3f3c6aa8244bbe16657c8d3dcfe7600"
+    },
+    {
+      "file": "assets/15-interlude/requested-reported-measured.svg",
+      "sha256": "a60db55f995ba080911b66212193c8799e6425d233df4a5d961b29318c8898e9"
+    },
+    {
+      "file": "assets/15-interlude/sampling-and-aliasing.svg",
+      "sha256": "1536894c56cb4f523cfb9d449e4e1bdabe87a4efaaeb1c15f41f1757dcaf9fa3"
+    }
+  ],
+  "source_files_unchanged": true,
+  "visual_review": "All six inspected; connection route and labels repaired and re-rendered.",
+  "limits": "Individual figure/AST QA; not full publication layout or complete medical-record audit."
+}
