@@ -1,0 +1,20 @@
+[
+  {
+    "before": "It's to keep a door in every cage: to build the ways of thinking, institutions and technologies that let a model be revised before it fails catastrophically.",
+    "after": "It's to keep a door in every cage: to build the ways of thinking, institutions and technologies that let a model be revised before it fails catastrophically. Even skepticism about models is itself a model of how systems behave.",
+    "reason": "Restore the prior canon's self-implication without interrupting the anomaly passage.",
+    "classification": "C"
+  },
+  {
+    "before": "produced no terrorism convictions",
+    "after": "produced no known terrorism convictions",
+    "reason": "Use the documented public-record claim rather than asserting access to every possible case.",
+    "classification": "B"
+  },
+  {
+    "before": "Three months may be too short to move a fixed point a decade in the making, or the effect may be smaller than the critics fear.",
+    "after": "In a seven-week experiment on X, turning the ranked feed on shifted some political views to the right; turning it off for existing users produced no comparable shift. Users kept following accounts they had encountered through the algorithm.[^v2-c17-x2026] Changing the feed need not erase its history.",
+    "reason": "A pre-freeze experimental result adds a concrete mechanism; on/off groups are not described as a within-person reversal test.",
+    "classification": "B"
+  }
+]

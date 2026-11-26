@@ -1,0 +1,176 @@
+[
+  {
+    "class": "B",
+    "reason": "Supply the verified Saunders translation and source.",
+    "before": "--- **Arthur Schopenhauer**",
+    "after": "--- **Arthur Schopenhauer**[^v2-c17-epigraph]"
+  },
+  {
+    "class": "C",
+    "reason": "Recover the concise instrumentation image from prior canon at the C15/C16 hinge.",
+    "before": "The anomaly is relabeled, and the model that produced the error is left to grade it.",
+    "after": "The anomaly is relabeled, and the model that produced the error is left to grade it. The system becomes exquisitely instrumented—and permanently confused."
+  },
+  {
+    "class": "A",
+    "reason": "Match the actual June 6 NATO question, rather than splice it to another press conference.",
+    "before": "In 2002, asked about the missing evidence of links between Iraq's government and terrorists with weapons of mass destruction, the American secretary of defense explained",
+    "after": "In 2002, asked at NATO headquarters why the danger from terrorism and weapons of mass destruction was worse than the known facts suggested, the American secretary of defense explained"
+  },
+  {
+    "class": "B",
+    "reason": "Do not claim that every search was assigned an explicit equal likelihood; the documented concealment assumption remains the charge.",
+    "before": "That's what happened next. The inspectors' empty-handed searches were read as proof of how well the weapons had been hidden.",
+    "after": "In the Iraq assessments that helped justify the invasion, concealment became a reason to discount what the inspectors weren't finding."
+  },
+  {
+    "class": "C",
+    "reason": "Remove repetition introduced by the source repair.",
+    "before": "The year after the invasion they helped justify,",
+    "after": "The year after the invasion,"
+  },
+  {
+    "class": "B",
+    "reason": "An empirical law is not a warrant for dogmatic certainty; preserve the distinction between tested constraints and convenient exclusion.",
+    "before": "A law's constraint and a model's omitted possibilities are different things, and only the first was earned.",
+    "after": "A tested law's constraint and a possibility omitted for convenience haven't earned their standing in the same way."
+  },
+  {
+    "class": "A",
+    "reason": "The quoted sentence has six words.",
+    "before": "compressed the warning into five words",
+    "after": "compressed the warning into a few words"
+  },
+  {
+    "class": "B",
+    "reason": "Remove an unsupported blanket attribution of benign intention, per the diagnostic remit.",
+    "before": "Medicine commits it with the best intentions.",
+    "after": "Medicine has its own version."
+  },
+  {
+    "class": "B",
+    "reason": "State Kuhn’s account without claiming a universal necessary sequence.",
+    "before": "Only when anomalies pile up past bearing does a field enter crisis, and only then can a new paradigm replace the old one,",
+    "after": "In his account, anomalies can accumulate into a crisis that opens the way for a new paradigm,"
+  },
+  {
+    "class": "B",
+    "reason": "Scope the repair to the workhorse models and avoid a claim about the entire profession.",
+    "before": "and the profession spent the following decade adding the banks back in.",
+    "after": "and much of the subsequent repair involved adding finance back into the models."
+  },
+  {
+    "class": "A",
+    "reason": "Medicine is not outside science; retain institutional diagnosis.",
+    "before": "Outside science, the same mechanism works with less discipline. A medical training",
+    "after": "The same mechanism travels through professional life. A medical training"
+  },
+  {
+    "class": "B",
+    "reason": "No unverified assertion about every ward role; preserve the accountability question.",
+    "before": "That raises a question nobody on the ward is assigned to answer:",
+    "after": "That raises a question the code cannot answer:"
+  },
+  {
+    "class": "B",
+    "reason": "Distinguish RUSI’s planned military campaign from completing occupation.",
+    "before": "expected to take the country within days",
+    "after": "expected a ten-day campaign and occupation afterward"
+  },
+  {
+    "class": "A",
+    "reason": "Simon explicitly credits their solution as the basis for his generalization.",
+    "before": "A few years later, Herbert Simon, and separately the economists Emile Grunberg and Franco Modigliani, asked",
+    "after": "A few years later, the economists Emile Grunberg and Franco Modigliani, and Herbert Simon building on their work, asked"
+  },
+  {
+    "class": "B",
+    "reason": "MacKenzie’s performativity involves trading/hedging practices, not only posting prices.",
+    "before": "because traders were using it to set them.",
+    "after": "in part because traders were using it to price and hedge them."
+  },
+  {
+    "class": "C",
+    "reason": "Recover the prior canon’s posture image without repeating its longer explanation.",
+    "before": "My seat in that auditorium was one.",
+    "after": "My seat in that auditorium was one. The model is learned as posture."
+  },
+  {
+    "class": "B",
+    "reason": "Pin to the DICE-2016R3 standard-damage run in the published Nobel lecture, figure 5.",
+    "before": "for years returned a cost-benefit \"optimum\" that let the planet warm by well over three degrees.",
+    "after": "returned a cost-benefit \"optimum\" in his Nobel lecture that let the planet warm by over three degrees by 2100."
+  },
+  {
+    "class": "B",
+    "reason": "DICE always included damages; revised estimates do not mean none were previously modeled.",
+    "before": "The model has begun, slowly, to write down its exceptions.",
+    "after": "The model has begun, slowly, to write down more of its exceptions."
+  },
+  {
+    "class": "B",
+    "reason": "Keep the systems critique without an unsupported comparative spending total.",
+    "before": "an industry has spent tens of billions of dollars teaching cars to see pedestrians, and far less asking why so many pedestrians must cross roads built for cars, automating the preservation of a geography rather than asking whether the geography should change.",
+    "after": "billions can be spent teaching cars to see pedestrians without ever asking why so many pedestrians must cross roads built for cars. A machine can automate the preservation of a geography while leaving the geography unquestioned."
+  },
+  {
+    "class": "C",
+    "reason": "Restore the prior canon’s distinctive orientation image at its natural summary point.",
+    "before": "One mechanism, many bars, and each cage keeps its own word for noise:",
+    "after": "The cage is not made of darkness. It is made of orientation. One mechanism, many bars, and each cage keeps its own word for noise:"
+  },
+  {
+    "class": "B",
+    "reason": "Keep the finding without universalizing an interaction with mixed replication evidence; details in the note.",
+    "before": "and that more numerate and educated people are often better at it, using their skill to defend the conclusion their group holds.",
+    "after": "and that greater numeracy can sometimes sharpen the defense rather than dissolve it."
+  },
+  {
+    "class": "B",
+    "reason": "55/30 is a pooled average, not each party’s identical score.",
+    "before": "partisans on each side estimated that about 55 percent of the other side held positions that, on the survey's own set of contested questions, only about 30 percent actually held,",
+    "after": "Democrats and Republicans estimated, on average, that about 55 percent of the other side held positions that, on the survey's own set of contested questions, only about 30 percent actually held,"
+  },
+  {
+    "class": "A",
+    "reason": "The group had already publicized the prophecy; the later shift was renewed proselytizing.",
+    "before": "and began, for the first time, to seek converts.",
+    "after": "and turned urgently to seeking converts."
+  },
+  {
+    "class": "A",
+    "reason": "The study includes both sudden and anticipated premature deaths.",
+    "before": "after the sudden death of a star scientist:",
+    "after": "after the death of a star scientist:"
+  },
+  {
+    "class": "A",
+    "reason": "Carroll has sentences and threats, not a completed mass execution.",
+    "before": "After the Queen's croquet has dissolved into executions,",
+    "after": "After the Queen's croquet has dissolved into threats of execution,"
+  },
+  {
+    "class": "B",
+    "reason": "Report the police allegation without adopting its judgment.",
+    "before": "who had arrested her for wearing her hijab improperly;",
+    "after": "who had arrested her for allegedly wearing her hijab improperly;"
+  },
+  {
+    "class": "B",
+    "reason": "A real revision can broaden an ontology or probability distribution; stronger means independently testable, not necessarily more prohibitions.",
+    "before": "A revision sharpens it, so that its next claims forbid more and predict better; an accommodation loosens it, so that the failure stops counting against it.",
+    "after": "A revision changes what it predicts and puts the new claims at risk; an accommodation makes the failure stop counting against it without taking on a new test."
+  },
+  {
+    "class": "B",
+    "reason": "Make the wager distinguish prospective learning from a newly precise after-the-fact rationalization.",
+    "before": "Code, too, which rival explanations,",
+    "after": "Score the next predictions on evidence not used to make the revision; a new story can be specific and still wrong. Code, too, which rival explanations,"
+  },
+  {
+    "class": "C",
+    "reason": "Restore prior canon’s self-application so the book does not exempt its own lens.",
+    "before": "That begins with **holding models as models**:",
+    "after": "Even skepticism about models is itself a model of how systems behave. That begins with **holding models as models**:"
+  }
+]

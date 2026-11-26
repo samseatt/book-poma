@@ -1,0 +1,330 @@
+[
+  {
+    "id": "v2-c17-box",
+    "review": "Primary chapter, section 1.1/p.202; maxim retained.",
+    "reference": "George E. P. Box, [“Robustness in the Strategy of Scientific Model Building”](https://gwern.net/doc/statistics/decision/1979-box.pdf) (1979), in R. L. Launer and G. N. Wilkinson (eds.), *Robustness in Statistics*, 201–236; the maxim heads section 1.1, p. 202.",
+    "urls": [
+      "https://gwern.net/doc/statistics/decision/1979-box.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-korzybski",
+    "review": "Established book/essay attributions retained; no full-edition collation. Corrected the quoted phrase’s word-count claim.",
+    "reference": "Alfred Korzybski, *Science and Sanity* (1933); Jorge Luis Borges, \"On Exactitude in Science\" (1946).",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-ludic",
+    "review": "Established Taleb book attribution retained; application to trial reference classes is the chapter’s extension.",
+    "reference": "Nassim Nicholas Taleb, *The Black Swan* (2007).",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-kuhn",
+    "review": "Established book attribution retained; a recurring account, not a universal mandatory sequence. The MDL reading is the author’s.",
+    "reference": "Thomas S. Kuhn, *The Structure of Scientific Revolutions* (1962). The analysis of crisis through a two-part code is the author's, not Kuhn's.",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-meadows",
+    "review": "Primary leverage-points essay; paradigm/change-of-paradigm ranking checked.",
+    "reference": "Donella H. Meadows, [“Leverage Points: Places to Intervene in a System”](https://donellameadows.org/wp-content/userfiles/Leverage_Points.pdf) (1999), points 2 and 1: changing and transcending paradigms.",
+    "urls": [
+      "https://donellameadows.org/wp-content/userfiles/Leverage_Points.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-mackenzie",
+    "review": "Established book and primary option-pricing bibliographic references retained; added hedging to the trading mechanism, not a new claim that theory alone caused prices.",
+    "reference": "Donald MacKenzie, *An Engine, Not a Camera: How Financial Models Shape Markets* (2006), including the post-1987 \"volatility smile.\" Fischer Black and Myron Scholes, \"The Pricing of Options and Corporate Liabilities\" (1973), *Journal of Political Economy* 81: 637–654; Robert C. Merton, \"Theory of Rational Option Pricing\" (1973), *Bell Journal of Economics and Management Science* 4: 141–183.",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-dorner",
+    "review": "Established book retained; no new quantitative inference or fresh full-book collation.",
+    "reference": "Dietrich Dörner, *The Logic of Failure* (1996).",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-harari",
+    "review": "Established book references retained; no new quotation introduced.",
+    "reference": "Yuval Noah Harari, *Sapiens* (2014); *21 Lessons for the 21st Century* (2018), especially the chapter \"Meaning.\"",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-cruise",
+    "review": "Company-commissioned Quinn Emanuel report, DOJ admission/DPA and GM announcement compared. Written omission, supplied video and funding decision distinguished; no conviction or unsupported shutdown causality asserted.",
+    "reference": "Quinn Emanuel, [report on the 2 October 2023 accident and Cruise’s response](https://assets.ctfassets.net/95kuvdv8zn1v/1mb55pLYkkXVn0nXxEXz7w/9fb0e4938a89dc5cc09bf39e86ce5b9c/2024.01.24_Quinn_Emanuel_Report_re_Cruise.pdf) (24 January 2024), the company-commissioned inquiry; U.S. Department of Justice, [Cruise’s admission and deferred prosecution agreement](https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay) (14 November 2024). The full video was provided to NHTSA, but the required written reports omitted the later movement and dragging. Cruise admitted the false-report charge and agreed to a $500,000 fine; this was a deferred prosecution agreement, not a trial verdict. GM [ended funding for robotaxi development](https://investors.gm.com/static-files/ab6625e6-72f0-4382-9b63-1bccc7392a8e) on 10 December 2024, citing cost, time and competition. The chapter’s “priced at zero” is a reading of the failure, not a recovered numerical parameter from the software.",
+    "urls": [
+      "https://assets.ctfassets.net/95kuvdv8zn1v/1mb55pLYkkXVn0nXxEXz7w/9fb0e4938a89dc5cc09bf39e86ce5b9c/2024.01.24_Quinn_Emanuel_Report_re_Cruise.pdf",
+      "https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay",
+      "https://investors.gm.com/static-files/ab6625e6-72f0-4382-9b63-1bccc7392a8e"
+    ]
+  },
+  {
+    "id": "v2-c17-kahan",
+    "review": "Original study and preregistered replication checked. Added the mixed-replication limit; retained the mechanism as conditional.",
+    "reference": "Dan M. Kahan et al., “The polarizing impact of science literacy and numeracy on perceived climate change risks” (2012), *Nature Climate Change* 2: 732–735; Kahan et al., [“Motivated numeracy and enlightened self-government”](https://doi.org/10.1017/bpp.2016.2) (2017), *Behavioural Public Policy* 1: 54–86, on the gun-control task. The numeracy interaction is not settled across replications: Emil Persson et al., [“A preregistered replication of motivated numeracy”](https://doi.org/10.1016/j.cognition.2021.104768) (2021), *Cognition* 214: 104768, did not reproduce the full original pattern.",
+    "urls": [
+      "https://doi.org/10.1017/bpp.2016.2",
+      "https://doi.org/10.1016/j.cognition.2021.104768"
+    ]
+  },
+  {
+    "id": "v2-c17-festinger",
+    "review": "Primary book account checked for prior publicity; renewed recruitment after disconfirmation, not first-ever recruitment.",
+    "reference": "Leon Festinger, Henry W. Riecken and Stanley Schachter, [*When Prophecy Fails*](https://bookofmormonism.com/wp-content/uploads/2022/11/festinger-riecken-schachter-when-prophecy-fails-1956.pdf) (1956), especially chapters V–VI. The group had sought publicity before the predicted catastrophe; the disconfirmation brought an urgent renewed campaign, not its first-ever outreach.",
+    "urls": [
+      "https://bookofmormonism.com/wp-content/uploads/2022/11/festinger-riecken-schachter-when-prophecy-fails-1956.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-planck",
+    "review": "Primary AER paper: 452 deaths before retirement, not all sudden. Outside entry in these fields does not prove a universal law.",
+    "reference": "Pierre Azoulay, Christian Fons-Rosen and Joshua S. Graff Zivin, [“Does Science Advance One Funeral at a Time?”](https://pmc.ncbi.nlm.nih.gov/articles/PMC6814193/) (2019), *American Economic Review* 109: 2889–2920. The study follows 452 eminent life scientists who died before retirement, with a sudden-death subset. It finds entry by outsiders and work less reliant on the former leader; it is evidence about these life-science fields, not a universal law of discovery. The funeral slogan paraphrases Planck’s *Scientific Autobiography*.",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6814193/"
+    ]
+  },
+  {
+    "id": "v2-c17-carroll",
+    "review": "Gutenberg edition and indexed chapter IX text checked. Mustard-as-mineral is Alice’s thought; threats of execution are not completed executions. Later kitchen/pig allocation stays with Θ.",
+    "reference": "Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/ebooks/11) (1865), chapter IX, \"The Mock Turtle's Story.\" Quotations follow the Gutenberg text; the analysis of the Duchess through likelihood ratios, and the proposed test, belong to this book.",
+    "urls": [
+      "https://www.gutenberg.org/ebooks/11"
+    ]
+  },
+  {
+    "id": "v2-c17-craik",
+    "review": "Established Craik/Johnson-Laird bibliography retained; no full-book rereading claimed.",
+    "reference": "Kenneth J. W. Craik, *The Nature of Explanation* (1943); see also Philip N. Johnson-Laird, *Mental Models* (1983).",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-churchman",
+    "review": "Established Churchman/Ulrich bibliography retained; boundary critique is not treated as proof of every application.",
+    "reference": "C. West Churchman, *The Systems Approach* (1968); Werner Ulrich, *Critical Heuristics of Social Planning* (1983).",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-simon",
+    "review": "Primary 1962 paper; near-decomposability is conditional, not a rule for all complex systems.",
+    "reference": "Herbert A. Simon, [“The Architecture of Complexity”](https://www.andrew.cmu.edu/course/15-440/assets/READINGS/simon-architecture-of-complexity-1962.pdf) (1962), *Proceedings of the American Philosophical Society* 106: 467–482. Near-decomposability is a claim about important classes of complex systems, not a rule that all systems must be neatly hierarchical.",
+    "urls": [
+      "https://www.andrew.cmu.edu/course/15-440/assets/READINGS/simon-architecture-of-complexity-1962.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-weight",
+    "review": "Posterior-odds identity checked algebraically. Sequential evidence must condition on what is already counted; no independence assumed by repetition alone.",
+    "reference": "I. J. Good, *Probability and the Weighing of Evidence* (1950). Good and Alan Turing used logarithmic likelihood ratios as weights of evidence, in bans and decibans. With successive observations, each new likelihood ratio must condition on the evidence already counted; correlated repetitions are not independent votes. The posterior-odds formula assumes the conditioning events have positive probability.",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-cromwell",
+    "review": "Cambridge reproduction of the letter and the discrete-hypothesis distinction checked; continuous point zeros are not logical impossibilities.",
+    "reference": "Oliver Cromwell, letter to the General Assembly of the Church of Scotland, 3 August 1650; the wording is reproduced by [Cambridge University Library](https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Cromwell/quote/quote1.htm). Dennis V. Lindley, *Making Decisions* (2nd edition, 1985), names the rule. It concerns empirical hypotheses, not mathematical impossibilities. In a continuous distribution, an individual point may have probability zero without being impossible; conditioning there needs density or other conditional-distribution machinery, not the elementary ratio formula. The chapter’s zeros are excluded hypotheses or regions that ordinary updating cannot restore.",
+    "urls": [
+      "https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Cromwell/quote/quote1.htm"
+    ]
+  },
+  {
+    "id": "v2-c17-mdl",
+    "review": "Original Rissanen reference and Grünwald account checked. Residual includes stochastic scatter. Institutional omitted-cost analogy is explicitly the book’s extension.",
+    "reference": "Jorma Rissanen, [“Modeling by shortest data description”](https://doi.org/10.1016/0005-1098(78)90005-5) (1978), *Automatica* 14: 465–471; Peter D. Grünwald, [*The Minimum Description Length Principle*](https://homepages.cwi.nl/~pdg/book/book.html) (2007). The equation shows two-part MDL; refined versions use universal codes. Proper MDL charges for stochastic variation; calling it noise does not make its code length vanish. The connection to Chapter Δ’s remainder and to institutional omission is this book’s interpretation.",
+    "urls": [
+      "https://doi.org/10.1016/0005-1098(78",
+      "https://homepages.cwi.nl/~pdg/book/book.html"
+    ]
+  },
+  {
+    "id": "v2-c17-merton",
+    "review": "Original article: fictional Last National Bank; Cartwright Millingville is the president, not the city.",
+    "reference": "Robert K. Merton, [“The Self-Fulfilling Prophecy”](https://doi.org/10.2307/4609267) (1948), *The Antioch Review* 8: 193–210. The Last National Bank is fictional; Cartwright Millingville is its president.",
+    "urls": [
+      "https://doi.org/10.2307/4609267"
+    ]
+  },
+  {
+    "id": "v2-c17-fixedpoint",
+    "review": "Original Simon paper explicitly builds on Grunberg–Modigliani. Conditions and limitations retained. Illustrative curve independently generated and checked.",
+    "reference": "Herbert A. Simon, [“Bandwagon and Underdog Effects and the Possibility of Election Predictions”](https://iiif.library.cmu.edu/file/Simon_box00063_fld04831_bdl0001_doc0001/Simon_box00063_fld04831_bdl0001_doc0001.pdf) (1954), *Public Opinion Quarterly* 18: 245–253; Emile Grunberg and Franco Modigliani, [“The Predictability of Social Events”](https://doi.org/10.1086/257604) (1954), *Journal of Political Economy* 62: 465–478. Simon explicitly builds on their solution. Continuity and an appropriate bounded domain mapped into itself can ensure a fixed point; existence does not ensure uniqueness, stability, discoverability or desirability. Figure 17.2 uses the illustrative normalized response $W(p)=0.2+0.6p+0.08\\sin(2\\pi p)$ on $[0,1]$.",
+    "urls": [
+      "https://iiif.library.cmu.edu/file/Simon_box00063_fld04831_bdl0001_doc0001/Simon_box00063_fld04831_bdl0001_doc0001.pdf",
+      "https://doi.org/10.1086/257604"
+    ]
+  },
+  {
+    "id": "v2-c17-popper",
+    "review": "Established chapter/quotation attribution retained; no new claim that stronger falsifiability alone establishes truth.",
+    "reference": "Karl R. Popper, *Conjectures and Refutations* (1963), chapter 1: \"every 'good' scientific theory is a prohibition: it forbids certain things to happen. The more a theory forbids, the better it is.\"",
+    "urls": []
+  },
+  {
+    "id": "v2-c17-cmg",
+    "review": "CIHI definitions and reabstraction report checked. MRDx assigned from discharge chart; grouping and funding use vary. No patient-level causal finding inferred.",
+    "reference": "Canadian Institute for Health Information, [acute inpatient grouping methodology](https://www.cihi.ca/en/submit-data-and-view-standards/methodologies-and-decision-support-tools/case-mix/acute-inpatient-grouping-methodology) and [Discharge Abstract Database reabstraction study, 2015–2016](https://www.cihi.ca/sites/default/files/document/data-quality-study-dad-2015-2016-report-en.pdf). The most responsible diagnosis is the condition chiefly responsible for the stay and, where more than one qualifies, resource use helps determine it. Diagnosis, procedures and other recorded factors feed grouping; provincial uses differ. The existence of this coding machinery does not establish that reimbursement determined this patient’s diagnoses.",
+    "urls": [
+      "https://www.cihi.ca/en/submit-data-and-view-standards/methodologies-and-decision-support-tools/case-mix/acute-inpatient-grouping-methodology",
+      "https://www.cihi.ca/sites/default/files/document/data-quality-study-dad-2015-2016-report-en.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-trials",
+    "review": "Published systematic-review references and exclusion findings checked; no claim that every treatment ceases to work above a birthday.",
+    "reference": "Antonio Cherubini et al., [“The persistent exclusion of older patients from ongoing clinical trials regarding heart failure”](https://doi.org/10.1001/archinternmed.2011.31) (2011), *Archives of Internal Medicine* 171: 550–556; Donna M. Zulman et al., \"Examining the evidence: a systematic review of the inclusion and analysis of older adults in randomized controlled trials\" (2011), *Journal of General Internal Medicine* 26: 783–790.",
+    "urls": [
+      "https://doi.org/10.1001/archinternmed.2011.31"
+    ]
+  },
+  {
+    "id": "v2-c17-dxerror",
+    "review": "Primary BMJ paper: modeled annual 371k deaths and 424k permanent disabilities, not counted deaths or harm attributable only to model cages.",
+    "reference": "David E. Newman-Toker et al., [“Burden of serious harms from diagnostic error in the USA”](https://qualitysafety.bmj.com/content/33/2/109) (online 2023; 2024), *BMJ Quality & Safety* 33: 109–120. Modeled annual estimates: 371,000 deaths and 424,000 permanent disabilities. The combined estimate is 795,000, with a plausible range of 598,000–1,023,000; these are extrapolations from multiple sources, not an enumerated death register or a measure of model rigidity alone.",
+    "urls": [
+      "https://qualitysafety.bmj.com/content/33/2/109"
+    ]
+  },
+  {
+    "id": "v2-c17-nseers",
+    "review": "Penn State/Rights Working Group report and CRS domestic call-in counts checked, distinct from all border registrations. No known resulting terrorism convictions, not a search of secret records.",
+    "reference": "Penn State Law’s Center for Immigrants’ Rights and Rights Working Group, [*The NSEERS Effect: A Decade of Racial Profiling, Fear, and Secrecy*](https://insight.dickinsonlaw.psu.edu/irc_pubs/11/) (2012). The domestic call-in component registered 83,519 people and placed 13,799 in removal proceedings; the report found no known resulting terrorism convictions. These are not totals for all port-of-entry registrations. The domestic count is also reported in the Congressional Research Service’s [*Immigration: Alien Registration*](https://www.everycrsreport.com/reports/RL31570.html).",
+    "urls": [
+      "https://insight.dickinsonlaw.psu.edu/irc_pubs/11/",
+      "https://www.everycrsreport.com/reports/RL31570.html"
+    ]
+  },
+  {
+    "id": "v2-c17-iraq",
+    "review": "NATO June 6 2002 transcript, SSCI July 9 2004 report and WMD commission compared. Empty searches carry evidence according to sensitivity. Mortality estimate identified by scope and uncertainty.",
+    "reference": "Donald Rumsfeld, [NATO press conference, 6 June 2002](https://www.nato.int/en/news-and-events/events/transcripts/2002/06/06/press-conference). Senate Select Committee on Intelligence, [*Prewar Intelligence Assessments on Iraq*](https://irp.fas.org/congress/2004_rpt/ssci_iraq.pdf) (9 July 2004), conclusions 1 and 3, on overstated judgments and the presumption that Iraq retained weapons; Robb–Silberman Commission, [*Report to the President*](https://georgewbush-whitehouse.archives.gov/wmd/report.html) (31 March 2005), on the failed intelligence assessment. The commissions examined intelligence, not the motives of every policymaker. Death estimates differ in scope, method and period: for example, Hagopian et al., [“Mortality in Iraq Associated with the 2003–2011 War and Occupation”](https://doi.org/10.1371/journal.pmed.1001533) (2013), estimated about 405,000 excess deaths in that period, including indirect causes, with wide uncertainty.",
+    "urls": [
+      "https://www.nato.int/en/news-and-events/events/transcripts/2002/06/06/press-conference",
+      "https://irp.fas.org/congress/2004_rpt/ssci_iraq.pdf",
+      "https://georgewbush-whitehouse.archives.gov/wmd/report.html",
+      "https://doi.org/10.1371/journal.pmed.1001533"
+    ]
+  },
+  {
+    "id": "v2-c17-articlev",
+    "review": "Lutz study and amendment dates checked; opposed interpretive criticisms attributed, not constitutional-law neutrality claimed.",
+    "reference": "On the comparative difficulty of amendment, see Donald S. Lutz, [“Toward a Theory of Constitutional Amendment”](https://doi.org/10.2307/2944709) (1994), *American Political Science Review* 88: 355–370. The Twenty-sixth Amendment was ratified in 1971; the Twenty-seventh, on congressional pay, was proposed in 1789 and ratified in 1992. The characterizations of originalism and living constitutionalism are each side's characterization of the other.",
+    "urls": [
+      "https://doi.org/10.2307/2944709"
+    ]
+  },
+  {
+    "id": "v2-c17-amini",
+    "review": "UN fact-finding reports checked. Allegedly improper hijab is the enforcement allegation; custody death and crackdown retained.",
+    "reference": "UN Independent International Fact-Finding Mission on the Islamic Republic of Iran, [A/HRC/55/67](https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session55/a-hrc-55-67-en.docx) (March 2024), and [update of 13 September 2024](https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/ffmi-iran/FFM-Iran-Update-13-September-2024.pdf), on Jina Mahsa Amini’s unlawful death in custody and the suppression of the protests, including executions.",
+    "urls": [
+      "https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session55/a-hrc-55-67-en.docx",
+      "https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/ffmi-iran/FFM-Iran-Update-13-September-2024.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-churchabuse",
+    "review": "John Jay and Pennsylvania grand-jury reports distinguish allegations from convictions; reassignment/concealment documented. Replaced a dead report landing page with the court-hosted report.",
+    "reference": "John Jay College of Criminal Justice, [*The Nature and Scope of Sexual Abuse of Minors by Catholic Priests and Deacons in the United States, 1950–2002*](https://www.usccb.org/sites/default/files/issues-and-action/child-and-youth-protection/upload/The-Nature-and-Scope-of-Sexual-Abuse-of-Minors-by-Catholic-Priests-and-Deacons-in-the-United-States-1950-2002.pdf) (2004), commissioned by the U.S. Conference of Catholic Bishops: 4,392 accused priests, about 4 percent of those serving in the period. This is an allegation count, not a count of convictions. The account of reassignment and institutional concealment is also documented in Pennsylvania’s [2018 grand jury report](https://www.pacourts.us/Storage/media/pdfs/20230515/193052-40thgrandjuryreport.pdf).",
+    "urls": [
+      "https://www.usccb.org/sites/default/files/issues-and-action/child-and-youth-protection/upload/The-Nature-and-Scope-of-Sexual-Abuse-of-Minors-by-Catholic-Priests-and-Deacons-in-the-United-States-1950-2002.pdf",
+      "https://www.pacourts.us/Storage/media/pdfs/20230515/193052-40thgrandjuryreport.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-ukraine",
+    "review": "RUSI primary investigation: planned ten-day campaign followed by occupation, not completed occupation of all Ukraine in ten days.",
+    "reference": "Mykhaylo Zabrodskyi, Jack Watling, Oleksandr V. Danylyuk and Nick Reynolds, [*Preliminary Lessons in Conventional Warfighting from Russia’s Invasion of Ukraine: February–July 2022*](https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf) (RUSI, 30 November 2022). The report describes a planned ten-day campaign followed by occupation and annexation, and intelligence distorted by confirmation of assumptions. This is the authors’ reconstruction from operational evidence and interviews, not a claim that every Russian official believed the same thing.",
+    "urls": [
+      "https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-fcic",
+    "review": "FCIC primary report: 83% denominator is 2006 Moody’s Aaa mortgage tranches later downgraded, not all rated assets or all defaults.",
+    "reference": "Financial Crisis Inquiry Commission, [*The Financial Crisis Inquiry Report*](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) (2011), conclusions, p. xxv, and chapter 15, p. 229. The 83 percent refers to the 2006 mortgage-backed securities tranches Moody’s rated Aaa that were subsequently downgraded; a downgrade need not mean default.",
+    "urls": [
+      "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-fbfiles",
+    "review": "Released Meta decks and Senate documentation checked; denominator limited to girls already reporting body-image trouble. Internal findings are not a randomized causal estimate.",
+    "reference": "Facebook’s [released Instagram research decks and response](https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/) (29 September 2021) include the body-image slide. Its denominator is surveyed teen girls already reporting body-image difficulties; their reported experience does not establish a causal effect in all girls. Frances Haugen’s testimony about the 2018 ranking change and rejected adjustments is summarized in the [Senate Commerce Committee’s preservation letter](https://www.commerce.senate.gov/wp-content/uploads/media/doc/Letter%20from%20Chair%20Cantwell%20to%20Mark%20Zuckerberg-10-12-2021.pdf) (12 October 2021). The company disputed the broader interpretation of its research. The chapter’s manufactured-preference argument is an inference to test, not a result established by these documents.",
+    "urls": [
+      "https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/",
+      "https://www.commerce.senate.gov/wp-content/uploads/media/doc/Letter%20from%20Chair%20Cantwell%20to%20Mark%20Zuckerberg-10-12-2021.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-myanmar",
+    "review": "UN fact-finding report and company response checked; critical platform role retained without reducing the whole atrocity to one algorithm.",
+    "reference": "UN Independent International Fact-Finding Mission on Myanmar, [A/HRC/39/64](https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/FFM-Myanmar/A_HRC_39_64.pdf) (2018), para. 74; BSR, *Human Rights Impact Assessment: Facebook in Myanmar* (2018), and Facebook’s [response](https://about.fb.com/news/2018/11/myanmar-hria/) (5 November 2018).",
+    "urls": [
+      "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/FFM-Myanmar/A_HRC_39_64.pdf",
+      "https://about.fb.com/news/2018/11/myanmar-hria/"
+    ]
+  },
+  {
+    "id": "v2-c17-meta2023",
+    "review": "Original author record and primary 2022 computational paper checked. Narrow 2020 experimental result retained. Correction metadata confirmed; full correction notices inaccessible in this pass. See access note below.",
+    "reference": "Andrew M. Guess et al., [“How do social media feed algorithms affect attitudes and behavior in an election campaign?”](https://doi.org/10.1126/science.abp9364) (2023), *Science* 381: 398–404; the authors’ [Princeton record](https://collaborate.princeton.edu/en/publications/how-do-social-media-feed-algorithms-affect-attitudes-and-behavior/). The intervention ran during September–December 2020. For a computational model of induced preferences, see Micah Carroll et al., [“Estimating and Penalizing Induced Preference Shifts in Recommender Systems”](https://proceedings.mlr.press/v162/carroll22a.html) (2022), ICML. Simulation and short-run interventions do not settle society-wide long-run effects. See also the [2024 correction](https://doi.org/10.1126/science.adu8261).",
+    "urls": [
+      "https://doi.org/10.1126/science.abp9364",
+      "https://collaborate.princeton.edu/en/publications/how-do-social-media-feed-algorithms-affect-attitudes-and-behavior/",
+      "https://proceedings.mlr.press/v162/carroll22a.html",
+      "https://doi.org/10.1126/science.adu8261"
+    ]
+  },
+  {
+    "id": "v2-c17-perception",
+    "review": "Primary report: 55/30 pooled average over selected items, not identical party estimates. Association with news use is not a causal experiment.",
+    "reference": "Daniel Yudkin, Stephen Hawkins and Tim Dixon, [*The Perception Gap*](https://www.moreincommon.com/media/0fmblxb3/the-perception-gap.pdf) (2019), pp. 6, 14 and the question-level appendix. The 55/30 comparison averages estimates across parties and selected policy items; “extreme” follows the report’s coding of those items. News consumption and misperception were associated, not experimentally shown here to cause one another.",
+    "urls": [
+      "https://www.moreincommon.com/media/0fmblxb3/the-perception-gap.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-sycophancy",
+    "review": "Original research and OpenAI’s April 2025 rollback account checked. Duchess interpretation extends beyond those experiments.",
+    "reference": "Mrinank Sharma et al., [“Towards Understanding Sycophancy in Language Models”](https://arxiv.org/abs/2310.13548) (2023; revised 2025); OpenAI, [“Sycophancy in GPT-4o: what happened and what we’re doing about it”](https://openai.com/index/sycophancy-in-gpt-4o/) (29 April 2025). The Duchess analogy extends beyond these empirical findings.",
+    "urls": [
+      "https://arxiv.org/abs/2310.13548",
+      "https://openai.com/index/sycophancy-in-gpt-4o/"
+    ]
+  },
+  {
+    "id": "v2-c17-dsge",
+    "review": "Blanchard and Vines/Wills primary assessments checked; criticism limited to pre-crisis workhorse models with inadequate finance, not all macroeconomics.",
+    "reference": "Olivier Blanchard, [“On the future of macroeconomic models”](https://doi.org/10.1093/oxrep/grx045) (2018), *Oxford Review of Economic Policy* 34: 43–54; David Vines and Samuel Wills, [“The rebuilding macroeconomic theory project: an analytical assessment”](https://samuelwills.net/wp-content/uploads/2017/12/vines-and-wills-2017-assessment-final.pdf) (2018), same issue, 1–42. The criticism concerns pre-crisis workhorse New Keynesian DSGE models with inadequate financial mechanisms, not every macroeconomic model or an absence of prior research on banking crises.",
+    "urls": [
+      "https://doi.org/10.1093/oxrep/grx045",
+      "https://samuelwills.net/wp-content/uploads/2017/12/vines-and-wills-2017-assessment-final.pdf"
+    ]
+  },
+  {
+    "id": "v2-c17-dice",
+    "review": "Nordhaus Nobel lecture fig.5 DICE-2016R3 over 3°C in 2100; Barrage/Nordhaus DICE-2023 cost-benefit path 2.6°C in 2100. Version-specific optimization, not a controlled attribution to one changed assumption.",
+    "reference": "William D. Nordhaus, [Nobel lecture, “Climate Change: The Ultimate Challenge for Economics”](https://www.nobelprize.org/uploads/2018/10/nordhaus-lecture.pdf) (delivered 2018), published lecture pp. 452–453, figure 5: DICE-2016R3, standard-damage cost-benefit optimum, over 3°C in 2100. Lint Barrage and William Nordhaus, [“Policies, projections, and the social cost of carbon: Results from the DICE-2023 model”](https://pmc.ncbi.nlm.nih.gov/articles/PMC10990119/) (2024), *PNAS* 121: e2312030121, section 5.1 and figure 3: 2.6°C in 2100 for the cost-benefit optimum. These are version-specific model outputs under stated assumptions, not recommendations independent of those assumptions; the comparison is not a controlled estimate of any one revision.",
+    "urls": [
+      "https://www.nobelprize.org/uploads/2018/10/nordhaus-lecture.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990119/"
+    ]
+  },
+  {
+    "id": "v2-c17-epigraph",
+    "review": "Public-domain Saunders translation checked against the page image/text; attribution supplied.",
+    "reference": "Arthur Schopenhauer, *Parerga and Paralipomena*, volume II, “Psychological Observations,” §338 (1851); T. Bailey Saunders’s translation in [*Studies in Pessimism*, “Further Psychological Observations”](https://en.wikisource.org/wiki/Page:Studies_in_Pessimism.pdf/73).",
+    "urls": [
+      "https://en.wikisource.org/wiki/Page:Studies_in_Pessimism.pdf/73"
+    ]
+  },
+  {
+    "id": "v2-c17-x2026",
+    "review": "Primary Nature paper, online 18 February 2026, checked. Platform/period-specific on/off asymmetry and continued followings; not a within-person reversal test or permanent fixed point.",
+    "reference": "Germain Gauthier, Roland Hodler, Philine Widmer and Ekaterina Zhuravskaya, [“The political effects of X’s feed algorithm”](https://doi.org/10.1038/s41586-026-10098-2), published online 18 February 2026, before this volume’s cutoff. The 2023 experiment randomized active US users for seven weeks. Effects concerned selected political views, not a detectable shift in self-reported party identity or affective polarization. Initial feed groups differed; the on/off asymmetry is not a within-person crossover estimate. The followings mechanism helps explain persistence, not a proof of a permanent societal fixed point.",
+    "urls": [
+      "https://doi.org/10.1038/s41586-026-10098-2"
+    ]
+  }
+]

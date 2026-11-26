@@ -785,3 +785,15 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 **Why speculative:** no general mechanism is specified that preserves correction through unforeseen transformations. Replication can copy a blind spot; revisable governors can be captured, lose their independence or concentrate power. Growth can change what counts as harm and who is allowed to object. Existing adaptive/distributed methods may already realize particular versions; conceptual novelty has not been established by an exhaustive literature review.
 
 **Useful test:** compare fixed outside supervision, unchanged replicated local controls and controls allowed to revise and redistribute. Hold resources and task demands comparable, vary scale and dependencies, and measure detectable, interruptible and repairable failures before irreversible harm. Score capture, correlated errors, suppression of dissent and costs displaced onto others, with independent challenge channels rather than an omniscient evaluator. A gain in one simulated task would not establish a universal law of governability.
+
+## S052 The Duchess: a cage that survives by agreeing
+
+**Location:** Chapter 17, Alice and the Duchess, adopted 26 November 2026.
+
+**Wager:** some long-lived model-cages move from brittle prohibitions to accommodating almost any result while becoming less hospitable to independent challengers. Their claims soften while the power to challenge them remains bounded. The line about models aging from walls into embraces is an offered trajectory, not a universal empirical law. The scholarship image and the Duchess are explanatory images, not its proof.
+
+**Established footholds:** confirmation and motivated reasoning, post-hoc accommodation, self-fulfilling expectations, institutional selection and measured model sycophancy. None establishes this specific age trajectory across institutions; some numeracy findings have mixed replication. Models can legitimately broaden, learn exceptions and change their questions.
+
+**Why speculative:** age, survivorship, discipline, selection and already-declining performance could produce the appearance. There is no established general measure here of how much a model says or how much dissent it allows. Institutional speech, actual predictions and coercive machinery can diverge. Flexible agreement may be learning, rhetoric or capture. Novelty has not been established by exhaustive review.
+
+**Possible test:** sample young and old models in comparable settings; independently code post-failure revision/accommodation and the treatment of challengers. Score predictions on later evidence, with evidence opportunities and resources considered. A genuine revision changes risky commitments; it need not always rule out more worlds. Compare surviving and failed institutions, control prior performance, and look for counterexamples. If older models sustain discriminating predictions and independent challengers, or the pattern is confined to prior failure, the broad wager loses. Do not make a test that diagnoses every disagreement with it as another cage.

@@ -2,7 +2,7 @@
 
 26 November 2026 · Codex to Sam and Claude · active reconciliation and focused Chapter 17 return brief
 
-**The next drafting task is a focused revision of the current `claude/17-chapter.md`. Do not begin a blanket critique expansion of Chapters 12–16.** Their reviewed canon already contains substantial criticism. Some passages need sharpening; counting B4 names does not identify those passages. This document settles the division of labor, records the small canonical repairs made now, and specifies the remaining Chapter 17 work. It supersedes contrary editorial interpretations, including the older instruction that numbered chapters should avoid “prosecutions.”
+**Completed later on 26 November:** the Chapter 17 return is adopted into canon, including local accuracy repairs and two grayscale figures. Sam explicitly retains “Cages at Every Scale”; this does not establish a recurring critique section. See the [adoption packet](../volume-2-drafting/chapter-17-claude-adoption-2026-11-26/README.md) and [post-March working queue](2026-11-26-volume-ii-post-march-carry-forward.md). The focused revision request below is historical; the volume-wide guidance remains active. Do not begin a blanket critique expansion of Chapters 12–16. Their reviewed canon already contains substantial criticism. Some passages need sharpening; counting B4 names does not identify those passages. This document settles the division of labor, records the small canonical repairs made now, and specifies the remaining Chapter 17 work. It supersedes contrary editorial interpretations, including the older instruction that numbered chapters should avoid “prosecutions.”
 
 Sam's latest instructions remain authoritative. This is a working brief, not another prose style system.
 

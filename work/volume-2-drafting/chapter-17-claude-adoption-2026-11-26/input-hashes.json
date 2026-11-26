@@ -1,0 +1,27 @@
+[
+  {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/17-chapter.md",
+    "snapshot": "inputs/17-chapter.md",
+    "sha256": "28d25d033324dd22daf6c3bfb394ed5820a1b97afe0e36140ee44c685ad6af19"
+  },
+  {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/rung-17-chapter-return-note-for-codex.md",
+    "snapshot": "inputs/rung-17-chapter-return-note-for-codex.md",
+    "sha256": "7fc8c8fd703029db40b6086372f902440ec4e1666bb1c9df8e3befa87595cd7f"
+  },
+  {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/addendum-for-codex-2026-11-26.md",
+    "snapshot": "inputs/addendum-for-codex-2026-11-26.md",
+    "sha256": "0e81906923effa457fb161521af55bd7b9c04e32ae1490a9f707db7180851c4d"
+  },
+  {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/volume-2-post-march-todo.md",
+    "snapshot": "inputs/volume-2-post-march-todo.md",
+    "sha256": "82a19bba7c31320228a6a9944cff3353eec7d725b641980a4ba84d30cbfc94eb"
+  },
+  {
+    "source": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/17-chapter.md",
+    "snapshot": "inputs/prior-canon-17-chapter.md",
+    "sha256": "ad9b390a4a30879782658bed162cea0f4049d19146fd8cac20915de9a7a1be07"
+  }
+]

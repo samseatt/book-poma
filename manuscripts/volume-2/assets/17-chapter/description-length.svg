@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="740" viewBox="0 0 1000 740" role="img" aria-labelledby="title desc"><title id="title">A shorter score, not a better model</title><desc id="desc">Two illustrative stacked bars. Complete description includes the model and all data given the model. The institutional score leaves evidence out; its dashed segment remains as unscored remainder. Proper MDL still charges for noise.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#333"/></marker><pattern id="hatch" patternUnits="userSpaceOnUse" width="12" height="12"><path d="M-3 3 L3 -3 M0 12 L12 0 M9 15 L15 9" stroke="#ddd" stroke-width="1.5"/></pattern></defs><rect width="1000" height="100%" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#222">
+<text x="40" y="52" font-size="34" text-anchor="start" font-weight="700" fill="#222">A shorter score, not a better model</text>
+<text x="40" y="97" font-size="26" text-anchor="start" font-weight="400" fill="#222">Same model. Less evidence submitted to judgment.</text>
+<text x="255" y="165" font-size="25" text-anchor="middle" font-weight="700" fill="#222">COMPLETE DESCRIPTION</text>
+<text x="755" y="165" font-size="25" text-anchor="middle" font-weight="700" fill="#222">INSTITUTION’S SCORE</text>
+<rect x="130" y="220" width="250" height="240" fill="#e5e5e5" stroke="#444" stroke-width="2"/>
+<rect x="130" y="460" width="250" height="90" fill="#555" stroke="#444" stroke-width="2"/>
+<text x="255" y="295" font-size="27" text-anchor="middle" font-weight="700" fill="#222">L(data | model)</text>
+<text x="255" y="337" font-size="24" text-anchor="middle" font-weight="400" fill="#222">all evidence kept</text>
+<text x="255" y="376" font-size="24" text-anchor="middle" font-weight="400" fill="#222">noise included</text>
+<text x="255" y="515" font-size="27" text-anchor="middle" font-weight="700" fill="white">L(model)</text>
+<rect x="630" y="220" width="250" height="170" fill="url(#hatch)" stroke="#444" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="630" y="390" width="250" height="70" fill="#e5e5e5" stroke="#444" stroke-width="2"/>
+<rect x="630" y="460" width="250" height="90" fill="#555" stroke="#444" stroke-width="2"/>
+<text x="755" y="280" font-size="24" text-anchor="middle" font-weight="400" fill="#222">Evidence omitted</text>
+<text x="755" y="315" font-size="24" text-anchor="middle" font-weight="400" fill="#222">from the score</text>
+<text x="755" y="433" font-size="24" text-anchor="middle" font-weight="400" fill="#222">Evidence kept</text>
+<text x="755" y="515" font-size="27" text-anchor="middle" font-weight="700" fill="white">L(model)</text>
+<path d="M622 350 L507 350" fill="none" stroke="#333" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="494" y="388" font-size="24" text-anchor="middle" font-weight="400" fill="#222">Remainder</text>
+<text x="255" y="595" font-size="26" text-anchor="middle" font-weight="700" fill="#222">The whole bill</text>
+<text x="755" y="595" font-size="26" text-anchor="middle" font-weight="700" fill="#222">An incomplete bill</text>
+<path d="M40 625 L960 625" fill="none" stroke="#bbb" stroke-width="1"/>
+<text x="40" y="667" font-size="25" text-anchor="start" font-weight="400" fill="#222">MDL charges for noise. Omission is not a cheaper explanation.</text>
+<text x="40" y="705" font-size="24" text-anchor="start" font-weight="400" fill="#222">Illustrative lengths; institutional analogy, not an MDL result.</text></g></svg>

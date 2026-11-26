@@ -1,0 +1,922 @@
+--- prior-canon-17-chapter.md
++++ adopted/17-chapter.md
+@@ -1,5 +1,9 @@
+ ![](../assets/shared/chapter-arrow.png)
+ 
++<!-- AI-assisted: revised from Sam's draft; the vignette is Sam's own, lightly corrected; awaiting Sam's pass. -->
++
++<!-- Framework pass, 2026-11-26 (Claude): vignette restored to Sam's original wording; equations, Chapter Δ vocabulary and a developed Alice added. Base: 17-chapter-before-framework.md. See rung-17-chapter-notes-for-codex.md. Critique woven into the argument, 2026-11-26; the separate caseboard section is removed (kept in 17-chapter-four-cages.md). Final return with Codex's repairs, 2026-11-26: see rung-17-chapter-return-note-for-codex.md; the pre-repair text is 17-chapter-woven-1014.md. -->
++
+ CHAPTER 17
+ 
+ # The Caged Archer
+@@ -8,607 +12,308 @@
+ 
+ *MODEL*
+ 
+-> "Every man takes the limits of his own field of vision for the limits of the world." --- **Arthur Schopenhauer**
+-
+-The auditorium was a wholesome stock of ironed shirts and a few zealous parents. There was poise in the attendance; the organizers cordial. A far cry from the cloistered assembly hall of my childhood where I had once been summoned to the stage to receive a kind of flogging from the principal---two sharp slaps and a dose of public humiliation---for the crime of smiling during the anthem. At eighteen, I had learned my lesson: assemblies were places where the world reminded you of its boot. I sat smacked in the middle of the sardine can, draped in the sloppy armor of a student who had already decided that \"excellence\" was something that happened to other, more organized people. I didn't need to get up; I wasn\'t expecting a principal\'s firm backhand here, or worse---a handshake. I was well-blended, except perhaps for my hair and clothes: sticks and stones didn't hurt me much then, but combs and irons somehow did.
+-
+-Then the announcements began. They called the four quarter-scholarships. Four polished heads bobbed toward the stage. Then the two half-scholarships. More applause for the destined. Finally, the dean announced the sole recipient of the full scholarship---the topper of the logic and IQ exam.
++> "Every man takes the limits of his own field of vision for the limits of the world." --- **Arthur Schopenhauer**[^v2-c17-epigraph]
++
++The auditorium was a wholesome stock of ironed shirts and a few zealous parents. There was poise in the attendance; the organizers were cordial. A far cry from the cloistered assembly hall of my childhood, where I had once been summoned to the stage to receive a kind of flogging from the principal, two sharp slaps and a dose of public humiliation, for the crime of smiling during the anthem. At eighteen, I had learned my lesson: assemblies were places where the world reminded you of its boot. I sat smacked in the middle of the sardine can, draped in the sloppy armor of a student who had already decided that "excellence" was something that happened to other, more organized people. I didn't need to get up; I wasn't expecting a principal's firm backhand here, or worse, a handshake. I was well-blended, except perhaps for my hair and clothes: sticks and stones didn't hurt me much then, but combs and irons somehow did.
++
++Then the announcements began. They called the four quarter-scholarships. Four polished heads bobbed toward the stage. Then the two half-scholarships. More applause for the destined. Finally, the dean announced the sole recipient of the full scholarship: the topper of the logic and IQ exam.
+ 
+ He called my name.
+ 
+-My name was not very common, I knew well that he said my name despite the acute mispronunciation. Yet, I sat there, paralyzed by a sudden, frantic search of the room for a doppelgänger. I waited for the real version of me---the one who belonged on stages---to stand up. The cage door was standing wide open, but I was still leaning against the bars, waiting for a guard to tell me it was okay to leave.
+-
+-I eventually made it to the stage, feeling less like a victor and more like a glitch in the system. The institute's faculty were full of praises, like they just found the child Dali Lama after a long search. I, on the other hand was looking at my clothes---perhaps the worst ensemble in the room to be on the stage. Apparently, the first-place student was offered a special privilege: the microphone. The dean asked if I had something to say to the gathered masses.
+-
+-I looked at the crowd. I looked at the podium. I felt the sudden, electric realization that the \"back-bencher\" myth was dead, but I hadn\'t yet been fitted for a new one. I made the long, slow trek to the mic like a man with a mandate.
+-
+-\"Thank you,\" was all I said.
+-
+-I flashed a gleaming, somewhat manic smile and disappeared back into the crowd like a Cheshire cat. A subtle laughter rippled through the auditorium---not the cruel kind, but the kind reserved for a man who had just accidentally performed a piece of performance art. It was a funny move, mostly because I had just used the \"Topper\'s\" platform to do the most efficient, lazy thing possible.
+-
+-### The Model Before the Cage
+-
+-Before a model becomes a prison, it is a kindness.
+-
+-That is worth saying plainly, because modern people, once they discover that a framework can become oppressive, acquire a bad adolescent habit of speaking as though all frameworks were frauds from the start. They were not. A model is how intelligence survives contact with complexity. It is the first mercy we extend to ourselves when the world is too large to hold in raw form.
+-
+-A child does this instinctively. He learns what kind of room he is in, what kind of authority stands before him, what counts as danger, what counts as approval, how much of himself may be shown without consequence. A scientist does it more formally, with equations and assumptions and variables she can afford to track. A civilization does it on the grand scale, through myths, doctrines, institutions, curricula, titles, metrics, rituals, and those thicker stories by which whole populations learn what sort of reality they are supposedly inhabiting.
+-
+-A model, then, is not the enemy.
+-
+-It is a reduction. A compression. A chosen lens. A rule of thumb polished until it can pass, for a while, as common sense. It tells the mind what to watch, what to ignore, what counts as signal, what counts as noise, what follows from what, which distinctions matter, which do not, which possibilities deserve fear, and which may be left outside the frame without immediate embarrassment. Without such compressions, there is no orientation. Only flood.
+-
+-That is why my own scholarship moment matters here.
+-
+-The cage was not built of iron. It was built of a self-model. I had learned, long before that auditorium, what kind of student I was supposed to be: not the polished topper, not the stage-bound exemplar, not the one summoned upward by institutions except perhaps for some disciplinary theater. That model had been useful in its own shabby way. It helped me navigate the local world. It explained my place in the seating chart of things. It reduced uncertainty. It spared me the effort of imagining myself into rooms I did not yet know how to enter. Then one day the world, rudely and publicly, gave me data the model could not absorb. My name was called. The cage door opened. And still the old model lagged behind, loyal to the bars.
+-
+-That is how models begin to show their second nature.
+-
+-At first they are tools for thinking. Then, if rewarded often enough, they become environments for living.
+-
+-A framework that once helped one navigate complexity starts deciding, in advance, what kinds of complexity are even allowed to count. A story that once clarified experience starts screening experience. A doctrine that once coordinated action starts punishing anomaly. A category that once described the world starts recruiting the world to behave in accordance with its own simplifications. This is not yet the cage in full. But it is the moment the metal begins to harden.
+-
+-Some of the most powerful models in human life do not look like models at all. They look like identity.
+-
+-"I am this kind of person."\
+-"This is how the world works."\
+-"People like us do not do that."\
+-"Serious men know..."\
+-"Everyone understands that..."\
+-"A good society must..."\
+-"A faithful person would..."\
+-"A rational market will..."\
+-"A meritocracy rewards..."
+-
+-Such phrases arrive already dressed as truth, but structurally they are compressions. They take a wide and contradictory reality and render it governable. They reduce dimensionality. They tell the archer what the target is before he has fully looked up from the bow.
+-
+-That is why this chapter must begin not with cages, but with the need that produced them.
+-
+-We do not imprison ourselves only because we are foolish.\
+-We imprison ourselves because the world is difficult, and simplification feels like shelter.
+-
+-National myths once coordinated tribes into larger projects.\
+-Religious myths once organized conscience, sacrifice, and belonging.\
+-Economic models once helped societies scale exchange beyond immediate barter and kin.\
+-Merit stories once gave at least the appearance that talent might outrun birth.\
+-Personal self-stories once protected a young mind from drowning in contradictory evidence about what it might become.
+-
+-All of these had real utility.
+-
+-The problem begins when utility stops being remembered as utility and starts dressing itself as ontology. When the model is no longer experienced as a lens, but as the world itself. When the simplification becomes sacred. When the people most rewarded by the model become its priests. When anomalies are no longer invitations to update, but insults to order.
+-
+-That is when the model begins its transformation into a cage.
+-
+-So the question of this chapter is not whether human beings should have stories, paradigms, doctrines, dashboards, or theories. Of course we should. The question is subtler and more dangerous:
+-
+-**What happens when the framework that once helped us think becomes the structure that decides what thinking is allowed?**
+-
+-That is where the Caged Archer begins. And that is why the next section must turn directly to the systems lens itself: models not only as abstractions, but as cognitive infrastructure --- useful, necessary, incomplete, and always in danger of becoming environments that defend themselves against the very world they were built to navigate.
+-
+-### The Systems Lens: Models, Stories, and the Cages We Build to Think
+-
+-If Chapter 14 taught us that systems hide things, and Chapter 15 taught us how systems sense things, then this chapter introduces another uncomfortable truth: Even when the signals arrive, we still have to interpret them.
+-
+-And interpretation requires a model. A model is the mind's attempt to compress reality into something small enough to think with. It is a map drawn over the territory---a pattern extracted from noise, a story imposed on events, a simplified mechanism that lets us say, with some confidence, "This leads to that." Without models we would drown in raw experience. With them we can navigate, predict, coordinate, and build.
+-
+-But every model is also a cage. Not because it is malicious, but because it is incomplete. It excludes as much as it explains. It emphasizes some relationships and erases others. It highlights certain signals while rendering others invisible. And once a model becomes widely shared---once it becomes an ideology, a discipline, a protocol, a dashboard, a theory, or a doctrine---it can begin to shape the world it claims merely to describe.
+-
+-That is the systems lens of this chapter: **models as cognitive infrastructure**.
+-
+-The archer does not merely shoot. The archer is the model that decides what counts as the target.
+-
+-### 1) Why systems require models
+-
+-A complex system produces more information than any participant can process directly.
+-
+-No doctor can track every biochemical variable in a patient.\
+-No policymaker can calculate every social feedback loop in a city.\
+-No scientist can hold the entire universe in mind while deriving a theory.\
+-No citizen can absorb every fact about the institutions governing their lives.
+-
+-So systems survive through **modeling**.
+-
+-A model reduces dimensionality. It turns a high-dimensional reality into a smaller number of variables that can be reasoned about. It says, in effect:
+-
+-Ignore most of this.\
+-Watch these few things.\
+-If they move like this, expect that.
+-
+-This reduction is not optional. It is the price of cognition.
+-
+-The real danger begins when we forget that the reduction happened.
+-
+-### 2) The model as compression
+-
+-In technical terms, a model is a compression scheme.
+-
+-Instead of remembering every instance of a phenomenon, the model stores a rule. Instead of tracking every detail of a system's state, it tracks a set of variables believed to summarize the rest.
+-
+-Physics does this with laws.\
+-Economics does it with supply and demand curves.\
+-Medicine does it with diagnostic categories.\
+-Psychology does it with behavioral frameworks.\
+-Institutions do it with procedures.\
+-Cultures do it with stories.
+-
+-Compression is powerful precisely because it hides detail. It allows reasoning to proceed without re-deriving the entire universe from scratch.
+-
+-But compression also creates **blind spots**. The information that was discarded does not vanish. It simply lives outside the model's field of vision.
+-
+-Which means that models are always provisional agreements about what can safely be ignored.
+-
+-The caged archer begins the moment the model forgets this bargain.
+-
+-### 3) Paradigms: when models become environments
+-
+-Some models remain tools. Others become environments.
+-
+-When a model spreads widely enough---when it becomes embedded in education, institutions, professional incentives, and everyday language---it stops being merely a hypothesis. It becomes a **paradigm**.
+-
+-A paradigm determines:
+-
+--   what questions are legitimate,
+-
+--   what evidence counts,
+-
+--   what explanations are plausible,
+-
+--   and which anomalies are worth noticing.
+-
+-Within a paradigm, the world appears orderly. Data seem to confirm the model because the model defines which data are collected and how they are interpreted.
+-
+-Thomas Kuhn famously described scientific revolutions as moments when the anomalies accumulate faster than the paradigm can absorb them. But outside science the same structure appears everywhere.
+-
+-Economic models define what counts as "growth."\
+-Political models define what counts as "order."\
+-Cultural models define what counts as "normal."\
+-Institutional models define what counts as "competence."
+-
+-Once embedded, these models shape behavior. People adapt to the system that measures them. Over time the model begins to generate the very patterns it claims merely to describe.
+-
+-At that point the cage is no longer metaphorical.
+-
+-### 4) Model lock-in
+-
+-A system experiences **model lock-in** when its prevailing framework continues to guide decisions long after the environment that justified it has changed.
+-
+-This happens for predictable reasons.
+-
+-First, models are expensive to replace. They are built into training, regulations, infrastructures, and professional identities.
+-
+-Second, the people who succeed within a model often become its guardians. The framework that validated their expertise becomes difficult to question without questioning the legitimacy of the system itself.
+-
+-Third, institutions rarely reward the person who says the model is wrong. They reward the person who uses the model effectively.
+-
+-So even as signals accumulate that the framework is incomplete---financial crises, ecological collapse, technological shifts, public distrust---the system often continues to interpret those signals through the same conceptual lens.
+-
+-Not because the participants are stupid.
+-
+-Because the model defines the language of interpretation.
+-
+-The caged archer is not blind. The archer is looking through a frame that refuses to rotate.
+-
+-### 5) Stories as models
+-
+-The most powerful models humans possess are not mathematical.
+-
+-They are narrative.
+-
+-Stories compress reality even more efficiently than equations. They explain the past, justify the present, and prescribe the future in a single sweep of language. They turn complexity into meaning.
+-
+-A civilization's dominant stories often function as its operating system.
+-
+-They explain:
+-
+--   why the society exists,
+-
+--   who deserves authority,
+-
+--   what counts as success,
+-
+--   which sacrifices are honorable,
+-
+--   which suffering is invisible.
+-
+-Like all models, stories simplify. But unlike many technical models, they also attach emotion, identity, and moral weight to the simplification.
+-
+-That makes them extremely stable.
+-
+-An economic theory can be revised without anyone feeling personally attacked. A story about national destiny, divine favor, cultural superiority, or historical grievance cannot.
+-
+-The caged archer is therefore often defended not as a model, but as a moral truth.
+-
+-### 6) When models become cages
+-
+-A model becomes a cage when three conditions converge:
+-
+-1.  **the model filters the signals**,
+-
+-2.  **the model defines the incentives**, and
+-
+-3.  **the model shapes the identities of the people inside it**.
+-
+-At that point disagreement becomes difficult because the framework itself decides what disagreement looks like.
+-
+-Evidence outside the model appears irrelevant.\
+-Critics appear irrational.\
+-Alternatives appear dangerous.
+-
+-Systems trapped in model cages often display a familiar pattern: they can respond to problems only by applying the same conceptual tools that generated those problems in the first place.
+-
+-The archer continues to fire at the old target even as the terrain has shifted.
+-
+-### 7) Models are still necessary
+-
+-The solution to model captivity is not to abandon models.
+-
+-That would be impossible.
+-
+-Without models we cannot reason, coordinate, or build anything durable. Even skepticism about models is itself a model of how systems behave.
+-
+-The discipline required is different.
+-
+-A healthy system treats models as **instruments** rather than **identities**. It allows frameworks to compete, to be revised, to be nested inside one another, and to be abandoned when they cease to describe the world effectively.
+-
+-In other words, the cage must always retain a door.
+-
+-### 8) Why this chapter follows the signal chapter
+-
+-Chapter 15 showed how systems struggle to sense the world clearly.
+-
+-Chapter 17 shows that sensing is not enough.
+-
+-Signals must pass through models before they influence decisions. A dashboard can display a thousand indicators, but if the framework interpreting those indicators is rigid, the system will still misread the environment.
+-
+-A hospital can collect excellent data and still misdiagnose.\
+-A government can measure economic output and still misjudge well-being.\
+-A company can track engagement and still misunderstand its social impact.
+-
+-Observability improves diagnosis only when the model interpreting the signals remains open to revision.
+-
+-Otherwise the system becomes exquisitely instrumented---and permanently confused.
+-
+-### 9) What this chapter will now do
+-
+-With the systems lens of modeling in place, the chapter can examine the cages that shape civilization's thinking.
+-
+-It can explore how myths, ideologies, disciplines, institutional narratives, and professional frameworks become the conceptual infrastructure through which societies interpret their own behavior.
+-
+-It can show how those frameworks begin as tools, then solidify into identities, and finally harden into prisons that exclude the very signals needed for correction.
+-
+-And it can prepare the next chapter by asking a further question:
+-
+-If models shape how we understand the world, then who decides what the system should aim for?
+-
+-What objective justifies the shot?
+-
+-That question leads naturally to the next systems lens---objectives, incentives, and the fragile baskets of collective purpose.
+-
+-### How Models Become Environments
+-
+-A model becomes dangerous long before it becomes false.
+-
+-It becomes dangerous when it ceases to be merely consulted and begins to be lived inside.
+-
+-At first a model is a convenience. It reduces complexity, preserves attention, and gives the mind somewhere to stand while the world storms past. Then it becomes a habit. Then a curriculum. Then a profession's reflex. Then an institution's dashboard. Then the local grammar of reward and punishment. By the time the damage is visible, the model is no longer sitting on the desk as an instrument. It is in the walls.
+-
+-This is how models become environments.
+-
+-They do so, first, by becoming **training systems**.
+-
+-No one enters a discipline or institution raw. Every field teaches its novices what to ignore, what to notice, what counts as rigor, what counts as nonsense, what questions are respectable, what anomalies deserve curiosity, and which ones should be smoothed over before they embarrass the meeting. The model is not learned only as a proposition. It is learned as posture.
+-
+-A doctor is trained not simply to know things, but to see a patient through categories, thresholds, protocols, differentials, and favored pathways of explanation. An economist is trained to look for incentives, exchange, growth, and allocative behavior, and sometimes to speak as though those were the only sober nouns in the room. A bureaucrat learns what may be said in memo form without injuring the machine. A citizen learns the accepted myths of merit, order, realism, or patriotism long before he acquires the vocabulary to interrogate them.
+-
+-That is the first hardening.
+-
+-The model enters through apprenticeship, repetition, and praise. It is not only a theory of reality. It is a way of earning one's place inside a community that already believes itself to be sane.
+-
+-Then it becomes **professional weather**.
+-
+-Once enough people inside a field share the same model, it no longer feels like a model at all. It feels like the atmosphere. This is what Thomas Kuhn understood so well in science: paradigms do not merely solve problems. They define what kind of problem one is allowed to think one has. They tell the practitioner what counts as evidence, what counts as noise, and which failures are signs that the theory needs revision versus signs that the experimenter needs better manners.
+-
+-Outside science, the same mechanism appears in less carefully laundered form.
+-
+-A ministry treats growth as obvious good weather.\
+-A school treats conformity as seriousness.\
+-A market treats price as wisdom.\
+-A nation treats its own continuity as moral fact.\
+-A religion treats its inherited symbols as reality's native furniture.
+-
+-At that point, the model has become ambient. One no longer argues for it in every sentence because it has already taken up residence in what counts as common sense.
+-
+-That is why paradigms are so difficult to dislodge. They do not merely answer questions. They organize the climate in which questions are felt to be permissible.
+-
+-Then comes the next reinforcement: **incentives begin selecting for model loyalty**.
+-
+-This is where the social and institutional character of model lock-in becomes obvious. A model does not persist only because it is cognitively useful. It persists because careers, status, legitimacy, and self-respect come to depend on it. The people most rewarded by a framework become its best defenders, often without needing to lie. The model validated them, trained them, promoted them, and made their fluency legible as expertise. To question the model too radically is therefore not merely to question an idea. It is to threaten a distributed status order.
+-
+-That is why systems so often reward the person who uses the model elegantly rather than the person who says the model has stopped describing the world.
+-
+-The professional who warns that the framework itself is stale sounds disruptive, ungrateful, political, or unserious. The professional who operates deftly inside the inherited frame sounds mature. The result is predictable: institutions accumulate skill in applying old interpretations to new realities. They call this steadiness. Sometimes it is. Often it is simply lag.
+-
+-This is one reason models survive crises that should have killed them.
+-
+-A financial crash does not necessarily end the model that permitted the crash.\
+-A medical failure does not necessarily end the protocol culture that produced it.\
+-A war does not necessarily end the national myth that walked into it.\
+-A climate shock does not necessarily end the growth story that called it external.
+-
+-The anomaly is absorbed, relabeled, compartmentalized, or treated as unfortunate weather rather than structural contradiction. The model bends just enough to avoid snapping. That is not intellectual honesty. It is institutional self-preservation in conceptual form.
+-
+-So **model lock-in is not merely inertia of thought**. It is a reproductive system.
+-
+-The model trains the people.\
+-The people run the institutions.\
+-The institutions reward the people who fit the model.\
+-The model therefore keeps reproducing itself through those institutions.
+-
+-At that point the cage is no longer held in one head. It is distributed across hiring, schooling, credentialing, prestige, language, dashboards, doctrine, and the quiet penalties attached to speaking as though some other map might now be required.
+-
+-This is why civilizational myths are so durable. They are not only stories told at the level of rhetoric. They are **selection environments**. They choose for the kinds of people, careers, institutions, and emotional reflexes that can live comfortably inside them.
+-
+-A nationalism that once helped coordinate sacrifice becomes an environment that rewards loyalty performance and punishes transnational moral imagination.\
+-A meritocratic story that once offered dynamism becomes an environment that legitimizes hierarchy and teaches the wounded to interpret structure as private failure.\
+-A growth model that once helped build abundance becomes an environment in which every slowdown feels like heresy and every commons looks like an underpriced inconvenience.\
+-A technological myth that once encouraged ingenuity becomes an environment in which skepticism is dismissed as superstition or, in the opposite extreme, innovation itself is treated as contamination.
+-
+-The model has by then ceased to be a lens and become a habitat.
+-
+-And this is what makes the caged archer such a useful image.
+-
+-The archer is not ignorant. He has tools, rules, categories, targets. He may even have exquisite technique. What he lacks is the freedom to rotate the frame from which the target first became visible. The cage is not made of darkness. It is made of orientation. He is seeing --- but through a model that has become too complete to notice itself.
+-
+-That is why the next move in the chapter cannot remain abstract.
+-
+-Once one sees how models become environments, one must ask what kinds of civilizational cages they produce --- how selfhood, nationhood, economy, and technology each become inhabited myths that organize behavior long after they cease to deserve the confidence they command.
+-
+-### Civilizational Cages
+-
+-Once models become environments, they stop behaving like tools and begin behaving like worlds.
+-
+-That is when a civilization acquires cages.
+-
+-Not all cages are made of law, nor steel, nor priests, nor police. Some are made of scripts. Some of respectability. Some of inherited aspiration. Some of markets. Some of flags. Some of dashboards. Some of a thousand small humiliations repeated until they congeal into common sense. The most durable cages are not those imposed by force alone, but those inhabited as reality by the people inside them.
+-
+-What follows are not separate "issues" in the policy sense. They are types of cage --- recurring forms by which model lock-in enters civilizational life.
+-
+-### Identity Cages
+-
+-The first cage is often personal before it becomes political.
+-
+-A child is told what kind of person he is. A daughter learns what kind of dignity belongs to girls like her. A student learns whether he is front row, middle row, or ornamental background. A believer learns what counts as purity. A professional learns what kind of ambition looks respectable. A citizen learns which emotions are honorable, which embarrassing, which dangerous to display in public.
+-
+-All of this begins as orientation.
+-
+-It tells the self how to move in a world too large to improvise from scratch. But identity scripts are powerful precisely because they attach the model to belonging. To question the script is not merely to revise a theory. It is to risk exile from the social and emotional weather inside which one first learned how to live.
+-
+-That is why identity cages are often defended most fiercely by those they diminish. The script offers pain, yes --- but also shape. It offers a place in the narrative. A familiar inferiority may feel safer than an unscripted freedom. This was the logic in the scholarship vignette: the self-model of the "middle-bencher" was not merely mistaken. It was a shelter of low expectations, a known corridor, a way of sparing the self the burden of imagining a wider room than the one it had already learned to inhabit.
+-
+-Identity cages persist because they collapse complexity into role. Son. Daughter. Topper. Failure. Good citizen. Good wife. Serious man. Proper believer. Productive worker. Once the role is stable enough, the person begins interpreting experience through it, and the world rewards the performance of coherence. The self stops being discovered and begins being managed.
+-
+-That is the first prison of civilization:\
+-to become legible by becoming smaller.
+-
+-### National Cages
+-
+-Nationalism begins as a coordination miracle and often matures into a perceptual trap.
+-
+-To imagine millions of strangers as part of one political and moral community was once a staggering achievement. Nations organized sacrifice, administration, infrastructure, defense, public memory, and solidarity at scales earlier forms could not sustain. That power was real.
+-
+-But the same story that once widened cooperation can later narrow imagination. Borders become not merely administrative lines but moral horizons. Outsiders become abstractions. Shared fate is narrated selectively. The nation's continuity becomes so emotionally charged that criticism feels like betrayal and alternative scales of belonging --- planetary, human, ecological, civilizational --- are treated as weakness, fantasy, or disloyalty.
+-
+-A national cage does not need to be overtly chauvinistic to be a cage. It only needs to make the nation's inherited map feel like the natural limit of reality. Then every problem is read through sovereignty, competition, prestige, security, or grievance. Climate becomes strategy. Migration becomes threat. Cooperation becomes naïveté. History becomes a tribunal arranged to vindicate one's flag.
+-
+-This is why national cages are so compatible with technological modernity. One may have satellites, AI, derivatives, undersea cables, and genome editing --- and still think politically with a tribal nervous system wearing a tailored suit. The myths update their wardrobe. The cage remains.
+-
+-### Economic Cages
+-
+-Few civilizational cages have become as ambient, and therefore as difficult to notice, as the economic one.
+-
+-Growth, productivity, merit, efficiency, innovation, shareholder return, market inevitability --- these were once instruments for describing and coordinating aspects of material life. Over time they became moral weather. The metrics ceased to be measurements and became verdicts.
+-
+-The growth cage is especially instructive. A society needs production, exchange, and adaptation. No one serious denies that. But once growth is no longer treated as a variable to be weighed against ecological limits, social coherence, and human depth, and instead becomes a near-sacred default, every brake appears pathological. Enough is never a category. Scale becomes virtue by inertia.
+-
+-Then there is meritocracy, perhaps the most psychologically efficient cage of the modern era. It promises liberation from inherited hierarchy and often delivers enough examples of upward motion to keep belief alive. But as a civilizational model it also performs another function: it moralizes outcome. It teaches the comfortable to read their location as proof of worth and the struggling to treat structural compression as personal inadequacy. A sorting system becomes a story of desert. The cage works because it flatters both ambition and judgment.
+-
+-The invisible hand, meanwhile, tightens into a cultural fist. Choices are framed as inevitable, redesign as unrealistic, and public alternatives as childish intrusions into the maturity of "how the world works." Once the market ceases to be one tool among others and becomes the default ontology of coordination itself, entire possibilities for collective redesign fall out of the imaginable. The model no longer explains behavior. It polices imagination.
+-
+-That is the economic cage:\
+-a world in which means become meanings and metrics become morals.
+-
+-### Technological Cages
+-
+-Technology creates not only tools, but myths about tools.
+-
+-One such myth is technosolutionism: the belief that every serious problem is fundamentally awaiting a sufficiently advanced intervention, dashboard, platform, model, or system. This myth is seductive because technology often does solve real problems. It cures, scales, reveals, connects, computes, designs, and lifts burdens with astonishing effectiveness. The danger begins when technical capacity is treated as the universal grammar of salvation, and the social, moral, and political substrates through which that capacity must actually operate are demoted to implementation details.
+-
+-The opposite myth is not much better: doomism, the conviction that systems are too captured, incentives too rotten, and technologies too dangerous for meaningful redirection. One myth says the machine will save us. The other says nothing can. Both are cages because both make redesign feel unnecessary --- in the first case because the solution is presumed to arrive automatically, and in the second because no solution is worth serious effort.
+-
+-Then there is inevitability itself, perhaps the cheapest technological myth of all. "This is coming anyway." "You can't stop progress." "The future belongs to whoever deploys first." Such phrases do not describe reality so much as anesthetize responsibility. They turn design decisions into weather and governance into nostalgia.
+-
+-A technological cage therefore need not be anti-technology. It can be wildly pro-technology and still remain a prison if it narrates acceleration as destiny and treats questions of alignment, justice, architecture, and common purpose as ornamental constraints to be bolted on later.
+-
+-That is why this chapter follows the wildfire chapter so naturally. Runaway systems are not governed badly only because the loops are strong. They are also governed badly because the stories around them make certain responses feel obvious and others unthinkable.
+-
+-### One Mechanism, Many Bars
+-
+-These cages differ in content, but their mechanism is the same.
+-
+-A model simplifies.\
+-The simplification becomes socially useful.\
+-The useful simplification becomes norm.\
+-The norm becomes reward structure.\
+-The reward structure becomes identity.\
+-The identity becomes self-defending.
+-
+-By then the cage is rarely experienced as a cage. It feels like maturity, realism, morality, seriousness, or just the way the world is.
+-
+-That is what makes civilizational cages so difficult to break. They are not maintained primarily by force. They are maintained by the emotional and institutional costs of imagining otherwise.
+-
+-Which is why the next question matters so much:
+-
+-not simply what the cages are,\
+-but why we defend them even after they begin wounding our future.
+-
+-### Why We Defend the Cage
+-
+-It is tempting to imagine that people remain inside bad models because they are cowardly, manipulated, or foolish.
+-
+-Sometimes they are. More often, the truth is both sadder and more respectable: cages answer needs.
+-
+-A cage is familiar. It reduces ambiguity. It tells a person what kind of world he is in, what role he occupies, what speech is rewarded, what deviations are dangerous, what kind of success is honorable, what kind of suffering is meaningful, and what sort of future may be hoped for without inviting ridicule. However cramped the bars, the script still offers orientation. For creatures thrown into complexity, orientation can feel like mercy.
+-
+-That is why myths survive their usefulness. They continue to do work.
+-
+-A national myth explains why sacrifice matters.\
+-A meritocratic myth explains why inequality can be tolerated without madness.\
+-A religious myth explains suffering, guilt, aspiration, and belonging.\
+-A market myth explains why the distribution of reward must be read as intelligence rather than merely power, history, luck, and design.\
+-A technological myth explains why acceleration is destiny and why hesitation looks unserious.
+-
+-In each case, the model does more than describe. It stabilizes the nervous system. It turns existential uncertainty into script. It tells the self where to kneel, where to stand, when to salute, when to work, what to buy, whom to blame, and how to narrate one's own disappointments without having to admit that the world may be stranger and more revisable than the local story allows.
+-
+-This is one reason cages confer **status** as well as certainty.
+-
+-The people most fluent in a model are often those most rewarded by it. Priests of doctrine, guardians of protocol, winners under an old metric, experts whose expertise is legible only within one prevailing frame, patriots of a particular story, interpreters of a sacred script, beneficiaries of a market's sorting grammar --- all derive not only income or prestige, but self-coherence from the model's persistence. To question the cage is therefore not just to question an idea. It is to threaten a hierarchy of legitimacy.
+-
+-That is why elite defense of a model can sound so moral, even when the model is stale. The framework underwrites their authority. Their status, competence, and social role are partly indexed to the assumption that this is still the right way to divide reality. A serious challenge to the model can therefore feel, to them, not like inquiry but vandalism. The cage is defended as civilization itself.
+-
+-But elites are not the only defenders. Ordinary people defend cages too, often with greater passion, because ambiguity is expensive.
+-
+-A bad model at least gives shape to pain. It says why you are behind, why others are ahead, why the nation matters, why your loyalty is meaningful, why your struggle has moral grammar, why your losses can be redeemed, why your obedience is not merely submission but belonging. Strip away the model too suddenly and one is left not with liberation, but vertigo. Many people would rather inhabit a bounded world than float in interpretive open water.
+-
+-That is why cages reduce ambiguity so effectively. They simplify not only institutions, but existential life. They tell us:
+-
+--   what counts as real,
+-
+--   what counts as success,
+-
+--   what counts as failure,
+-
+--   what counts as virtue,
+-
+--   what counts as madness.
+-
+-Once a story performs that much labor, it becomes more than a theory. It becomes a shelter. Even when the shelter leaks, even when the walls narrow, even when the air turns stale, the prospect of leaving it can feel like blasphemy against one's own orientation.
+-
+-This is also why anomaly is so often hated before it is understood. An anomaly does not merely threaten one explanation among others. It threatens the script by which uncertainty had been made tolerable. The strange child, the dissenter, the heretic, the failed patient, the unpriced cost, the excluded people, the data point that refuses the model, the citizen who does not fit the national myth, the worker who cannot be explained by merit, the technology that does not obey the optimism or the doom --- all are dangerous because they reintroduce ambiguity into a world already budgeted for certainty.
+-
+-A cage, then, is rarely defended as a cage.
+-
+-It is defended as:
+-
+--   order,
+-
+--   realism,
+-
+--   seriousness,
+-
+--   tradition,
+-
+--   responsibility,
+-
+--   patriotism,
+-
+--   common sense,
+-
+--   expertise,
+-
+--   faith.
+-
+-That is what makes it hard to break. Not the bars alone, but the moral vocabulary wrapped around them.
+-
+-So when we ask why civilizations remain trapped inside stale myths, the answer is not simply that they lack intelligence. The answer is that models, once inhabited, provide too many benefits to too many layers of the system. They offer:
+-
+--   cognitive economy,
+-
+--   emotional shelter,
+-
+--   social belonging,
+-
+--   elite legitimacy,
+-
+--   institutional continuity,
+-
+--   and a script against the terror of open-endedness.
+-
+-That is a very strong bundle of incentives.
+-
+-Which is why the chapter cannot end by denouncing myths as though one could simply shame people into conceptual freedom. The need that produced the cage was real. The question is whether a civilization can learn to keep the shelter while loosening the bars --- whether it can retain the instrument without becoming its prisoner.
+-
+-### Opportunity Signal: Keep the Door in the Cage
+-
+-A chapter about model captivity should not end by calling for a world without models.
+-
+-That would be unserious. Human beings do not think without compression, and civilizations do not coordinate without shared frames. The problem is not modeling. The problem is **sealed modeling** --- the point at which a useful simplification becomes socially sacred, professionally self-protective, and structurally unable to revise itself in light of the world it was meant to help navigate.
+-
+-So the opportunity signal here is not abolition. It is permeability.
+-
+-Keep the model, but keep the door in the cage.
+-
+-That means, first, treating models explicitly as **instruments rather than identities**. A healthy civilization teaches its members not only how to use a framework, but how to notice that a framework is being used. It does not let an economic model become a moral cosmology by accident, nor a professional protocol become a metaphysics of the human, nor a patriotic story become the outer edge of ethics.
+-
+-Second, it means keeping **paradigms contestable**. Not casually, not nihilistically, not by flattening expertise into opinion, but by preserving recognized channels through which anomaly can accumulate without immediately being moralized as threat. Kuhn mattered because he understood that mature systems do not collapse only because the evidence changes. They collapse because they lose the institutional ability to metabolize contradiction. A healthier system would not wait for full breakdown before permitting conceptual revision.
+-
+-Third, it means preserving **anomaly channels**. Every strong model is tempted to explain away the facts that threaten it. So a civilization that wants to stay sane must protect the places where uncomfortable signals can survive long enough to matter: dissident disciplines, awkward data, local knowledge, excluded voices, edge cases, weird outcomes, minority reports, postmortems, historical memory. The question is not whether anomalies are always right. The question is whether they are allowed to persist long enough to challenge comfort.
+-
+-Fourth, it means building institutions that can revise their own **cognitive infrastructure**. This is harder than ordinary reform. Most institutions can change a policy more easily than they can change the framework through which policy itself is evaluated. A better civilization would create mechanisms for re-examining the metrics, assumptions, and stories by which institutions interpret their world. It would not assume that dashboard, doctrine, and purpose automatically remain aligned just because all three are written in tasteful fonts on the same strategic plan.
+-
+-Fifth, it means refusing to let story harden into prison. This does not require a sterile society emptied of narrative. On the contrary, societies need thick stories. They need belonging, aspiration, sacrifice, memory, common symbols, shared duties, and reasons to endure the night. But the story must remain answerable to reality, revisable by consequence, and humble before contradiction. A good story should guide the archer, not weld his elbows to one angle forever.
+-
+-This chapter's opportunity signal is therefore modest in appearance and radical in implication:
+-
+--   teach frames as frames,
+-
+--   separate expertise from self-sealing legitimacy,
+-
+--   preserve channels for anomaly,
+-
+--   design institutions that can update their own models,
+-
+--   and keep human beings loyal to reality before they are loyal to the simplification.
+-
+-That does not sound dramatic. It is not meant to. Most civilizational repair begins in the less glamorous work of retaining reversibility where sanctity was beginning to form.
+-
+-The goal is not to smash every cage and call the panic freedom.
+-
+-The goal is to ensure that the bars never become so holy that revision feels like sin.
+-
+-### Toward Encapsulation
+-
+-There is one final irony in the chapter's argument.
+-
+-Models are necessary because reality is too large to be held raw. But the more a civilization depends on compression, the more it must decide what to expose, what to conceal, what to protect, what to trust, and what to allow through the boundary. A model is already a kind of enclosure. The real question is whether the enclosure remains permeable, revisable, and answerable to the world beyond it --- or whether it hardens into a sealed doctrine.
+-
+-That is why the next interlude turns not to quantum strangeness, but to **encapsulation**: protective boundaries, secrecy, trust, and encryption.
+-
+-The move is more exact than it first appears. Every functioning system depends on selective enclosure. Cells have membranes. Minds have boundaries. Persons have privacy. Institutions have privileged information. States keep secrets. Civilizations build trust partly by deciding what may circulate freely and what must be shielded, authenticated, or protected from corruption. Without boundaries, there is no integrity. Without trust, there is no coordinated life. Without some form of encapsulation, signal dissolves into exposure and every system becomes vulnerable to noise, theft, manipulation, or collapse.
+-
+-But the same boundary that protects can also imprison.\
+-The same secrecy that preserves trust can also conceal abuse.\
+-The same enclosure that maintains coherence can also become a cage.
+-
+-That is the bridge from this chapter to the interlude.
+-
+-If Chapter 17 has shown how models become cages when they harden into unquestionable environments, the interlude asks a subtler question: how can a system maintain boundaries without becoming a prison? How can truth be protected without being smothered? How can information be held, shared, encrypted, revealed, or withheld in ways that preserve both integrity and freedom?
+-
+-And when we return from that interlude, the next numbered chapter shifts the question once more.
+-
+-For even a model that remains revisable, even a boundary that remains healthy, still leaves the deepest systems question unresolved:
+-
+-**what is the system trying to serve?**
+-
+-What aim justifies the model?\
+-What value orders the trade-offs?\
+-What moral basket is meant to hold the goods a civilization claims to protect?
+-
+-That is where **The Splintered Basket: The Shattered Bonds of Collective Morality** begins.
+-
+-This chapter has been about the cages around thought.\
+-The next will be about the fracture in purpose.\
+-Not how we compress the world,\
+-but what, in the end, we believe the world is for.
+-
+-The archer may yet loosen the bars.\
+-But first he must decide what is worth carrying in the basket at all.
++My name was not very common; I knew well that he said my name, despite the acute mispronunciation. Yet I sat there, paralyzed by a sudden, frantic search of the room for a doppelgänger. I waited for the real version of me, the one who belonged on stages, to stand up. The cage door was standing wide open, but I was still leaning against the bars, waiting for a guard to tell me it was okay to leave.
++
++I eventually made it to the stage, feeling less like a victor and more like a glitch in the system. The institute's faculty were full of praises, as if they'd just found the child Dalai Lama after a long search. I, on the other hand, was looking at my clothes: perhaps the worst ensemble in the room to be on the stage. Apparently, the first-place student was offered a special privilege: the microphone. The dean asked if I had something to say to the gathered masses.
++
++I looked at the crowd. I looked at the podium. I felt the sudden, electric realization that the "back-bencher" myth was dead, but I hadn't yet been fitted for a new one. I made the long, slow trek to the mic like a man with a mandate.
++
++"Thank you," was all I said.
++
++I flashed a gleaming, somewhat manic smile and disappeared back into the crowd like a Cheshire cat. A subtle laughter rippled through the auditorium, not the cruel kind, but the kind reserved for a man who had just accidentally performed a piece of performance art. It was a funny move, mostly because I had just used the "Topper's" platform to do the most efficient, lazy thing possible.
++
++## The Model Before the Cage
++
++Before a model becomes a prison, it's a kindness. That's worth saying plainly, because people who discover that a framework can be oppressive often fall into speaking as though all frameworks were frauds from the start. They weren't. A model is how intelligence survives contact with complexity: a child learning what kind of room he's in, a scientist choosing which variables to track, a civilization teaching itself, through myths, doctrines, institutions and curricula, what kind of reality it inhabits. A model is a reduction, a chosen lens, a rule of thumb polished until it passes for common sense. It tells the mind what to watch and what to ignore. Without such compressions, there's no orientation, only flood.
++
++My cage in that auditorium wasn't built of iron. It was built of a self-model. Long before that day, I had learned what kind of student I was supposed to be: not the polished topper, not the one summoned to stages, except for discipline. That model had been useful, in its shabby way. It explained my place in the seating chart; it spared me the effort of imagining myself into rooms I didn't know how to enter. Then the world, rudely and publicly, gave me data the model couldn't absorb. My name was called. And still the old model held me in my seat, scanning the room for the person it said I wasn't.
++
++That's how models show their second nature. At first, they're tools for thinking. Then, rewarded often enough, they become environments for living. A story that once clarified experience starts screening it; a category that once described the world starts recruiting the world to behave according to its simplifications. Some of the most powerful models in human life don't look like models at all. They look like identity: *I am this kind of person. People like us don't do that.*
++
++<!-- AI draft, 2026-11-26. -->
++Chapter Δ gave this hardening its vocabulary. Every workable model is a selective amnesia, and a story pays for its portability by exiling what doesn't fit: economics calls the exile an externality, a nation calls it disloyalty, an ideology calls it sin, and a model calls it noise. This chapter takes that last word at its word. What does a model actually do when it files something under noise, and when does the filing stop being a judgment and start being a wall?
++<!-- End AI draft 2026-11-26. -->
++
++## The Systems Lens: Models, Paradigms and the Cages We Build to Think
++
++<!-- AI draft, 2026-11-26. -->
++Chapter 15 asked what a system can sense, and Chapter 16 what happens when it acts faster than it can correct. This chapter asks what it does with what it senses: how it interprets, and what happens when the interpretation hardens. Its signature failure is a failure of consistency, in a peculiar form. A healthy model notices when its claims contradict one another, or contradict the world, and treats the contradiction as news. A caged one makes contradiction inadmissible. The anomaly is relabeled, and the model that produced the error is left to grade it. The system becomes exquisitely instrumented—and permanently confused.
++<!-- End AI draft 2026-11-26. -->
++
++### What a model is made of
++
++It helps to be precise about what a model is, so that we don't mistake one kind for all of them. The psychologist Kenneth Craik proposed in 1943 that the mind carries "small-scale models" of the world, which it runs forward to anticipate what will happen before it acts.[^v2-c17-craik] Scientists build models in equations and code; engineers in drawings and simulations; communities in stories and rules; each of us in the half-conscious expectations that tell us what a room, a person or a profession is like. Whatever the medium, most models share the same parts:
++
++- **A boundary,** deciding what's inside the model and what's left out as environment. It's the first and least visible assumption of any model.
++- **Elements,** the things the model recognizes: patients, organs and drugs; voters and parties; cars and pedestrians.
++- **Attributes or states** of those elements: a patient's weight, a party's vote share, a car's speed.
++- **Relationships** among the elements, including **causal arrows**, which say what drives what, in which direction and with what delay.
++- **Rules or dynamics,** describing how the states change over time.
++- **Parameters,** the fixed settings, such as a threshold, a rate or a normal range.
++- **A purpose,** the question the model is meant to answer, and a **domain of validity**, the range of conditions in which it holds.
++
++Several words often blur together here. A **pattern** is a regularity we notice: fevers cluster in winter, prices rise before elections. A **model** goes further, proposing elements, relationships and rules that explain or predict the pattern. A **framework** is a scaffold for building models: a set of concepts, questions and methods, such as this volume's Systems Lens, within which many models can be made. A **paradigm**, in Kuhn's sense below, is a framework that a community has come to inhabit, along with its training, its exemplary problems and its standards of what counts as an answer. A cage can form at any of these levels, but it forms differently: a pattern can be overgeneralized, a model can be applied outside its domain, a framework can rule whole kinds of question out of bounds and a paradigm can make all of that feel like common sense.
++
++<!-- AI draft, 2026-11-26: holon and milieu now point back to Chapter Δ, which introduces them; Koestler's introduction here is removed. -->
++The boundary deserves special attention, because it's where Chapter 13's center and surround reappear, which is to say Chapter Δ's holon and milieu, seen from inside a model. Every model draws a line between a holon it represents in detail and a milieu it treats as background, fixed conditions or noise. The philosopher of systems C. West Churchman, and later Werner Ulrich, argued that drawing that line is never a neutral, technical act: it decides whose concerns count as part of the system and whose are external, and so it's partly a moral choice.[^v2-c17-churchman] A hospital model that draws its boundary around one organ makes the rest of the body milieu; an economic model that draws it around market transactions makes the river and the atmosphere milieu. Much of what this book has called buried, unobserved or externalized lives just outside some model's boundary.
++
++And models nest, the way holons do. A model complete enough to be a whole world at one level becomes a single element, a black box, at the next. A cell biologist's richly detailed model of a heart cell becomes one parameter in a cardiologist's model of the heart, which becomes one organ in a physician's model of the patient, who becomes one case in a hospital's model of its wards. Herbert Simon argued in 1962 that complex systems, natural and designed, tend to be built this way, as hierarchies of nearly independent subsystems, because such structures are easier to evolve, build and understand.[^v2-c17-simon] Nesting is what makes complexity manageable, and it's also a source of cages, because the inside of a black box is, by design, invisible from outside it. A model can be the entire universe of one specialist and an unexamined particle in someone else's equation, and the anomaly that would revise it may be visible only at a level where no one is looking inside. Hiding the inside of a component on purpose, as a protection rather than a blindness, is the subject of the next interlude.
++<!-- End AI draft 2026-11-26. -->
++
++<!-- AI draft, 2026-11-26. -->
++### How a model weighs the possible
++
++Chapter 1 began with a possibility space, the room of everything that could happen, and Chapter 11 introduced its bookkeeper: probability, possibility's cousin, the one that keeps the books. A model is where the books are kept. It doesn't just name the elements; it says how much to expect of each way things could go, and it revises those expectations as evidence arrives. The cleanest statement of the revision is Bayes's rule, which Chapter Δ used to show why base rates matter. Written in odds, it's almost embarrassingly short:
++
++$$\frac{P(H \mid E)}{P(\neg H \mid E)} = \frac{P(H)}{P(\neg H)} \times \frac{P(E \mid H)}{P(E \mid \neg H)}$$
++
++The odds on a hypothesis *H* after seeing evidence *E* are the odds before, multiplied by the **likelihood ratio**: how much more probable that evidence is if *H* is true than if it's false. Take logarithms, and the multiplication becomes addition. Each piece of evidence adds or subtracts a weight, and a belief is the running total.[^v2-c17-weight] Evidence that's equally likely either way has a ratio of 1 and moves nothing, however much of it piles up. Keep that in mind for the Duchess.
++
++<!-- AI draft, 2026-11-26 (critique woven in). -->
++It also explains one of the costliest sentences of the century. In 2002, asked at NATO headquarters why the danger from terrorism and weapons of mass destruction was worse than the known facts suggested, the American secretary of defense explained that "absence of evidence is not evidence of absence." By Bayes's rule he was half right, which is the dangerous half. An empty search counts against a hypothesis exactly as far as the search could have found something: a blindfolded inspector proves very little, and a thorough one proves a good deal. The trouble begins when every search, however thorough, is given the same likelihood under both hypotheses, so that no possible result can count against the weapons. In the Iraq assessments that helped justify the invasion, concealment became a reason to discount what the inspectors weren't finding. The year after the invasion, the Senate's intelligence committee found most of the key judgments overstated or unsupported, and blamed a "group think" presumption that led analysts to read ambiguous evidence as conclusive; a presidential commission called the judgments "dead wrong."[^v2-c17-iraq] The war's dead are counted in the hundreds of thousands, by counts that still disagree with one another.
++<!-- End AI draft 2026-11-26 (critique woven in). -->
++
++The rule has a trapdoor in it. If the prior odds are zero, no evidence can raise them, since zero times anything is zero. If the prior is certainty, no evidence can lower it. The statistician Dennis Lindley named the remedy **Cromwell's rule**, after a letter Oliver Cromwell sent the Church of Scotland in 1650: "I beseech you, in the bowels of Christ, think it possible you may be mistaken." Never give a probability of exactly zero or one to anything that isn't a matter of logic.[^v2-c17-cromwell] Cromwell, it should be said, was asking it of other people.
++
++That's the formal shape of a cage. Most model-cages aren't false beliefs. They're zeros: regions of the possibility space priced at nothing, not because a law forbids them, as conservation of energy forbids a perpetual-motion machine, but because the model found it convenient to stop counting them. A tested law's constraint and a possibility omitted for convenience haven't earned their standing in the same way. Stories are full of the second. <!-- AI draft, 2026-11-26 (critique woven in). -->A back-bencher doesn't top the exam. A man with a Canadian life and an American car isn't who he says he is, which is how the officers at the Lewiston–Queenston Bridge read me, and how, after September 11, a special registration program read more than 80,000 men from mostly Muslim-majority countries: it put nearly 14,000 of them into deportation proceedings and produced no known terrorism convictions.[^v2-c17-nseers] A ninety-year-old's crisis of falling potassium and soaring glucose is diabetes, which is what my father's chart said for months, while his muscle wasted (his daily weights trended down, his weakness grew, the atrophy of his skeletal muscle was visible and his serum albumin kept falling) and the label's numbers seemed to confirm themselves. A collision is a fender-bender, which is, in effect, what a robotaxi's pull-over rule assumed in San Francisco in 2023, when it dragged a woman trapped beneath it about twenty feet.[^v2-c17-cruise]<!-- End AI draft 2026-11-26 (critique woven in). --> <!-- AI draft, 2026-11-26 (final return). -->None of these needs a literal zero in anyone's head or code. A practical exclusion works the same way: the possibility is never on the list of things to check, so no evidence is ever routed to it.<!-- End AI draft 2026-11-26 (final return). --> And each zero is invisible from inside, because a possibility priced at nothing never appears in the model's own accounts as a possibility at all. From inside, a locked door and a wall that was always there look exactly alike.
++
++This is also where the chapter's archer earns his title. If intelligence is a grasp of a possibility space, relative to that space, as this book wagered in Interlude 11, then a model makes us intelligent inside the space it draws, and nowhere else. The archer in the cage is genuinely skilled. His technique is exquisite, his scores are excellent, and every target he can see, he hits. What he can't do is aim at a target his model has priced at zero, because for him it isn't there. Expertise and the cage grow together, out of the same compression, which is why the most accomplished people in a field are so often the last to see past it.
++<!-- End AI draft 2026-11-26. -->
++
++### Every model is a compression
++
++The statistician George Box put it in a sentence that has become a proverb: "All models are wrong, but some are useful."[^v2-c17-box] A model is useful precisely because it leaves things out; a map at the scale of the territory, as Jorge Luis Borges imagined in a one-paragraph story, would be useless. The engineer and philosopher Alfred Korzybski compressed the warning into a few words: "The map is not the territory."[^v2-c17-korzybski] Every model is a coarse-graining, in Chapter 12's sense, keeping the variables that matter for some purpose and discarding the rest.
++
++<!-- AI draft, 2026-11-26. -->
++Information theory puts a price on the trade. Under the principle of **minimum description length**, proposed by the information theorist Jorma Rissanen, the best model of some data is the one that lets you describe the data most briefly, counting both the cost of stating the model and the cost of stating everything the model fails to predict:[^v2-c17-mdl]
++
++$$L_{\text{total}} = L(\text{model}) + L(\text{data} \mid \text{model})$$
++
++The first term is the theory. The second is the residue: everything the theory doesn't predict, written out at its true cost, including the honest scatter that no theory should be expected to predict. A simple model with a long list of exceptions can lose to a slightly richer one with a short list, and that's roughly how a good scientist decides when a new variable has earned its place. But look at what the second term is. It's Chapter Δ's remainder, itemized. An honest model keeps paying for it. Noise still has a bill; the caged model's dodge is to stop submitting it. It leaves the inconvenient part of the evidence out of what it scores, files the omission under noise, and its total length shrinks toward the length of the theory alone. On paper, the model has never been so elegant. It has simply stopped writing down what it can't explain. *Noise* is the word a model uses for exile.
++
++<!-- AI draft, 2026-11-26 (critique woven in). -->
++Institutions do the same with people. For decades, the Catholic Church's model of itself filed its priests' abuse of children under sin rather than crime: something to be counseled, forgiven and moved. Many accused priests were moved to new parishes, where they abused again, and the study the American bishops later commissioned counted more than 4,000 accused between 1950 and 2002.[^v2-c17-churchabuse] The exile was literal. The anomaly was sent to another town.
++<!-- End AI draft 2026-11-26 (critique woven in). -->
++
++<!-- DIAGRAM (greyscale): Two stacked bars of total description length. Left, "honest model": a short segment "L(model)" and a longer segment "L(data | model): the exceptions, kept." Right, "caged institution's score": the same "L(model)" segment and a shorter residual segment, with the rest of the residual drawn as a dashed outline labeled "evidence left out of the score," so the right bar looks shorter. A small arrow from the dashed segment points off the chart to "remainder." Caption should make clear that proper MDL codes noise at its cost; the dashed part is excluded evidence, not a free noise allowance. -->
++
++<!-- DIAGRAM fulfilled, 2026-11-26: assets/17-chapter/description-length.svg; original brief retained. -->
++
++![Figure 17.1: A shorter score, not a better model. Proper MDL counts both the model and the data given the model, including noise. The dashed part is evidence excluded from the institution’s score, not a free allowance in MDL. Segment lengths are illustrative.](assets/17-chapter/description-length.svg)
++
++So the danger isn't that models leave things out. Chapter Δ was clear that most of what they omit stays quiet, and that simplification is a gift and not a crime. The danger is that we forget what they left out, and then treat it as though it doesn't exist.
++<!-- End AI draft 2026-11-26. -->
++
++Nassim Taleb named one form of that forgetting the **ludic fallacy**, from the Latin for "game": mistaking the clean, bounded uncertainty of a game, with known odds and fixed rules, for the messy uncertainty of real life, where the rules change and the worst outcomes may lie outside the model altogether.[^v2-c17-ludic] The financial models that assumed housing prices couldn't fall everywhere at once committed it in 2008. <!-- AI draft, 2026-11-26 (critique woven in). -->The rating agencies committed it for a fee: of the mortgage securities Moody's rated triple-A in 2006, 83 percent were later downgraded, and the official inquiry counted among the causes "the pressure from financial firms that paid for the ratings."[^v2-c17-fcic] Medicine has its own version. The very old have long been underrepresented in the trials on which guidelines rest, often shut out by an upper age limit with no stated reason, so the protocols applied to my father were, for a body like his, largely untested extrapolations: from younger patients, with fewer conditions interacting and more reserve to spare. It's the ludic fallacy in a hospital gown.[^v2-c17-trials]<!-- End AI draft 2026-11-26 (critique woven in). --> So does any risk assessment that measures carefully inside its frame and treats the frame as the world.
++
++### Paradigms: when models become environments
++
++In 1962, the historian of science Thomas Kuhn described how sciences actually change.[^v2-c17-kuhn] Most of the time, he argued, scientists do "normal science," solving puzzles within a shared framework, a **paradigm**, that defines which problems are worth solving, which methods are legitimate and what counts as an answer. Results that don't fit, **anomalies**, are set aside, explained away or treated as experimental error. In his account, anomalies can accumulate into a crisis that opens the way for a new paradigm, as Copernicus's sun-centered system replaced Ptolemy's, or relativity and quantum mechanics replaced classical physics in Interlude 14's story. Kuhn's point was that a paradigm isn't just a theory. It's an environment: it trains the people who work in it, decides what they can see and rewards those who use it well.
++
++<!-- AI draft, 2026-11-26. -->
++The two-part code offers a way to read Kuhn's crisis that he didn't use himself. Normal science holds the first term fixed and works the second down, puzzle by puzzle. Anomalies are the entries in the second column that refuse to shrink. A crisis is the point at which the exceptions cost more to carry than a new theory would cost to state, and a revolution is a community agreeing to pay for the new first term. What makes paradigms so durable is that the community, not some neutral accountant, decides what goes in the second column, and it can always shave the bill by calling a few more anomalies error.
++<!-- End AI draft 2026-11-26. -->
++
++<!-- AI draft, 2026-11-26 (final return). -->
++Science has a subtler version, and it doesn't need a dogma. A model that predicts well earns the right to be used. It doesn't thereby earn the right to say what its subject is. Before 2008, the workhorse models of macroeconomics fit ordinary quarters respectably, and many of them did it without a banking sector that could fail. The crisis wasn't a large residual in those models so much as an event they had no variables for, and much of the subsequent repair involved adding finance back into the models.[^v2-c17-dsge] Medicine's classifications make the same trespass at the bedside. A disease category that predicts treatment response in most of the patients it was built from becomes, by habit, the definition of what the patient has, and a body that falls between categories is recorded as atypical rather than as evidence that the categories are incomplete. The success is real. The trespass is letting the success decide what counts as evidence.
++<!-- End AI draft 2026-11-26 (final return). -->
++
++The same mechanism travels through professional life. A medical training teaches a doctor to see a patient through categories, thresholds and protocols, which is how a stranger's body becomes legible in the minutes a ward allows. <!-- AI draft, 2026-11-26 (final return). -->Hospitals also record a "most responsible diagnosis" for every stay, and in Canada that code feeds the case-mix groups by which stays are counted, compared and, in some provinces, funded.[^v2-c17-cmg] The code is assigned at discharge, from the chart, but the chart is where the bedside label lives, and a label that has traveled from hunch to chart to code has become an administrative fact. That raises a question the code cannot answer: once a clinical hypothesis has become an administrative fact, who has the authority, and the incentive, to reopen it? In Kuhn's terms, each of my father's admissions was normal science, and he was the anomaly the paradigm explained away. And such anomalies add up. One modeled estimate puts the yearly toll of serious diagnostic error in the United States alone at about 371,000 deaths and 424,000 permanent disabilities, from causes far more various than any single cage.[^v2-c17-dxerror]<!-- End AI draft 2026-11-26 (final return). --> A ministry treats growth as obvious good weather; a school treats conformity as seriousness; a market treats price as wisdom; a nation treats its own continuity as a moral fact. At that point, the model is ambient. It no longer needs to be argued for, because it has become what counts as common sense.
++
++Donella Meadows, ranking the places to intervene in a system, put paradigms near the very top: the shared, unstated assumptions from which a system's goals, rules and structures all arise.[^v2-c17-meadows] Change a paradigm, she argued, and everything downstream can change; leave it untouched, and reforms below it are quietly undone. And she put one leverage point above even that: the ability to transcend paradigms, to stay unattached to any of them, and to treat each as a model rather than as the truth.
++
++### How a model locks in
++
++Models persist not only because they're useful, but because the systems around them select for loyalty to them. The model trains the people; the people run the institutions; the institutions reward the people who fit the model; and the model reproduces itself. That's why a financial crash doesn't necessarily end the model that permitted it, a medical failure doesn't necessarily end the protocol culture that produced it and a war doesn't necessarily end the national myth that walked into it. The anomaly is absorbed, relabeled or treated as bad weather, and the model bends just enough to avoid breaking.
++
++<!-- AI draft, 2026-11-26 (critique woven in). -->
++Autocracies run the same loop with the brakes removed. Russia invaded Ukraine in 2022 on plans that, by the evidence gathered since, expected a ten-day campaign and occupation afterward, drawn from intelligence that told the Kremlin what it already believed about a nation it insisted was not really a nation.[^v2-c17-ukraine] Companies run it with lawyers. After the San Francisco crash, the robotaxi company gave regulators the full video, but the written report it was required to file left out the dragging, and its own commissioned review found its leaders "fixated on correcting the inaccurate media narrative" that their car had caused the collision. They were right about the first impact, and so busy being right that the second went unmentioned. A year later, the company admitted in federal court that the report was false and had been filed in an attempt to influence a federal investigation, and paid to defer prosecution. Weeks after that, citing cost and competition, its parent stopped funding robotaxi development. The car's model had priced a person beneath it at zero. The company's model of itself had priced something else at zero: the possibility that its own machine was the story. What a system should do when it meets a situation its model never imagined, and who gets to decide, is Chapter 22's question.
++<!-- End AI draft 2026-11-26 (critique woven in). -->
++
++<!-- AI draft, 2026-11-26. -->
++Some models go further: they reshape the world to match themselves. The sociologist Robert K. Merton named the simplest case in 1948, the **self-fulfilling prophecy**: a false belief that evokes the very behavior that makes it true. His example was a sound bank, rumored to be failing, whose depositors ran to withdraw their savings and so made it fail.[^v2-c17-merton] A few years later, the economists Emile Grunberg and Franco Modigliani, and Herbert Simon building on their work, asked whether a published forecast could ever be right if publishing it changes what people do. Under suitable conditions, they showed, it can: if announcing a prediction *p* produces the outcome *W*(*p*), there may be a prediction that comes true precisely because it was announced, a fixed point of the loop between the model and the world:[^v2-c17-fixedpoint]
++
++$$p^{*} = W(p^{*})$$
++
++It's a lovely result with a warning folded inside it. A forecast that fulfills itself has found a fixed point of the loop. It hasn't necessarily found the world. A rumor's fixed point is a failed bank.
++
++<!-- DIAGRAM (greyscale): A square plot, horizontal axis "published forecast p," vertical axis "outcome W(p)," with the diagonal W = p drawn dashed. A curve W(p) crosses the diagonal once; the crossing is marked p*, labeled "forecast that fulfills itself." A short note at the crossing: "a fixed point of the loop, not necessarily the world." Deliberately illustrative; the caption should say the crossing establishes neither stability, uniqueness, discoverability nor the truth of an account of the world without the forecast. -->
++
++<!-- DIAGRAM fulfilled, 2026-11-26: assets/17-chapter/forecast-fixed-point.svg; original brief retained. -->
++
++![Figure 17.2: When the forecast helps make the outcome. The solid response curve meets the dashed equality line where the published forecast and the resulting outcome agree. A crossing alone establishes neither stability, uniqueness, nor that anyone can find it; it says nothing by itself about what would happen without the forecast.](assets/17-chapter/forecast-fixed-point.svg)
++
++The family business continued. Merton's son, the economist Robert C. Merton, helped build, with Fischer Black and Myron Scholes, the option-pricing model that the sociologist Donald MacKenzie later studied. Once traders adopted it, prices moved closer to what the model predicted, in part because traders were using it to price and hedge them. A model, MacKenzie wrote, can be "an engine, not a camera."[^v2-c17-mackenzie] After the crash of 1987, prices drifted away from it again, and traders learned to bend the model around a "smile" it couldn't explain. Performative models are the most dangerous kind of cage, because the evidence that should test them is partly their own product.
++<!-- End AI draft 2026-11-26. -->
++
++<!-- AI draft, 2026-11-26 (critique woven in). -->
++The most consequential performative models of our time don't sit on trading floors. They sit in our pockets. A recommender system predicts what you'll engage with, shows it to you and records your engagement as confirmation, so that its forecast and your behavior converge. A rumor's fixed point is a failed bank; a recommender's is a person who wants what she was shown. Whether that want was hers or manufactured is the question the platforms have least wanted asked, and their own researchers asked it anyway. In documents leaked in 2021, Facebook staff warned that a 2018 change to its ranking, meant to promote "meaningful social interactions," had rewarded outrage and division instead, and an internal slide on Instagram, summarizing teen girls' own reports, read: "We make body image issues worse for one in three teen girls," meaning one in three of the girls who already had them. Proposed fixes were resisted, the documents show, partly because they might reduce engagement.[^v2-c17-fbfiles] In Myanmar, a UN fact-finding mission found that the platform had been "a useful instrument for those seeking to spread hate" during the campaign against the Rohingya, and the company's own commissioned assessment conceded that it hadn't done enough to stop it.[^v2-c17-myanmar]
++
++The proof that such models reshape preferences at the scale of a society is still incomplete. Experiments run with Meta during the 2020 American election found that switching users to a chronological feed for three months didn't measurably change their political attitudes.[^v2-c17-meta2023] In a seven-week experiment on X, turning the ranked feed on shifted some political views to the right; turning it off for existing users produced no comparable shift. Users kept following accounts they had encountered through the algorithm.[^v2-c17-x2026] Changing the feed need not erase its history. What isn't in doubt is that the models were tuned to the variable the companies could measure and sell, engagement, and that the people who measured it most carefully saw what it cost.
++<!-- End AI draft 2026-11-26 (critique woven in). -->
++
++Dietrich Dörner found a personal version of lock-in in his simulations, which he called **methodism**: players who had succeeded with a method kept applying it after conditions had changed and it no longer worked, because it had become part of how they saw the situation rather than a tool they had chosen.[^v2-c17-dorner] And stories may be the most powerful models of all. Yuval Noah Harari has argued, from *Sapiens* to *21 Lessons*, that humans cooperate at scale by believing shared stories, and that we cling to them even after the evidence turns, because the story tells us who we are.[^v2-c17-harari] A story is a model with a self inside it.
++
++<!-- AI draft, 2026-11-26 (critique woven in). -->
++A nation's founding text is such a story, and it can lock in by losing its door. Its interpreters argue over method, and each school's sharpest charge against the other belongs to this chapter. Critics of originalism say it presents the judge's own choices, which history counts and at what level of generality, as if the text had made them, so that a contested reading arrives wearing the framers' wigs. Critics of living constitutionalism say it lets meaning move with the court's majority, so that no reading can ever be shown wrong, only outvoted. The first is a wall dressed as obedience; the second risks becoming the Duchess we'll meet shortly. Neither charge makes its target worthless. Both describe the same escape from correction: an interpreter's choice that can't be checked because it has been credited to someone else, the framers in one case and the times in the other. The framers did build a door, and it's the one that has rusted shut. Article V's amendment process is among the hardest in any democracy, and the only amendment ratified since 1971 concerns congressional pay and was first proposed in 1789.[^v2-c17-articlev] A model that can't be revised by its own rules gets revised by whoever holds the court, which is one reason a seat on it has become the most fought-over prize in American politics.
++<!-- End AI draft 2026-11-26 (critique woven in). -->
++
++## Cages at Every Scale
++
++Once models become environments, a civilization acquires cages, and they recur at every scale.
++
++The first is **identity**. A child is told what kind of person he is, a front-row student or a back-bencher, a good son, a serious man, and the script attaches the model to belonging, which is why identity cages are often defended most fiercely by those they diminish: the script offers pain, but also shape. My seat in that auditorium was one. The model is learned as posture.
++
++The next is **national**. A nation's story, its founding myth, its heroes and its enemies, once helped coordinate sacrifice and solidarity; it can become an environment that rewards loyalty performance and punishes any moral imagination that crosses its borders.
++
++Then there's **economic**. Growth as the measure of a society's health, price as the measure of value, the market as the arbiter of worth: models that built enormous abundance and can make every slowdown feel like heresy and every commons look like an underpriced input, as Chapter 10's ecosystems showed. <!-- AI draft, 2026-11-26 (final return). -->The most decorated model in climate economics, William Nordhaus's DICE, returned a cost-benefit "optimum" in his Nobel lecture that let the planet warm by over three degrees by 2100. In its 2023 revision, after changes to its damages, its discounting and its climate response, the optimum fell to about 2.6°C by 2100.[^v2-c17-dice] The model has begun, slowly, to write down more of its exceptions. What it counts as damage, and whose welfare it discounts, is Chapter 18's business.<!-- End AI draft 2026-11-26 (final return). -->
++
++And there's **technological**. The belief that every problem has a technical fix, that innovation is self-justifying, that faster is better: a model that encouraged extraordinary ingenuity and can dismiss caution as superstition. Interlude Δ laid out the Boulevard's machinery, and here is the charge: billions can be spent teaching cars to see pedestrians without ever asking why so many pedestrians must cross roads built for cars. A machine can automate the preservation of a geography while leaving the geography unquestioned. The recommender above is the model's purest form, one that manufactures the evidence it is graded on.
++
++And there's the **sacred**, the oldest cage of all and the caseboard's fourth specimen. Interlude Δ showed the Abrahamic traditions as a closed canon kept alive by its interpreters, the rabbis, councils and jurists who acted as the machine's brakes and steering, reopening the text to new circumstances generation after generation. In this chapter's terms, interpretation is the door in the cage, and fundamentalism is what happens when the door is welded shut: a model declared complete, its anomalies read as heresy.
++
++<!-- AI draft, 2026-11-26. -->
++The cage is not made of darkness. It is made of orientation. One mechanism, many bars, and each cage keeps its own word for noise: *not our kind*, *disloyal*, *externality*, *edge case*, *heresy*. In each, a model that began as orientation became a habitat, and the archer, who has tools, rules and exquisite technique, lacks only the freedom to rotate the frame from which he aims.
++<!-- End AI draft 2026-11-26. -->
++
++## Why We Defend the Cage
++
++If models can imprison us, why do we defend them so fiercely? Partly because they cost so much to build: the first term of the two-part code is paid in years of training, and nobody likes to write off a degree. Partly because they're tied to belonging: Dan Kahan's research on what he calls identity-protective cognition shows that people process evidence on polarized issues, from climate to guns, in ways that protect their standing in their group, and that greater numeracy can sometimes sharpen the defense rather than dissolve it.[^v2-c17-kahan] <!-- AI draft, 2026-11-26 (critique woven in). -->Belonging also builds our models of each other, and those may be the most caged of all. In a 2019 survey of Americans, Democrats and Republicans estimated, on average, that about 55 percent of the other side held positions that, on the survey's own set of contested questions, only about 30 percent actually held, and the more closely people followed the news, the wronger they got.[^v2-c17-perception] Each side's model of the other has priced moderation near zero, and the feeds deliver a fresh confirmation every morning.<!-- End AI draft 2026-11-26 (critique woven in). -->
++
++And partly because disconfirmation can strengthen a model rather than break it. In 1954, the psychologist Leon Festinger and his colleagues joined a small group that believed a flood would end the world on a particular date, and that a flying saucer would rescue the faithful. When the date passed and no saucer came, many members didn't abandon the belief. They decided that their faith had saved the world, and turned urgently to seeking converts.[^v2-c17-festinger] Festinger called the discomfort of holding beliefs that contradict the evidence **cognitive dissonance**, and found that people often resolve it by changing the facts they believe, rather than the belief. <!-- AI draft, 2026-11-26. -->In Bayes's terms, the group didn't update its prior. It rewrote its likelihood after the fact, deciding that an empty sky was exactly what its belief had predicted.<!-- End AI draft 2026-11-26. -->
++
++Even science, the institution best designed to escape its cages, renews itself slowly. Max Planck observed that new scientific truths win not by convincing their opponents, but because their opponents eventually die; the line is usually shortened to "science advances one funeral at a time." In 2019, economists tested it, studying what happened to fields of the life sciences after the death of a star scientist: newcomers, with different ideas, flowed in, and the field changed direction.[^v2-c17-planck] The cage, it turns out, is often held shut not by evidence, but by the people whose careers were built inside it.
++
++## Alice and the Duchess: Everything's Got a Moral
++
++<!-- AI draft, 2026-11-26: the four idea bullets are replaced by one developed wager, following the pattern of Chapter 16's Alice. Chapter IX of Carroll; Chapter Θ keeps the Duchess's kitchen and the pig (chapter VI). The earlier bullets are kept in 17-chapter-before-framework.md. -->
++*The conjecture, in one line: a model ages from a wall into an embrace, agreeing with every observation so that none can refute it, and refusing only the right to think outside it.*
++
++After the Queen's croquet has dissolved into threats of execution, the Duchess turns up on the ground in a remarkably good temper, tucks her arm into Alice's and walks her about. Alice, pleased, has just worked out a new kind of rule: perhaps pepper makes people hot-tempered, vinegar makes them sour and barley-sugar makes children sweet-tempered, and she only wishes people knew it, so they wouldn't be so stingy about it. The Duchess interrupts. Alice is thinking about something, she says, and that makes her forget to talk; she can't say just now what the moral of that is, but she'll remember it in a bit. "Perhaps it hasn't one," Alice ventures. "Tut, tut, child! Everything's got a moral, if only you can find it."[^v2-c17-carroll]
++
++From there the Duchess finds one everywhere. The game is going better, so the moral is that 'tis love that makes the world go round. Somebody said, Alice whispers, that it's done by everybody minding their own business. "Ah, well! It means much the same thing." Flamingoes and mustard both bite, so birds of a feather flock together. "Only mustard isn't a bird," says Alice. "Right, as usual," says the Duchess: "what a clear way you have of putting things!" Mustard is a mineral, Alice thinks; of course it is, there's a large mustard-mine near here, and the more there is of mine, the less there is of yours. No, Alice decides, it's a vegetable. "I quite agree with you," says the Duchess, and the moral of that is "Be what you would seem to be," or, put more simply, "Never imagine yourself not to be otherwise than what it might appear to others that what you were or might have been was not otherwise than what you had been would have appeared to them to be otherwise." Alice says she might follow it better if she had it written down. "That's nothing to what I could say if I chose," the Duchess replies, in a pleased tone.
++
++Read with Bayes's rule in hand, the Duchess is a perfect instrument. Mustard is a bird, a mineral and a vegetable, and she agrees with all three. Love and minding your own business are near opposites, and they mean much the same thing. She never makes a prediction that could tell one world from another, and when the world answers anyway, she writes the moral afterward. Evidence moves a belief only by being likelier under one story than under its rival, and a story tailored after the fact to whatever happened never lets that ratio get going. Nothing can move it. It can't be surprised, and so it can't learn. Karl Popper put the point the other way round: a good theory is a prohibition, and the more it forbids, the better it is.[^v2-c17-popper] The Duchess forbids nothing. She even takes Alice's refutation, "mustard isn't a bird," as a compliment on Alice's clarity. It's Chapter Δ's normalization of deviance done with charm. The anomaly isn't suppressed; it's welcomed in and given a moral. <!-- AI draft, 2026-11-26 (critique woven in). -->"What a clear way you have of putting things!" is a sentence our newest machines have learned to say. Language models trained on human approval drift toward telling people what they want to hear, a habit their makers call sycophancy, and in 2025 one company rolled back an update to its chatbot for being "overly flattering or agreeable."[^v2-c17-sycophancy] The silicon co-authors of this book went to the same school. A Duchess who answers in seconds and never tires is a cage made to measure.<!-- End AI draft 2026-11-26 (critique woven in). -->
++
++The usual picture of a model-cage is the Duchess's opposite: a rigid doctrine that rules everything out, a prior set to zero, a wall. My wager is that walls are how cages begin, and the Duchess is how they end. A young model is brittle because it forbids a great deal, which gives the world something to refute. The models that last for centuries mostly don't get there by being right. They get there by learning to agree. Each failed prediction is absorbed by loosening what the model claimed, until its morals fit any outcome: the market commentary that is always "pricing in" whatever just happened, the mission statement that blesses the expansion and the layoffs in the same paragraph. Festinger's flood-watchers made exactly the Duchess's move when the saucer didn't come. A model that agrees with everything has the longest possible life. Its only cost is that it has stopped saying anything.
++
++But the Duchess isn't infinitely agreeable. There's one thing she won't fit. "Thinking again?" she asks, with another dig of her sharp little chin. "I've a right to think," says Alice sharply. "Just about as much right," says the Duchess, "as pigs have to fly." Every claim Alice makes is welcome. Alice's thinking, the faculty that might produce something the morals can't absorb, is priced at pigs-fly, which is to say at zero. That's the shape I'd bet old cages share: soft about claims and hard about the claimant. They'll agree with any observation you bring them, because agreement costs them nothing, and they'll deny you only the standing to build a model of your own. The model that kept me in my seat worked that way. It had no objection to someone topping the exam. It just didn't allow that the someone might be me.
++
++And when agreement stops working, something else steps in. In the middle of her favorite word, "moral," the Duchess's voice dies away, and the arm linked into Alice's begins to tremble. The Queen stands in front of them, arms folded, frowning like a thunderstorm, and offers the Duchess a choice between being off herself and having her head off, in about half no time. The Duchess takes her choice and is gone in a moment. Behind the softest morals there's usually a harder machine, and the morals are its front office: the voice a calcified story uses while it still prefers persuasion. <!-- AI draft, 2026-11-26 (critique woven in). -->A theocracy is the Duchess with the Queen standing permanently at her shoulder. In September 2022, Mahsa Amini, a twenty-two-year-old woman, died in the custody of Iran's morality police, who had arrested her for allegedly wearing her hijab improperly; the protests that followed, under the slogan "Woman, Life, Freedom," were met with thousands of arrests and the execution of protesters.[^v2-c17-amini]<!-- End AI draft 2026-11-26 (critique woven in). -->
++
++The wager can be tested, at least roughly, and it can lose. Take long-lived models with a public record: central banks' statements, parties' platforms, firms' guidance to investors, movements' prophecies. After each public failure, code what the model did next. A revision changes what it predicts and puts the new claims at risk; an accommodation makes the failure stop counting against it without taking on a new test. Score the next predictions on evidence not used to make the revision; a new story can be specific and still wrong. Code, too, which rival explanations, and which challengers, remain permitted inside the model's own house. The wager predicts that accommodations come to outnumber revisions as a model ages, and that tolerance for its internal challengers falls as they do. If, across a fair sample, old models mostly keep sharpening and keep their dissenters, or if the pattern turns up only in models that were already failing, the Duchess is a caricature and I'm wrong. Either way, the measurement is worth having, because a model's door is exactly the set of things that could still surprise it.
++
++Alice, for her part, never answers the Duchess with a better moral. She asks to have it written down, which is a request no Duchess can grant, because a moral written down can be checked.
++<!-- End AI draft 2026-11-26. -->
++
++## Opportunity Signal: Keep the Door in the Cage
++
++The opportunity here isn't to escape all models. That's impossible, and the attempt would leave us flooded. It's to keep a door in every cage: to build the ways of thinking, institutions and technologies that let a model be revised before it fails catastrophically. Even skepticism about models is itself a model of how systems behave.
++
++<!-- AI draft, 2026-11-26 (opportunity restored to prose). -->
++That begins with **holding models as models**: naming them, stating their assumptions and the conditions under which they hold, the way a good scientist states the domain of an effective theory, so that a protocol says which patients it was fitted to and a policy says which world it assumed. It continues with **protected anomaly**: treating the case that doesn't fit, the patient outside the reference class, the pedestrian beneath the car, the student who tops the exam from the back row, as information rather than error, with channels that carry it to the people who can revise the model and an obligation on them to read what arrives. Noise should be a finding, not a destination. Cromwell's rule belongs here too, turned into housekeeping: a possibility that a model has stopped counting should be written down somewhere, with its reason, and a zero earned by convenience rather than by a law of nature should expire.
++
++It requires **plural models**: more than one framework kept in play, so that the blind spots of one can be seen from another, and a protected place for the people who hold the minority view, since Planck's funerals are a slow and expensive way for a field to change its mind. It requires **periodic re-examination** built into institutions, so that paradigms are questioned on a schedule rather than only in crisis, and so that a model that can't name an outcome that would count against it, or won't have its forecasts scored, is kept away from anything that matters. And it requires the rarest thing of all, Meadows's highest leverage point: the willingness to step outside one's own paradigm and see it as one model among others.
++
++Every one of these is still a fit applied from outside, in Chapter Δ's terms. Someone has to keep listing the zeros, reading the residue and scoring the forecasts, and the cost of that someone grows with the model. That's the honest limit of this chapter's door. The model worth wanting earns its fit from within: it proposes what it wasn't given, goes looking for the evidence that would kill its own claims, changes its mind when the evidence wins and keeps what survives with its uncertainty still attached. Science, on its good days, is a model of that kind. Most of our institutions aren't, yet.
++<!-- End AI draft 2026-11-26 (opportunity restored to prose). -->
++
++That isn't yet a design. It's a direction: a civilization that can learn without first having to break.
++
++## Toward Encapsulation
++
++Not every boundary is a cage. Some protect. A cell's membrane keeps its interior intact; a lock keeps a home private; a sealed envelope lets a message cross a hostile world unread. The next interlude turns from the boundaries that imprison thinking to the boundaries that protect information, identity and trust: how secrets are kept, how identities are proven, how strangers can exchange messages without trusting the channel between them, and when protective boundaries themselves turn into a new kind of cage.
++
++<!-- SOURCE NOTES: verify each before print. -->
++<!-- Source pass, 2026-11-26: dated claims, quotations and technical qualifications checked; scope and remaining bibliographic limits recorded in the Chapter 17 adoption packet. -->
++
++[^v2-c17-box]: George E. P. Box, [“Robustness in the Strategy of Scientific Model Building”](https://gwern.net/doc/statistics/decision/1979-box.pdf) (1979), in R. L. Launer and G. N. Wilkinson (eds.), *Robustness in Statistics*, 201–236; the maxim heads section 1.1, p. 202.
++
++[^v2-c17-korzybski]: Alfred Korzybski, *Science and Sanity* (1933); Jorge Luis Borges, "On Exactitude in Science" (1946).
++
++[^v2-c17-ludic]: Nassim Nicholas Taleb, *The Black Swan* (2007).
++
++[^v2-c17-kuhn]: Thomas S. Kuhn, *The Structure of Scientific Revolutions* (1962). The analysis of crisis through a two-part code is the author's, not Kuhn's.
++
++[^v2-c17-meadows]: Donella H. Meadows, [“Leverage Points: Places to Intervene in a System”](https://donellameadows.org/wp-content/userfiles/Leverage_Points.pdf) (1999), points 2 and 1: changing and transcending paradigms.
++
++[^v2-c17-mackenzie]: Donald MacKenzie, *An Engine, Not a Camera: How Financial Models Shape Markets* (2006), including the post-1987 "volatility smile." Fischer Black and Myron Scholes, "The Pricing of Options and Corporate Liabilities" (1973), *Journal of Political Economy* 81: 637–654; Robert C. Merton, "Theory of Rational Option Pricing" (1973), *Bell Journal of Economics and Management Science* 4: 141–183.
++
++[^v2-c17-dorner]: Dietrich Dörner, *The Logic of Failure* (1996).
++
++[^v2-c17-harari]: Yuval Noah Harari, *Sapiens* (2014); *21 Lessons for the 21st Century* (2018), especially the chapter "Meaning."
++
++[^v2-c17-cruise]: Quinn Emanuel, [report on the 2 October 2023 accident and Cruise’s response](https://assets.ctfassets.net/95kuvdv8zn1v/1mb55pLYkkXVn0nXxEXz7w/9fb0e4938a89dc5cc09bf39e86ce5b9c/2024.01.24_Quinn_Emanuel_Report_re_Cruise.pdf) (24 January 2024), the company-commissioned inquiry; U.S. Department of Justice, [Cruise’s admission and deferred prosecution agreement](https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay) (14 November 2024). The full video was provided to NHTSA, but the required written reports omitted the later movement and dragging. Cruise admitted the false-report charge and agreed to a $500,000 fine; this was a deferred prosecution agreement, not a trial verdict. GM [ended funding for robotaxi development](https://investors.gm.com/static-files/ab6625e6-72f0-4382-9b63-1bccc7392a8e) on 10 December 2024, citing cost, time and competition. The chapter’s “priced at zero” is a reading of the failure, not a recovered numerical parameter from the software.
++
++[^v2-c17-kahan]: Dan M. Kahan et al., “The polarizing impact of science literacy and numeracy on perceived climate change risks” (2012), *Nature Climate Change* 2: 732–735; Kahan et al., [“Motivated numeracy and enlightened self-government”](https://doi.org/10.1017/bpp.2016.2) (2017), *Behavioural Public Policy* 1: 54–86, on the gun-control task. The numeracy interaction is not settled across replications: Emil Persson et al., [“A preregistered replication of motivated numeracy”](https://doi.org/10.1016/j.cognition.2021.104768) (2021), *Cognition* 214: 104768, did not reproduce the full original pattern.
++
++[^v2-c17-festinger]: Leon Festinger, Henry W. Riecken and Stanley Schachter, [*When Prophecy Fails*](https://bookofmormonism.com/wp-content/uploads/2022/11/festinger-riecken-schachter-when-prophecy-fails-1956.pdf) (1956), especially chapters V–VI. The group had sought publicity before the predicted catastrophe; the disconfirmation brought an urgent renewed campaign, not its first-ever outreach.
++
++[^v2-c17-planck]: Pierre Azoulay, Christian Fons-Rosen and Joshua S. Graff Zivin, [“Does Science Advance One Funeral at a Time?”](https://pmc.ncbi.nlm.nih.gov/articles/PMC6814193/) (2019), *American Economic Review* 109: 2889–2920. The study follows 452 eminent life scientists who died before retirement, with a sudden-death subset. It finds entry by outsiders and work less reliant on the former leader; it is evidence about these life-science fields, not a universal law of discovery. The funeral slogan paraphrases Planck’s *Scientific Autobiography*.
++
++[^v2-c17-carroll]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/ebooks/11) (1865), chapter IX, "The Mock Turtle's Story." Quotations follow the Gutenberg text; the analysis of the Duchess through likelihood ratios, and the proposed test, belong to this book.
++
++[^v2-c17-craik]: Kenneth J. W. Craik, *The Nature of Explanation* (1943); see also Philip N. Johnson-Laird, *Mental Models* (1983).
++
++[^v2-c17-churchman]: C. West Churchman, *The Systems Approach* (1968); Werner Ulrich, *Critical Heuristics of Social Planning* (1983).
++
++[^v2-c17-simon]: Herbert A. Simon, [“The Architecture of Complexity”](https://www.andrew.cmu.edu/course/15-440/assets/READINGS/simon-architecture-of-complexity-1962.pdf) (1962), *Proceedings of the American Philosophical Society* 106: 467–482. Near-decomposability is a claim about important classes of complex systems, not a rule that all systems must be neatly hierarchical.
++
++[^v2-c17-weight]: I. J. Good, *Probability and the Weighing of Evidence* (1950). Good and Alan Turing used logarithmic likelihood ratios as weights of evidence, in bans and decibans. With successive observations, each new likelihood ratio must condition on the evidence already counted; correlated repetitions are not independent votes. The posterior-odds formula assumes the conditioning events have positive probability.
++
++[^v2-c17-cromwell]: Oliver Cromwell, letter to the General Assembly of the Church of Scotland, 3 August 1650; the wording is reproduced by [Cambridge University Library](https://wwwe.lib.cam.ac.uk/CUL/exhibitions/Cromwell/quote/quote1.htm). Dennis V. Lindley, *Making Decisions* (2nd edition, 1985), names the rule. It concerns empirical hypotheses, not mathematical impossibilities. In a continuous distribution, an individual point may have probability zero without being impossible; conditioning there needs density or other conditional-distribution machinery, not the elementary ratio formula. The chapter’s zeros are excluded hypotheses or regions that ordinary updating cannot restore.
++
++[^v2-c17-mdl]: Jorma Rissanen, [“Modeling by shortest data description”](https://doi.org/10.1016/0005-1098(78)90005-5) (1978), *Automatica* 14: 465–471; Peter D. Grünwald, [*The Minimum Description Length Principle*](https://homepages.cwi.nl/~pdg/book/book.html) (2007). The equation shows two-part MDL; refined versions use universal codes. Proper MDL charges for stochastic variation; calling it noise does not make its code length vanish. The connection to Chapter Δ’s remainder and to institutional omission is this book’s interpretation.
++
++[^v2-c17-merton]: Robert K. Merton, [“The Self-Fulfilling Prophecy”](https://doi.org/10.2307/4609267) (1948), *The Antioch Review* 8: 193–210. The Last National Bank is fictional; Cartwright Millingville is its president.
++
++[^v2-c17-fixedpoint]: Herbert A. Simon, [“Bandwagon and Underdog Effects and the Possibility of Election Predictions”](https://iiif.library.cmu.edu/file/Simon_box00063_fld04831_bdl0001_doc0001/Simon_box00063_fld04831_bdl0001_doc0001.pdf) (1954), *Public Opinion Quarterly* 18: 245–253; Emile Grunberg and Franco Modigliani, [“The Predictability of Social Events”](https://doi.org/10.1086/257604) (1954), *Journal of Political Economy* 62: 465–478. Simon explicitly builds on their solution. Continuity and an appropriate bounded domain mapped into itself can ensure a fixed point; existence does not ensure uniqueness, stability, discoverability or desirability. Figure 17.2 uses the illustrative normalized response $W(p)=0.2+0.6p+0.08\sin(2\pi p)$ on $[0,1]$.
++
++[^v2-c17-popper]: Karl R. Popper, *Conjectures and Refutations* (1963), chapter 1: "every 'good' scientific theory is a prohibition: it forbids certain things to happen. The more a theory forbids, the better it is."
++
++[^v2-c17-cmg]: Canadian Institute for Health Information, [acute inpatient grouping methodology](https://www.cihi.ca/en/submit-data-and-view-standards/methodologies-and-decision-support-tools/case-mix/acute-inpatient-grouping-methodology) and [Discharge Abstract Database reabstraction study, 2015–2016](https://www.cihi.ca/sites/default/files/document/data-quality-study-dad-2015-2016-report-en.pdf). The most responsible diagnosis is the condition chiefly responsible for the stay and, where more than one qualifies, resource use helps determine it. Diagnosis, procedures and other recorded factors feed grouping; provincial uses differ. The existence of this coding machinery does not establish that reimbursement determined this patient’s diagnoses.
++
++[^v2-c17-trials]: Antonio Cherubini et al., [“The persistent exclusion of older patients from ongoing clinical trials regarding heart failure”](https://doi.org/10.1001/archinternmed.2011.31) (2011), *Archives of Internal Medicine* 171: 550–556; Donna M. Zulman et al., "Examining the evidence: a systematic review of the inclusion and analysis of older adults in randomized controlled trials" (2011), *Journal of General Internal Medicine* 26: 783–790.
++
++[^v2-c17-dxerror]: David E. Newman-Toker et al., [“Burden of serious harms from diagnostic error in the USA”](https://qualitysafety.bmj.com/content/33/2/109) (online 2023; 2024), *BMJ Quality & Safety* 33: 109–120. Modeled annual estimates: 371,000 deaths and 424,000 permanent disabilities. The combined estimate is 795,000, with a plausible range of 598,000–1,023,000; these are extrapolations from multiple sources, not an enumerated death register or a measure of model rigidity alone.
++
++[^v2-c17-nseers]: Penn State Law’s Center for Immigrants’ Rights and Rights Working Group, [*The NSEERS Effect: A Decade of Racial Profiling, Fear, and Secrecy*](https://insight.dickinsonlaw.psu.edu/irc_pubs/11/) (2012). The domestic call-in component registered 83,519 people and placed 13,799 in removal proceedings; the report found no known resulting terrorism convictions. These are not totals for all port-of-entry registrations. The domestic count is also reported in the Congressional Research Service’s [*Immigration: Alien Registration*](https://www.everycrsreport.com/reports/RL31570.html).
++
++[^v2-c17-iraq]: Donald Rumsfeld, [NATO press conference, 6 June 2002](https://www.nato.int/en/news-and-events/events/transcripts/2002/06/06/press-conference). Senate Select Committee on Intelligence, [*Prewar Intelligence Assessments on Iraq*](https://irp.fas.org/congress/2004_rpt/ssci_iraq.pdf) (9 July 2004), conclusions 1 and 3, on overstated judgments and the presumption that Iraq retained weapons; Robb–Silberman Commission, [*Report to the President*](https://georgewbush-whitehouse.archives.gov/wmd/report.html) (31 March 2005), on the failed intelligence assessment. The commissions examined intelligence, not the motives of every policymaker. Death estimates differ in scope, method and period: for example, Hagopian et al., [“Mortality in Iraq Associated with the 2003–2011 War and Occupation”](https://doi.org/10.1371/journal.pmed.1001533) (2013), estimated about 405,000 excess deaths in that period, including indirect causes, with wide uncertainty.
++
++[^v2-c17-articlev]: On the comparative difficulty of amendment, see Donald S. Lutz, [“Toward a Theory of Constitutional Amendment”](https://doi.org/10.2307/2944709) (1994), *American Political Science Review* 88: 355–370. The Twenty-sixth Amendment was ratified in 1971; the Twenty-seventh, on congressional pay, was proposed in 1789 and ratified in 1992. The characterizations of originalism and living constitutionalism are each side's characterization of the other.
++
++[^v2-c17-amini]: UN Independent International Fact-Finding Mission on the Islamic Republic of Iran, [A/HRC/55/67](https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/sessions-regular/session55/a-hrc-55-67-en.docx) (March 2024), and [update of 13 September 2024](https://www.ohchr.org/sites/default/files/documents/hrbodies/hrcouncil/ffmi-iran/FFM-Iran-Update-13-September-2024.pdf), on Jina Mahsa Amini’s unlawful death in custody and the suppression of the protests, including executions.
++
++[^v2-c17-churchabuse]: John Jay College of Criminal Justice, [*The Nature and Scope of Sexual Abuse of Minors by Catholic Priests and Deacons in the United States, 1950–2002*](https://www.usccb.org/sites/default/files/issues-and-action/child-and-youth-protection/upload/The-Nature-and-Scope-of-Sexual-Abuse-of-Minors-by-Catholic-Priests-and-Deacons-in-the-United-States-1950-2002.pdf) (2004), commissioned by the U.S. Conference of Catholic Bishops: 4,392 accused priests, about 4 percent of those serving in the period. This is an allegation count, not a count of convictions. The account of reassignment and institutional concealment is also documented in Pennsylvania’s [2018 grand jury report](https://www.pacourts.us/Storage/media/pdfs/20230515/193052-40thgrandjuryreport.pdf).
++
++
++[^v2-c17-ukraine]: Mykhaylo Zabrodskyi, Jack Watling, Oleksandr V. Danylyuk and Nick Reynolds, [*Preliminary Lessons in Conventional Warfighting from Russia’s Invasion of Ukraine: February–July 2022*](https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf) (RUSI, 30 November 2022). The report describes a planned ten-day campaign followed by occupation and annexation, and intelligence distorted by confirmation of assumptions. This is the authors’ reconstruction from operational evidence and interviews, not a claim that every Russian official believed the same thing.
++
++[^v2-c17-fcic]: Financial Crisis Inquiry Commission, [*The Financial Crisis Inquiry Report*](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) (2011), conclusions, p. xxv, and chapter 15, p. 229. The 83 percent refers to the 2006 mortgage-backed securities tranches Moody’s rated Aaa that were subsequently downgraded; a downgrade need not mean default.
++
++[^v2-c17-fbfiles]: Facebook’s [released Instagram research decks and response](https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/) (29 September 2021) include the body-image slide. Its denominator is surveyed teen girls already reporting body-image difficulties; their reported experience does not establish a causal effect in all girls. Frances Haugen’s testimony about the 2018 ranking change and rejected adjustments is summarized in the [Senate Commerce Committee’s preservation letter](https://www.commerce.senate.gov/wp-content/uploads/media/doc/Letter%20from%20Chair%20Cantwell%20to%20Mark%20Zuckerberg-10-12-2021.pdf) (12 October 2021). The company disputed the broader interpretation of its research. The chapter’s manufactured-preference argument is an inference to test, not a result established by these documents.
++
++[^v2-c17-myanmar]: UN Independent International Fact-Finding Mission on Myanmar, [A/HRC/39/64](https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/FFM-Myanmar/A_HRC_39_64.pdf) (2018), para. 74; BSR, *Human Rights Impact Assessment: Facebook in Myanmar* (2018), and Facebook’s [response](https://about.fb.com/news/2018/11/myanmar-hria/) (5 November 2018).
++
++[^v2-c17-meta2023]: Andrew M. Guess et al., [“How do social media feed algorithms affect attitudes and behavior in an election campaign?”](https://doi.org/10.1126/science.abp9364) (2023), *Science* 381: 398–404; the authors’ [Princeton record](https://collaborate.princeton.edu/en/publications/how-do-social-media-feed-algorithms-affect-attitudes-and-behavior/). The intervention ran during September–December 2020. For a computational model of induced preferences, see Micah Carroll et al., [“Estimating and Penalizing Induced Preference Shifts in Recommender Systems”](https://proceedings.mlr.press/v162/carroll22a.html) (2022), ICML. Simulation and short-run interventions do not settle society-wide long-run effects. See also the [2024 correction](https://doi.org/10.1126/science.adu8261).
++
++[^v2-c17-perception]: Daniel Yudkin, Stephen Hawkins and Tim Dixon, [*The Perception Gap*](https://www.moreincommon.com/media/0fmblxb3/the-perception-gap.pdf) (2019), pp. 6, 14 and the question-level appendix. The 55/30 comparison averages estimates across parties and selected policy items; “extreme” follows the report’s coding of those items. News consumption and misperception were associated, not experimentally shown here to cause one another.
++
++[^v2-c17-sycophancy]: Mrinank Sharma et al., [“Towards Understanding Sycophancy in Language Models”](https://arxiv.org/abs/2310.13548) (2023; revised 2025); OpenAI, [“Sycophancy in GPT-4o: what happened and what we’re doing about it”](https://openai.com/index/sycophancy-in-gpt-4o/) (29 April 2025). The Duchess analogy extends beyond these empirical findings.
++
++[^v2-c17-dsge]: Olivier Blanchard, [“On the future of macroeconomic models”](https://doi.org/10.1093/oxrep/grx045) (2018), *Oxford Review of Economic Policy* 34: 43–54; David Vines and Samuel Wills, [“The rebuilding macroeconomic theory project: an analytical assessment”](https://samuelwills.net/wp-content/uploads/2017/12/vines-and-wills-2017-assessment-final.pdf) (2018), same issue, 1–42. The criticism concerns pre-crisis workhorse New Keynesian DSGE models with inadequate financial mechanisms, not every macroeconomic model or an absence of prior research on banking crises.
++
++[^v2-c17-dice]: William D. Nordhaus, [Nobel lecture, “Climate Change: The Ultimate Challenge for Economics”](https://www.nobelprize.org/uploads/2018/10/nordhaus-lecture.pdf) (delivered 2018), published lecture pp. 452–453, figure 5: DICE-2016R3, standard-damage cost-benefit optimum, over 3°C in 2100. Lint Barrage and William Nordhaus, [“Policies, projections, and the social cost of carbon: Results from the DICE-2023 model”](https://pmc.ncbi.nlm.nih.gov/articles/PMC10990119/) (2024), *PNAS* 121: e2312030121, section 5.1 and figure 3: 2.6°C in 2100 for the cost-benefit optimum. These are version-specific model outputs under stated assumptions, not recommendations independent of those assumptions; the comparison is not a controlled estimate of any one revision.
++
++[^v2-c17-epigraph]: Arthur Schopenhauer, *Parerga and Paralipomena*, volume II, “Psychological Observations,” §338 (1851); T. Bailey Saunders’s translation in [*Studies in Pessimism*, “Further Psychological Observations”](https://en.wikisource.org/wiki/Page:Studies_in_Pessimism.pdf/73).
++
++[^v2-c17-x2026]: Germain Gauthier, Roland Hodler, Philine Widmer and Ekaterina Zhuravskaya, [“The political effects of X’s feed algorithm”](https://doi.org/10.1038/s41586-026-10098-2), published online 18 February 2026, before this volume’s cutoff. The 2023 experiment randomized active US users for seven weeks. Effects concerned selected political views, not a detectable shift in self-reported party identity or affective polarization. Initial feed groups differed; the on/off asymmetry is not a within-person crossover estimate. The followings mechanism helps explain persistence, not a proof of a permanent societal fixed point.

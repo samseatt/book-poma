@@ -1,0 +1,14 @@
+[
+  {
+    "asset": "description-length.svg",
+    "width": 1000,
+    "height": 740,
+    "png": "previews/description-length.png"
+  },
+  {
+    "asset": "forecast-fixed-point.svg",
+    "width": 1000,
+    "height": 850,
+    "png": "previews/forecast-fixed-point.png"
+  }
+]

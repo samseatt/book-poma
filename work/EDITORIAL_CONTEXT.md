@@ -8,11 +8,11 @@ Recorded from the author's current Codex session on 2026-09-29. This supplements
 
 ## Active Volume II reconciliation — 26 November 2026
 
-Read [the current Claude handoff](handoffs/2026-11-26-volume-ii-diagnostic-reconciliation-for-claude.md) and B-071 before continuing. Reviewed canon now includes V1 through rung 11 and V2 Δ, rungs 12–15 and Chapter 16. Interlude 16 remains Sam's separate work. Chapter 17's expanded Claude return is reviewed for direction and selected substantive problems, not yet adopted. The next drafting task is its focused integration/repair, not a blanket expansion of C12–16.
+Read [the current Claude handoff](handoffs/2026-11-26-volume-ii-diagnostic-reconciliation-for-claude.md), B-071 and B-072 before continuing. Reviewed canon now includes V1 through rung 11 and V2 Δ, rungs 12–15 and Chapters 16–17. Interlude 16 remains Sam's separate work. Chapter 17's return is adopted with its restored vignette, developed Duchess, local accuracy repairs and two figures. Sam retains ‘Cages at Every Scale’ as a deliberate pause; future critique belongs within the argument, with no recurring section or quota. The [post-March queue](handoffs/2026-11-26-volume-ii-post-march-carry-forward.md) carries the latest Coda II / Interlude Θ placement decisions.
 
 Interlude Δ teaches the cases' mechanisms; numbered chapters use their systems lenses to expose failures, assumptions, responsibility and consequences. B4 is available throughout the argument, without a dedicated section or quota. Every Volume I domain and current scientific/technological understanding is open to criticism. Preserve bold unproven proposals as proposals; do not grant systems or their operators automatic acquittal through good intentions or typical-case success. Preserve personal anger and humor. The latest writing-style direction permits maximal humor, reflective/philosophical depth and Twain/Swift/Carroll satire with minimal empty LLM flourish; older style prohibitions do not govern against that instruction.
 
-C12's cases have been redistributed without losing their substantive readings. C15's case wrapper and unsupported reassuring conclusions are repaired. C13, C14 and C16 retain substantial existing criticism. The focused audit does not certify all references anew or complete C17's eventual source/recovery/figure work. See V2-025 for the exact scope.
+C12's cases have been redistributed without losing their substantive readings. C15's case wrapper and unsupported reassuring conclusions are repaired. C13, C14 and C16 retain substantial existing criticism. The earlier focused audit is recorded in V2-025; C17's completed source/recovery/figure pass and its verification limits are in V2-026 and the adoption packet.
 
 ## Scope and source status
 

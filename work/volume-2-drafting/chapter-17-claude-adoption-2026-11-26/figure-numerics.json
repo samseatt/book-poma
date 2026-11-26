@@ -1,0 +1,23 @@
+{
+  "response_formula": "W(p)=0.2+0.6p+0.08 sin(2 pi p)",
+  "illustrative": true,
+  "fixed_point": 0.5,
+  "residual": 0.0,
+  "range": [
+    0.2,
+    0.8
+  ],
+  "plot_axes_equal_pixels": true,
+  "sampled_exact_roots": [
+    0.5
+  ],
+  "bar_complete": [
+    90,
+    240
+  ],
+  "bar_incomplete": [
+    90,
+    70
+  ],
+  "bar_omitted": 170
+}

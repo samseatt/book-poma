@@ -1,0 +1,45 @@
+{
+  "incoming_opening_verbatim": true,
+  "incoming_ending_verbatim": true,
+  "father_observations_retained": true,
+  "lost_protected_comments": [],
+  "restorations_present": true,
+  "cages_at_every_scale_retained": true,
+  "defined_notes": 41,
+  "references": 41,
+  "duplicates": [],
+  "missing_notes": [],
+  "unused_notes": [],
+  "bookwide_collisions": [],
+  "display_math": 3,
+  "images": [
+    "../assets/shared/chapter-arrow.png",
+    "assets/17-chapter/description-length.svg",
+    "assets/17-chapter/forecast-fixed-point.svg"
+  ],
+  "missing_images": [],
+  "figures": [
+    {
+      "file": "manuscripts/volume-2/assets/17-chapter/forecast-fixed-point.svg",
+      "valid_xml": true,
+      "grayscale": true,
+      "minimum_label_px": 24.0
+    },
+    {
+      "file": "manuscripts/volume-2/assets/17-chapter/description-length.svg",
+      "valid_xml": true,
+      "grayscale": true,
+      "minimum_label_px": 24.0
+    }
+  ],
+  "manifest_units_changed": [
+    "v2-17-chapter"
+  ],
+  "manifest_hash_matches": true,
+  "source_inputs_unchanged": true,
+  "limitations": [
+    "Full correction notices for the Meta 2020 study require final-reference follow-up; see SOURCE_AUDIT.md.",
+    "No new patient-record reconstruction or full-book print build."
+  ],
+  "passed": true
+}
