@@ -1,5 +1,7 @@
 # Merge guidelines for Codex: *The Path of Many Arrows*
 
+**Current V2 author direction, 26 November 2026:** [B-071 and the active Claude handoff](handoffs/2026-11-26-volume-ii-diagnostic-reconciliation-for-claude.md) govern diagnostic scope and current style. Keep the A–D factual/preservation discipline below; do not use it or inherited style rules to flatten criticism, humor or novel inquiry.
+
 *For the final pass that merges Claude-drafted chapters and interludes into the manuscript. Written 2026-11-15, after the Chapter 1 and Chapter Φ merges.*
 
 ---

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "manuscripts/volume-2/12-chapter.md",
+    "reason": "Author-requested integration: four existing B4 readings moved into their relevant macrostate arguments; case-section wrapper removed.",
+    "before_sha256": "27fa24791a6f3ed14e98aba09c9e1a1b797d9aae6edc813bf2196c2a43ec04c5",
+    "after_sha256": "e8aa90fc0ec43f1d27bf6ac29156259498d83267c6e573d20fdfb377b9121df2"
+  },
+  {
+    "path": "manuscripts/volume-2/15-chapter.md",
+    "reason": "Integrate Tempe/Body within The Science of Blindness; remove unsupported typical-patient and benign-intent assurances; retain all personal events and causal uncertainties.",
+    "before_sha256": "bbd2133a502be8840c4ca20e86ecea89b6f5ab2e1b090a64c8d7d16f8d962f98",
+    "after_sha256": "d05d4c6f17d1cee1245930ad05db4db54a3140e7a4abaeb6ca9fa71c0ff1c89c"
+  },
+  {
+    "path": "work/manuscript-manifest.json",
+    "reason": "Refresh C12/C15 active-source hashes only.",
+    "before_sha256": "ab55a8614c04af231d34025b9181ed382dc3eec93659fae862c3f35dcbd21f28",
+    "after_sha256": "5a863309bc040ad3c14194cf7d06dfe6bcf93004ec1ee11c25cd705d9d7b0980"
+  },
+  {
+    "path": "AGENTS.md",
+    "reason": "Put the current author-directed V2 remit at the editorial entry point.",
+    "before_sha256": "e6b382deac5cfe16071df2d4f88c71cc1e069d0353b796d18bdd3bc86440056b",
+    "after_sha256": "67e13d3ab52db977927a258e498706fddfd3b019468ae4fe891c923f12262e85"
+  },
+  {
+    "path": "work/EDITORIAL_CONTEXT.md",
+    "reason": "Replace misleading current-status framing and state current diagnostic mandate.",
+    "before_sha256": "0c83721250b5c1c08b87fd18d10c18d1f9a5736a1b8fcc3442fb6d31bebfbd84",
+    "after_sha256": "8ed2fa47bc15db6a55ded6fa03918d3bbe999818015e9883389437741b136883"
+  },
+  {
+    "path": "work/journal/book.md",
+    "reason": "Record latest user authority and explicitly supersede the inhibitory reading, preserving historical notes.",
+    "before_sha256": "08f1f6e47752fd48a2d396c9713296072488743ffb6a907129907aeacc65d1c6",
+    "after_sha256": "761af067d60d3394aae5560cb9b772925533ad4c18224c37b8de90a2ae2e3a47"
+  },
+  {
+    "path": "work/journal/volume-2.md",
+    "reason": "Record performed work and remaining C17 obligations without reporting a merge that did not happen.",
+    "before_sha256": "e167120d74b444a365144ab4a772488f980de6a2433b1f9f59bd9a13be3560f7",
+    "after_sha256": "19088372a2d904473f5ad670c86c87ee4a0bb1ada576d515fde1c38f0957ebbb"
+  },
+  {
+    "path": "work/CODEX_MERGE_GUIDELINES.md",
+    "reason": "Expose the superseding author direction before inherited guidance can recreate the problem.",
+    "before_sha256": "bccad12846399a49ec20cc90f331f74643492bdab9dd7b39e18576901c309ea4",
+    "after_sha256": "5a42cafd4113032505ddc82eaf3cf862229cd89e6ce6aad7a32b59c8a8f32993"
+  }
+]

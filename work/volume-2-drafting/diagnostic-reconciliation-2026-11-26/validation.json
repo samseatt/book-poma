@@ -1,0 +1,46 @@
+{
+  "12": {
+    "opening_exact": true,
+    "ending_exact": true,
+    "all_existing_comments_retained": true,
+    "same_footnote_refs": true,
+    "same_note_definitions": true,
+    "same_assets": true,
+    "no_case_wrapper": true
+  },
+  "15": {
+    "opening_exact": true,
+    "ending_exact": true,
+    "all_existing_comments_retained": true,
+    "same_footnote_refs": true,
+    "same_note_definitions": true,
+    "same_assets": true,
+    "no_case_wrapper": true
+  },
+  "manifest_changed_units": [
+    "v2-12-chapter",
+    "v2-15-chapter"
+  ],
+  "handoff_words": 4142,
+  "native_manuscript_checks": {
+    "12": {
+      "passed": true,
+      "defined_notes": 12,
+      "parsed_notes": 12,
+      "html_note_backlinks": 12,
+      "display_equations": 4,
+      "errors": []
+    },
+    "15": {
+      "passed": true,
+      "defined_notes": 19,
+      "parsed_notes": 19,
+      "html_note_backlinks": 19,
+      "display_equations": 1,
+      "errors": []
+    }
+  },
+  "native_check_warning": "Both files: definitions not in first-use order; legal Markdown. Definitions and reference order are unchanged from the reviewed baseline.",
+  "git_diff_check": "Manuscripts, guidance, handoff, input snapshots and JSON pass. Literal unified-diff artifacts excluded: their blank context lines intentionally begin with a space.",
+  "ignored_imported_style_guide": "Unchanged; superseding instructions are in tracked AGENTS, context, merge guidance, journal and handoff."
+}

@@ -1,0 +1,10 @@
+--- AGENTS.md (before)
++++ AGENTS.md (after)
+@@ -4,6 +4,7 @@
+ 
+ ## Before working on manuscript text
+ 
++- **Active Volume II direction (26 November 2026):** read `work/handoffs/2026-11-26-volume-ii-diagnostic-reconciliation-for-claude.md`. Interlude Δ explains B4 mechanisms; numbered chapters diagnose and criticize through their systems lenses across all Volume I domains. Integrate relevant cases without a B4 quota or recurring case section. Explanation is not exoneration. B-071 supersedes the older anti-prosecution reading and records the current writing freedom; do not launch blanket C12–16 rewrites from case-name counts.
+ - Read `work/EDITORIAL_CONTEXT.md` for the decisions established in the current editorial session.
+ - At the start of each editorial run, read `work/journal/README.md`, `inbox.md`, `book.md` and the relevant unit notes (currently `volume-2.md` and `volume-3.md`). Inspect the current manuscript diff and scan scoped files for inline annotations. Read `work/journal/publisher.md` before publishing-related/shared-file work. Do not treat journal intake as completion of deferred work.
+ - Consult `work/manuscript-manifest.json` for the active source of each manuscript unit. It records original chapter identities, actual source paths, design packet mappings, and the competing Volume III orders.

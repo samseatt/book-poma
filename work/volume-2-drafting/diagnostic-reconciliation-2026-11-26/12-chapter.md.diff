@@ -1,0 +1,60 @@
+--- manuscripts/volume-2/12-chapter.md (before)
++++ manuscripts/volume-2/12-chapter.md (after)
+@@ -129,16 +129,24 @@
+ 
+ Much of what a civilization calls stability is, in these terms, the work of balancing feedback: loops that damp disturbances and pull the whole back into its accustomed basin. Without them, systems would fly apart at the first insult. But the same loops can preserve a bad equilibrium as faithfully as a good one, making an unjust order resilient and a stale institution durable. A macrostate persists because incentives, beliefs, habits, infrastructures, stories and institutions keep reproducing it, even when many of the people inside it would privately prefer a different world. If a civilization were merely the sum of its intentions, sincerity would fix it; if it were merely a machine, engineering would; if it were merely a story, better myths would. It's all three at once, and it persists not because it's good, but because enough local loops keep paying rent to it.
+ 
++In the **Body**, the parts are busy. Cells signal, organs compensate, drugs push on channels and receptors, clinicians intervene, charts update, monitors blink and doses change. Yet the deeper physiological regime can stay trapped in one attractor, a body compensating rather than healing, read by a healthcare machine through old labels, its treatment oscillating inside the same basin.
++
+ Ecologists have learned to watch for the moment such a basin gives way. In a range of systems, from lakes turning murky to fisheries collapsing to climates shifting, the ecologist Marten Scheffer and his colleagues found that a system approaching a tipping point often shows recognizable warning signs: it recovers more and more slowly from small disturbances, its fluctuations grow larger and more correlated over time, and it may flicker between states before it settles into the new one.[^v2-c12-scheffer] Physicists call this critical slowing down. It's a useful signal near certain kinds of transition, not a universal alarm; some systems tip with no such warning. The same research found how often the new state is hard to leave: once the lake has turned, restoring the conditions under which it was clear isn't enough to clear it again. That's hysteresis, out of the textbook and into the water.
+ 
+ <!-- AI draft, 2026-11-21. -->Nassim Nicholas Taleb added a sharper warning, which Chapter Δ drew as a forest storing its fuel (Figure Δ.1): stability bought by suppressing every small disturbance can make a system more fragile, not less.[^v2-c12-taleb] Seen as macrostates, the forest's calm and an institution's are the same kind of thing. Economies protected from every small failure accumulate hidden risk; institutions protected from every small criticism lose the capacity to correct themselves, and, I suspect, their recoveries slow in a way that resembles the warning Scheffer's lakes give, though the lakes themselves don't establish it.<!-- End AI draft 2026-11-21. --> The calm is real. It's also a debt. A macrostate that looks most secure may simply be the one whose bill hasn't arrived.
+ 
+ All of which makes "progress" a slippery word. It usually points to local updates: new devices, new laws, new therapies, new interfaces, new oversight bodies and new complaints about the old complaints. The lens asks the ruder question: did the update change the regime, or merely improve the performance of the same phase? Not whether things changed, since they obviously did, but whether the order parameters shifted, the attractors moved, the buffers were restored or quietly spent, and the hidden remainder acknowledged or pushed farther out of sight. Ask those questions, and the smooth civilizational arc begins to look less like a law of history than like a brochure printed by the beneficiaries of drift.
+ 
++On the **Boulevard**, there's no shortage of motion. Sensors scan, lidars pulse, planners plan, maps update and actuators respond, a marvel of local intelligence. And yet the deeper order parameter of the mobility regime barely shifts: civilization still assumes that bodies must be hauled through dispersed space in individual capsules to remain functional.
++
++At the **Ballot**, the stillness turns theatrical. Elections turn over, parties alternate, speeches swell, doctrines pivot and scandals burn bright and go cold. But the deeper machinery of incentives, administration, finance and institutional path dependence often shifts much less than the pageantry suggests.
++
+ ### Why We Stayed Still
+ 
+ There are sophisticated explanations for our stuckness (path dependence, game theory, institutional inertia), but the simplest is that we're extremely good at adapting to systems we're extremely bad at changing. Our species evolved not for redesign but for survival inside whatever structure already exists. Drop a human into a monarchy, a market economy, a theocracy, a surveillance state or a platform ecosystem, and the default isn't revolt but adjustment: we become compliant subjects, efficient consumers, devout believers, careful self-censors or obedient users. We normalize almost anything, as long as it doesn't kill us quickly.
+ 
++In the **Bible** case, that adjustment can preserve the enclosure. Commentaries multiply, reformations happen, languages shift and believers adapt, yet a sacred system can stay phase-locked for centuries, preserving the same deep enclosure while its surface learns new vocabulary, producing shelter and suffocation, charity and cage, from the same closure.
++
+ Dietrich Dörner's players, running their simulated villages into famine, did the same thing on a small screen: they adapted brilliantly to each new number while missing the slow variables that were deciding their fate. Evolution sharpened us to detect immediate threats (snakes, strangers, storms), not slow ones like rising temperatures, eroding trust, creeping autocracy or quiet algorithmic capture. And because our individual adaptation is so impressive, it creates a collective illusion of progress. Our phones are better, so our institutions must be; our productivity is higher, so our justice must be; our tools are smarter, so our choices must be wiser. We confuse comfort with direction. An agile creature stuck in a rigid framework: that's the Still Arrow.
+ 
+ ### Motion on the Wrong Axis
+@@ -149,6 +157,8 @@
+ 
+ In nature, stasis is usually an illusion. A glacier looks solid until it calves into the sea; a river looks constant until it changes course overnight. Our systems are no different, and the costs of the Still Arrow accumulate quietly. We treat the atmosphere as a storage unit for exhaust, then act surprised when the invoices arrive as fires, floods and heat domes. We let inequality metastasize, then feign shock when trust collapses and conspiracy fills the vacuum. We build machines for extracting attention, then medicalize the exhaustion they cause. We let incentives for outrage outcompete incentives for understanding, then hold elections in what amounts to an information storm. The danger of stasis isn't that nothing happens. It's that everything happens to us while we cling to familiar structures. We don't steer; we brace.
+ 
++Four substrates, four costumes, one insult: the parts move, and the order parameter doesn't, or not enough, or not on the axis that matters. From here on, the caseboard will appear wherever a lens needs it, sometimes at length and sometimes not at all.
++
+ ## Alice, at the Mad Hatter's Tea Party: Always Six O'Clock
+ 
+ *The conjecture, in one line: a civilization can stop its clock without stopping its motion, and its most successful motion may be the kind that makes restarting the clock harder.*
+@@ -166,22 +176,9 @@
+ So the question I'd put to the chapters ahead is whether we can tell the two kinds of activity apart before failure does it for us: activity that preserves a system's ability to reorganize, and activity that closes it off. One way to look would be to compare systems with similar outputs and similar everyday recovery but different surviving routes for revising their rules or redistributing authority, and to see which of them reorganize after a disruption none of them has met before. I don't know of a measure that does this yet, and I'm not claiming nobody has tried. But the March Hare's yawn is a clue worth keeping: a system that changes the subject whenever the question comes round is telling us which kind it is.
+ <!-- End AI draft 2026-11-22. -->
+ 
+-## B4 Echoes: The Same Stillness in Four Specimens
+-
+-The Still Arrow would be a handsome abstraction if it didn't keep turning up in the flesh, which is why this first numbered chapter glances back at the caseboard. The same stillness, the same gap between local motion and deep reorganization, appears in all four specimens once you know how to look.
+-
+-In the **Body**, the parts are busy. Cells signal, organs compensate, drugs push on channels and receptors, clinicians intervene, charts update, monitors blink and doses change. Yet the deeper physiological regime can stay trapped in one attractor, a body compensating rather than healing, read by a healthcare machine through old labels, its treatment oscillating inside the same basin.
+-
+-On the **Boulevard**, there's even more motion. Sensors scan, lidars pulse, planners plan, maps update and actuators respond, a marvel of local intelligence. And yet the deeper order parameter of the mobility regime barely shifts: civilization still assumes that bodies must be hauled through dispersed space in individual capsules to remain functional.
+-
+-At the **Ballot**, the stillness turns theatrical. Elections turn over, parties alternate, speeches swell, doctrines pivot and scandals burn bright and go cold. But the deeper machinery of incentives, administration, finance and institutional path dependence often shifts much less than the pageantry suggests.
+-
+-And in the **Bible**, the pattern is clearest. Commentaries multiply, reformations happen, languages shift and believers adapt, yet a sacred system can stay phase-locked for centuries, preserving the same deep enclosure while its surface learns new vocabulary, producing shelter and suffocation, charity and cage, from the same closure.
+-
+-Four substrates, four costumes, one insult: the parts move, and the order parameter doesn't, or not enough, or not on the axis that matters. From here on, the caseboard will appear wherever a lens needs it, sometimes at length and sometimes not at all.
+-
+ ## Opportunity Signal: What Would Need to Move
+ 
++<!-- AI draft, 2026-11-26: existing B4 passages distributed through the systems argument; no case or personal account removed. -->
+ A diagnosis of macro-stasis doesn't yet tell us how to redesign a civilization. It only tells us where the stillness is hiding. So this chapter's opportunity signal has to stay disciplined: not solutions or recipes, only the broad axes along which a genuine phase shift would eventually have to occur.
+ 
+ <!-- AI draft, 2026-11-21. -->The axes below are different, and each needs its own variables, but Chapter Δ suggested a direction they share: away from order that holds only because it's enforced, toward order that holds because it keeps proving itself. In a macrostate, that means a phase held up by more than the local loops paying rent to it.<!-- End AI draft 2026-11-21. -->

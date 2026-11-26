@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-26",
+  "base_commit": "7c564b0",
+  "scope": "Focused V2 diagnostic reconciliation, not a full C17 adoption or new all-reference audit",
+  "sources": [
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/12-chapter.md",
+      "snapshot": "inputs/canon-12-chapter.md",
+      "sha256": "27fa24791a6f3ed14e98aba09c9e1a1b797d9aae6edc813bf2196c2a43ec04c5"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/13-chapter.md",
+      "snapshot": "inputs/canon-13-chapter.md",
+      "sha256": "42ab55a1911864e159211de880d9b6b24f830397a0d2eef8cc82c92d15413702"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/14-chapter.md",
+      "snapshot": "inputs/canon-14-chapter.md",
+      "sha256": "7037dcccdb2d4437141b3844f6065b40158c30db9958231478d1cb98d9452ecc"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/15-chapter.md",
+      "snapshot": "inputs/canon-15-chapter.md",
+      "sha256": "bbd2133a502be8840c4ca20e86ecea89b6f5ab2e1b090a64c8d7d16f8d962f98"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/16-chapter.md",
+      "snapshot": "inputs/canon-16-chapter.md",
+      "sha256": "da95ac5c213a4533ad337fda5a2b4a3358815d447850a08ae1b0b63aef313157"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/17-chapter.md",
+      "snapshot": "inputs/canon-17-chapter.md",
+      "sha256": "ad9b390a4a30879782658bed162cea0f4049d19146fd8cac20915de9a7a1be07"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/17-chapter.md",
+      "snapshot": "inputs/incoming-17-chapter.md",
+      "sha256": "2017603f0d0100f0e21c9a4101438df88f5e26459d5fb04214551aa70233b2a3"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/rung-17-chapter-notes-for-codex.md",
+      "snapshot": "inputs/incoming-rung-17-chapter-notes-for-codex.md",
+      "sha256": "fb4f6180f6a11fa08ba49d9b55b57ccf879e5fb1bc7bdb1c6abb2eef4977d80b"
+    }
+  ]
+}
