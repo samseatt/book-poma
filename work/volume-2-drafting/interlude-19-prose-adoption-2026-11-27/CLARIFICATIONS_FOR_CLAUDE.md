@@ -34,3 +34,5 @@ The prose pass was useful and mostly adopted. Some of its changes strengthened c
 | Type at print size | Text enlarged and boxes adjusted. This pass checks the source figures; it does not claim a final 4.5-inch print proof. |
 
 The scope distinction matters: Interlude Δ deliberately teaches B4 machinery before the numbered diagnoses. That does not establish a universal ban on critique in numbered interludes. Here the author made a separate, explicit choice: examine cancer's exploitation of the commons, while preserving his grief and questions without asserting deficient treatment or a counterfactual maternal outcome.
+
+**Author follow-up:** Cancer medicine can and needs to improve. The restriction is on asserting that people neglected an available signal or action in this case. The problem examined here is a cancer that the existing instruments did not reveal well enough. See [the clarification](AUTHOR_CLARIFICATION.md).

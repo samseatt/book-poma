@@ -1,0 +1,11 @@
+--- 11bf077/19-interlude.md
++++ author-clarification/19-interlude.md
+@@ -129,7 +129,7 @@
+ 
+ Cancer cells also change how they use fuel. The **Warburg effect** is high glucose consumption and conversion to lactate even when oxygen is available. It does not mean the mitochondria have all stopped working. Carbon can be diverted into the materials a growing cell needs, and cancer populations can use different fuels and combinations of glycolysis and mitochondrial metabolism.[^v2-i19-warburg] The hearth is being repurposed as a workshop.
+ 
+-A common PET tracer, **FDG**, exploits glucose handling: it resembles glucose, carries a radioactive fluorine atom and accumulates in tissues that take it up and trap its phosphorylated form. It is neither cancer-specific nor equally good at finding every cancer. Diffuse stomach cancers often take up less FDG; scattered cells, small deposits, mucus and surrounding tissue can further reduce their visibility.[^v2-i19-fdg] CT and MRI ask different questions altogether, mostly about anatomy and tissue properties; they are not looking for the Warburg effect at all. Several windows can miss the same intruder, each for its own good reason, and the room still reads as empty.
++A common PET tracer, **FDG**, exploits glucose handling: it resembles glucose, carries a radioactive fluorine atom and accumulates in tissues that take it up and trap its phosphorylated form. It is neither cancer-specific nor equally good at finding every cancer. Diffuse stomach cancers often take up less FDG; scattered cells, small deposits, mucus and surrounding tissue can further reduce their visibility.[^v2-i19-fdg] CT and MRI ask different questions altogether, mostly about anatomy and tissue properties; they are not looking for the Warburg effect at all. Several windows can miss the same intruder, each for its own good reason, and the room still reads as empty. A cancer can be killing someone and barely cry in the languages these instruments understand. Cancer medicine needs better ways to make it speak.
+ 
+ ### The bribed police
+ 
