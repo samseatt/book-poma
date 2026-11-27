@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-27",
+  "chapter": {
+    "sha256": "4543b041ea90a56cf27d7e811ae15046f39359aecd3bc478188edbef4d29767d",
+    "defined_notes": 43,
+    "references": 43,
+    "parsed_notes": 43,
+    "html_backlinks": 43,
+    "bookwide_note_collisions": [],
+    "warnings": [],
+    "errors": [],
+    "passed": true
+  },
+  "index": {
+    "sha256": "5e5c79e9ba361d75e2630b6f5efa347350ed26dcbd65b640d89b8ab21ead9481",
+    "warnings": [],
+    "errors": [],
+    "passed": true
+  },
+  "figures": {
+    "svg_xml": "valid",
+    "visually_inspected": [
+      "local-commons-wider-bill.svg",
+      "braess-shortcut.svg"
+    ],
+    "grayscale": true,
+    "braess_minutes": [
+      65,
+      80,
+      85
+    ]
+  },
+  "preservation": "See preservation-checks.json",
+  "numbered_v2_domain_letter_scan": "No semantic J/K reveal found; ordinary math variables are not barred.",
+  "scope": "Mechanical and editorial checks; not a full print build or reader test.",
+  "whitespace_check": "Passed for all staged content except literal .diff reports, whose standard empty-context lines consist of a required space."
+}

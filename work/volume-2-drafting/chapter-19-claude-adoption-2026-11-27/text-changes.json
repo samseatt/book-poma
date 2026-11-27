@@ -1,0 +1,224 @@
+[
+  {
+    "kind": "B",
+    "reason": "Preserve epigraph; provide a traceable published attribution without inventing a book locator.",
+    "before": "--- **Annie Leonard**",
+    "after": "--- **Annie Leonard**[^v2-c19-leonard]"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "A hospital bed can be withheld, but in a pandemic the beds behave like a fishery.",
+    "after": "A hospital bed remains excludable even when a pandemic makes the shortage communal."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "A pasture anyone may wander onto, with no rules at all, is **open access**.",
+    "after": "A pasture anyone may wander onto, without effective restrictions on access and use, is **open access**."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "Economists define **externalities** as the effects of an activity borne by people who didn't choose it, like a factory's smoke or a highway's noise.",
+    "after": "Economists call costs or benefits falling on third parties outside the terms of an exchange **externalities**, like a factory's smoke or a highway's noise."
+  },
+  {
+    "kind": "A",
+    "reason": "Separate Pigouvian and Coasean conditions; bargaining power affects distribution, not a prerequisite of the ideal efficiency result.",
+    "before": "Both answers are illuminating, and both quietly require a great deal: that the harm can be identified and traced to whoever caused it, that someone holds an enforceable right, that the parties know what's happening, and that they can bargain on something like equal terms. Strike any of those, and the price never gets set. Strike all of them, as with people who haven't been born, and the bill goes out addressed to nobody.",
+    "after": "Both answers are illuminating, and both quietly require a great deal. A corrective tax needs a workable estimate of the damage and the power to collect it. Bargaining needs enforceable rights and parties who can find one another, reach an agreement and make it stick at tolerable cost. Equal bargaining power isn't required by Coase's ideal result, but power matters enormously to who gets the gains and who can afford to be heard. Where those arrangements fail, a price can conceal as much as reveal. People who haven't been born can't come to the table, and the bill goes out addressed to nobody."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "every economy has been dumping its exhaust without a bill",
+    "after": "economies have been dumping exhaust with much of its bill unpaid"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "Benefits and upkeep circulate inside a governed boundary; one dependency reaches out to another shared system, and a burden returns across the boundary with no matching route for challenge.",
+    "after": "The street counts its evening; waste handling and possible health burdens fall into other accounts. The broken return path marks missing answerability. This is an illustrative mechanism, not a measurement of this Halloween."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "Each course exposes bacteria to a drug; any that happen to survive it are selected, and some of them spread, from patient to patient and through hospitals, farms and water.",
+    "after": "Each course exposes bacteria to a drug and can favor resistant strains, which may then spread from patient to patient and through hospitals, farms and water."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "Whether that has broadly happened is disputed; surveys of researchers found fewer blocked projects than the warning implied, partly because scientists quietly ignored the patents.",
+    "after": "Whether that has broadly happened is disputed; interviews and surveys of biomedical researchers found fewer blocked projects than the warning implied, partly because scientists quietly ignored the patents."
+  },
+  {
+    "kind": "A",
+    "reason": "The 1973 distinction is stability/resilience, not a definition of efficiency.",
+    "before": "C. S. Holling, whom Chapter 10 met, distinguished a system's efficiency near its equilibrium from its resilience, its capacity to absorb shocks without flipping into a different state, and warned that maximizing the first can destroy the second.",
+    "after": "C. S. Holling, whom Chapter 10 met, distinguished stability, a return toward equilibrium, from resilience, the capacity to absorb disturbances without losing the system's basic relationships. Management that makes the return smoother can still leave the system less able to survive a larger shock."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "so that no one could enclose the human genome by patenting it piece by piece.",
+    "after": "to keep the sequence available for shared research rather than locked in private libraries."
+  },
+  {
+    "kind": "D",
+    "reason": "Author-authorized through-September frame: primary oversight report supplies an important limit to the same positive exemplar.",
+    "before": "a commons of bodies built by consent.[^v2-c19-ukbb] Consent wasn't always asked.",
+    "after": "a commons of bodies built by consent.[^v2-c19-ukbb]\n\nConsent also needs someone to keep the promise. In April 2026, UK Biobank participant data appeared for sale online. Its oversight committee later acknowledged that the organization had been too slow to police researchers' use of the data.[^v2-c19-ukbb-incident] A volunteer can donate a sample; she shouldn't also have to patrol the internet for it. An access agreement is a promise, not its own enforcement.\n\nConsent wasn't always asked."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "Your DNA carries half of each parent's, and large stretches of your siblings', cousins' and children's.",
+    "after": "You inherit roughly half your nuclear DNA from each parent, and share large stretches with your siblings, cousins and children."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "The **radio spectrum** is one. In many countries, most of it is licensed, often by auction, to broadcasters and phone companies. But regulators set aside some bands for anyone to use without a license, provided their devices follow technical etiquette: limited power and a willingness to share the channel. Wi-Fi and Bluetooth were built in those unlicensed bands, which became among the most productive slices of the economy, a commons governed by protocol rather than property.",
+    "after": "The **radio spectrum** is one. Regulators license some bands to particular users, sometimes by auction, and allow others to be shared without individual operating licenses. Sharing still comes with rules: limits on power and interference, and devices designed to coexist. Wi-Fi and Bluetooth flourished in those shared bands, a commons made possible by regulation and worked out in protocols."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "The Global Positioning System is run by the U.S. military and free to anyone in the world,",
+    "after": "The Global Positioning System is run by the U.S. military, with civilian signals broadcast without a user fee,"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "Weather forecasting depends on observations that nations exchange under a World Meteorological Organization resolution of 1995, which commits members to free and unrestricted exchange of essential data while allowing conditions on the rest.",
+    "after": "Weather forecasting depends on observations that nations exchange under World Meteorological Organization agreements. Its 2021 unified policy requires free and unrestricted exchange of core Earth-system data and encourages it for a wider recommended set."
+  },
+  {
+    "kind": "A",
+    "reason": "Outer Space Treaty Article VIII: registration, jurisdiction and ownership are distinct; ownership need not be state ownership.",
+    "before": "while each launching state keeps jurisdiction over, and ownership of, the objects it sends up.[^v2-c19-ost] Space can't be owned; the junk in it can.",
+    "after": "while the state of registry retains jurisdiction and control over its registered objects, and existing ownership survives their journey into space.[^v2-c19-ost] No national territory up there. Plenty of property, including the junk."
+  },
+  {
+    "kind": "B",
+    "reason": "A batch commitment rather than each record hash; avoid unverified present-day continuity.",
+    "before": "as a company called Surety has done by printing hashes of its customers' records in the *New York Times* since the mid-1990s.",
+    "after": "as a company called Surety began doing in the mid-1990s by publishing a collective hash commitment to its customers' records in the *New York Times*."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "holds power over a commons that nobody formally owns.",
+    "after": "holds power over a commons whose parts may have many different owners."
+  },
+  {
+    "kind": "A",
+    "reason": "Leviticus 25:6–7; the explicit poor-first formulation belongs to Exodus 23.",
+    "before": "its produce left for the poor and the animals,",
+    "after": "its produce shared by the household, workers, resident strangers and animals,"
+  },
+  {
+    "kind": "B",
+    "reason": "Restore punctuation in Carroll quotation.",
+    "before": "one can't hear oneself speak, and they don't seem",
+    "after": "one can't hear oneself speak—and they don't seem"
+  },
+  {
+    "kind": "D",
+    "reason": "Make the conjecture predictive, with the existing disconfirmation conditions retained.",
+    "before": "in response to demonstrated spillovers should preserve more shared capacity",
+    "after": "in response to demonstrated spillovers will preserve more shared capacity"
+  },
+  {
+    "kind": "B",
+    "reason": "No unsupported claim that the literature contains no similar experiment.",
+    "before": "not an experiment anyone has run.",
+    "after": "not an experiment I have run."
+  },
+  {
+    "kind": "D",
+    "reason": "Fulfill the return-note claim that the unlettered applied/earned-fit thread closes the Opportunity Signal.",
+    "before": "That isn't yet a blueprint. It's a direction: commons treated as substrates to steward, not free surfaces to graze.",
+    "after": "Those obligations are still fit applied from outside. The harder task is for the users to learn to recognize and repair their dependencies without waiting for an inspector to find each broken one: fit earned from within, with the downstream neighbor still able to object.\n\nThat isn't yet a blueprint. It's a direction: commons treated as substrates to steward, not free surfaces to graze."
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "Every multicellular organism is a community of cells sharing oxygen, nutrients, space and signals,",
+    "after": "Our bodies are communities of cells sharing oxygen, nutrients, space and signals,"
+  },
+  {
+    "kind": "B",
+    "reason": "Local precision",
+    "before": "while its own cells cooperate with one another perfectly well.",
+    "after": "even as its own cells can cooperate with one another."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: carney",
+    "before": "[^v2-c19-carney]: Mark Carney, \"Breaking the Tragedy of the Horizon\" (2015), speech at Lloyd's of London.",
+    "after": "[^v2-c19-carney]: Mark Carney, [“Breaking the Tragedy of the Horizon”](https://www.bankofengland.co.uk/speech/2015/breaking-the-tragedy-of-the-horizon-climate-change-and-financial-stability), speech at Lloyd's of London, 29 September 2015."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: walsh",
+    "before": "[^v2-c19-walsh]: John P. Walsh, Ashish Arora and Wesley M. Cohen, \"Working Through the Patent Problem\" (2003), *Science* 299: 1021; John P. Walsh, Charlene Cho and Wesley M. Cohen, \"View from the Bench: Patents and Material Transfers\" (2005), *Science* 309: 2002–2003. The surveys found few research projects stopped by patents, partly because researchers often disregarded them; access to materials was a more frequent obstacle. Check scope before print.",
+    "after": "[^v2-c19-walsh]: John P. Walsh, Ashish Arora and Wesley M. Cohen, “Working Through the Patent Problem” (2003), *Science* 299: 1021, [doi:10.1126/science.299.5609.1021](https://doi.org/10.1126/science.299.5609.1021); John P. Walsh, Charlene Cho and Wesley M. Cohen, “View from the Bench: Patents and Material Transfers” (2005), *Science* 309: 2002–2003. The first reports interviews; the second surveys academic biomedical researchers. Blocking by patents was uncommon in these samples, with workarounds and non-enforcement important; access to research materials presented a different obstacle."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: log4j",
+    "before": "[^v2-c19-log4j]: The Log4Shell vulnerability (CVE-2021-44228) was disclosed in December 2021. Log4j is an Apache Software Foundation project maintained largely by volunteers. Verify any figure for the number of affected systems before adding one.",
+    "after": "[^v2-c19-log4j]: U.S. Cyber Safety Review Board, [*Review of the December 2021 Log4j Event*](https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf), July 2022. Log4Shell is CVE-2021-44228; the report describes the Apache project, volunteer maintenance and extensive downstream reliance."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: levitsky",
+    "before": "[^v2-c19-levitsky]: Steven Levitsky and Daniel Ziblatt, *How Democracies Die* (2018). The authors note that the norms of toleration and forbearance in post-Reconstruction American politics were sustained partly by racial exclusion.",
+    "after": "[^v2-c19-levitsky]: Steven Levitsky and Daniel Ziblatt, *How Democracies Die* (2018), especially chapters 5–6. See also their [January 2018 interview](https://freshairarchive.org/segments/how-democracies-die-authors-say-trump-symptom-deeper-problems), in which Ziblatt explicitly connects the restoration of toleration and forbearance to racial exclusion."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: jubilee",
+    "before": "[^v2-c19-jubilee]: Leviticus 25 (sabbatical year, 25:1–7; jubilee, 25:8–55); Deuteronomy 15:1–11 (seven-year release of debts). Check edition and translation before print.",
+    "after": "[^v2-c19-jubilee]: [Leviticus 25](https://www.biblegateway.com/passage/?search=Leviticus%2025&version=KJV) (sabbatical year, 25:1–7; jubilee, 25:8–55); [Deuteronomy 15:1–11](https://www.biblegateway.com/passage/?search=Deuteronomy%2015&version=KJV) (seven-year release of debts), King James Version. The chapter paraphrases the provisions rather than quoting a modern translation."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: carroll",
+    "before": "[^v2-c19-carroll]: Lewis Carroll, *Alice's Adventures in Wonderland* (1865), chapter 8, \"The Queen's Croquet-Ground.\"",
+    "after": "[^v2-c19-carroll]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/ebooks/11) (1865), chapter VIII, “The Queen's Croquet-Ground.”"
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: ukbb",
+    "before": "[^v2-c19-ukbb]: UK Biobank: about half a million participants; access is granted to approved researchers for health-related research in the public interest, under its access procedures and participants' consent terms. Check current terms before print.",
+    "after": "[^v2-c19-ukbb]: UK Biobank, [Access Procedures, May 2026](https://www.ukbiobank.ac.uk/wp-content/uploads/2026/05/Access-procedures.pdf): about half a million participants, with access for approved health-related research in the public interest under access agreements and participants' consent terms."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: aisettlements",
+    "before": "[^v2-c19-aisettlements]: *Bartz v. Anthropic PBC* (N.D. Cal.): a $1.5 billion class settlement over books downloaded from pirate libraries, preliminarily approved in September 2025 and given final approval on 20 July 2026 (Judge Araceli Martínez-Olguín, after Judge William Alsup's retirement). Earlier, in June 2025, the court had held training on lawfully acquired books to be fair use while declining that holding for the pirated library copies. Check docket details and wording against court records before print.",
+    "after": "[^v2-c19-aisettlements]: *Bartz v. Anthropic PBC* (N.D. Cal.), [final approval order, 20 July 2026, docket 680](https://law.justia.com/cases/federal/district-courts/california/candce/4:2024cv05417/434709/680/): $1.5 billion settlement over books downloaded from pirate libraries, following preliminary approval in September 2025. Judge Araceli Martínez-Olguín issued the final order. The [23 June 2025 summary-judgment order, docket 231](https://docs.justia.com/cases/federal/district-courts/california/candce/3%3A2024cv05417/434709/231) treated the training use at issue as fair use, but did not excuse building a permanent general-purpose library with pirated copies. The settlement and the training-use ruling concern different questions."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: wmo",
+    "before": "[^v2-c19-wmo]: World Meteorological Organization, Resolution 40 (Cg-XII, 1995), on the exchange of meteorological data: free and unrestricted exchange of \"essential\" data, with conditions permitted on \"additional\" data. Later WMO data policy (Resolution 1, 2021) should be checked for the current position.",
+    "after": "[^v2-c19-wmo]: World Meteorological Organization, [Unified Data Policy](https://wmo.int/wmo-unified-data-policy), Resolution 1 (Cg-Ext 2021). Core data shall be exchanged freely and without restriction; exchange of recommended data is encouraged. This broadened the earlier meteorological policy of Resolution 40 (1995) to Earth-system data."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: ost",
+    "before": "[^v2-c19-ost]: Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space (1967), [UN account](https://legal.un.org/avl/ha/tos/tos.html): Article I (\"province of all mankind\"), Article II (no national appropriation) and Article VIII (jurisdiction and ownership of launched objects retained).",
+    "after": "[^v2-c19-ost]: [Outer Space Treaty](https://legal.un.org/avl/ha/tos/tos.html) (1967), Articles I, II and VIII. Article II prohibits national appropriation. Article VIII preserves the state of registry's jurisdiction and control, and the ownership of launched objects; it does not make every object the property of a launching state."
+  },
+  {
+    "kind": "B",
+    "reason": "Source audit and precise scope: surety",
+    "before": "[^v2-c19-surety]: Stuart Haber and W. Scott Stornetta, \"How to time-stamp a digital document\" (1991), *Journal of Cryptology* 3: 99–111. Surety's newspaper publication of hash values dates from the mid-1990s; verify the start year before print. An anchor supports existence no later than the publication, under assumptions about the hash function; it doesn't establish exact creation time or truth.",
+    "after": "[^v2-c19-surety]: Stuart Haber and W. Scott Stornetta, “How to time-stamp a digital document” (1991), *Journal of Cryptology* 3: 99–111. Surety's newspaper anchoring dates to the mid-1990s; see the historical example in [MIT's *Blockchain and Money*, session 24](https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/74c09d7c03ba1fd12121ae4aa25ccf2b_MIT15_S12F18_ses24.pdf). The published value commits to a collection of records; inclusion evidence connects an individual record to that anchor. It establishes existence no later than publication under cryptographic assumptions, not exact creation time or truth."
+  }
+]

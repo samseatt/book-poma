@@ -701,3 +701,7 @@ The author treats material patches as toy universes but acknowledges their inher
 ## Chapter 18 objective/basket adoption — 26 November 2026
 
 V2-030 adopts the reviewed Claude return and Figure 18.1; I18's figures should begin at 18.2. The chapter keeps nested objectives/proportion, restores older voice, distinguishes weights from constraints and sharpens Alice's map/coordination-burden test (S054). Sam's complete incoming line-revision log is preserved in the [packet](volume-2-drafting/chapter-18-claude-adoption-2026-11-26/README.md), with local alternatives and C18 dispositions. C17/I17 lines are pending options, not silently applied changes. The optional father/town-planning memoir and full clinical reconstruction remain Sam's future work. No required new Claude drafting pass remains for C18.
+
+## Volume II frame, Judicial and the collective hand — 27 November 2026
+
+**B-075 supersedes the silent March-only cutoff and J = Justice in earlier notes.** Volume II reflects March 11–September 11, 2026; its numbered units may use events through September 11. J is **Judicial / Juris**, applied fit; K is earned fit. The domain letters wait until Coda II. Chapter 30 retains Justice. Local actuation already exists; the deferred “hand” is an accountable collective capacity after the Pause, developed throughout Volume III and materially in Neufacture. Read [the current handoff](handoffs/2026-11-27-volume-ii-frame-judicial-and-actuation.md) before the next merge. Coda II and Volume III changes remain a queue, not completed manuscript work.

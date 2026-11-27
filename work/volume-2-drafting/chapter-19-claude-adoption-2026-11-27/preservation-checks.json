@@ -1,0 +1,11 @@
+{
+  "vignette_identical_to_return_and_baseline": true,
+  "closing_preserved": true,
+  "all_protected_incoming_comments_retained": true,
+  "all_incoming_note_ids_retained": true,
+  "notes": 43,
+  "missing_notes": [],
+  "unused_notes": [],
+  "duplicate_notes": [],
+  "letters_revealed_in_chapter": false
+}

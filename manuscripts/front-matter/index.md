@@ -187,7 +187,7 @@ AGREEMENT. Consent and incentives lead into the machinery of finance: claims, pa
 
 ## Chapter 19. The Crumbling Castle --- The Vanishing Commons
 
-COMMONS. Commons depend on boundaries, participation, replenishment and the work of stewardship. Ecological, social and informational losses reveal how private incentives can consume shared conditions, and where collective care needs a stronger institutional form.
+COMMONS. Commons depend on boundaries, participation, replenishment and the work of stewardship. Even a well-governed commons can send its bill elsewhere. Ecological, social and informational losses expose those dependencies, and raise the question of who can challenge the rules when the consequences cross a boundary.
 
 **Interlude 19. Governance Within --- Cells, Cancer and the Commons of the Body**
 

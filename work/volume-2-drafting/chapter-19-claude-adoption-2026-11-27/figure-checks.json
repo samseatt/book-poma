@@ -1,0 +1,9 @@
+{
+  "demand": 4000,
+  "before": 65.0,
+  "after": 80.0,
+  "single_driver_upper_deviation": 85.0,
+  "single_driver_lower_deviation": 85.0,
+  "units": "minutes",
+  "note": "The deviator still uses one congestible edge with 3,999 others: (3,999+1)/100 + 45 = 85. Earlier first-pass scalar check of 84.99 was wrong; canonical prose had 85 correctly."
+}

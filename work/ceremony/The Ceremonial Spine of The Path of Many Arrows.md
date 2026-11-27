@@ -2,6 +2,8 @@
 
 Nov 20, 2026 · @Sam
 
+Current editorial update, 27 November 2026: [Volume II frame, Judicial/Knowledge and the collective hand](../handoffs/2026-11-27-volume-ii-frame-judicial-and-actuation.md). Earlier snapshots are retained in the Chapter 19 adoption packet.
+
 ## What "ceremony" means here
 
 The book's ceremony is its mythic skeleton: the taxonomy, correspondences, symbolic dates and withheld reveals that hold the three volumes together. Editors work from it; readers feel it more than they see it.
@@ -103,7 +105,7 @@ Under the volumes runs a single alphabet, the Ladder of Becoming. Each rung name
 | Letters | Where | What the letters hold |
 | --- | --- | --- |
 | A–I | Volume I | Atomic, Biological, Cognitive, Distributed, Economic, Federative, Gaian, Humanistic, Informational: roughly Volume I's domains, with a few differences of order. D covers person and society as multi-agent coordination, and the ladder places Gaia (G) before values (H), where the book puts the ecosystem after ideology. |
-| J | Volume II | **Justice: fit applied from outside.** Information brought into right proportion (fidelity, consistency, calibration, proportion). Alignment training is J imposed on a system that can't yet supply it; at its limit, a closed-form solution is pure J. |
+| J | Volume II | **Judicial: fit applied from outside the focal process.** Rules and checks seek fidelity, consistency, calibration and proportion. This is the book's Juris function, distinct from Chapter 30's broader Justice. Alignment training and externally supplied solutions are proposed examples, not proofs of a universal taxonomy. |
 | K | Volume II | **Knowledge: fit earned from within.** A system that produces fitted information itself, by conjecture, test and revision, so the order is earned rather than applied. |
 | L–W | Volume III | The twelve Velocity Gates, from Gate Zero to Gate XI, with M placed out of alphabetical order (below) |
 | X–Z | Beyond the book | Xenologic, Yogi, Zenith: named so the grammar has an ending, pointed at but not entered |
@@ -205,8 +207,8 @@ These are the threads that later rungs have to pick up. When a piece takes one u
 The story's dates are symbolic, and they all fall in 2026.
 
 - **Volume I** ends in the haze of March 11, 2026.
-- **Volume II** takes place on or just after March 11, 2026.
-- **Coda II** runs to early September 2026.
+- **Volume II** is reflection between March 11 and September 11, 2026; numbered units may use events through September 11.
+- **Coda II** wraps the diagnosis on September 11, 2026 and introduces J (Judicial) and K (Knowledge) by letter. Numbered V2 units use applied/earned fit without these domain letters.
 - **Gate Zero**, the first Gate of Volume III (letter L), opens on September 11, 2026. The Gates then fall every two and a half years, alternating March 11 and September 11, through Gate XI (W) in March 2054. M arrives at Gate IV, not Gate I.
 
 &#91;embedded content: story chronology · three volumes and Coda II, Gate Zero marked\]
@@ -243,3 +245,7 @@ Both dates are chosen to echo the earlier 3/11 and 9/11.
 - **The 3/11 and 9/11 echo.** How explicitly the text draws it.
 
 <!-- Author clarification recorded 2026-11-20: leakages run throughout the spine; rungs 9, 10 and 11 have distinctive roles, not exclusive permission. The current working copy now develops the verbatim intake snapshot; the original remains in Fable. -->
+
+## The hand after the Pause — current working direction
+
+The eleven lenses can be gathered as a regulator awaiting an accountable collective hand. Local actuation already exists throughout the caseboards; the missing capacity is civilization-scale answerability and coordination. Coda II may draw that hand as work to come, after Chapter 22's Pause. Volume III develops it across the rails; Neufacture at rung 28 is its major material embodiment, with the Gates staging release. Neusphere is a co-developing aspiration, not a master agent. See the current handoff for the pending figure and distinctions.

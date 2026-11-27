@@ -6,6 +6,8 @@
 
 ---
 
+> **Current terminology, 27 November 2026:** J is **Judicial**, fit applied from outside a focal process; K is Knowledge, fit earned from within. These are Sam's exploratory categories. The letters first appear in the book in Coda II. Chapter 30 retains Justice in its broader sense. The definition below is synchronized; the full appendix and its examples remain working material for a later factual and philosophical pass.
+
 ## What this is
 
 The Ladder of Becoming is a taxonomy of the kinds of systems the universe has produced, and is producing, arranged as a progression of behavioral emergence: each rung names a kind of thing a system can *do* that systems on the rungs below it can't. It begins with the atomic substrate and climbs, through life, mind, society and machine, toward horizons we can only name, not describe.
@@ -51,7 +53,7 @@ The ladder grew alongside the book, and its early rungs align with the ascent of
 | G, Gaian | Ecosystem | The ladder places Gaia earlier, as a feedback system; the book places it after ideology, as a moral horizon |
 | H, Humanistic | Ideology and religion | Values and meaning |
 | I, Informational | Information | Identical |
-| J, Justice | Justice | The ladder's sense is broader: information in right proportion, of which social justice is one instance |
+| J, Judicial | Judicial / Juris | Fit applied from outside a focal process; distinct from Chapter 30's broader Justice |
 | K, Knowledge | Knowledge | Fitted information the system produces and tests for itself |
 
 From L onward, the ladder describes the Velocity Gates of Volume III, from L at Gate Zero (September 2026) to W at Gate XI (March 2054), with S, the Singularity, falling a year before the date Ray Kurzweil has long given for it.
@@ -154,11 +156,11 @@ Read against the book as a whole, the ladder divides into three movements. Rungs
 
 **In silicon:** silicon's native rung. Computers began here, which is why the silicon climb runs backward through much of the ladder.
 
-### J. Justice
+### J. Judicial
 
-**The rung:** information brought into right proportion. At rung I, a system manipulates symbols by rules, whatever they mean; nothing in the rules cares whether the symbols fit the world, each other or the purpose they serve. At J, they must. The word is used here in its oldest sense rather than its legal one. The Latin *iustus* meant fitting, rightly proportioned; the Greek *dikē* was the right order of things; and Plato defined justice, in the *Republic*, as each part of a whole doing its own work in harmony with the rest. Human justice is one instance of this, the social one. The rung itself is broader: it's the point at which a system's information is held in fit, faithful to what it represents, consistent with itself and balanced so that no part overwhelms the whole.
+**The rung:** fit applied from outside the focal process. Judicial names the book's Juris function: rules, checks, constraints and correction that hold information and action answerable to what they represent, what they affect and the commitments they must satisfy. Its proposed signatures are fidelity, consistency, calibration and proportion. “Outside” means outside the process under examination, not outside the universe. Human law is one example; a check on a calculation or a constraint on an actuator is another. This is distinct from the book's broader conception of Justice as civilization's assurance and care.
 
-That makes J the rung of *fitness for release.* A system on rung I can compute anything; a system on rung J can be trusted with what it computes, because its outputs have been checked against reality, against each other and against their consequences before they leave it. It's the difference between a calculation and a calculation you'd sign.
+J therefore asks about *fitness for release*. A calculation is one thing; a calculation someone is prepared to sign is another. The signatures organize the questions that must be answered, rather than certifying that any system possessing four desirable qualities is safe for every use.
 
 **How to recognize it:** four signatures, each a kind of fit.
 - **Fidelity:** representations correspond to what they represent, and the system notices when they don't.
@@ -166,7 +168,7 @@ That makes J the rung of *fitness for release.* A system on rung I can compute a
 - **Calibration:** confidence matches accuracy: it's as sure as it has a right to be, and no surer.
 - **Proportion:** no part dominates the whole beyond its role; inputs are weighed by their warrant, not their volume, and the costs of error fall where they belong rather than on whoever can least resist them.
 
-A system that has all four can be released into the world. A system missing any of them is still an informational system, however powerful.
+Release still depends on the task, consequences, evidence and routes to correction. These signatures are a proposed grammar of fit, not a sufficient safety test.
 
 **In carbon:** fit appeared long before law. A cell's immune system distinguishes self from non-self and corrects what doesn't belong; homeostasis keeps a body's chemistry in proportion. Socially, capuchin monkeys reject a fair reward when they see a neighbor paid better for the same task, as Sarah Brosnan and Frans de Waal showed in 2003, a sense of proportion older than any court. Human law, rights and courts came last, as the social form of the rung.
 
@@ -519,7 +521,7 @@ The end of differentiation: integration or dissolution, a final state or the see
 | G, Gaian | The biosphere | Planetary sensing | — |
 | H, Humanistic | Culture, value | Inherited values, alignment | — |
 | I, Informational | Mathematics, writing | Computation (silicon's native rung) | — |
-| J, Justice | Immune fit, fairness, law | Error correction, verification, calibration, alignment | — |
+| J, Judicial | Immune fit, fairness, law | Error correction, verification, calibration, alignment | — |
 | K, Knowledge | Inquiry, science | Self-testing systems, automated science | — |
 | L, Linguistic | Language | Language models | Zero, 2026 |
 | N, Noetic | Learning from experience | Continual learning, AGI | I, 2029 |
@@ -597,9 +599,9 @@ Silicon was born on this rung. The first computers did nothing but manipulate sy
 
 **Reality check:** history. The rung explains why silicon's climb runs backward from carbon's.
 
-### J. Justice: the algorithm that accused thousands
+### J. Judicial: the algorithm that accused thousands
 
-In the Netherlands, a tax authority's risk system flagged tens of thousands of families as fraudsters in a childcare benefits program, many of them dual nationals, many innocent; families were ruined, children taken into care, and in 2021 the government resigned over it. In Australia, the "Robodebt" scheme sent automated debt notices to hundreds of thousands of welfare recipients on the basis of flawed averaging, and a royal commission later condemned it. Both were silicon reaching the justice rung from the wrong side: confident, scaled and unable to hear the people it harmed. Justice for silicon begins with the opposite: systems that look for their own errors and find the silent cases.
+In the Netherlands, a tax authority's risk system flagged tens of thousands of families as fraudsters in a childcare benefits program, many of them dual nationals, many innocent; families were ruined, children taken into care, and in 2021 the government resigned over it. In Australia, the "Robodebt" scheme sent automated debt notices to hundreds of thousands of welfare recipients on the basis of flawed averaging, and a royal commission later condemned it. Both expose failures of applied fit: confident, scaled systems unable to hear the people they harmed. The movement toward earned fit begins when systems can find and correct their own errors, including the silent cases, while remaining answerable to those affected.
 
 **Reality check:** both scandals are real. Volume III's Chapter 30 is the design answer.
 

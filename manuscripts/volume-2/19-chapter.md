@@ -1,5 +1,7 @@
 ![](../assets/shared/chapter-arrow.png)
 
+<!-- AI-assisted: revised from Sam's draft; the Halloween account is Sam's material in Claude's current wording, kept as supplied (Sam will up-draft it in his own words); redrafted after the Halloween/wetland opening on 2026-11-27 per Codex's brief; awaiting Sam's pass. -->
+
 CHAPTER 19
 
 # The Crumbling Castle
@@ -8,582 +10,285 @@ CHAPTER 19
 
 *COMMONS*
 
-> "There is no such thing as 'away.' When we throw anything away, it must go somewhere." --- **Annie Leonard**
+> "There is no such thing as 'away.' When we throw anything away, it must go somewhere." --- **Annie Leonard**[^v2-c19-leonard]
 
-Where I live now, there's a wetland next door.
+For all of my adult life, I lived in apartments, and Halloween meant someone else's party: a costume assembled an hour before, a crowded room, a cab home. The door I opened on Halloween was never my own. Then I moved into a house on a cul-de-sac in the suburbs, and the first October there, I learned that I had been living beside a festival for decades without ever being invited to host it.
 
-That sentence looks small on the page, but it carries an entire philosophy of civilization. The city could have filled it in. There is always a reason to fill things in: another row of houses, another strip of asphalt, another tidy monetization of space. Instead, it was left. So it remains---water and reeds and path and sky---an unbought lung pressed gently against the neighborhood.
+Hundreds of children came. Not dozens: hundreds. The neighbors put out traffic cones to close the street, set up folding tables in their driveways, strung lights through their hedges and hung bodies from their trees. Nobody had told me any of this was going to happen, and nobody needed to. The street simply knew.
 
-I run there. Others walk. Some bike through like they're commuting inside a quiet dream. And the ones who seem to love it most are the dog households---the people who don't just *own* pets so much as share their calendars, their sleep, and their emotional weather with another species. They don't have to drag their dogs along hostile sidewalks. They don't have to negotiate every curb as a little war. The wetland receives them without charging admission.
+That first year, my mother answered the bell for every child who pressed it, with the full attention she had once given her own three. She was a pro, having lived in houses all her life, but this was a deluge even by her standards. We hadn't finished unpacking. From one of the boxes, she pulled out a clown hat, painted her face, put on a red nose and dressed in something that looked a lot like Goofy's outfit. She and my niece took turns at the door for about two hours, and she developed a few pet lines, delivered in a deeper, goofy voice. Unlike in later years, we didn't run out of candy: like my dad, she planned for a deluge whether or not it came. It was her last Halloween on her feet. She didn't know that then.
 
-It isn't "mine." That's the point. It's ours---without the awkward paperwork that usually follows the word.
+After that, it was me, and being alone at the door wasn't the same. My father sat in the living room, perhaps composing all the ways he might come out and shout "Get off my lawn." I kid. He had a Mneme of almost a century and a Logos still sharp.
 
-Before this, I lived beside the ocean. A huge city park. And the walkway we called the Sea Wall---one of those public marvels that should not exist if the world were only a spreadsheet. They didn't cordon off the shoreline into private parcels the way many cities do. They didn't turn every meter of view into a luxury product.
+A house on Halloween turns out to be a small policy problem, renewed every year. How much should I dress up? How much should I scare? Too much, and a three-year-old cries; too little, and the ten-year-olds walk away unimpressed. When do I have to be home? Am I obliged to put up a sign? What do I do when the candy runs out? And the larger questions underneath: I have no children of my own to enjoy any of this. I'm doing it entirely for other people's kids, and getting nothing back but a sore wrist and a dent in the grocery budget. Is that generosity, or a chore with a costume on? What about the neighbors who keep their lights off and stand at the window admiring the costumes, enjoying the festival without contributing a single candy bar? And what about the plastic? Every year, the street fills with one-use decorations headed for a landfill, a gift to one commons paid for by another. And what about the candy itself? Is it all right to hand children sugar by the fistful in the name of their fun? Should I break tradition and give out something more conscientious, a pencil, a sticker, a box of raisins, and risk being remembered as the house that gave out raisins? Or will responsible parents quietly treat the candy as one more piece of the costume, a prop that keeps the magic of the evening going, destined, like the plastic skeletons, to be chucked out with everything else?
 
-And every time I walked there, something in me understood---without needing a lecture---that this was better value than whatever money the city could have made by slicing the coast into house-sized rectangles. Not because money is evil, but because money is a poor language for certain things. A coastline is not merely land; it's a shared horizon. It's where a city breathes.
+My own answer has been a modest one. I own exactly one costume: a blonde wig, a skeleton mask and a pair of skeleton hands, usually worn together. The wig has a history of its own, with a different woman. Princess wore it to a party we went to, dressed as Marilyn Monroe, with a matching outfit, minus the subway grate. I wore it on another Halloween, in the Vancouver rain, and it ended up in my closet. The plastic skeleton set comes from an era when even Halloween costumes were made to last, not to be thrown away. Every household needs a fallback costume, the way my father's heart had its Purkinje rhythm, and mine has saved me many a trip to the dollar store. And I've decided, the way you decide to root for a team in a game you didn't care about, to enjoy it. That turns out to be how it works. Pick a side, and the game becomes thrilling; open the door, and the evening becomes yours too.
 
-I've seen versions of this elsewhere, too: Toronto closing streets for book fairs and food festivals and summer concerts, turning traffic lanes into temporary plazas. Madison by the lake. Seattle's waterfront---sometimes generous, sometimes carved up for condos like a cake. Milwaukee tearing down the "beer can" and giving the space back as a civic commons. Even Los Angeles, where you can find islands like Exposition Park that feel, briefly, like an apology from a city built for cars.
+The evening comes in three short rounds. First, the preparation, which you can feel in the air before you see it: car doors, ladders, a smoke machine coughing into life somewhere down the street. Then the early rounders, the little ones, in strollers and on shoulders and holding hands. And finally, after dark, the older kids, the professional candy collectors, who travel in packs and judge every house by its yield.
 
-None of these spaces were designed for me specifically. I don't have pets. I don't have small children tugging my sleeve. And yet I have benefited from them constantly---because that is what a healthy commons does. It pays dividends to people who aren't even the target demographic.
+Last Halloween came a few weeks after my father came home from the hospital. I put on the skeleton mask and answered the door to a three-year-old fairy, half held up by her proud father. I saw the twitch go through her as the skull came out the door. I pushed the mask up onto my head so she could see my face (I can't vouch for which of the two was scarier) and said, in my politest kid voice, "It's just a mask, see?" I think she wanted to move on anyway. Note to self: mask off until the second round.
 
-I breathe air without paying anyone. I walk under trees I did not plant. I drink water whose safety depends on thousands of invisible decisions and constraints holding steady behind the scenes. I borrow knowledge from libraries, from sidewalks, from the simple fact that most strangers agree---most of the time---not to behave like predators.
+Near the end of the early round came an older boy, confident, the kind who asks questions to show he isn't impressed. He wanted to know why I had burlap sacks hanging around the entrance. "You don't want to know," I said, in my creepiest voice, mostly to outdo him. He left with noticeably more urgency than he'd arrived with. Second note to self: no creepy voice until the second round either. The professional collectors can take it. Nothing disgusts them, except a house that runs out of candy before their turn.
 
-We call these things "public goods" when we're being economic about it. We call them "amenities" when we're being real-estate about it. But I prefer the older word, the moral one: commons.
+My father didn't dress up; even ordinary clothes had become a steep task for him, though he liked to manage on his own. He stayed inside, away from the season's flu, COVID and, that year, RSV, but he was happy with the vibe. Commons have that snowball effect: the good feeling of helping others feel good rolls back toward everyone near it, even a man in an armchair.
 
-A commons is what we share because we cannot survive if everything must be owned.
+Midway through the deluge, he and I had to leave for my sister's place, and a new question arrived: what's my responsibility when I'm not there? I set a clear barrier across the front entrance, with a sign saying we were out, and left a bowl of the remaining candy. By then, the older kids had mostly come and gone, leaving the stragglers and the repeat customers from other parts of town, more tragedy than commons. While we were away, the candy ran out, and someone decided to take the sign with them, a nice reusable one. The commons giveth, and the commons taketh away.
 
-For the most part, commons endure on two kinds of protection. One is **resilience**---the wetland persists because it's awkward to pave, because water has its own stubborn physics. The other is **stewardship**---laws, norms, budgets, maintenance crews, boring people doing boring work so that a park stays a park and a shoreline stays reachable.
+These days, it's just me at that door. A witch, a clown and a ghost, three in one, and once a year, a skeleton for two hours. No wonder the neighbors find me a little scary even without the mask.
 
-In good places, governance behaves like a well-tended repository: permissions, rules, and version control---not to suffocate life, but to prevent a single bad actor from force-pushing the whole project into chaos. Consensus isn't romantic, but it is functional.
+On any other evening, I cross that same street and enter another commons: the wetland on the far side, where the festival is for joggers and dogs. I run there once or twice a week in the warmer months. And I feel obliged to dress for it, in proper running clothes, which for me counts as going out of my way: someone has to keep the neighborhood from looking dilapidated in its population, and look respectable enough to be taken seriously by the dogs. The mosquitoes, meanwhile, run the only fully functioning tax authority in the commons. They levy on every visitor, resident or not, with no exemptions, no receipts and no appeals, and the DEET-free repellent I slather on before every run has proved about as effective as most tax shelters.
 
-And then there are the other places---where commons are treated like open season. Like war zones. Like rowdy bars at best: whoever grabs first wins. Where the air gets priced only after it's poisoned. Where the shoreline is public only until someone wealthy wants privacy. Where knowledge becomes a paywall. Where "public" means "unmanaged," and "unmanaged" becomes "exploitable."
+Neither the street nor the wetland is mine. Both are ours. One survives because someone, long ago, decided not to pave it. The other survives only because, every October, enough of us decide to turn on the porch light.
 
-Chapter 18 showed what happens when the **moral basket** fractures---when shared obligation leaks out and everyone becomes a spectator. But morality doesn't float in space. It lives somewhere. It is nurtured, tested, and sustained inside spaces of encounter: parks, libraries, sidewalks, waterways, institutions, and now the digital squares we pretend are neutral.
+<!-- AI draft, 2026-11-27 (brief from Codex): bridge, lens, cases, synthesis, Alice and closing redrafted; the Halloween and wetland opening above is kept as supplied. -->
+We call such things "public goods" when we're being economic about them, and "amenities" when we're being real-estate about them. I prefer the older word, the moral one: **commons**, the things we share because we can't live if everything must be owned. Most of them endure on two kinds of protection. One is **resilience**: the wetland persists partly because it's awkward to pave, because water has its own stubborn physics. The other is **stewardship**: laws, norms, budgets, maintenance crews and boring people doing boring work, so that a park stays a park, and enough neighbors, every October, turning on their porch lights. In good places, governance behaves like a well-tended code repository, with permissions, rules and version control, not to suffocate life, but to keep a single bad actor from force-pushing the whole project into chaos. In other places, commons are treated as open season: whoever grabs first wins, the air is priced only after it's poisoned, and "public" comes to mean "unmanaged," which comes to mean "exploitable."
 
-The commons is where morality becomes physical.
+My porch, it turns out, was never as simple as a porch. The festival had hosts, and the hosts had labor, a grocery bill and a wrist that ached by nine. The plastic went to a landfill that none of the trick-or-treaters will ever visit, and the candy went into teeth that a dentist and a parent will maintain. The evening was a success by every measure the street cares about. Some of its bill was simply mailed elsewhere. That, more than any single villain, is the subject of this chapter: **a gift to one commons can be paid for by another.**
 
-And when the commons begins to vanish---when the crumbling castle loses its walls, its courtyards, its shared rooms---we don't just lose nice places to jog. We lose the possibility of *we.*
+<!-- Recovered from the earlier canon draft, 2026-11-27. -->If the basket asked what we hold together, the commons asks what holds us together. Chapter 18 asked what a system is pursuing. This chapter asks what shared world makes that pursuit possible, and what happens to that world while the system succeeds. Morality doesn't float in space. It lives somewhere: on streets like mine, in parks, libraries, sidewalks, waterways and institutions, and now in the digital squares we pretend are neutral. The commons is where morality becomes physical, and its characteristic failure is a matter of arithmetic left undone: somebody's draw on the shared stock is never weighed against what the stock needs to replenish. Sometimes nobody intended the damage. Often somebody arranged not to know about it, and sometimes somebody knew perfectly well and found it profitable. Convenient incentives and deliberate extraction get along famously, and the commons rarely asks which of the two emptied it. This chapter follows the fracture from the basket into the castle: how commons get enclosed, neglected, exhausted, privatized and forgotten, and how even a well-run one can export its tragedy to a neighbor.
 
-Because the commons isn't only out there.
+## The Systems Lens: Commons, Resilience and the Architecture of Shared Life
 
-For most people, the first commons is the house they grew up in: a home where security and belonging were not commodities purchased daily, but conditions---imperfect, fragile, but real. And deeper still, the most formative castle is the body itself: a living commons of organs, immune cells, chemical agreements, and silent repairs, holding a person's entire existence like a house holds a family.
+### What makes a good common
 
-Go down another level and you find the microscopic castle: the cell---each one a little commons of membranes, molecules, and borrowed energy, governed by rules older than nations. And inside it, the thread of "you" that persists: DNA, imperfectly copied, faithfully repaired, always one mutation away from becoming something else.
+The book's *commons* is a moral word, but economists keep a narrower drawer, and it helps to open it. They ask two questions of a good. Is it **rival**, so that one person's use leaves less for others? And is it **excludable**, so that people can be kept from using it? A sandwich is both: a private good. A streaming service is excludable but barely rival: a club good. A mathematical theorem and a lighthouse beam are neither, which makes them public goods in Paul Samuelson's sense.[^v2-c19-samuelson] The troublesome drawer is the one in between, goods that are rival but hard to exclude people from: fisheries, groundwater, pastures, the atmosphere's capacity to absorb carbon. Economists call them **common-pool resources**, and they're where shared life is most fragile, because each user's take diminishes everyone else's and no one is easily stopped from taking.
 
-When those inner commons fail, we call it disease. When they fail in the wrong way, we call it the emperor of all maladies.
+The drawers aren't moral rankings, and they aren't laws of nature. Rivalry and exclusion depend on conditions and on rules. An empty urban road at three in the morning is barely rival; at five in the afternoon, every extra car slows every other, and a toll can make the road excludable whenever a city chooses. A hospital bed remains excludable even when a pandemic makes the shortage communal. Three different things also get confused under the one word: what the resource is like, who may use it, and who owns it. A pasture held in common by a village that writes and enforces its own rules is **common property**. A pasture anyone may wander onto, without effective restrictions on access and use, is **open access**. They look identical from a passing train and behave nothing alike.
 
-And when the outer commons fail---ecological, civic, digital---we call it "progress" until it becomes unlivable.
+### Tragedy, and the rules it left out
 
-So this chapter follows the fracture from the basket into the castle: how the commons gets enclosed, neglected, exhausted, privatized, and forgotten---often not by malice, but by incentives that treat shared things as free things, and free things as disposable.
+Chapter 7 introduced the argument between Garrett Hardin and Elinor Ostrom. Hardin's 1968 pasture is open to all; each herder gains the whole benefit of one more animal while sharing the cost of overgrazing with everyone, and so the pasture is ruined. "Freedom in a commons," he concluded, "brings ruin to all."[^v2-c19-hardin] It's Chapter 18's free rider and Interlude 18's prisoner's dilemma, played out on grass. Hardin saw two remedies: private property or government control.
 
-The Library of Alexandria burned and the world lost a memory. Today, our commons is burning in slower, quieter fires. And the ash looks like normal life.
+What Ostrom showed is that his pasture was open access, and that many real commons weren't. Swiss alpine meadows, Japanese mountain forests, Spanish irrigation systems and Maine's lobster grounds had lasted for generations under rules their users made and enforced themselves.[^v2-c19-ostrom] She didn't disprove overuse; plenty of commons collapse exactly as Hardin said. She identified the rules his story left out, and how they work. Somebody **monitors** use, and that somebody answers to the users. What people take is roughly **proportional** to what they contribute. A first offense meets a mild response and a repeated one a harsher response, so that a bad day doesn't end a membership. Disputes can be settled **cheaply and nearby**, before they curdle. The users can **revise the rules** as conditions change, and where the resource is large, local arrangements **nest** inside larger ones. These aren't a recipe guaranteed to work anywhere; she offered them as conditions that the long-lived cases tended to share. Their point is that cooperators mustn't feel like suckers. A commons that survives has made stewardship credible.
 
-### The Commons Before the Castle
+The same rules have a darker use. A **boundary** that protects a fishery from strangers can also keep the strangers from ever asking how the fishery is run. An insider community that monitors itself beautifully can be a cartel to everyone outside the fence, and a village's well-kept commons can sit on a valley's water like a lid. Cooperation is a mechanism, not a virtue. It's always worth asking who has been admitted to the cooperating.
 
-The word *commons* suffers from an image problem.
+Some commons aren't made of grass or fish at all. The political scientists Steven Levitsky and Daniel Ziblatt argue that democracies depend on two unwritten rules: mutual toleration, accepting rivals as legitimate, and forbearance, declining to use every legal power to its limit.[^v2-c19-levitsky] These norms behave like a common-pool resource. Each side can draw on them by breaking them, gaining in the short run while the stock of trust falls for everyone. A norm consumed by one faction while the other keeps honoring it doesn't just erode. It becomes a tax that only the honest pay. And the authors themselves note the uncomfortable history: some of the old American forbearance rested on a bargain among elites to keep Black citizens out of the electorate. A commons of restraint can be maintained, very cooperatively, at somebody else's expense.
 
-It sounds pastoral. Benches. Trees. Duck ponds. A few polite joggers and someone with a thermos pretending to enjoy a drizzle. That is not wrong, but it is far too gentle for the work the concept actually does. Commons are not merely nice public things. They are the **shared substrates without which collective life stops making sense**.
+### Who pays the bill
 
-A wetland is a commons.\
-A coastline is a commons.\
-A library is a commons.\
-A protocol is a commons.\
-Clean air, public trust, sidewalks, archives, sewage, immunization coverage, open standards, and the boring reliability of pipes and maintenance crews are all commons too. Some are ecological. Some civic. Some informational. Some institutional. Some intimate enough to be mistaken for background. The common feature is not their prettiness. It is their load-bearing character.
+Many commons fail not because they're overused directly but because costs are pushed onto them. <!-- Recovered from the earlier canon draft, 2026-11-27. -->Externalities are how systems hide the bill from themselves. Economists call costs or benefits falling on third parties outside the terms of an exchange **externalities**, like a factory's smoke or a highway's noise. In 1920, Arthur Pigou proposed taxing them, so that the polluter pays the cost he imposes.[^v2-c19-pigou] In 1960, Ronald Coase replied that if rights were clearly assigned and bargaining cheap, the parties could negotiate an efficient outcome whoever held the rights.[^v2-c19-coase] Both answers are illuminating, and both quietly require a great deal. A corrective tax needs a workable estimate of the damage and the power to collect it. Bargaining needs enforceable rights and parties who can find one another, reach an agreement and make it stick at tolerable cost. Equal bargaining power isn't required by Coase's ideal result, but power matters enormously to who gets the gains and who can afford to be heard. Where those arrangements fail, a price can conceal as much as reveal. People who haven't been born can't come to the table, and the bill goes out addressed to nobody.
 
-That is why this chapter follows the basket.
+Even a price that does get paid isn't the same thing as a harm repaired, and it isn't automatically permission to inflict the harm. Chapter 18 argued that some commitments belong outside the weighted sum altogether, as floors no score can buy away. The commons is where that argument stops being abstract. A fee for dumping into a river isn't a river.
 
-Chapter 18 asked what a civilization is trying to hold: its shared purpose, its moral weave, its fragile basket of obligation and legitimacy. But a basket does not float in metaphysical space. It rests on something. It depends on spaces, infrastructures, institutions, ecologies, and memory systems that make cooperation physically and practically possible. You can tell a population to care for one another all day long. If the parks are gone, the schools hollowed out, the libraries enclosed, the water fouled, the protocols privatized, the public channels polluted, and the maintenance labor treated as expendable, then the moral command is trying to sit on a broken floor.
+The atmosphere is the purest case: a commons into which economies have been dumping exhaust with much of its bill unpaid, which is why the cost arrives as fires, floods and heat domes instead. The former central banker Mark Carney called it the "tragedy of the horizon": the costs of climate change fall beyond the time horizons of most of the actors whose choices cause them, from business cycles to election cycles.[^v2-c19-carney] And the most uncomfortable version isn't an ungoverned commons at all. It's a governed one doing well. A town can run a model water system and send its untreated overflow downstream, where another town's water system inherits it. A fishing cooperative can follow every one of Ostrom's rules and still lean on a stock that migrates through someone else's waters. Success inside the boundary says nothing about what crossed it. **A well-run commons can export its tragedy.**
 
-That is what the commons names.
+![*Figure 19.1. A local commons, a wider bill. The street counts its evening; waste handling and possible health burdens fall into other accounts. The broken return path marks missing answerability. This is an illustrative mechanism, not a measurement of this Halloween.*](assets/19-chapter/local-commons-wider-bill.svg)
 
-It is morality translated into substrate.
+<!-- Figure 19.1 fulfilled and visually checked 2026-11-27; outgoing health link conditional; boundary is what decisions count, not a claim that hosts and carers are disjoint people. -->
 
-The commons is what shared restraint looks like once it becomes:
+<!-- DIAGRAM (greyscale), Figure 19.1, for Codex to draw: a compact relation/flow diagram using the chapter's Halloween street. Inside a labeled governance boundary ("the street's festival"): hosts, children, neighbors; arrows for benefits (fun, candy, conviviality) and upkeep (hosts' labor, grocery bills, the one reusable sign). Outside the boundary: two other shared systems, "landfill/municipal waste" and "children's dental and health care." Arrows show plastic and wrappers leaving for the landfill and sugar leaving for teeth, i.e., burdens crossing the boundary. Mark a dashed, crossed-out arrow from those outside systems back to the street labeled "missing: route for challenge." Do not draw a working new institution, and do not show the different quantities as one conserved currency. -->
 
--   land not fully sold,
+Medicine has a commons of this kind hidden in every prescription: the effectiveness of antibiotics. Each course exposes bacteria to a drug and can favor resistant strains, which may then spread from patient to patient and through hospitals, farms and water.[^v2-c19-amr] Not every necessary course draws down a fixed amount from the account, and restraint can't mean withholding treatment a patient needs. But overuse, in animal feed or in prescriptions written to end an appointment politely, draws on a stock that every future patient depends on, and the patient who benefits today is rarely the one who receives the bill.
 
--   water not casually poisoned,
+### The shortcut that slows everyone
 
--   knowledge not entirely paywalled,
+Roads make the same point with arithmetic. In 1968, the mathematician Dietrich Braess showed that adding a road to a congested network can make every driver's trip slower.[^v2-c19-braess] The standard toy version needs nothing but patience.[^v2-c19-braess-toy] Four thousand commuters travel from A to B by one of two routes. Each route has one congestible link, where the time in minutes is the number of cars divided by 100, and one wide link that always takes 45 minutes. With traffic split evenly, 2,000 cars on each route, each trip takes 20 + 45 = 65 minutes. Now the city opens a zero-minute connector between the two congestible links. Every driver discovers that the connector looks faster, all of them take it, and both congestible links now carry 4,000 cars: 40 + 40 = 80 minutes. No one can do better by switching back alone, since a lone defector would face 45 + 40 = 85 minutes. Each driver has chosen well, and all of them have chosen worse.
 
--   public space not wholly enclosed,
+![*Figure 19.2. The shortcut that slows everyone. Left: 4,000 commuters split evenly, 65 minutes each. Right: a zero-time connector draws everyone onto the congestible links, 80 minutes each, and switching back alone is worse.*](assets/19-chapter/braess-shortcut.svg)
 
--   institutional memory not burned for short-term convenience,
+<!-- Figure 19.2 fulfilled and numerically/visually checked 2026-11-27; an individual deviation takes 85 minutes; the retained congestible edge still carries all 4,000 drivers. -->
 
--   and maintenance not dismissed as the hobby of invisible workers.
+<!-- DIAGRAM (greyscale), Figure 19.2, for Codex to draw: two panels of the standard Braess network (Easley and Kleinberg, ch. 8). Nodes A, C, D, B; links A→C and D→B take x/100 minutes; links A→D and C→B take 45 minutes. Left panel: 2,000 on A→C→B and 2,000 on A→D→B; travel time 65 minutes. Right panel: add C→D at 0 minutes; all 4,000 take A→C→D→B; travel time 80 minutes; a single driver deviating to either original route faces 85 minutes. Label the assumptions: fixed demand, identical drivers, selfish route choice, idealized link costs. Include only the arithmetic the reader needs. Note in the caption or label that this is route choice at fixed demand, not induced demand. -->
 
-This is why the chapter must be broader than ecology, though ecology belongs here strongly. Commons are not one environmental chapter tucked into the corner of a systems book as a pious gesture toward sustainability. They are the material and institutional conditions of collective life across domains. A self-driving system, in an ideal world, would depend on commons too: roads, signals, open standards, mapped space, trustworthy public infrastructure, and norms of shared use. Medicine depends on commons: data integrity, baseline public health, antibiotic stewardship, institutional memory, and the unpaid labor of caregivers. Knowledge depends on commons: archives, libraries, protocols, languages, citations, and the willingness of generations to preserve what they did not themselves invent. Even the body, as the interlude will show, is a commons of cooperating cells and guarded boundaries, a castle whose peace depends on local parts not defecting from the whole.
+That's route choice with a fixed number of drivers. **Induced demand** is a different mechanism, and it's easy to blur the two. Economists studying American cities found that new urban highway capacity tended to fill with new driving roughly in proportion to its size: more lanes invited more trips, more distant homes and more cars.[^v2-c19-induced] Braess says a new road can redistribute the same traffic badly; induced demand says a new road can summon traffic that didn't exist. Neither proves that every road project fails. Both show that a road is a commons whose users' best individual choices don't add up to its best performance. The self-driving car of the Boulevard case, optimizing each trip impeccably, still enters both systems. A fleet of perfect drivers can still be a perfect traffic jam.
 
-That is also why this chapter comes before Architecture.
+### The opposite tragedy
 
-Architecture is about the forms and bottlenecks of the machine --- the built constraints, inherited shapes, path dependencies, and design choices through which systems operate. Commons come one level prior. They are not simply the machine's geometry. They are the **shared medium** in which many machines, institutions, and lives must coexist. The castle is not only walls and corridors; it is stores, wells, roads, memory, trust, and the long dull miracle of upkeep. A basket can fracture morally. A machine can freeze architecturally. But before either one becomes visible, a commons can already be quietly consumed, enclosed, neglected, or mistaken for income when it was really inherited capital all along.
+Enclosure has its own pathology, the mirror image of Hardin's. In 1998, the legal scholar Michael Heller described the **tragedy of the anticommons**: when too many parties each hold a right to exclude, a resource goes unused.[^v2-c19-heller] His example was the empty storefronts of post-Soviet Moscow, where so many agencies held overlapping rights over each shop that nobody could open one while the street vendors sold from kiosks outside. He and Rebecca Eisenberg warned that biomedical research could meet the same fate if the patents needed for a single treatment were scattered among many owners, any of whom could block it. Whether that has broadly happened is disputed; interviews and surveys of biomedical researchers found fewer blocked projects than the warning implied, partly because scientists quietly ignored the patents.[^v2-c19-walsh] The mechanism stands even where the catastrophe didn't arrive. A commons can be destroyed by too little exclusion or by too much, and neither unrestricted access nor a universal veto is a complete answer.
 
-That mistake is one of civilization's oldest habits.
+### Resilience against efficiency
 
-We inherit a healthy wetland and call it empty land.\
-We inherit breathable air and call it free.\
-We inherit libraries and call them cost centers.\
-We inherit robust institutions and call them bloated.\
-We inherit social trust and treat it as a natural resource that will replenish itself no matter how much contempt we pour into it.
+Commons often survive on slack: the wetland that absorbs the flood, the spare hospital beds, the inventory in a warehouse, the hours a maintenance crew spends inspecting what isn't yet broken. To a mind trained on thin margins, slack looks like waste. C. S. Holling, whom Chapter 10 met, distinguished stability, a return toward equilibrium, from resilience, the capacity to absorb disturbances without losing the system's basic relationships. Management that makes the return smoother can still leave the system less able to survive a larger shock.[^v2-c19-holling] The sharpest version of the charge isn't that every organization is reckless. It's that the books are kept in the wrong place. A local budget can record the removal of a buffer as a saving, while the exposure it created is inherited by someone else: the next administration, the downstream town, the patient who arrives on the day the spare bed was cut. The saving is booked and celebrated. The risk is never booked at all, and the castle looks profitable because its walls are being consumed off-ledger. <!-- Recovered from the earlier canon draft, 2026-11-27. -->Resilience is the art of paying for the event that doesn't occur, which may be why so few budgets enjoy it. A castle maintained only for average days is a spreadsheet with walls.
 
-Then, after enough years of extraction, enclosure, and under-maintenance, the system suddenly discovers that what looked like surplus was actually support.
+Natural commons show both protections at work. The wetland across my street could have been filled in; there's always a reason to fill things in, another row of houses, another strip of asphalt. It was left, and so it remains, water and reeds and path and sky, an unbought lung pressed against the neighborhood that soaks up the spring melt a storm sewer would otherwise have to be built, and paid for, to carry. Before Calgary, I lived beside Vancouver's Seawall, a public walkway around the edge of a huge city park, one of those marvels that shouldn't exist if the world were only a spreadsheet. <!-- Recovered from the earlier canon draft, 2026-11-27. -->A coastline is not merely land; it's a shared horizon. It's where a city breathes. The city didn't slice its shoreline into private parcels and sell every meter of view as a luxury product, and every walk there taught me, without a lecture, that this was better value than whatever the rectangles would have fetched. I've seen versions of the same choice in Toronto closing streets for book fairs and food festivals, in Madison's lakefront, in Milwaukee tearing down the Beer Can and giving the space back, in Los Angeles's Exposition Park, an apology from a city built for cars, and in Seattle's waterfront, sometimes generous and sometimes carved up for condos like a cake. None of these places was designed for me. <!-- Recovered from the earlier canon draft, 2026-11-27. -->I walk under trees I did not plant. I've benefited from all of these places, which is what a healthy commons does: it pays dividends to people who aren't even its target demographic.
 
-That is the castle beginning to crumble.
+### Load-bearing and invisible
 
-So the work of this chapter is not to sentimentalize parks or recite public-goods vocabulary in a tone of civic piety. Its work is diagnostic: to show how shared substrates are degraded by local incentives, how maintenance becomes invisible until collapse makes it cinematic, how resilience is stripped in the name of efficiency, and how a civilization can go on spending inherited wealth as though it were self-generating revenue.
+Shared infrastructure has a strange property: the better it works, the less anyone sees it. The sociologist Susan Leigh Star observed that infrastructure becomes visible mainly upon breakdown, when the water stops or the network fails.[^v2-c19-star] That makes maintenance politically thankless. Creation photographs well; pipe replacement doesn't.
 
-The wetland next door matters for this reason. The seawall mattered for this reason. The public spaces I walked through in Toronto, Madison, Seattle, Milwaukee, Los Angeles --- all of them mattered for this reason. Not because they were picturesque, but because they were proofs that a city can decide some value is worth holding in common even when no single ledger can fully price it. They were reminders that commons do not survive by accident. They survive because somebody, somewhere, kept the basket answerable to the substrate.
+The digital world shows the problem with unusual clarity. In December 2021, a flaw called Log4Shell turned up in Log4j, a logging library maintained under the Apache Software Foundation by a small group of volunteers and embedded, often unknowingly, in an enormous range of commercial software, from cloud services to games.[^v2-c19-log4j] Interlude 17 covered how such flaws are exploited, and its xz backdoor was the same story told from the attacker's side. The commons question is different: who carries the upkeep of a component that thousands of companies depend on? Commercial reliance doesn't automatically send money, authority or continuity to the people doing the maintenance. Some projects are well funded, foundations exist, and some companies pay their share. But the dependency is typically wide while the burden stays narrow, and nobody's balance sheet lists the maintainer's evenings as an asset. The public sector has its own version, in the deferred maintenance of bridges, water mains and records systems that no ribbon-cutting ever celebrates.
 
-That is the threshold of Chapter 19.
+A hospital is load-bearing in the same way. Its beds, staff and attention are a shared reserve, rival and finite, and capacity constrains every decision made there whether or not anyone mentions it at the bedside. My father's admissions drew on that reserve like everyone else's. The structural point doesn't require a claim about any single discharge: when the reserve is cut to the average day, the work of holding a patient's whole story together doesn't vanish. As Chapter 18 found, it falls to whoever is left holding it. <!-- Recovered from the earlier canon draft, 2026-11-27. -->The health system seems to function because families absorb the failure load privately.
 
-If the basket asked what we hold together,\
-the commons asks what holds us together.
+### Forgetting what was there
 
-And once that question is asked seriously, the systems lens can do its proper work: not merely to praise the shared, but to examine why shared things crumble, who benefits while they do, and what sort of civilization forgets so routinely what it cannot safely afford to lose.
+Commons also erode without anyone noticing, because the measure of loss is what each observer first knew. In 1995, the fisheries scientist Daniel Pauly named this the **shifting baseline syndrome**: researchers took the fish stocks of their own early careers as the natural baseline, so a decline spread across several generations of researchers never registered as a collapse.[^v2-c19-pauly] It isn't that every generation is equally forgetful; some communities keep long memories, in elders, archives and old photographs. But where memory is short, the mechanism links straight to Chapter 17. The depleted condition becomes the reference model, and against that model, the next cut looks reasonable. We mistake inherited abundance for self-sustaining reality, and the castle crumbles without anyone ever deciding to let it.
 
-### The Systems Lens: Commons, Resilience, and the Architecture of Shared Life
+## Knowledge and Data as a Commons
 
-If Chapter 18 asked what a system is trying to hold---its objectives, its values, its basket of shared purpose---then Chapter 19 asks a more material question:
+Knowledge is the strangest commons, because using it doesn't use it up. A theorem proved by one mathematician serves every mathematician after her; a recipe shared doesn't empty the first cook's kitchen. Thomas Jefferson put it in a letter: whoever receives an idea from me, he wrote, receives instruction himself without lessening mine, as whoever lights his taper at mine receives light without darkening me.[^v2-c19-jefferson]
 
-What is the basket sitting on?
+But Jefferson's taper hides a cost. The copy is cheap; the conditions that make the copy worth having are expensive. Someone has to observe the world, inquire independently, curate the record, correct its errors and keep creating what's worth copying. Chapter 11 showed how durable records are kept, Chapter 15 how a civilization senses, and Chapter 17 how a model can come to grade its own errors. A knowledge commons can fail through every one of those routes without a single original byte being used up: by neglected maintenance, by pollution, by enclosure, or by someone gaining control over how it's found. <!-- Recovered from the earlier canon draft, 2026-11-27. -->Libraries appear quaint until epistemic breakdown reminds us that memory requires institutions, not vibes. Most knowledge now lives as data, in the databases of Interlude 2 and the clouds of Interlude 10, so the stewardship of knowledge is increasingly the stewardship of data.
 
-What supports the archers? What feeds them, shelters them, connects them, equips them, remembers for them, and absorbs the shocks they cannot survive alone?
+Scientists have converged on the **FAIR principles**: shared data should be findable, accessible, interoperable and reusable, because data locked in an unreadable format or an unlisted folder is a commons in name only.[^v2-c19-fair] FAIR doesn't mean open to everyone, though; it explicitly allows access through authentication and authorization, which is exactly what clinical and genomic data need. Much of the world's most valuable data isn't held by scientists, but by the companies that collect it from all of us. The legal scholar Jack Balkin has argued that such companies should be treated as **information fiduciaries**, owing their users duties of care and loyalty, the way a doctor or a lawyer must use what clients tell them only in their interest.[^v2-c19-balkin] Institutions for the purpose are emerging: **data trusts**, which hold data on behalf of a community under a trustee's legal duties, and **data cooperatives**, in which members pool their own data and decide together how it's used. Switzerland's MIDATA, for instance, lets members store their health data and choose, one study at a time, whether to contribute it to research.[^v2-c19-midata] Stewardship isn't only guarding. A custodian sitting on data that members have permitted to serve research, and doing nothing with it, is a poor steward too. But a useful commons also protects a person's refusal, and the value of shared research creates no duty on anyone to hand over a medical record.
 
-The answer is: **the commons**.
+The genome is the clearest case. In February 1996, at the first international strategy meeting on human genome sequencing, held in Bermuda, the leaders of the publicly funded effort agreed that its large sequencing centers would release their sequence assemblies automatically and fast, preferably within a day, to keep the sequence available for shared research rather than locked in private libraries.[^v2-c19-bermuda] The decision made the reference genome a commons, and nearly all of modern biology stands on it. Enclosure was tried anyway. Myriad Genetics held patents on two genes linked to breast and ovarian cancer and controlled the tests for them, until, in 2013, the U.S. Supreme Court ruled that a naturally occurring DNA segment isn't patent-eligible merely because it has been isolated.[^v2-c19-myriad] The Court left synthetic complementary DNA eligible, so the ruling drew a line rather than abolishing gene patents. Biobanks now gather the genomes, health records and samples of hundreds of thousands of volunteers, UK Biobank's half a million among them, and make them available to approved researchers under controlled access, a commons of bodies built by consent.[^v2-c19-ukbb]
 
-A commons is not merely a thing everyone uses. It is a thing many depend upon, few fully own, and all can degrade.
+<!-- AI draft, 2026-11-27: UK Biobank's April/June 2026 access failure, verified within the author-approved September cutoff. -->
+Consent also needs someone to keep the promise. In April 2026, UK Biobank participant data appeared for sale online. Its oversight committee later acknowledged that the organization had been too slow to police researchers' use of the data.[^v2-c19-ukbb-incident] A volunteer can donate a sample; she shouldn't also have to patrol the internet for it. An access agreement is a promise, not its own enforcement.
 
-Air is a commons. Water is a commons. Soil is a commons. Public trust is a commons. Knowledge infrastructures are commons. Open protocols, libraries, public health systems, wetlands, sidewalks, parklands, broadband, and perhaps even attention itself---these, too, can behave like commons.
+Consent wasn't always asked. In 1951, cells taken from a cancer patient named Henrietta Lacks, without her knowledge, became the first human cells to grow indefinitely in a laboratory, and they have since contributed to vaccines, cancer research and countless discoveries; her family, who learned of them decades later, reached a settlement in 2023 with one company that had profited from them.[^v2-c19-lacks]
 
-A castle, in the language of this chapter, is not just a building. It is the broader architecture that makes collective life possible: the walls, the stores, the roads, the memory, the staff, the moats, the battlements, the routines of repair. A functioning castle is a commons with teeth---a shared structure that protects, organizes, and endures.
+The genome is also a commons in a more intimate sense: it's shared with your relatives. You inherit roughly half your nuclear DNA from each parent, and share large stretches with your siblings, cousins and children. Sharing it shares theirs. In 2018, investigators identified the Golden State Killer, a serial murderer who had evaded capture for decades, by uploading crime-scene DNA to a public genealogy database where some of his distant relatives had shared their own, building a family tree from the matches and then confirming the lead with his own DNA.[^v2-c19-gsk] However one judges that particular use, it showed that genetic privacy can't be governed by individual consent alone. It's a commons of kin.
 
-This chapter's systems lens is therefore **commons and resilience**. Because a system does not survive on purpose alone. It survives on substrate.
+And there's a newer twist. The large language models of Interlude 11 were trained on great swaths of human writing: Wikipedia, digitized books, scientific papers and much of the open web. Publicly visible isn't the same as public domain, and it isn't the same as consent. Models aren't ordinary document archives; most of what they learn is dissolved into billions of weights. But "dissolved" isn't "absent": researchers have extracted verbatim passages of training text from a language model by prompting it cleverly.[^v2-c19-carlini] Whether training on other people's work was a fair drawing on a commons or an enclosure of it is being argued in courtrooms, and at least one dispute, over books downloaded from pirate libraries, produced a $1.5 billion class settlement, preliminarily approved in 2025 and given final approval in July 2026.[^v2-c19-aisettlements] The web's oldest etiquette, a small file called robots.txt that tells automated crawlers which pages to leave alone, is a request, not a lock or a license, and crawlers honor it as they see fit.[^v2-c19-robots] Then there's contamination. Researchers have shown that models trained indiscriminately, generation after generation, on text produced by earlier models lose the rare and unusual parts of the human distribution they began with, a degradation they called **model collapse**.[^v2-c19-collapse] That's a result about particular training arrangements, not a law that all synthetic data is poison. The commons question survives the caveats: who replenishes the trustworthy, diverse human record that everything downstream draws on; who controls access to it; and who gets paid, credited or heard when that labor is taken? A commons can be polluted by its own reflections, and the reflections are getting very good.
 
-### The commons: what no one can safely ignore
+## Infrastructure and Sensing as Commons
 
-The core systems fact about a commons is simple: A commons is a shared dependency. It is something many actors draw from, influence, and rely upon, even when no single actor controls it completely.
+Some of the most important commons of the modern world are invisible infrastructure, and they're worth comparing because their shared capacities fail in different ways.
 
-That makes commons structurally awkward. They are indispensable and perpetually vulnerable. Everyone benefits from them, but no one actor necessarily has enough incentive to protect them fully---especially if the cost of degradation is delayed, diffuse, or externalized onto others.
+The **radio spectrum** is one. Regulators license some bands to particular users, sometimes by auction, and allow others to be shared without individual operating licenses. Sharing still comes with rules: limits on power and interference, and devices designed to coexist. Wi-Fi and Bluetooth flourished in those shared bands, a commons made possible by regulation and worked out in protocols.[^v2-c19-spectrum]
 
-This is why commons problems tend to look irrational from the outside. A group can be visibly destroying the very substrate on which its future depends and still behave "rationally" within the incentives immediately in front of it.
+The internet's own traffic is governed the same way. Interlude 5 told how the young internet choked on its own retransmissions in 1986, and how Van Jacobson's fix taught every sender to back off sharply at the first sign of congestion and speed up again only gradually.[^v2-c19-jacobson] Seen as a commons, the remarkable thing is that the restraint holds at all. It holds because it's implemented in the software nearly everyone runs, tested by engineers and expected by networks that can penalize flows that won't back off. Protocol compliance isn't evidence that powerful users voluntarily surrender every advantage; it's evidence that the conditions for shared restraint were built into the machinery. That's Ostrom's lesson in code: cooperation that survives has been made credible.
 
-A company extracts value from the environment while writing sustainability reports. A city underfunds public infrastructure while depending on its invisible reliability. A platform feeds on the informational commons while polluting it with low-cost noise. A body permits cells to cooperate until one lineage defects and begins optimizing for itself.
+**Sensing** becomes a commons when its data is shared, but access to a signal isn't control of the apparatus. The Global Positioning System is run by the U.S. military, with civilian signals broadcast without a user fee, and shipping, farming and finance now lean on it heavily. Weather forecasting depends on observations that nations exchange under World Meteorological Organization agreements. Its 2021 unified policy requires free and unrestricted exchange of core Earth-system data and encourages it for a wider recommended set.[^v2-c19-wmo] And when the U.S. Geological Survey made its archive of Landsat satellite images free in 2008, after decades of charging for them, downloads rose from tens of thousands a year to millions, fueling research on everything from deforestation to crop yields.[^v2-c19-landsat] In each case the commons is the data, while the satellites, budgets and decisions belong to someone. The question Interludes 10 and 15 make unavoidable is who can withdraw the service, exclude a user or simply stop paying for its maintenance, and what the many who depend on it can do about that.
 
-Commons failure is not always caused by malice. Often it is caused by the mismatch between local incentives and shared dependency.
+**Orbits** are rival in the plainest sense. The 1967 Outer Space Treaty makes the exploration and use of space "the province of all mankind" and forbids any nation to appropriate it by claims of sovereignty, while the state of registry retains jurisdiction and control over its registered objects, and existing ownership survives their journey into space.[^v2-c19-ost] No national territory up there. Plenty of property, including the junk. In 1978, the NASA scientist Donald Kessler and a colleague warned that orbital debris could reach a density at which collisions produce fragments faster than the atmosphere clears them, a cascade unfolding over years and decades that could render whole orbital bands hazardous.[^v2-c19-kessler] This is the purest case of local gain imposing a persistent collective risk: a fragment from a venture keeps threatening other satellites long after the venture that created it has folded, and its owner, if it still exists, has little reason to fetch it. The large internet constellations have made the arithmetic urgent and have also streaked astronomers' images of the night sky, another commons, the dark sky, paying for a new one.
 
-### Externalities: how systems hide the bill
+And the economy itself rests on commons. Even the most market-minded economy depends on substrates no market fully creates: trust between strangers, stable money, shared standards of weight and measure, contract law, an educated workforce. The economic historian Karl Polanyi called land, labor and money "fictitious commodities," treated as if they were produced for sale when they weren't, and argued that markets left to consume them without limit undermine the society markets depend on.[^v2-c19-polanyi] Private activity creates a great deal of shared value, and the accusation isn't otherwise. It's specific: a market that draws on trust, skills or a stable climate without replenishing them is a tenant spending the building's foundations as rent.
 
-The language of commons quickly leads to the language of **externalities**. An externality is a cost or benefit generated by a system's activity that is not fully borne or enjoyed by the actor causing it.
+## Where Commons Meet Private Property
 
-That definition may sound like economics, but it belongs much more broadly to systems behavior. A factory emits waste downstream. A social media company captures attention while exporting anxiety and epistemic damage. A hospital shifts burdens onto unpaid caregivers. A nation consumes future ecological capacity as if it were current abundance. A tumor commandeers blood supply while weakening the body that sustains it.
+Commons and private property aren't opposites. Most working arrangements combine them. Interlude 18's anchors are one hybrid: a private record can borrow a public one's witness, as a company called Surety began doing in the mid-1990s by publishing a collective hash commitment to its customers' records in the *New York Times*. The anchor shows that a record existed no later than the printing, under the system's assumptions, not that it was true.[^v2-c19-surety]
 
-Externalities are how systems hide the bill from themselves.
+Licenses are another. Interlude 8 described the software licenses that keep code open, and in 2001 the legal scholar Lawrence Lessig and colleagues founded Creative Commons, whose licenses let creators keep their copyright while granting the public specific rights in advance, to share or to adapt, with or without commercial use. A license is a treaty between private ownership and public use.
 
-They are what make a degrading system appear efficient for a while. The castle seems profitable because the walls are being consumed off-ledger. The knowledge system seems healthy because its unpaid maintainers are still volunteering. The health system seems to function because families absorb the failure load privately.
+But formal ownership isn't the whole story, and practical control can concentrate even where the underlying artifact is open. Whoever hosts the code, runs the distribution channel, sets the standard, interprets the license in court or can change the rules of participation holds power over a commons whose parts may have many different owners. "Decentralized" doesn't mean unowned, uncaptured or fair. An open protocol can be steered by the few companies whose engineers attend every standards meeting, and an open archive can be made effectively invisible by whoever controls the search box in front of it. <!-- Recovered from the earlier canon draft, 2026-11-27. -->A public square can become a behavioral casino without anyone ever selling the square.
 
-A commons begins to crumble the moment the system starts treating maintenance as someone else's problem.
+Benefits can carry duties. One of Ostrom's design principles held that what each user takes from a commons should be roughly proportional to what they contribute to sustaining it. That's the principled form of a "commons tax": not necessarily money, but obligations of maintenance, restraint or contribution that come with the right to benefit. Software companies that build products on open-source code have begun to fund the projects they depend on; fishers in a managed fishery accept quotas and monitoring. In my street's terms, the duty might be as simple as turning on your own porch light. But proportionality is contextual, not an auction. Contribution mustn't become the price of belonging, as if the commons belonged to whoever could afford the largest share of upkeep. People who can't pay, people with unmet needs, future generations and the living world all remain in the account whether or not they can contribute.
 
-### Resilience: why "efficient" systems often break first
+Some of the oldest rules on record tried to interrupt accumulation for exactly that reason. Leviticus commands that the land rest every seventh year, its produce shared by the household, workers, resident strangers and animals, and that in the fiftieth year, the jubilee, land return to the families that originally held it and Israelite bondservants go free; the seven-year release of debts comes from a different book, Deuteronomy.[^v2-c19-jubilee] It's a remarkable design: a periodic reset, written into the law, to keep accumulation from enclosing the land for good. It was also bounded. The same chapter of Leviticus permits permanent slaves bought from the surrounding nations, so the liberty it proclaimed throughout the land didn't reach everyone in it.[^v2-c19-lev-exclusion] And a text prescribing a jubilee isn't evidence that one was ever fully carried out. An inherited rule can protect a commons and draw its boundary around the wrong people in the same breath.
 
-Resilience is the capacity of a system to absorb shocks, adapt, and continue functioning without losing its essential character.
+## Castles for the Commons
 
-That is not the same as efficiency. Efficiency minimizes slack. Resilience protects slack.
+So the castle in this chapter's title can mean two things. It can be an institution that protects the shared world: a park department, a cooperative, a standards body, a treaty, a law that says some things are not for sale. Or it can be an institution that shelters its occupants from obligations to that world, a well-governed keep whose moat runs, conveniently, onto someone else's land. The same walls can do either job, and from inside they look identical.
 
-An efficient system can be elegant, lean, and profitable right up until the moment conditions change. A resilient system often looks wasteful to managers trained on thin margins: redundancy, surplus inventory, extra nurses, larger buffers, spare capacity, wetlands that "do nothing" until the flood, libraries that "underperform" until misinformation becomes a plague, public-health infrastructure that appears excessive until it becomes the difference between containment and panic.
+A commons rarely dies by open declaration. It dies by budgeting, optimization, streamlining and "unlocking value," and the ash looks like normal life. Maintenance is boring, diffuse and politically unrewarding. Enclosure flatters ownership, offering a gate, a ledger and a rent stream where stewardship offers only negotiation; <!-- Recovered from the earlier canon draft, 2026-11-27. -->where the architecture of stewardship is missing, enclosure looks like the only adult option, and where it's present, enclosure often reveals itself as a raid wearing a management tie. Efficiency language treats every buffer as unrealized value. People enjoy the dividends of commons while underfunding their substrate, and beneath all of it lies the habit of mistaking inherited abundance for self-sustaining reality, <!-- Recovered from the earlier canon draft, 2026-11-27. -->the civilizational version of a rich heir believing the interest proves his genius. The castle doesn't crumble because stone is weak. It crumbles because a civilization forgets what stone was for. A castle built for the commons asks a less flattering question than "is our commons well run?" It asks where its bills go, and whether the people receiving them can be heard. <!-- Recovered from the earlier canon draft, 2026-11-27. -->When that question goes unasked long enough, we don't just lose nice places to jog. We lose the possibility of *we.*
 
-Resilience is difficult to sell because it is most visible when it prevents something from happening. In other words, resilience is the art of paying for the event that doesn't occur.
+## Alice at the Croquet Ground: No Rules in Particular
 
-Systems optimized too narrowly for efficiency become brittle. They run hot, close to the edge, dependent on uninterrupted flows and cooperative conditions. They have no room for surprise. Then surprise arrives---which, from the system's perspective, is not surprise at all, merely the thing its model externalized as unlikely.
+*The conjecture, in one line: the boundary of a commons may be something its governance has to keep learning, not something its owners get to settle once.*
 
-A crumbling castle is often a castle that was managed too efficiently to remain a castle.
+<!-- AI draft, 2026-11-27: the four idea bullets are replaced by one developed wager, per Codex's brief; their Ostrom and enclosure substance now lives in the main chapter. The scene keeps its allocated emphasis (rules nobody attends to); Chapter 7 already uses the living mallets and balls, and Interlude 19's Walrus and Carpenter is untouched. -->
 
-### Networks, interdependence, and hidden load-bearing structures
+At the Queen's croquet ground, the players all play at once, quarreling and fighting, while the Queen stamps about shouting "Off with his head!" "I don't think they play at all fairly," Alice tells the Cheshire Cat, "and they all quarrel so dreadfully one can't hear oneself speak—and they don't seem to have any rules in particular; at least, if there are, nobody attends to them."[^v2-c19-carroll]
 
-Commons are rarely isolated. They exist within networks of dependency.
+Alice is half right. There are rules at the croquet ground; it's just that they're distributed unevenly. The Queen's rules are attended to very closely, by everyone except the Queen, and the consequences fall on whoever is nearest when she loses her temper. It isn't a world without rules. It's a world in which some people make them and others receive them, which is a more familiar arrangement than Wonderland usually admits.
 
-Water systems depend on governance. Governance depends on trust. Trust depends on information integrity. Information integrity depends on institutions, protocols, education, and social norms. Bodies depend on organs, organs on cells, cells on signaling and policing, and all of them on a broader ecological inheritance they do not control.
+The chapter has just found a more respectable version of the same court. A commons can be governed impeccably by everyone admitted to the game, with clear boundaries, fair monitoring, graduated sanctions and a meeting every spring to revise the rules, and still export its tragedy beyond the hedge. The users who agree are the users who were let in. The town downstream, the maintainer who isn't on the payroll and the generation that inherits the depleted reserve were never members, so they never got a vote, and the rules never had to answer them. A court can be serenely confident of its fairness because everyone allowed into it agrees.
 
-This is why the castle metaphor matters more than the "thing" alone.
+So here's the wager. What if the boundary of a commons were something its governance had to learn? Imagine arrangements in which evidence of a consequential dependency, a spillover traced and shown, can reopen the question of who has standing to challenge a rule. The downstream party wouldn't have to buy a membership before the upstream institution had to answer. Rule-making would stay distributed, close to the people who know the resource, but its constituency would be revisable: the system would learn not only how to play well inside its boundary, but where that boundary was failing to contain its consequences. This is no all-seeing machine weighing everyone's interests, and being affected wouldn't confer an unlimited veto. It's a narrower capacity: the ability to revise who belongs to the circle of correction when the dependencies change.
 
-The Library of Alexandria was not merely a building with scrolls. It was a storage architecture, a maintenance regime, a copying culture, a scholarly network, a political patronage system, and a civilizational decision that memory was worth preserving materially.
+None of the ingredients is new. Ostrom wrote about nested, polycentric governance; political philosophers have long argued over the claims of everyone affected by a decision; adaptive management treats rules as hypotheses. The wager is about this one combination, and it can lose. At comparable resources, arrangements that can revise standing in response to demonstrated spillovers will preserve more shared capacity across a set of connected commons than arrangements that learn only to optimize within fixed membership. To test it, take linked communities and resources whose effects on one another are delayed and partly hidden: watersheds, fisheries, shared software dependencies. Compare an arrangement that can revise standing against a competent conventional one, with ordinary treaties, liaison committees and good intentions, not against a straw man. Watch local and displaced damage, who carries the maintenance, how long correction takes, whether anyone captures the process, and what adjudication costs. The wager fails if the revisable arrangement becomes a complaint empire, if it merely moves deprivation somewhere else, if it can't tell consequential effects from strategic claims, or if its advantage disappears once resources are matched. This is a proposed inquiry, not an experiment I have run.
 
-Burn the building and some of the books are gone. Burn the network and the very possibility of that institution becomes fragile. A commons is therefore not only the visible asset. It is also the web of practices, protections, and habits that keep the asset alive.
+And Alice would be right to worry about the next Queen. Somebody has to authenticate a claim of harm. Somebody has to speak for people not yet born and for a river that can't file a brief, and somebody must be able to challenge the boundary-keeper when the boundary-keeper is wrong. A court that learns its own membership could just as easily learn to admit only those who flatter it.
 
-This is why commons collapse can be difficult to diagnose in real time. The building may still stand while the network beneath it has already decayed.
+Who, then, gets to say who's playing?
 
-### Enclosure: when the shared becomes a private moat
+<!-- End AI draft 2026-11-27. -->
 
-One response to commons fragility is stewardship. Another is enclosure.
+## Opportunity Signal: Stewardship Architectures
 
-Enclosure happens when actors try to solve a commons problem by converting shared resources into fenced property, proprietary platforms, gated access, or extractive monopolies.
+A chapter on commons can't end by asking people to care more. Care matters, and it isn't enough. The problem isn't only that people have become selfish; it's that too many systems make stewardship locally irrational, maintenance politically unrewarding and resilience financially easy to cut. The opportunity is **stewardship architecture**, and the failures above suggest its outline.
 
-Sometimes enclosure is justified. Some resources need clear rights and responsibilities to avoid abuse. But enclosure often comes with a trade: what was once broadly usable becomes selectively rentable, what was once publicly governed becomes privately optimized, and what was once part of shared civic life becomes an asset class.
+Upkeep needs resources and authority, not just gratitude: the maintainer of a load-bearing library, the crew inspecting what isn't yet broken and the nurse holding a patient's whole story together have to be funded and empowered as part of the commons, not admired as volunteers in its margins. Correction has to be able to cross the boundary where damage travels, so that the downstream town, the debris-threatened operator and the future patient have somewhere to bring evidence and be answered. Some limits must be ones money can't waive, the floors of Chapter 18 applied to rivers, orbits and antibiotics, so that a fee is never mistaken for permission. And institutions should answer to those carrying the burden, which means treating resilience as value rather than waste, and making load-bearing systems visible before they break rather than after. <!-- Recovered from the earlier canon draft, 2026-11-27. -->A civilization should be taught what it is standing on. Maintenance is civic intelligence translated into duration; a civilization that prizes invention and scorns upkeep isn't advanced, only adolescent.
 
-This pattern repeats across domains: land, housing, medicines, data, digital platforms, intellectual property, even public attention. The language changes, but the systems move is the same: shift from stewardship of a shared dependency to extraction from a controlled gateway.
+And there's a question about the largest commons of all, the planet's surface. Some of it is already governed as shared ground, under very different regimes: the high seas, Antarctica, orbital space, national parks. What if movement across the rest were reimagined on a similar principle: not a visa as a barrier, but something closer to a park pass, a right not to be excluded from the planetary commons, paired with the obligations of stewardship wherever one goes? A pass mustn't quietly dispose of residents' rights, Indigenous sovereignty or the ecological limits of a place; a park, after all, has rangers, closures and people who live there. I don't offer it as a policy, only as a direction worth exploring in Volume III.
 
-The problem is that enclosures can protect the resource while degrading the society around it. You preserve the object and lose the commons. The castle remains. The village starves outside the walls.
+<!-- AI draft, 2026-11-27: unlettered applied/earned-fit seam requested in the return-note addendum. -->
+Those obligations are still fit applied from outside. The harder task is for the users to learn to recognize and repair their dependencies without waiting for an inspector to find each broken one: fit earned from within, with the downstream neighbor still able to object.
 
-### Commons failure inside the body
+That isn't yet a blueprint. It's a direction: commons treated as substrates to steward, not free surfaces to graze.
 
-The interlude following this chapter will show the same systems logic at cellular scale.
+## Toward Governance Within
 
-A body is a commons of cooperating cells. Nutrients, oxygen, signaling, and structural integrity are shared conditions of life. Cancer is not merely a disease in that setting. It is a commons failure: a lineage defecting from coordinated governance, externalizing costs, hoarding resources, and recruiting the local environment to support its local advantage at the expense of the whole.
+One of the most intimate commons isn't a pasture or a coastline. It's the body. Our bodies are communities of cells sharing oxygen, nutrients, space and signals, their growth held in check by controls far older than any nation. The next interlude goes inside that governance: how cells talk, decide, divide and die on schedule. It also shows what happens when one lineage escapes those controls and begins to treat the body as a commons to graze, even as its own cells can cooperate with one another. We call that cancer.
 
-This matters here because it reminds us that commons logic is not sentimental politics. It is a recurrent pattern in nature and civilization alike. Whenever many depend on a shared substrate, and local incentives drift away from collective maintenance, the tragedy reappears.
+<!-- SOURCE NOTES: reviewed 2026-11-27; audit and remaining primary epigraph locator in the Chapter 19 adoption packet. -->
 
-### Why this chapter follows the basket
+[^v2-c19-leonard]: Annie Leonard, as quoted in [Earth911, “There Is No Such Thing as Away”](https://earth911.com/inspire/earth911-inspiration-there-is-no-such-thing-as-away/).
 
-The sequence matters. Chapter 18 asked what a collective system values---what its basket is trying to hold. But values alone do not sustain a system. A society can preach solidarity and still let its public health fail. It can praise learning while starving its libraries. It can celebrate innovation while degrading the infrastructures on which innovation depends. It can moralize endlessly while burning its ecological slack.
+[^v2-c19-samuelson]: Paul A. Samuelson, "The Pure Theory of Public Expenditure" (1954), *Review of Economics and Statistics* 36: 387–389. The lighthouse is a classic textbook example, though economists have debated how lighthouses were actually financed.
 
-So the move from basket to castle is necessary. The basket is purpose. The castle is support. A society can lose either one. Often it loses them in sequence.
+[^v2-c19-hardin]: Garrett Hardin, "The Tragedy of the Commons" (1968), *Science* 162: 1243–1248.
 
-First, shared purpose frays. Then stewardship declines. Then the load-bearing structures begin to crack. Eventually the collapse is blamed on the final visible shock, rather than on the years of under-maintenance that made the shock decisive.
+[^v2-c19-ostrom]: Elinor Ostrom, *Governing the Commons* (1990); her design principles are restated in her [Nobel lecture](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf), "Beyond Markets and States: Polycentric Governance of Complex Economic Systems" (2009). She presented the principles as conditions shared by long-enduring institutions, not as a guarantee of success. Nobel Memorial Prize in Economic Sciences 2009, shared with Oliver Williamson; she was the first woman to receive it.
 
-### The Crumbling Castle as a diagnostic type
+[^v2-c19-levitsky]: Steven Levitsky and Daniel Ziblatt, *How Democracies Die* (2018), especially chapters 5–6. See also their [January 2018 interview](https://freshairarchive.org/segments/how-democracies-die-authors-say-trump-symptom-deeper-problems), in which Ziblatt explicitly connects the restoration of toleration and forbearance to racial exclusion.
 
-This chapter diagnoses a distinct class of systemic failure:
+[^v2-c19-pigou]: A. C. Pigou, *The Economics of Welfare* (1920).
 
-1.  **shared dependency** --- many rely on a common substrate,
+[^v2-c19-coase]: R. H. Coase, "The Problem of Social Cost" (1960), *Journal of Law and Economics* 3: 1–44.
 
-2.  **misaligned local incentives** --- actors gain while exporting costs,
+[^v2-c19-carney]: Mark Carney, [“Breaking the Tragedy of the Horizon”](https://www.bankofengland.co.uk/speech/2015/breaking-the-tragedy-of-the-horizon-climate-change-and-financial-stability), speech at Lloyd's of London, 29 September 2015.
 
-3.  **maintenance invisibility** --- the work of sustaining the commons is undervalued,
+[^v2-c19-amr]: World Health Organization, "Antimicrobial resistance" fact sheet; for selection and transmission, see, e.g., Ramanan Laxminarayan et al., "Antibiotic resistance—the need for global solutions" (2013), *Lancet Infectious Diseases* 13: 1057–1098. Resistance arises through selection and spreads through transmission; the relation between any single course and future resistance isn't a fixed debit.
 
-4.  **resilience erosion** --- buffers and redundancy are stripped in the name of efficiency, and
+[^v2-c19-braess]: Dietrich Braess, "Über ein Paradoxon aus der Verkehrsplanung" (1968), *Unternehmensforschung* 12: 258–268.
 
-5.  **enclosure or collapse** --- the shared structure is either privatized into a moat or allowed to decay into ruin.
+[^v2-c19-braess-toy]: David Easley and Jon Kleinberg, [*Networks, Crowds, and Markets*](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch08.pdf) (2010), chapter 8. The example assumes fixed demand, identical drivers choosing routes selfishly and idealized link costs.
 
-A crumbling castle is not simply a neglected asset. It is a system that has forgotten what it cannot afford to lose.
+[^v2-c19-induced]: Gilles Duranton and Matthew A. Turner, "The Fundamental Law of Road Congestion: Evidence from US Cities" (2011), *American Economic Review* 101: 2616–2652. The finding concerns vehicle-kilometers traveled on interstate highways in US metropolitan areas over the study period; it isn't evidence that every road project fails.
 
-### 9) What this chapter will now do
+[^v2-c19-heller]: Michael A. Heller, "The Tragedy of the Anticommons" (1998), *Harvard Law Review* 111: 621–688; Michael A. Heller and Rebecca S. Eisenberg, "Can Patents Deter Innovation? The Anticommons in Biomedical Research" (1998), *Science* 280: 698–701.
 
-With this systems lens in place, the chapter can move from the metaphor to the world.
+[^v2-c19-walsh]: John P. Walsh, Ashish Arora and Wesley M. Cohen, “Working Through the Patent Problem” (2003), *Science* 299: 1021, [doi:10.1126/science.299.5609.1021](https://doi.org/10.1126/science.299.5609.1021); John P. Walsh, Charlene Cho and Wesley M. Cohen, “View from the Bench: Patents and Material Transfers” (2005), *Science* 309: 2002–2003. The first reports interviews; the second surveys academic biomedical researchers. Blocking by patents was uncommon in these samples, with workarounds and non-enforcement important; access to research materials presented a different obstacle.
 
-It can look at parks, libraries, public institutions, ecological systems, knowledge repositories, infrastructure, and civic spaces not as sentimental background scenery but as the load-bearing architecture of shared life.
+[^v2-c19-holling]: C. S. Holling, "Resilience and Stability of Ecological Systems" (1973), *Annual Review of Ecology and Systematics* 4: 1–23.
 
-It can examine why societies underinvest in what they most deeply require, why maintenance is politically boring until collapse makes it cinematic, and why resilience is so often sacrificed to the spreadsheet.
+[^v2-c19-star]: Susan Leigh Star, "The Ethnography of Infrastructure" (1999), *American Behavioral Scientist* 43: 377–391.
 
-And it can prepare the next systems question.
+[^v2-c19-log4j]: U.S. Cyber Safety Review Board, [*Review of the December 2021 Log4j Event*](https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf), July 2022. Log4Shell is CVE-2021-44228; the report describes the Apache project, volunteer maintenance and extensive downstream reliance.
 
-Because once we have seen that castles crumble when their architecture is ignored, it becomes impossible not to ask:
+[^v2-c19-pauly]: Daniel Pauly, "Anecdotes and the shifting baseline syndrome of fisheries" (1995), *Trends in Ecology & Evolution* 10: 430.
 
-What about the tools themselves?
+[^v2-c19-jefferson]: Thomas Jefferson, letter to Isaac McPherson, 13 August 1813.
 
-What constraints are baked into the instruments we now rely on?\
-What happens when the machine designed to support us is itself brittle, misaligned, or still?
+[^v2-c19-fair]: Mark D. Wilkinson et al., "The FAIR Guiding Principles for scientific data management and stewardship" (2016), *Scientific Data* 3: 160018. Principle [A1.2](https://www.gofair.foundation/a1-2) provides for authentication and authorization where necessary: FAIR isn't the same as open.
 
-That question leads to the next chapter's systems lens: architecture, bottlenecks, and the stasis of our tools.
+[^v2-c19-balkin]: Jack M. Balkin, "Information Fiduciaries and the First Amendment" (2016), *UC Davis Law Review* 49: 1183–1234.
 
-### Failure Modes of the Commons
+[^v2-c19-midata]: MIDATA, [cooperative overview](https://www.midata.coop/en/cooperative/) and [statutes adopted 5 September 2017](https://www.midata.coop/wp-content/uploads/2019/01/MIDATA_Statuten_20170905_English.pdf). Member governance and individual permission to use data are distinct.
 
-A commons rarely collapses because everyone wakes up one morning and decides to be a villain.
+[^v2-c19-bermuda]: Summary of principles agreed at the First International Strategy Meeting on Human Genome Sequencing, Bermuda, 25–28 February 1996, as reported by HUGO: automatic release of sequence assemblies larger than 1 kb, preferably within 24 hours, by large-scale sequencing centers. See also the [NHGRI timeline](https://www.genome.gov/human-genome-project/timeline) and NHGRI's account of the policy that implemented the principles (assemblies of 2 kb or more within 24 hours, from April 1997). The 1997 meeting was the second.
 
-It collapses because the local logic of use drifts out of alignment with the shared logic of maintenance.
+[^v2-c19-myriad]: *Association for Molecular Pathology v. Myriad Genetics, Inc.*, 569 U.S. 576 (2013), [opinion](https://www.law.cornell.edu/supremecourt/text/12-398). A naturally occurring DNA segment isn't patent-eligible merely because it has been isolated; synthetic complementary DNA (cDNA) is eligible, subject to the other requirements of patent law.
 
-That is the chapter's systems insult. A commons is a shared dependency. Many draw from it, many influence it, many rely upon it, and yet no single participant fully feels the whole of its deterioration in the moment of extraction. The castle still stands, the wetland still looks wet, the library still has shelves, the road still carries traffic, the protocol still routes packets, the hospital still admits patients, the atmosphere still permits a picnic. The system therefore keeps behaving as though the inherited substrate were self-renewing. It spends stored wealth as if it were current income.
+[^v2-c19-ukbb]: UK Biobank, [Access Procedures, May 2026](https://www.ukbiobank.ac.uk/wp-content/uploads/2026/05/Access-procedures.pdf): about half a million participants, with access for approved health-related research in the public interest under access agreements and participants' consent terms.
 
-What follows are the main failure modes by which this happens.
+[^v2-c19-ukbb-incident]: UK Biobank Oversight Committee, [*Report into Data Security at UK Biobank*](https://www.ukbiobank.ac.uk/wp-content/uploads/2026/06/UK-Biobank-Oversight-Committee-report-June-2026.pdf), 4 June 2026, summary and background. Three online listings were identified in April; the report says it believed no sale had occurred. It describes misuse of researcher access and failures to enforce the access agreements.
 
-### 1. Misaligned Incentives
+[^v2-c19-lacks]: Rebecca Skloot, *The Immortal Life of Henrietta Lacks* (2010); the Lacks family settled with Thermo Fisher Scientific in August 2023 (terms confidential).
 
-The first failure mode is the oldest: **local gain against shared substrate**.
+[^v2-c19-gsk]: Joseph James DeAngelo was arrested in April 2018 after investigators used GEDmatch to construct family trees and then collected his DNA to test the lead. See New Zealand Law Commission, [*The Use of DNA in Criminal Investigations*, Issues Paper 43](https://www.lawcom.govt.nz/assets/Publications/IssuesPapers/NZLC-IP43.pdf) (2018), paragraphs 9.112–9.113. No additional genealogy service is needed for this account.
 
-A commons depends on participants behaving in ways that preserve the thing they all rely on. But institutions, firms, households, users, agencies, and even cells do not act inside the whole first. They act locally. They respond to incentives near at hand: convenience, profit, electoral survival, throughput, visibility, reduced cost, reduced effort, immediate access. The shared substrate appears later, if at all.
+[^v2-c19-carlini]: Nicholas Carlini et al., ["Extracting Training Data from Large Language Models"](https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting), USENIX Security (2021), demonstrating extraction of verbatim training sequences from GPT-2.
 
-This is why commons failure so often looks irrational from the altitude of the whole and entirely sensible from the corridor of the part.
+[^v2-c19-aisettlements]: *Bartz v. Anthropic PBC* (N.D. Cal.), [final approval order, 20 July 2026, docket 680](https://law.justia.com/cases/federal/district-courts/california/candce/4:2024cv05417/434709/680/): $1.5 billion settlement over books downloaded from pirate libraries, following preliminary approval in September 2025. Judge Araceli Martínez-Olguín issued the final order. The [23 June 2025 summary-judgment order, docket 231](https://docs.justia.com/cases/federal/district-courts/california/candce/3%3A2024cv05417/434709/231) treated the training use at issue as fair use, but did not excuse building a permanent general-purpose library with pirated copies. The settlement and the training-use ruling concern different questions.
 
-A developer deploys faster by externalizing complexity onto maintainers.\
-A company profits by treating ecological depletion as somebody else's balance sheet.\
-A driver saves minutes while degrading the public space everyone else must inhabit.\
-A platform captures attention while polluting the informational conditions on which trust depends.\
-A tumor lineage grows by defecting from the cooperative discipline of the body that sustains it.
+[^v2-c19-robots]: Martijn Koster et al., [RFC 9309, *Robots Exclusion Protocol*](https://www.rfc-editor.org/rfc/rfc9309.html) (2022). The protocol states crawler requests; it isn't a form of access authorization or a copyright license.
 
-Each actor can tell a local story of reason. The catastrophe appears only when the aggregate returns.
+[^v2-c19-collapse]: Ilia Shumailov et al., "AI models collapse when trained on recursively generated data" (2024), *Nature* 631: 755–759. The result concerns indiscriminate recursive training on model-generated data, under the authors' training arrangements; it isn't a claim that any use of synthetic data degrades a model.
 
-This is the point at which Hardin's stylized tragedy still matters: a shared resource with weakly aligned incentives tends toward overuse or underprotection. But this chapter should not stop there, because Ostrom showed something more hopeful and more demanding: commons are not doomed simply because they are shared. They fail under some governance conditions and flourish under others. Boundaries, monitoring, trusted local norms, graduated sanctions, and institutions that fit the scale of the commons matter enormously. The tragedy is not sharing itself. It is sharing without stewardship architecture.
+[^v2-c19-spectrum]: Yochai Benkler, *The Wealth of Networks* (2006), on unlicensed spectrum and commons-based production. Licensing and auction practices vary by country.
 
-### 2. Maintenance Invisibility
+[^v2-c19-jacobson]: Van Jacobson, "Congestion Avoidance and Control" (1988), SIGCOMM. Jacobson reports throughput on one link (LBL to UC Berkeley) falling from 32 kbps to 40 bps in October 1986.
 
-The second failure mode is that the work of keeping the commons alive becomes too boring to be admired.
+[^v2-c19-wmo]: World Meteorological Organization, [Unified Data Policy](https://wmo.int/wmo-unified-data-policy), Resolution 1 (Cg-Ext 2021). Core data shall be exchanged freely and without restriction; exchange of recommended data is encouraged. This broadened the earlier meteorological policy of Resolution 40 (1995) to Earth-system data.
 
-This is one of civilization's most expensive vanities. We are fascinated by creation and remarkably stingy toward upkeep. We celebrate the ribbon-cutting, the launch, the disruption, the gleaming façade, the breakthrough. We do not throw parades for pipe repair, wetland protection, archive indexing, code maintenance, vaccination coverage, public-health monitoring, competent custodianship, or the dull administrative genius required to keep a shoreline reachable and a library open.
+[^v2-c19-landsat]: The Landsat archive was opened free of charge in 2008; see, e.g., Michael A. Wulder et al., "Opening the archive: How free data has enabled the science and monitoring promise of Landsat" (2012), *Remote Sensing of Environment* 122: 2–10.
 
-A commons dies the moment maintenance becomes culturally invisible and financially embarrassing.
+[^v2-c19-ost]: [Outer Space Treaty](https://legal.un.org/avl/ha/tos/tos.html) (1967), Articles I, II and VIII. Article II prohibits national appropriation. Article VIII preserves the state of registry's jurisdiction and control, and the ownership of launched objects; it does not make every object the property of a launching state.
 
-Because maintenance is what translates moral language into duration. A wetland remains a wetland because someone refused to pave it, someone budgeted for it, someone protected drainage and habitat, someone defended it against the eternal argument that every square meter must yield a cleaner monetary story. A knowledge commons remains alive because librarians catalog, archivists preserve, scholars cite, stewards pay for climate control, boring people keep boring systems from failing. A public square remains public because rules, cleaning, repair, and tolerable safety are not treated as afterthoughts.
+[^v2-c19-kessler]: Donald J. Kessler and Burton G. Cour-Palais, "Collision frequency of artificial satellites: The creation of a debris belt" (1978), *Journal of Geophysical Research* 83: 2637–2646. The cascade they described develops over years to decades, not instantaneously.
 
-Maintenance is the unglamorous metabolism of the commons.
+[^v2-c19-polanyi]: Karl Polanyi, *The Great Transformation* (1944).
 
-Once that metabolism is undervalued, the castle begins to fail long before collapse becomes photogenic. The walls do not fall in one dramatic night. They become damp, cracked, underfunded, deferred, cosmetically repaired, rhetorically praised, and functionally abandoned.
+[^v2-c19-surety]: Stuart Haber and W. Scott Stornetta, “How to time-stamp a digital document” (1991), *Journal of Cryptology* 3: 99–111. Surety's newspaper anchoring dates to the mid-1990s; see the historical example in [MIT's *Blockchain and Money*, session 24](https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/74c09d7c03ba1fd12121ae4aa25ccf2b_MIT15_S12F18_ses24.pdf). The published value commits to a collection of records; inclusion evidence connects an individual record to that anchor. It establishes existence no later than publication under cryptographic assumptions, not exact creation time or truth.
 
-### 3. Resilience Stripping
+[^v2-c19-jubilee]: [Leviticus 25](https://www.biblegateway.com/passage/?search=Leviticus%2025&version=KJV) (sabbatical year, 25:1–7; jubilee, 25:8–55); [Deuteronomy 15:1–11](https://www.biblegateway.com/passage/?search=Deuteronomy%2015&version=KJV) (seven-year release of debts), King James Version. The chapter paraphrases the provisions rather than quoting a modern translation.
 
-The third failure mode is the worship of efficiency at the expense of slack.
+[^v2-c19-lev-exclusion]: Leviticus 25:44–46. Leviticus 25:10 is the verse proclaiming liberty "throughout all the land." Scholars debate how far the jubilee was ever implemented.
 
-A commons often survives not because it is maximally utilized, but because it contains **buffer, redundancy, and margin**. A wetland that looks "unused" is in fact flood capacity, biodiversity scaffolding, thermal moderation, and slow insurance. A library that seems under-visited may be a civic memory structure whose value becomes decisive exactly when society is epistemically stressed. A public-health system with "too much" capacity appears wasteful until a crisis reveals that what looked like waste was survivability.
-
-Modern systems are trained to dislike this.
-
-Efficiency flatters the spreadsheet. Resilience embarrasses it. The castle under pressure often falls because managers stripped the very redundancies that made it a castle. The system runs hot, lean, optimized, and proud right until the moment it encounters a shock larger than the thin margin can absorb.
-
-This is why the commons and resilience belong together conceptually. A commons is not just a shared thing. It is often a **shared buffer**. Remove the slack in the name of productivity, and you have not modernized the castle; you have eaten the moat.
-
-### 4. Externalization
-
-The fourth failure mode is how systems hide the bill from themselves.
-
-An externality is not merely an economics term. It is one of civilization's favorite moral evasions. A cost is generated here, but paid elsewhere --- by another neighborhood, another species, another ministry, another generation, another body, another worker, another archive, another future.
-
-The system looks successful because the accounting surface is not the moral surface.
-
-A city gets growth while wetlands absorb the buried cost.\
-A company gets revenue while anxiety, pollution, or degraded discourse are exported outward.\
-A hospital gets throughput while families absorb the care burden privately.\
-A nation gets present comfort while future climate stability is quietly spent.\
-A digital platform gets scale while the epistemic commons --- trust, attention, shared reality --- takes the damage off-ledger.
-
-Externalization is how systems appear efficient while eating their own foundations.
-
-This failure mode is especially important because it makes commons collapse look like prosperity for a surprisingly long time. The castle still seems profitable because the walls are being consumed somewhere no quarterly report has to frame as masonry.
-
-### 5. Enclosure
-
-The fifth failure mode is the conversion of stewardship into gated access.
-
-When commons become fragile, one response is care. Another is enclosure.
-
-Enclosure is the move by which a shared good becomes fenced, proprietary, toll-gated, rent-seeking, or selectively accessible under the logic that private control will succeed where shared maintenance failed. Sometimes this is partly true. Some goods do need clearer boundaries and better-defined responsibilities. But enclosure often solves one problem by worsening another: the resource may survive, while the society around it loses the commons function that made the resource civilizationally valuable in the first place.
-
-A coastline remains beautiful, but no longer shared.\
-Knowledge survives, but behind paywalls.\
-A digital public square remains lively, but as a monetized behavioral mine.\
-A neighborhood remains safe, but only by exporting disorder elsewhere.\
-Medicine remains advanced, but increasingly as a set of gateways rather than a public capability.
-
-The castle still stands. The village is simply outside the walls now.
-
-This is why enclosure is not the opposite of collapse. It is often collapse translated into ownership. The shared substrate is no longer maintained as a common dependency; it is preserved selectively as a controlled gateway.
-
-### One Pattern, Many Domains
-
-These failure modes reinforce one another.
-
-Misaligned incentives make maintenance invisible.\
-Maintenance invisibility invites resilience stripping.\
-Resilience stripping makes externalization look efficient.\
-Externalization prepares the political and moral ground for enclosure.
-
-By the time the collapse is fully visible, the commons has usually been failing for years in a language no one found exciting enough to hear.
-
-That is why the chapter must now turn from the abstract failure modes to the castles themselves --- the actual domains in which shared substrate is being degraded, enclosed, under-maintained, or quietly spent as though it were free.
-
-### Four Castles Under Pressure
-
-A civilization can speak of "the commons" so vaguely that the word becomes almost ceremonial.
-
-That would be a mistake. Commons are not one thing. They are a family of shared substrates, each with its own vulnerabilities, stewards, parasitic temptations, and modes of collapse. What unites them is not material sameness but structural role: many depend, few fully own, and all can degrade the thing by treating it as someone else's responsibility.
-
-The castles under pressure in modern life can be grouped, roughly, into four kinds.
-
-### 1. Ecological Commons
-
-This is the most obvious castle and the one modern societies still somehow manage to treat as scenery.
-
-Air, water, soil, forests, fisheries, wetlands, pollinators, watershed integrity, climate stability, biodiversity, seasonal regularity --- these are not environmental extras laid around the edges of serious civilization. They are civilization's metabolic substrate. A society can posture as sophisticated all it likes, but it still breathes, drinks, grows food, sheds waste, regulates temperature, and occupies land in a biosphere that is not obliged to absorb infinite insult.
-
-The ecological commons is therefore where the lie of inherited abundance is easiest to expose. We act as if clean air is free because we inherited it. We act as if a wetland does "nothing" because its labor is preventive rather than spectacular. We act as if old-growth forests are idle inventory until flood, fire, heat, species loss, and hydrological chaos send invoices from the layer we decided not to count properly.
-
-This is where your wetland vignette matters so much. It is not a nice accessory to urban life. It is a living common buffer: hydrological, thermal, ecological, civic, psychological. It is one of the many places where a city either confesses that not every meter should be monetized or announces, by paving it, that it has forgotten what a shared lung is worth.
-
-### 2. Knowledge Commons
-
-The burning library is not merely a dramatic opening. It is the chapter in one image.
-
-Knowledge is a commons whenever it is:
-
--   preserved across generations,
-
--   made broadly usable,
-
--   maintained by institutions and norms beyond any single transaction,
-
--   and protected from both decay and enclosure.
-
-Libraries, archives, open standards, educational institutions, public broadcasting norms, citation cultures, scientific repositories, shared methods, and the boring craft of keeping memory retrievable all belong here. The Library of Alexandria was not just a building with scrolls. It was a storage architecture, maintenance regime, patronage system, copying culture, and civilizational decision that memory deserved material protection. Burn the building and you lose objects. Degrade the network and you lose the possibility of such memory becoming shared inheritance at all.
-
-Modern knowledge commons do not usually burn in one theatrical fire. They crumble through slower means: paywalls, underfunded libraries, degraded public discourse, collapsing local journalism, extractive academic publishing, information overload without curation, digital impermanence disguised as universal access, and the replacement of stewardship by search. A society can have more data than any prior civilization and still be poorer in usable common memory if what is preserved, indexed, shared, and trusted begins to erode.
-
-When the knowledge commons weakens, every other castle becomes harder to govern because memory, method, and retrievability were part of their hidden scaffolding all along.
-
-### 3. Civic and Institutional Commons
-
-These are the castles most people use without naming.
-
-Parks, sidewalks, public transit, libraries, schools, health systems, courts, sanitation, public trust, open civic space, street trees, seawalls, safe corridors, boring competent agencies, and the expectation that strangers will not routinely behave as predators --- all belong here.
-
-Your seawall example is especially apt. Some cities understand that coastline is not just real estate but civic breath. Others carve it into private viewlines and call the monetization prudent. The same logic applies to streets converted temporarily into public festivals, parks kept as common rooms rather than development parcels, and public institutions that continue to function as shared life-support rather than as increasingly brittle triage systems. These are not amenities in the ornamental sense. They are the shared rooms of the castle.
-
-The civic commons is also where morality becomes most visibly infrastructural. Chapter 18 argued that the basket is a moral container. Here we see its material translation. Shared restraint becomes sidewalks that remain walkable, schools that still educate, health systems that still absorb shock, and agencies whose competence is so mundane that citizens forget to be grateful until failure turns maintenance cinematic.
-
-Once these commons are underfunded, captured, hollowed out, or treated as expendable overhead, the public does not merely lose convenience. It loses settings in which "we" can still be practiced.
-
-### 4. Digital Commons
-
-The digital commons was once promised as a new public square. In some moments it almost was.
-
-Open protocols, interoperable standards, the early web's sense of shared exploration, open-source communities, searchable knowledge, broad access to tools, and the possibility that strangers might improve one another's thinking without first being sorted into monetizable tribes --- these were real civic hopes.
-
-But digital commons are especially vulnerable to capture because they are so easily enclosed by interface. A protocol can become a platform. A shared network can become a toll road. A public square can become a behavioral casino. Attention can become a private extractive asset while still wearing the rhetoric of connection. What was once a commons of access, method, and shared informational space becomes a maze of gates, feeds, incentives, and ranking systems optimized for metrics other than the health of the common realm.
-
-This is where Chapter 18 and Chapter 19 touch. The digital domain does not merely fracture morality; it also consumes the informational commons on which shared reality depends. A platform can be wildly successful in local optimization while degrading the very substrate --- trust, interpretability, common reference, civic patience --- that makes a society governable.
-
-So the digital commons is not just "the internet." It is the whole question of whether shared informational space remains stewarded, interoperable, and broadly answerable to public life, or whether it has become a set of privately optimized castles pretending to be commons while charging tolls in cognition, privacy, and coherence.
-
-### Many Castles, One Habit
-
-Ecological, knowledge, civic, digital --- four castles, one civilizational habit.
-
-We inherit a functioning shared substrate.\
-We treat it as ambient.\
-We underprice maintenance.\
-We externalize costs.\
-We strip resilience.\
-We call the result efficiency.\
-Then we rediscover dependence in the middle of the emergency.
-
-That is the rhythm this chapter is trying to name.
-
-Because once you see these castles under pressure side by side, the chapter ceases to be about "the environment" or "public goods" in the mild civic-textbook sense. It becomes about the conditions of possibility of collective life itself.
-
-A society that keeps degrading its commons is not merely making bad policy choices.\
-It is liquidating the shared architecture from which future competence would have to be built.
-
-And that is why the next move in the chapter must ask not just *what* castles are under pressure, but *why* we so consistently let them crumble while congratulating ourselves on being practical.
-
-### Why We Let the Castle Crumble
-
-A commons does not usually die by open declaration.
-
-No one stands at the wetland's edge and says, with villainous clarity, *let us suffocate the floodplain, cheapen the air, and invoice the future for the privilege.* No minister rises to announce that libraries, sidewalks, public health, archives, standards, trust, and civic memory are to be treated as expendable background scenery. Civilizations are more respectable than that. They prefer to let the castle crumble while speaking fluently of prudence.
-
-That is why commons failure is so hard to arrest in time. It rarely looks like destruction at the moment it is being chosen. It looks like budgeting. Optimization. Streamlining. Unlocking value. Rationalizing assets. Tightening the belt. Leveraging underused land. Improving efficiency. Letting markets work. In other words: the language of adulthood.
-
-The first reason we let the castle crumble is that **maintenance is boring, diffuse, and politically unrewarding**.
-
-Creation photographs well. Maintenance does not. A ribbon-cutting flatters the ego. Pipe replacement does not. A mayor can pose beside a new tower, a new bridge, a new digital initiative, a new shiny thing that looks like history in the present tense. But nobody gathers with champagne to celebrate three decades of competent drainage, clean air standards, preserved wetlands, well-run public libraries, antibiotic stewardship, interoperable public records, or a health system that quietly prevented catastrophe this quarter by continuing to exist in working order. Maintenance is a strange kind of civic labor: indispensable, expensive, and almost invisible until it fails.
-
-That invisibility is fatal.
-
-Because if the public only notices the commons when it breaks, then the political system learns a dangerous lesson: the substrate can be neglected for years while the visible façade still stands. The dividends continue; the bill arrives later. Roads still carry traffic while the underlayers decay. Institutions still issue forms while legitimacy drains. Reservoirs still reflect the sky while their catchments are being degraded upstream. A knowledge system still feels abundant while archives go underfunded, libraries shrink, and durable memory is traded for searchable noise.
-
-The second reason is that **enclosure flatters ownership and control**.
-
-Stewardship is cooperative, negotiated, bounded, and often annoyingly local. Enclosure is clean. It offers a gate, a ledger, a brand, a rent stream, a manager, a story about accountability. A shared shore becomes premium frontage. A public square becomes monetized platform space. A public good becomes a subscription tier. Knowledge becomes content inventory. A protocol becomes a toll road. Even where enclosure solves a real governance problem, it carries a cultural seduction: what is owned appears governed, and what is governed appears superior to what is merely shared.
-
-But shared does not mean unmanaged, and private does not mean wise. This is one of Ostrom's enduring embarrassments to both naïve social romanticism and crude Hardin fatalism: commons can be governed well, but not by magic. They require boundaries, monitoring, fit between rules and local realities, graduated sanction, credible stewardship, and trust that the participants are not fools for cooperating. When those architectures are absent, enclosure looks like the only adult option. When those architectures are present, enclosure often reveals itself as a raid wearing a management tie.
-
-The third reason is that **efficiency language strips resilience**.
-
-A castle maintained only for average days is not a castle. It is a spreadsheet with walls.
-
-Resilience always looks a little excessive to the mind trained in thin margins. Wetlands seem idle until the flood. Public-health slack seems bloated until the outbreak. Local journalism seems old-fashioned until misinformation becomes governance. Open standards seem unglamorous until proprietary lock-in begins charging civilizational rent. Libraries appear quaint until epistemic breakdown reminds us that memory requires institutions, not vibes.
-
-Yet efficiency culture is nearly always tempted to eat the moat. It strips redundancy, devalues maintenance, trims public buffers, and treats every shared slack variable as unrealized monetization. This works beautifully until the regime changes. Then the same people who praised lean operation rediscover the concept of "resilience" in the middle of the emergency --- by which point the wetland is already paved, the archive already fragmented, the public-health staff already exhausted, the trust already spent.
-
-The fourth reason is that **people enjoy dividends while underfunding the substrate**.
-
-This is one of the oldest moral evasions in complex societies. We love the yield of commons more than their upkeep. We breathe the clean air, walk the park, borrow the memory, trust the bridge, rely on the baseline literacy of strangers, inherit the public health, and assume --- because it is there this morning --- that it is self-maintaining. A civilization can therefore become parasitic on its own inheritance without noticing. It mistakes what was painstakingly built, defended, and maintained for a permanent feature of the cosmos.
-
-That is how inherited abundance becomes a psychological narcotic.
-
-A wetland next door feels natural until one watches a different city fill one in and call the new asphalt progress. A seawall feels inevitable until one sees another coast enclosed meter by meter into private view. A public university feels normal until its meaning is hollowed out by prestige gaming and debt. A knowledge commons feels inexhaustible until memory becomes paywalled, manipulated, or simply lost in its own digital glut. We go on consuming dividends from systems whose capital base is already eroding, and because the dividend still arrives for a while, we narrate the erosion as evidence that the warnings were exaggerated.
-
-The fifth and deepest reason may be this: **we mistake inherited abundance for self-sustaining reality**.
-
-This is the civilizational version of a rich heir believing the interest proves his genius. The world we inherited --- wetlands, coastlines, social trust, immunological commons, public standards, scientific memory, civic space, ecological slack, even the ordinary decency of strangers --- was not self-generated. It was accumulated. Maintained. Defended. Preserved through law, norm, sacrifice, habit, taxes, stewardship, boring competence, and often restraint that someone else paid for before we arrived. To inherit it and treat it as ambient is already a conceptual failure. To inherit it and then govern as though it will continue replenishing itself under extraction is how the castle begins to die elegantly.
-
-This is why commons collapse is so often misdiagnosed. We blame the final shock --- the fire, the flood, the outage, the collapse of trust, the library closure, the sudden institutional dysfunction --- when the real story is years of under-maintenance paired with a culture too infatuated with visible returns to honor hidden load-bearing work.
-
-The castle does not crumble because stone is weak.
-
-It crumbles because a civilization forgets what stone was for.
-
-### Opportunity Signal: Stewardship Architectures
-
-A chapter on commons cannot end by simply asking people to care more.
-
-Care is not irrelevant. It is also not enough.
-
-The opportunity signal here is not sentiment. It is **stewardship architecture**.
-
-If the commons are the shared substrates of collective life, then the problem is not merely that people have become selfish. The problem is that too many systems make stewardship locally irrational, maintenance politically unrewarding, resilience financially embarrassing, and extraction narratively elegant. So the repair cannot be only moral exhortation. It must make common care more legible, more structured, more durable, and less dependent on sporadic heroism.
-
-The first move is to shift from **extraction to stewardship** as the default grammar of shared goods.
-
-That sounds abstract until one says what it means. A stewardship frame asks: what keeps this shared substrate alive, trustworthy, replenishable, accessible, and resilient over time? An extraction frame asks: what can be gained from it now, by whom, under what permissions, at what price, with what liabilities pushed elsewhere? Modern systems are astonishingly fluent in the second question and often childishly vague about the first.
-
-The second move is **better governance of shared goods**.
-
-This is where Ostrom belongs naturally, not as canon for its own sake, but as a useful corrective. Commons are not managed by wishing for altruism. They are governable when there are:
-
--   clear but fitting boundaries,
-
--   local knowledge in the rules,
-
--   monitoring that is credible rather than theatrical,
-
--   graduated sanction rather than either naïve permissiveness or maximal punishment,
-
--   and a structure in which participants do not feel like suckers for cooperating.
-
-That is diagnostic gold for this chapter and design gold for Volume III. It means the castle is neither doomed to tragedy nor saved by vague public spirit. It lives or dies by whether stewardship has been made institutional and credible.
-
-The third move is to recognize **maintenance as civic intelligence**.
-
-A civilization that prizes innovation but scorns upkeep is not advanced. It is adolescent. Maintenance is not the opposite of intelligence. It is intelligence translated into duration. The boring person checking the drainage, updating the archival format, repairing the public path, preserving the open standard, monitoring the water, pruning the civic tree, or defending the intergenerational budget line is doing systems work of the highest order. A wiser society would not hide such work behind the curtain of "operations." It would understand it as one of the main places civilization happens.
-
-The fourth move is to treat **resilience as real value, not waste**.
-
-This requires moral as well as managerial correction. Slack is not always inefficiency. Redundancy is not always bloat. Wetlands are not empty. Libraries are not nostalgia. Backup capacity is not cowardice. Open scientific memory is not quaint overhead. A real opportunity signal in this chapter is the invitation to reprice the hidden work of buffers and public goods --- not into some totalizing market ontology, but into a serious civilizational acknowledgment that what prevents collapse is often precisely what looks underutilized in calm weather.
-
-The fifth move is to make **visible obligations around hidden load-bearing systems**.
-
-One reason commons decay is that too few people can see what they are depending on. The park looks like a scenic background, not a governance accomplishment. The platform looks like frictionless magic, not a stack of protocols, moderators, maintainers, and exploited externalities. The health system looks like a building until one needs the invisible coordination behind its doors. The oceanfront path looks like a leisure amenity rather than a statement about what a city believes should remain shareable. The opportunity here is not only better management; it is better legibility. A civilization should be taught what it is standing on.
-
-That does not mean every chapter of public life becomes a civics sermon. It means the hidden load-bearing systems of common life stop being allowed the indignity of invisibility.
-
-So the opportunity signal of Chapter 19 is not yet a blueprint, but it is a direction:
-
--   commons should be treated as substrates to steward, not free surfaces to graze;
-
--   governance should fit the scale and logic of the shared good, not force every commons through one ideological template;
-
--   maintenance should be honored as civilizational intelligence;
-
--   resilience should be defended against the spreadsheet's contempt;
-
--   and the obligations around hidden shared systems should be made more public, not less.
-
-That is already a major shift.
-
-Because once a civilization sees that it has been spending inherited wealth as though it were self-replenishing income, the first adult act is not panic.
-
-It is stewardship.
-
-### Toward Governance Within
-
-The next interlude turns inward.
-
-If this chapter has treated the commons as the shared substrate of collective life --- wetlands, knowledge systems, civic rooms, digital squares, hidden maintenance, externalized costs --- then the interlude asks what happens when that same logic is carried down into the body itself.
-
-For the body is not merely an object moving through commons. It is one.
-
-A body is a shared dependency of cooperating cells, tissues, signals, nutrients, membranes, and guarded boundaries. It is a living castle: permeable where it must be, defended where it must be, metabolically open and immunologically selective, constantly negotiating between common good and local advantage. When that governance holds, we call it life. When one cellular lineage defects --- hoarding resources, externalizing cost, recruiting blood supply, ignoring the cooperative limits of the whole --- we call it cancer. That is not only a disease metaphor. It is commons failure at cellular scale.
-
-So the interlude's movement is exact.
-
-From wetlands and seawalls\
-to membranes and tissues.\
-From public goods\
-to cooperative physiology.\
-From the castle outside\
-to governance within.
-
-That descent matters because it shows the commons logic is not sentimental politics. It is a recurring systems pattern across scales. The same insult appears whenever many depend on a shared substrate and local actors can gain while exporting cost to the whole.
-
-And once we return from that interlude, the next chapter turns not to what we share, but to what we have built.
-
-For even a healthy basket and a stewarded castle can still be constrained by the shape of the machine itself. A civilization may know what it values and even preserve the commons that support those values, and still remain trapped in inherited forms, bottlenecks, architectures, and tool-shapes not designed for the world now arriving.
-
-That is where **The Still Machine** begins.
-
-This chapter asked what we cannot safely afford to lose.\
-The interlude asks how that same logic lives inside the body.\
-The next chapter asks how our very tools and built forms can trap motion even when purpose and substrate remain.
-
-From the commons\
-to the cell,\
-from the castle\
-to the machine.
-
-That is the movement now.
+[^v2-c19-carroll]: Lewis Carroll, [*Alice's Adventures in Wonderland*](https://www.gutenberg.org/ebooks/11) (1865), chapter VIII, “The Queen's Croquet-Ground.”

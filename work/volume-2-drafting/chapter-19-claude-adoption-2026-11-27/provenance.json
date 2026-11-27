@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-27",
+  "repo_head": "dc4a2fdcedd39c2cba22aef373455d513f4f7060",
+  "inputs": [
+    {
+      "snapshot": "incoming-19-chapter.md",
+      "source": "/Users/samseatt/projects/book_poma/sam/claude/19-chapter.md",
+      "sha256": "90259bb3240124fd08b22f3b4382a248ad8ccbbd3f3c8cdc6f106a6042349da3"
+    },
+    {
+      "snapshot": "incoming-return-note.md",
+      "source": "/Users/samseatt/projects/book_poma/sam/claude/rung-19-chapter-return-note-for-codex.md",
+      "sha256": "795cd5617aa7210c92a93c8031a3215efb5fa54a0080997d3adb2770e0114ce8"
+    },
+    {
+      "snapshot": "prior-canon.md",
+      "source": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/19-chapter.md",
+      "sha256": "ffaa40766208226cf62d0cd8d4888bf3d2ca890ab1ae9dd82341ea74ec5b671f"
+    },
+    {
+      "snapshot": "baseline-claude-chapter-19.md",
+      "source": "/Users/samseatt/projects/book_poma/sam/claude/chapter-19.md",
+      "sha256": "44e7523c3a78644db75f776d74a2ef5fa4dc4d963b57d16034ca3fd36e64f864"
+    },
+    {
+      "snapshot": "drafting-brief.md",
+      "source": "/Users/samseatt/projects/book-poma/work/handoffs/2026-11-27-chapter-19-drafting-brief-for-claude.md",
+      "sha256": "5153034047529f020233b05d24d1910ba2bfe8b7ed484ddbf13d947fd2791065"
+    },
+    {
+      "snapshot": "prior-ceremonial-spine.md",
+      "source": "/Users/samseatt/projects/book-poma/work/ceremony/The Ceremonial Spine of The Path of Many Arrows.md",
+      "sha256": "901ddaa7d6bc046cea26d9e69d5db4e0860acce5106d5776bdafebfdd65dd788"
+    },
+    {
+      "snapshot": "prior-ladder.md",
+      "source": "/Users/samseatt/projects/book-poma/work/appendix-candidates/the-ladder-of-becoming-a-to-z.md",
+      "sha256": "5dca1477f2bb212dec1a226ee7afb51fd7aa72ccf148111afaf6b886b3c9b78f"
+    },
+    {
+      "snapshot": "prior-carry-forward.md",
+      "source": "/Users/samseatt/projects/book-poma/work/handoffs/2026-11-26-volume-ii-post-march-carry-forward.md",
+      "sha256": "0c2a169a04844e0350e4c891f47f3d9c2d53dae71d7d0949ede194a3b79bff71"
+    }
+  ]
+}

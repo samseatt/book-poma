@@ -6,7 +6,9 @@ This incorporates Sam's decisions relayed in the 11:57 addendum and post-March l
 
 ## Placement
 
-Volume II's numbered chapters/interludes retain the silent March 11, 2026 vantage. Earlier events and mechanisms still operating later may remain there. **Coda II** may look back over March 11–September 11 as the summer dashboard of diagnosis, including Sam's father's death. **Interlude Θ** may carry September 11 through the end of writing, approximately the end of 2026: what is starting to happen around Gate Zero, including its immediate aftermath. Launch remains September 11, 2026; Gate 1 remains the March 11, 2029 progress gate.
+**Updated 27 November 2026:** the March-only vantage is superseded. Volume II reflects between March 11 and September 11, 2026, and numbered chapters/interludes may use developments through September 11. Coda II wraps the diagnosis on September 11 and can still gather the summer dashboard, including Sam's father's death. Interlude Θ opens at Gate Zero on September 11 and may carry nearby aftermath through the end of writing, as already authorized. Gate 1 remains the March 11, 2029 progress gate. See [the current frame/Judicial/actuation handoff](2026-11-27-volume-ii-frame-judicial-and-actuation.md).
+
+Chapter 19 includes the July 20, 2026 final approval in *Bartz* and UK Biobank's April/June 2026 access incident; these no longer need relocation solely because they occurred after March. Other queued events below still need identification and sources.
 
 | Item | Destination / next action |
 |---|---|
