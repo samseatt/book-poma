@@ -1,0 +1,13 @@
+# Proposed Interlude 18 Bob — pending Claude/author pass
+
+**Location:** “Bob, Through the Looking-Glass: Agreement Isn't Truth,” working draft of 26 November 2026. Not yet adopted into canon.
+
+**Wager:** shared systems can maintain cooperation across incompatible explanatory models and correct consequential errors more effectively when specific unresolved alternatives remain active dependencies of commitments, rather than being discarded or merely archived. A successful challenge should be able to locate decisions and exposures depending on the challenged premise. The broader question asks whether durable shared worlds stabilize some relations while leaving others available to correction or further inquiry.
+
+**Established footholds:** distributed agreement; event and decision provenance; truth-maintenance and defeasible-reasoning systems; dependency tracking; compensation and dispute procedures; independent measurement and replication. These ingredients, and the phrase “agreement isn't truth,” are not claimed as discoveries. The quantum-Darwinism analogy is not a consensus algorithm or a proof of social objectivity.
+
+**Why speculative:** the proposed combined benefits are not demonstrated. Additional records may cost more than they save, preserve correlated mistakes, facilitate surveillance or create opportunities for obstruction. An institution may record dissent and deny it any power. Irreversible physical consequences cannot simply be rolled back. No universal measure links physical redundancy to institution-level corrigibility, and a general novelty claim would require a wider literature review.
+
+**Possible test:** matched tasks/teams or agent networks, with the same information and resources: accepted conclusions only; ordinary objection archives; and machine-actionable unresolved alternatives linked to dependent decisions. Introduce controlled changes to hidden conditions. Measure time to discover an error, reach affected decisions, contain downstream harm and preserve useful cooperation. Include workload, cost, nuisance challenges, source correlation, misuse of private records and minority capture. Compare to simple additional checking and a well-run passive archive. If gains disappear under resource matching, or active dissent mainly creates vetoes and paperwork, the stronger proposal loses.
+
+**Scene:** the Lion and Unicorn's plum cake, Looking-Glass VII. The meaning is allocation before settled division, not “a blockchain validates truth.” The White King's memorandum remains available to I20. The actual opening quote and scene facts were checked against the Gutenberg-indexed primary text; direct page retrieval was intermittent.

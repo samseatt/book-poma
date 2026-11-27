@@ -1,0 +1,20 @@
+{
+  "vignette_byte_identical": true,
+  "closing_dialogue_byte_identical": true,
+  "all_incoming_comments_retained": true,
+  "footnotes": 30,
+  "resolved_images": 5,
+  "svg_xml_valid": 3,
+  "printed_code_cases_passed": 11,
+  "journal_rows_balanced": 3,
+  "amm_output_Y": "909.090909090909090909090909",
+  "quorum_intersections_checked": true,
+  "prisoners_dilemma_dominance_checked": true,
+  "figure_numbers": [
+    "18.2",
+    "18.3",
+    "18.4"
+  ],
+  "draft_sha256": "15d6bcafdacafc2e4bc7ee3eb9db6c2e8851af98117cbe9e458397a673ea8d2a",
+  "body_word_count_approx": 7631
+}

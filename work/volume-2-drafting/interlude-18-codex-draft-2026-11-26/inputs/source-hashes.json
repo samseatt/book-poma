@@ -1,0 +1,14 @@
+{
+  "claude-interlude-18.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/interlude-18.md",
+    "sha256": "32e0c7b9d58070f0aa2b03b397f967bb7376d14764fc99281b562772fb81d9cc"
+  },
+  "canon-before-18-interlude.md": {
+    "source": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/18-interlude.md",
+    "sha256": "acb9fa75b41c557db066da7178ae79f10a32de7d7ca19f2266696bad0b7961b6"
+  },
+  "alice-bob-allocations.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-allocations.md",
+    "sha256": "befcbece1a9d6d41686c8f029c6d0d4c0234c9249c256c666cea55fcc8c1a2df"
+  }
+}
