@@ -1,0 +1,11 @@
+{
+  "type": "illustrative Braess network; arithmetic only",
+  "commuters": 4000,
+  "before_each_route": 2000.0,
+  "before_minutes": 65.0,
+  "after_cross_route_minutes": 80.0,
+  "one_commuter_deviating_minutes": 84.99000000000001,
+  "rounding_note": "Continuum presentation describes the alternative route as about 85 minutes; finite-car calculation is 84.99.",
+  "source": "https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book-ch08.pdf",
+  "figure_status": "planned, not drawn"
+}

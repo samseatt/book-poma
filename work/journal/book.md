@@ -630,3 +630,10 @@ The [active carry-forward queue](../handoffs/2026-11-26-volume-ii-post-march-car
 I17 is predominantly cybersecurity and privacy. Science/society supplies a short ceremonial preparation; the technological machinery, its failures and hostile automation carry the interlude. A short forward-looking turn may indicate what protection needs to preserve, without a chapter-style Opportunity Signal or another standalone design section. V3 develops future builds. Other V2 interludes keep their different disciplinary proportions.
 
 The [Claude brief](../handoffs/2026-11-26-interlude-17-cybersecurity-drafting-brief-for-claude.md) corrects the scope hierarchy left implicit in the earlier allocation. It preserves the personal vignette and restores the useful older operational cloud/security walkthrough while keeping the newer fleet and recovery additions. Current Bob/scene allocations remain authoritative. No manuscript has been merged in this pass; no external message has been sent. See V2-027.
+
+
+## B-074 — Chapter plans before prose; Codex-first interludes
+
+**27 November 2026 — standing author workflow clarification.** For subsequent chapters, Codex assesses the supplied baseline, identifies substantive additions/refactoring, protects personal material, specifies Alice's intended development and plans figures before Claude drafts. Codex then reviews the return, draws/validates and merges. For interludes, Codex drafts first and Claude supplies the prose pass, as with I18. This advances B-073's demand for clear content architecture; it does not impose one template or disciplinary proportion on every interlude. An explicitly requested merge/review still follows its own scope.
+
+Chapter 19 begins this chapter workflow. Sam expressly confirms that its Halloween addition is his own; protect it as author material. The [Chapter 19 brief](../handoffs/2026-11-27-chapter-19-drafting-brief-for-claude.md) is prepared for Sam to pass to Claude. It is not a canonical rewrite. See V2-034.

@@ -1,0 +1,27 @@
+{
+  "task": "Chapter 19 drafting handoff only",
+  "date": "2026-11-27",
+  "repo_head": "ddc95ff24d747445dcbd3c2c8189920dd4395a4a",
+  "inputs": [
+    {
+      "snapshot": "incoming-chapter-19.md",
+      "source": "/Users/samseatt/projects/book_poma/sam/claude/chapter-19.md",
+      "sha256": "44e7523c3a78644db75f776d74a2ef5fa4dc4d963b57d16034ca3fd36e64f864",
+      "bytes": 42191
+    },
+    {
+      "snapshot": "prior-canon-19-chapter.md",
+      "source": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/19-chapter.md",
+      "sha256": "ffaa40766208226cf62d0cd8d4888bf3d2ca890ab1ae9dd82341ea74ec5b671f",
+      "bytes": 54269
+    },
+    {
+      "snapshot": "incoming-alice-bob-allocations.md",
+      "source": "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-allocations.md",
+      "sha256": "befcbece1a9d6d41686c8f029c6d0d4c0234c9249c256c666cea55fcc8c1a2df",
+      "bytes": 11022
+    }
+  ],
+  "canon_changed": false,
+  "figures_drawn": false
+}
