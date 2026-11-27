@@ -1,0 +1,35 @@
+{
+  "opening_unchanged": true,
+  "last_weeks_unchanged": true,
+  "personal_cdh1_unchanged": true,
+  "closing_dialogue_unchanged": true,
+  "bob_wager_unchanged": true,
+  "prior_comments_preserved": true,
+  "headings_unchanged": true,
+  "note_count": 58,
+  "missing_notes": [],
+  "unused_notes": [],
+  "definitions_in_order": true,
+  "duplicate_definitions": [],
+  "prose_word_counts": {
+    "before": 9441,
+    "incoming": 10025,
+    "adopted": 9962
+  },
+  "figure_numbers": [
+    "19.3",
+    "19.4",
+    "19.5",
+    "19.6",
+    "19.7"
+  ],
+  "sampling_unchanged": {
+    "p1000": 0.6323045752290363,
+    "n95": 2995
+  },
+  "pandoc": {
+    "Note": 58,
+    "Image": 7,
+    "Math": 3
+  }
+}

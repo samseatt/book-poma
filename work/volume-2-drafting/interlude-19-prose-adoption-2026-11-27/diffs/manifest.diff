@@ -1,0 +1,11 @@
+--- manifest/before
++++ manifest/after
+@@ -2163,7 +2163,7 @@
+       "active_source": {
+         "format": "markdown",
+         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/19-interlude.md",
+-        "sha256": "c42278b3f23173853db2c6bf782eecc7fed870491cb95b93135b4071fe01e037"
++        "sha256": "3494754df0dfa68dfdc5e52dd9e346491496d04b7a6190d7abe2c3cadacbf0a8"
+       },
+       "provenance_source": "/Users/samseatt/projects/book_poma/6 19i - Governance Within — Medicine, Mutation, and Mortality.docx",
+       "source_sha256_at_inventory": "5a708ebefeb684f67f20f2237eaa54b15c3f74702429bccb8cf6d63b4e57a059",

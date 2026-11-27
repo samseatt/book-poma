@@ -1,0 +1,15 @@
+{
+  "repo_head": "536377818196202541847fdd151bd0fe7ec88a7f",
+  "prior-canon.md": {
+    "source": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/19-interlude.md",
+    "sha256": "c42278b3f23173853db2c6bf782eecc7fed870491cb95b93135b4071fe01e037"
+  },
+  "claude-revised.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-19-revised/19-interlude.md",
+    "sha256": "fd83c36dbde21a79f9e4bfc5b9d3a5115378720a455186c42a41e6fb815dacd3"
+  },
+  "claude-notes.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-19-revised/interlude-19-prose-pass-notes.md",
+    "sha256": "7dfeed6afdd53015869d32d9bb2ae95812fff5bc7429b01148acf03ee22e7c1a"
+  }
+}
