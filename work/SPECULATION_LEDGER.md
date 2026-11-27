@@ -816,7 +816,7 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 
 **Location:** Chapter 18, Alice and the Cheshire Cat, adopted 26 November 2026.
 
-**Wager:** an enclosing objective should be judged partly by where its arrangements carry people who cannot supply their own map or coordination. Moving fit from posted instructions into connections and handoffs may especially reduce harm and navigational burden for those with the least ability to reconcile the host's objectives with their own. It must preserve legitimate differences of destination and the ability to refuse or leave. “The measure” is a provocative criterion, not a complete scalar metric of legitimacy.
+**Wager:** an enclosing system will serve people least able to navigate it better when its arrangements carry the work of reconciling its objectives with theirs, compared with leaving that work to the person and supplying instructions. The predicted advantage is reduced harm and navigational burden under comparable resources and exposure, while preserving legitimate differences of destination and the ability to refuse or leave. The map image introduces this comparative claim; the existing test below supplies its possible defeat. Updated after the 26 November Claude review to distinguish the empirical wager from the normative recommendation.
 
 **Established footholds:** affordances, safer defaults, institutional incentives, multi-objective design, human factors, continuity of responsibility and relational trust. The town's edges/nodes are a proposed way of seeing arrangements, not a discovery that streets automatically self-organize good outcomes. Neither the wall story nor Todd's abuse proves a general theorem. The court record includes a peer who did try to help.
 

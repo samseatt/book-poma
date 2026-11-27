@@ -1,0 +1,157 @@
+[
+  {
+    "before": "Kerr's folly is easiest to admire in a bank.",
+    "after": "The folly is easiest to admire in a bank.",
+    "reason": "C18-6: remove dangling prose attribution; Kerr remains fully cited in the preceding footnote."
+  },
+  {
+    "before": "Once that belief weakens, contribution falls, which confirms the belief,",
+    "after": "As that belief spreads, contribution falls, which confirms the belief,",
+    "reason": "C18-7: restore the reinforcing loop after the premise changed to suspicion of free riding."
+  },
+  {
+    "before": "until California changed that test to count how much people have to drive.",
+    "after": "until the state changed that test to count how much people have to drive.",
+    "reason": "C18-2: remove repeated place name without losing the CEQA setting."
+  },
+  {
+    "before": "California could call a safer street environmental harm because it inconvenienced the cars.",
+    "after": "A safer street could count as environmental harm because it inconvenienced the cars.",
+    "reason": "C18-2: retain the charge and remove the third California."
+  },
+  {
+    "before": "It can make the substitute remarkably efficient.",
+    "after": "It can make the pursuit of a bad objective remarkably efficient.",
+    "reason": "C18-8: make the object of intelligence's efficiency explicit."
+  },
+  {
+    "before": "*The conjecture, in one line: the measure of an objective that holds other objectives is where it delivers the walker who doesn't much care where.*",
+    "after": "*The conjecture, in one line: a world that carries more of the map will serve those who cannot carry their own better than one that merely posts directions.*",
+    "reason": "C18-9: match the broadened navigational-capacity wager while retaining the map image."
+  },
+  {
+    "before": "An enclosing system should carry more of the work of reconciling its objectives with those of the people inside it, instead of sending each person home with instructions.",
+    "after": "An enclosing system will serve people least able to navigate it better when it carries the work of reconciling its objectives with theirs, rather than sending each person home with instructions.",
+    "reason": "C18-10: state a comparative prediction, subject to the existing resource-matched test and failure conditions."
+  },
+  {
+    "before": " The purpose-as-behavior rule is a diagnostic lens, not proof that every outcome was intended.",
+    "after": "",
+    "reason": "Already clear in the main text; unnecessary repeated defense in Meadows note."
+  },
+  {
+    "before": " The examples concern vague, implicit, conflicting and shifting goals, not proof that every failure begins there.",
+    "after": "",
+    "reason": "Remove redundant all-cases disclaimer from the Dörner note."
+  },
+  {
+    "before": " Figure 18.1 is an illustrative constructed example, not measured road-safety data.",
+    "after": "",
+    "reason": "Illustrative status is already explicit in the figure and caption."
+  },
+  {
+    "before": " The criticism here concerns using vehicle service as the dominant objective, not a claim that every traffic engineer uses only delay.",
+    "after": "",
+    "reason": "Main text and note already identify facility-dependent metrics."
+  },
+  {
+    "before": "This did not abolish LOS for all planning or every transportation project.",
+    "after": "LOS remains in other planning uses.",
+    "reason": "Keep the relevant scope limit in a direct form."
+  },
+  {
+    "before": "The conflict between the paving and the signs is the author's reading of the arrangement, not a finding about Herzberg's intentions or proof that LOS dictated this road.",
+    "after": "The conflict between the paving and the signs is the author's analysis of the arrangement.",
+    "reason": "C18-12: analysis terminology; retain the preceding NTSB limit on knowledge of her route."
+  },
+  {
+    "before": "The authors discuss incomplete contracts and the information conveyed by a fine; the behavior alone does not uniquely establish each parent's motive.",
+    "after": "The authors discuss incomplete contracts and the information conveyed by a fine.",
+    "reason": "Keep the positive account of alternative mechanisms without a repeated motive disclaimer."
+  },
+  {
+    "before": " This is a philosophical argument about market norms, not an empirical law that every payment crowds out care.",
+    "after": "",
+    "reason": "Sandel is already presented as philosophical argument."
+  },
+  {
+    "before": " Boeing is used here to examine the enforcement of constraints, not to attribute its decisions causally to reading Friedman.",
+    "after": "",
+    "reason": "Remove unnecessary causal disavowal; the main argument concerns enforcement."
+  },
+  {
+    "before": "[^v2-c18-body]: Interlude Δ's Body case gives Sam's reported clinical detail: potassium and likely sodium falling, metabolic alkalosis, and glucose above 41 millimoles per liter on arrival. The diary and the board appear in Chapter 15. These are the author's observations and recollections; no new records-based reconstruction or causal estimate of the effect of waiting is claimed here. The gap between institutional tasks and responsibility across them is the chapter's systems reading.",
+    "after": "[^v2-c18-body]: Interlude Δ's Body case gives the clinical detail: potassium and likely sodium falling, metabolic alkalosis, and glucose above 41 millimoles per liter on arrival. The diary and the hospital board appear in Chapter 15.",
+    "reason": "Reader-facing note cleanup: body"
+  },
+  {
+    "before": "Free riding depends on the distribution of benefits, monitoring, selective incentives and group organization; large groups do not inevitably fail.",
+    "after": "Free riding depends on the distribution of benefits, monitoring, selective incentives and group organization.",
+    "reason": "Keep mechanism conditions, omit the redundant universal-failure disclaimer."
+  },
+  {
+    "before": "The objective-function language is this chapter's analogy, not Haidt's claim that moral judgment literally maximizes a measured weighted sum.",
+    "after": "This chapter uses the foundations as an analogy for differing objective weights.",
+    "reason": "Keep theory versus analogy attribution without the defensive formulation."
+  },
+  {
+    "before": " The account is historically and geographically bounded, not evidence that all communities or forms of association declined together.",
+    "after": "",
+    "reason": "Putnam's US and period bounds are already specified."
+  },
+  {
+    "before": "Affective polarization concerns feelings toward opposing partisans; it is distinct from ideological distance or proof of wholly separate factual worlds.",
+    "after": "Affective polarization concerns feelings toward opposing partisans, distinct from ideological distance.",
+    "reason": "Keep the important measurement distinction."
+  },
+  {
+    "before": " It is not the complete DICE-2023 discounting model.",
+    "after": "",
+    "reason": "The rule's assumptions and DICE's additional risk terms remain in their notes."
+  },
+  {
+    "before": " Neither author uses these illustrative fixed rates as an unchanging description of every future period.",
+    "after": "",
+    "reason": "Fixed-rate illustration is already identified; versions and baseline decline remain."
+  },
+  {
+    "before": "in **2019 U.S. dollars per tonne of CO₂**, not per tonne of elemental carbon.",
+    "after": "in 2019 U.S. dollars per tonne of CO₂.",
+    "reason": "C18-15: remove stray bold and the history of the repaired unit error."
+  },
+  {
+    "before": " This dated comparison belongs to Volume II's pre-March-2026 view.",
+    "after": "",
+    "reason": "C18-14: remove production commentary from reader-facing note; retain dates."
+  },
+  {
+    "before": "[^v2-c18-todd]: [*R. v. Coban*, 2022 BCSC 1810](https://www.bccourts.ca/jdb-txt/sc/22/18/2022BCSC1810.htm), sentencing reasons, §§1, 47–48: Amanda Todd's video was posted 7 September 2012; she died on 10 October. Coban was convicted of five offenses arising from his exploitation and harassment of her. The chapter does not assign a single cause to her death. If you or someone you know is struggling or thinking about suicide, support is available in Canada: call [988](tel:988?oai_link_source=model_response_hotline), text [988](sms:988?oai_link_source=model_response_hotline), or visit [988.ca](https://988.ca/?oai_link_source=model_response_hotline). Elsewhere, contact a local crisis service.",
+    "after": "[^v2-c18-todd]: [*R. v. Coban*, 2022 BCSC 1810](https://www.bccourts.ca/jdb-txt/sc/22/18/2022BCSC1810.htm), sentencing reasons, §§1, 47–48: Amanda Todd's video was posted 7 September 2012; she died on 10 October. Coban was convicted of five offenses arising from his exploitation and harassment of her. If you or someone you know is struggling or thinking about suicide, call or text 988 in Canada. Young people can also turn to Kids Help Phone. Elsewhere, contact a local crisis service.",
+    "reason": "C18-13: print-appropriate prose after the local helpline check; restore the named youth service without publishing unverified additional contact details."
+  },
+  {
+    "before": " None of these studies alone establishes how an online report becomes effective protection.",
+    "after": "",
+    "reason": "Main text poses this as a question, not a demonstrated outcome."
+  },
+  {
+    "before": "and **then** changed its profile image.",
+    "after": "and then changed its profile image.",
+    "reason": "C18-15: remove stray note emphasis; sequence stays explicit."
+  },
+  {
+    "before": " The connection machinery is the author's interpretation; it does not make every peer passive or every accepted request a cause of harm.",
+    "after": "",
+    "reason": "The chapter now explicitly records peer intervention; remove redundant denial."
+  },
+  {
+    "before": "This dispute concerns broad causal and population-level claims; it does not put the documented abuse of an individual in doubt.",
+    "after": "The dispute concerns population-level causal claims.",
+    "reason": "Keep the distinction without unnecessary defensive commentary."
+  },
+  {
+    "before": "The Cat as an enclosing system is the author's reading.",
+    "after": "The Cat as an enclosing system is the author's analysis.",
+    "reason": "C18-12: use analysis for the author's argument."
+  }
+]

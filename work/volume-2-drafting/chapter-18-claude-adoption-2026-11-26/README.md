@@ -2,6 +2,8 @@
 
 26 November 2026. Sam authorized a single-pass review and merge of the three incoming files, with authority to improve the draft rather than treat it as final. This packet records that review, the preserved alternatives and the figure.
 
+**Same-day follow-up:** [Claude review corrections](follow-up/README.md) supersede the original adopted snapshot where noted. Canon includes that follow-up; the original comparisons remain preserved.
+
 ## Result
 
 Canonical chapter: `manuscripts/volume-2/18-chapter.md`. New grayscale figure: `manuscripts/volume-2/assets/18-chapter/weights-and-frontier.svg`. Its numbering is 18.1; Interlude 18's figures should begin at 18.2.
