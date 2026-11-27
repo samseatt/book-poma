@@ -1,0 +1,13 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/18-chapter.md",
+  "sha256": "737e6a2dd5414c4b83493b2d5ec02408c208a090660aa631b146e5f1f86f507b",
+  "defined_notes": 27,
+  "note_references": 28,
+  "parsed_notes": 28,
+  "html_note_backlinks": 28,
+  "display_equations": 2,
+  "bookwide_note_collisions": [],
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

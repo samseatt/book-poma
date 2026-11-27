@@ -1,0 +1,37 @@
+{
+  "normalization": "both illustrative objectives 0..1; maximize",
+  "frontier": "1 - 0.3x - 0.7x^2 - 0.05 sin^2(pi(x-0.35)/0.3) inside [0.35,0.65]; dent otherwise 0",
+  "samples": 10001,
+  "strictly_decreasing": true,
+  "unsupported_interval_numerical": [
+    0.3673,
+    0.6327
+  ],
+  "weights": [
+    {
+      "weights": [
+        0.58,
+        1
+      ],
+      "maximizer": [
+        0.2,
+        0.9119999999999999
+      ],
+      "score": 1.028
+    },
+    {
+      "weights": [
+        1.42,
+        1
+      ],
+      "maximizer": [
+        0.8,
+        0.31200000000000006
+      ],
+      "score": 1.448
+    }
+  ],
+  "discount_PV_1_4": 249002954.55648205,
+  "discount_PV_4_5": 12256626.59551716,
+  "discount_ratio": 20.31578204785601
+}

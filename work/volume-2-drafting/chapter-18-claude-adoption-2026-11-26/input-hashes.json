@@ -1,0 +1,25 @@
+{
+  "base_commit": "d3af63e4d742ba344eba97f654188c534061379a",
+  "files": [
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/18-chapter.md",
+      "sha256": "9caa404865a77082abb77f3746f005066bc59a0aae59a011202393ff0a72a757",
+      "snapshot": "inputs/18-chapter.md"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/rung-18-chapter-notes-for-codex.md",
+      "sha256": "d4d9e2c53d5c847519e8c62e2694a89e1f47d0f0c7e5ecb6568310e110a3649b",
+      "snapshot": "inputs/rung-18-chapter-notes-for-codex.md"
+    },
+    {
+      "path": "/Users/samseatt/projects/book_poma/sam/claude/line-revision-log.md",
+      "sha256": "2036f9d4c77031bfea4ca929200657fa97c5dbb2fffffd89cb5513eba36f504b",
+      "snapshot": "inputs/line-revision-log.md"
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/18-chapter.md",
+      "sha256": "0272c3f80ca735162d4d8a32a3fe94cf656cfe779433025aca69c7f1b41dc60d",
+      "snapshot": "inputs/prior-canon-18-chapter.md"
+    }
+  ]
+}
