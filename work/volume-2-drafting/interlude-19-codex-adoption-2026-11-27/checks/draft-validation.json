@@ -1,0 +1,73 @@
+{
+  "notes": 57,
+  "references": 57,
+  "missing_notes": [],
+  "unused_notes": [],
+  "duplicate_notes": [],
+  "first_use_order": true,
+  "incoming_comments": 8,
+  "all_incoming_comments_retained": true,
+  "opening_byte_identical_to_incoming": true,
+  "closing_line_retained": true,
+  "recovered_regret": true,
+  "body_words": 9674,
+  "incoming_body_words": 9334,
+  "bob_words": 1749,
+  "figure_numbers": [
+    "19.3",
+    "19.4",
+    "19.5",
+    "19.6",
+    "19.7"
+  ],
+  "figures": [
+    {
+      "file": "cell-cycle.svg",
+      "sha256": "6af93ed44f5b67855a0ae0a9a9f8e3e6d295b76c480a154e26d400b66c867e65",
+      "xml_valid": true,
+      "viewBox": "0 0 1000 1035",
+      "rendered_png_present": true
+    },
+    {
+      "file": "cell-signals.svg",
+      "sha256": "85e72a368b8a68618dbd2353e0dbdd7ef5a9b073b9e3ace7953b1f74e49e69b3",
+      "xml_valid": true,
+      "viewBox": "0 0 1000 1050",
+      "rendered_png_present": true
+    },
+    {
+      "file": "costly-concealment.svg",
+      "sha256": "8dae9dd039fa202bf14ab0578fac0ed955f214b2799bf6dd32ea3ff44d291528",
+      "xml_valid": true,
+      "viewBox": "0 0 1000 1060",
+      "rendered_png_present": true
+    },
+    {
+      "file": "oncology-loop.svg",
+      "sha256": "93c56be4754183de0e9a0d4db8973a31320ef585b62222d7d0787d742b764113",
+      "xml_valid": true,
+      "viewBox": "0 0 1000 1070",
+      "rendered_png_present": true
+    },
+    {
+      "file": "sampling-floor.svg",
+      "sha256": "f43b89e08faa55cefdaa2054f5aeb95e5ea9b60b6ba13758c63538c11c1e5b7c",
+      "xml_valid": true,
+      "viewBox": "0 0 1000 790",
+      "rendered_png_present": true
+    }
+  ],
+  "pandoc_node_counts": {
+    "Note": 57,
+    "Image": 7,
+    "Math": 3,
+    "RawBlock": 17
+  },
+  "pandoc_warnings": "",
+  "sampling": {
+    "q": 0.001,
+    "p_at_1000": 0.6323045752290363,
+    "n_for_at_least_95pct": 2995,
+    "p_at_2995": 0.9500382966026437
+  }
+}

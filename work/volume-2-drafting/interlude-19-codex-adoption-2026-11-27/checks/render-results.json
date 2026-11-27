@@ -1,0 +1,32 @@
+[
+  {
+    "figure": "cell-cycle.svg",
+    "exit": 0,
+    "png_exists": true,
+    "stderr": "ficate:\nERROR: Failed parsing extensions\n\n[13522:49741576:1127/155235.384141:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13522:49741576:1127/155235.385209:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13522:49741576:1127/155235.385456:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13522:49741576:1127/155235.403279:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\nTrying to load the allocator multiple times. This is *not* supported.\n106976 bytes written to file /Users/samseatt/Documents/Codex/2026-09-27/i-x20/interlude-19-2026-11-27/checks/cell-cycle.png\n"
+  },
+  {
+    "figure": "costly-concealment.svg",
+    "exit": 0,
+    "png_exists": true,
+    "stderr": "ERROR: Failed parsing extensions\n\n[13557:49741861:1127/155236.874874:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13557:49741861:1127/155236.877550:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13557:49741861:1127/155236.877874:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13557:49741861:1127/155236.878210:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\nTrying to load the allocator multiple times. This is *not* supported.\n133178 bytes written to file /Users/samseatt/Documents/Codex/2026-09-27/i-x20/interlude-19-2026-11-27/checks/costly-concealment.png\n"
+  },
+  {
+    "figure": "cell-signals.svg",
+    "exit": 0,
+    "png_exists": true,
+    "stderr": "icate:\nERROR: Failed parsing extensions\n\n[13575:49742125:1127/155238.315271:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13575:49742125:1127/155238.316254:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13575:49742125:1127/155238.316517:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13575:49742125:1127/155238.316726:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\nTrying to load the allocator multiple times. This is *not* supported.\n96242 bytes written to file /Users/samseatt/Documents/Codex/2026-09-27/i-x20/interlude-19-2026-11-27/checks/cell-signals.png\n"
+  },
+  {
+    "figure": "sampling-floor.svg",
+    "exit": 0,
+    "png_exists": true,
+    "stderr": "ate:\nERROR: Failed parsing extensions\n\n[13604:49742410:1127/155239.733088:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13604:49742410:1127/155239.734098:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13604:49742410:1127/155239.734357:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13604:49742410:1127/155239.751476:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\nTrying to load the allocator multiple times. This is *not* supported.\n73161 bytes written to file /Users/samseatt/Documents/Codex/2026-09-27/i-x20/interlude-19-2026-11-27/checks/sampling-floor.png\n"
+  },
+  {
+    "figure": "oncology-loop.svg",
+    "exit": 0,
+    "png_exists": true,
+    "stderr": "ate:\nERROR: Failed parsing extensions\n\n[13634:49742723:1127/155241.334104:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13634:49742723:1127/155241.335283:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13634:49742723:1127/155241.335582:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[13634:49742723:1127/155241.335864:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\nTrying to load the allocator multiple times. This is *not* supported.\n135461 bytes written to file /Users/samseatt/Documents/Codex/2026-09-27/i-x20/interlude-19-2026-11-27/checks/oncology-loop.png\n"
+  }
+]

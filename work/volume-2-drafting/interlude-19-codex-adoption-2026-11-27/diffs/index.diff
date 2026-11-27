@@ -1,0 +1,11 @@
+--- before/index.diff
++++ after/index.diff
+@@ -191,7 +191,7 @@
+ 
+ **Interlude 19. Governance Within --- Cells, Cancer and the Commons of the Body**
+ 
+-GOVERNANCE. The mother's cancer opens the body's cellular commons: signaling, growth, identity, repair, immune surveillance and their breakdown. Diagnostic and therapeutic mechanisms lead to a proposal for care that observes and responds fast enough to keep pace with the disease.
++GOVERNANCE. The mother's cancer opens the body's cellular commons: signaling, growth, identity, repair, immune surveillance and their breakdown. Diagnostic and therapeutic mechanisms lead into computational oncology, then a wager: can intervention make cancer reveal itself, and make concealment cost it something it needs?
+ 
+ ## Chapter 20. The Still Machine --- The Stasis of Our Tools
+ 

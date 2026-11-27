@@ -1,0 +1,19 @@
+{
+  "fable-interlude-19.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-19.md",
+    "sha256": "70c830817a490af8e6fb3525b0b151fdc5157219811bc65d24201f7bb72fc814"
+  },
+  "fable-interlude-19-superseded.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-19-superseded.md",
+    "sha256": "b05037ce8c1f14c6010615a46198a12b3b615ac514d09f9efe5f4db049f7fb0f"
+  },
+  "claude-interlude-19.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/interlude-19.md",
+    "sha256": "141f16590badff2f86484f8d10cfdd3805072bfdbfb1fc615051e0761b17b9a4"
+  },
+  "prior-canon.md": {
+    "source": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/19-interlude.md",
+    "sha256": "a35e5d7ac9fb6705ed2c4ea40a2e325b6a471d534ec5903cd0ff043040b66d2d"
+  },
+  "repo_head": "6fe0dc52a200922cf1b6d637ae65651b7851af82"
+}
