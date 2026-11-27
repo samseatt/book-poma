@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="670" viewBox="0 0 1120 670" role="img" aria-labelledby="title desc">
+<title id="title">Three copies can commit; two cannot</title><desc id="desc">A five-member Raft cluster split into a three-member majority and two-member minority. Leader and two followers durably store entry 27 from current term 4. The majority can commit under the protocol; the minority cannot form a competing quorum. Crash faults only, not Byzantine safety.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#222"/></marker><marker id="back" markerWidth="9" markerHeight="9" refX="0" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8,0 L0,4 L8,8 Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#181818} .small{font-size:22px} .normal{font-size:25px} .head{font-size:29px;font-weight:700} .title{font-size:34px;font-weight:700}</style>
+<rect width="1120" height="670" fill="white"/>
+<text x="45" y="52" class="title" text-anchor="start"><tspan x="45" dy="0">Three copies can commit; two cannot</tspan></text>
+<rect x="40" y="95" width="625" height="465" rx="8" fill="#fafafa" stroke="#444" stroke-width="2"/>
+<rect x="695" y="95" width="385" height="465" rx="8" fill="#fafafa" stroke="#444" stroke-width="2"/>
+<text x="352" y="139" class="head" text-anchor="middle"><tspan x="352" dy="0">MAJORITY: 3 OF 5</tspan></text>
+<text x="887" y="139" class="head" text-anchor="middle"><tspan x="887" dy="0">MINORITY: 2 OF 5</tspan></text>
+<path d="M680 105 V553" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="8 7"/>
+<rect x="222" y="188" width="260" height="112" rx="8" fill="#ddd" stroke="#444" stroke-width="2"/>
+<text x="352" y="226" class="head" text-anchor="middle"><tspan x="352" dy="0">Leader • term 4</tspan></text>
+<text x="352" y="273" class="normal" text-anchor="middle"><tspan x="352" dy="0">Entry 27 stored</tspan></text>
+<rect x="72" y="402" width="260" height="111" rx="8" fill="#ddd" stroke="#444" stroke-width="2"/>
+<rect x="375" y="402" width="260" height="111" rx="8" fill="#ddd" stroke="#444" stroke-width="2"/>
+<text x="202" y="444" class="head" text-anchor="middle"><tspan x="202" dy="0">Follower A</tspan></text>
+<text x="202" y="487" class="normal" text-anchor="middle"><tspan x="202" dy="0">Entry 27 stored</tspan></text>
+<text x="505" y="444" class="head" text-anchor="middle"><tspan x="505" dy="0">Follower B</tspan></text>
+<text x="505" y="487" class="normal" text-anchor="middle"><tspan x="505" dy="0">Entry 27 stored</tspan></text>
+<path d="M280 300 L202 400" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M424 300 L505 400" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="352" y="361" class="normal" text-anchor="middle"><tspan x="352" dy="0">Durable majority</tspan></text>
+<rect x="727" y="203" width="321" height="115" rx="8" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<rect x="727" y="367" width="321" height="115" rx="8" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="887" y="247" class="head" text-anchor="middle"><tspan x="887" dy="0">Follower C</tspan></text>
+<text x="887" y="289" class="normal" text-anchor="middle"><tspan x="887" dy="0">Waiting / stale prefix</tspan></text>
+<text x="887" y="411" class="head" text-anchor="middle"><tspan x="887" dy="0">Follower D</tspan></text>
+<text x="887" y="453" class="normal" text-anchor="middle"><tspan x="887" dy="0">Waiting / stale prefix</tspan></text>
+<text x="352" y="544" class="small" text-anchor="middle"><tspan x="352" dy="0">Current-term entry can commit</tspan></text>
+<text x="887" y="530" class="small" text-anchor="middle"><tspan x="887" dy="0">No new majority commit</tspan></text>
+<text x="560" y="606" class="head" text-anchor="middle"><tspan x="560" dy="0">The smaller side waits rather than spending the balance again.</tspan></text>
+<text x="560" y="646" class="small" text-anchor="middle"><tspan x="560" dy="0">Safety also depends on Raft’s election and log rules, not majority counting alone.</tspan></text>
+</svg>

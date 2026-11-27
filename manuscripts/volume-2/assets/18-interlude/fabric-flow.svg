@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" role="img" aria-labelledby="title desc">
+<title id="title">Execute, order, validate</title><desc id="desc">Fabric client submits via Gateway. Certificate authorities issue identities; MSPs validate identity membership and roles. Buyer and supplier endorsing peers simulate and return matching signed read-write sets. Client signs the prepared envelope, orderers sequence transactions, channel peers validate endorsements and state versions. Invalid transactions remain in the block without changing current state. Bank payment remains outside Fabric.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 Z" fill="#222"/></marker><marker id="back" markerWidth="9" markerHeight="9" refX="0" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M8,0 L0,4 L8,8 Z" fill="#222"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#181818} .small{font-size:22px} .normal{font-size:25px} .head{font-size:29px;font-weight:700} .title{font-size:34px;font-weight:700}</style>
+<rect width="1200" height="1100" fill="white"/>
+<text x="45" y="50" class="title" text-anchor="start"><tspan x="45" dy="0">Execute, order, validate</tspan></text>
+<rect x="45" y="84" width="1110" height="84" rx="8" fill="#fafafa" stroke="#444" stroke-width="2"/>
+<text x="600" y="116" class="small" text-anchor="middle"><tspan x="600" dy="0">Identity: certificate authorities issue credentials; MSPs recognize identities and roles</tspan></text>
+<text x="600" y="149" class="small" text-anchor="middle"><tspan x="600" dy="0">Policies specify which recognized organizations must endorse this transaction.</tspan></text>
+<rect x="45" y="215" width="340" height="175" rx="8" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="215" y="257" class="head" text-anchor="middle"><tspan x="215" dy="0">CLIENT APPLICATION</tspan></text>
+<text x="215" y="300" class="normal" text-anchor="middle"><tspan x="215" dy="0">Proposes the release</tspan><tspan x="215" dy="33">Signs the prepared envelope</tspan></text>
+<rect x="455" y="215" width="700" height="175" rx="8" fill="#e8e8e8" stroke="#444" stroke-width="2"/>
+<text x="805" y="257" class="head" text-anchor="middle"><tspan x="805" dy="0">FABRIC GATEWAY</tspan></text>
+<text x="805" y="300" class="normal" text-anchor="middle"><tspan x="805" dy="0">Runs on a peer; coordinates endorsements,</tspan><tspan x="805" dy="33">submission and commit-status requests</tspan></text>
+<path d="M385 275 H453" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M454 350 H387" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="600" y="433" class="head" text-anchor="middle"><tspan x="600" dy="0">1  EXECUTE — proposals down, signed results back</tspan></text>
+<rect x="130" y="465" width="435" height="140" rx="8" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<rect x="635" y="465" width="435" height="140" rx="8" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="347" y="506" class="head" text-anchor="middle"><tspan x="347" dy="0">BUYER ORGANIZATION</tspan></text>
+<text x="347" y="549" class="normal" text-anchor="middle"><tspan x="347" dy="0">Peer signs read versions</tspan><tspan x="347" dy="33">and proposed writes</tspan></text>
+<text x="852" y="506" class="head" text-anchor="middle"><tspan x="852" dy="0">SUPPLIER ORGANIZATION</tspan></text>
+<text x="852" y="549" class="normal" text-anchor="middle"><tspan x="852" dy="0">Peer signs matching</tspan><tspan x="852" dy="33">execution results</tspan></text>
+<path d="M480 390 V400 H95 V535 H128" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#back)"/>
+<path d="M1100 390 H1110 V535 H1072" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#back)"/>
+<text x="600" y="649" class="head" text-anchor="middle"><tspan x="600" dy="0">2  ORDER — client-signed envelope enters the agreed sequence</tspan></text>
+<rect x="250" y="680" width="700" height="105" rx="8" fill="#e8e8e8" stroke="#444" stroke-width="2"/>
+<text x="600" y="721" class="head" text-anchor="middle"><tspan x="600" dy="0">ORDERING SERVICE</tspan></text>
+<text x="600" y="761" class="small" text-anchor="middle"><tspan x="600" dy="0">Raft or Byzantine ordering, according to configuration</tspan></text>
+<path d="M1155 335 H1180 V732 H952" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M935 785 V797 H1125 V922 H1097" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="600" y="826" class="head" text-anchor="middle"><tspan x="600" dy="0">3  VALIDATE AND COMMIT</tspan></text>
+<rect x="105" y="850" width="990" height="145" rx="8" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="600" y="890" class="head" text-anchor="middle"><tspan x="600" dy="0">CHANNEL PEERS</tspan></text>
+<text x="600" y="931" class="normal" text-anchor="middle"><tspan x="600" dy="0">Check endorsement policies and state versions; store the block.</tspan></text>
+<text x="600" y="969" class="small" text-anchor="middle"><tspan x="600" dy="0">Valid writes update current state. Invalid transactions remain marked in the block.</tspan></text>
+<text x="600" y="1041" class="head" text-anchor="middle"><tspan x="600" dy="0">A valid release starts a separate payment workflow.</tspan></text>
+<text x="600" y="1080" class="normal" text-anchor="middle"><tspan x="600" dy="0">Endorsement ≠ contractual consent ≠ a bank settlement</tspan></text>
+</svg>

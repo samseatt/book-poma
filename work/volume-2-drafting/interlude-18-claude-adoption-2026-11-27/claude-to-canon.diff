@@ -1,0 +1,110 @@
+--- before
++++ merged
+@@ -1,6 +1,8 @@
+-![](assets/shared/interlude-gear.png)
++![](../assets/shared/interlude-gear.png)
+ 
+ <!-- AI-assisted: the vignette is Sam's own, with grammar and spelling corrected; the rest drafted to the locked plan; awaiting Sam's pass. Diagram requests for Codex are marked DIAGRAM. -->
++
++<!-- Codex merge, 2026-11-27: Claude prose return adopted with local mechanism/callback repairs; review and source audit in work/volume-2-drafting/interlude-18-claude-adoption-2026-11-27/. -->
+ 
+ INTERLUDE 18
+ 
+@@ -70,7 +72,7 @@
+ 
+ ## Promises That Circulate
+ 
+-Chapter 7 treated money as a shared story and a useful, coarse-grained memory: a dollar arrives without an autobiography, and nobody asks where it's been. Finance gives the dollar a biography after all, with documents, due dates and people who send stern letters when it fails to show up.
++Chapter 7 treated money as a shared story and a useful, coarse-grained memory: a dollar arrives without an autobiography, and the amount doesn't tell you where it's been. Finance gives the promise a biography of its own, with documents, due dates and people who send stern letters when it fails to show up.
+ 
+ A bank deposit is a claim on a bank; a loan is a claim on a borrower. When a commercial bank makes a loan and credits the borrower's account, it creates a deposit alongside the loan, as Chapter 7 described, and the two new entries balance perfectly. Balanced books are a statement about the arithmetic, not about the borrower's future. What keeps the arrangement alive is the capacity to honor the promises as they come due, inside institutions that spell out what happens when someone can't.[^v2-i18-money]
+ 
+@@ -80,7 +82,7 @@
+ 
+ Insurance makes that gap unusually easy to see. An indemnity policy pays for a covered loss, once someone has assessed it. A parametric policy pays when an agreed trigger is met, such as measured rainfall or wind speed. The trigger can make payment fast and spare everyone a long argument with an adjuster; it can also miss the loss entirely. The mismatch has a name: *basis risk*.[^v2-i18-insurance] A farmer's field can be ruined while the weather station, faithfully reporting conditions somewhere else, keeps the insurer perfectly dry. Interlude 15's measurement problem now has a claims department.
+ 
+-Credit scoring performs the same compression on people. A score makes lending cheap enough to run at scale, and makes a person with little recorded history indistinguishable from a bad prospect. Adding variables and a bigger model doesn't by itself change what the institution has decided to reward; it may only reward it with more decimal places. Chapter 17's cage can acquire excellent ventilation and remain a cage.
++Credit scoring performs the same compression on people. A score makes lending cheap enough to run at scale; a thin file can leave a person unscorable, which may close the same door as a bad score.[^v2-i18-credit] Adding variables and a bigger model doesn't by itself change what the institution has decided to reward; it may only reward it with more decimal places. Chapter 17's cage can acquire excellent ventilation and remain a cage.
+ 
+ Finance is extraordinary coordination: people who will never meet can fund a harvest, build a bridge or spread the cost of a hurricane across a continent. But the same reach carries an agreement far beyond the people who signed it. A lender and a borrower can agree on a profitable project whose pollution belongs to the neighbors, and Chapter 18's missing objectives don't acquire representation just because the contract had room for two signatures.
+ 
+@@ -124,7 +126,7 @@
+ 
+ ### When silence looks like failure
+ 
+-Now suppose the escrow service sends its payment instruction and loses the connection before the answer comes back. The payment may have gone through. Sending a fresh instruction might pay the supplier twice; doing nothing might leave it unpaid. Interlude 6's retry with a stable identity now has to survive a trip across an institutional border, where the other side keeps its own records and owes you no explanations.
++Now suppose the escrow service sends its payment instruction and loses the connection before the answer comes back. The payment may have gone through. Sending a fresh instruction might pay the supplier twice; doing nothing might leave it unpaid. Interlude 6's retry with a stable identity now has to survive a trip across an institutional border, where the other side keeps its own records and may owe you an answer long before it can supply one.
+ 
+ The usual defense begins with a durable *payment intent*: a record of what should be sent. A worker sends it with a stable identifier that the provider supports, and after an ambiguous response it looks up that same payment and retries only under the provider's rules. The ledger entry and the intent can be saved together locally, often through a *transactional outbox*, a durable list of messages waiting to go out. Delivery of the message may repeat. Its financial effect must not.[^v2-i18-outbox]
+ 
+@@ -154,7 +156,7 @@
+     }
+ ```
+ 
+-The amounts are in integer minor units, 50,000 cents for $500, because floating-point money is how a ledger learns humility. In this specimen, `terms_hash` binds this particular order, including its shipment, amount, currency and release conditions; `accepted` holds authenticated acceptances of that same bargain; and the evidence fields are results of the agreed checks, not whatever an incoming JSON document announces about itself. A release that already exists returns its receipt identifier, not a fresh permission to pay. A lock or version check must also stop two workers from consuming the same funded order, and the payment worker still needs reconciliation when the provider's answer is uncertain.
++The amounts are in integer minor units, 50,000 cents for $500, because binary floating-point money is how a ledger learns humility. In this specimen, `terms_hash` binds this particular order, including its shipment, amount, currency and release conditions; `accepted` holds authenticated acceptances of that same bargain; and the evidence fields are results of the agreed checks, not whatever an incoming JSON document announces about itself. A release that already exists returns its receipt identifier, not a fresh permission to pay. A lock or version check must also stop two workers from consuming the same funded order, and the payment worker still needs reconciliation when the provider's answer is uncertain.
+ 
+ The prose the machine can't escape is hiding in two small words: *agreed checks*. A signature can bind a temperature reading to a device. It can't establish that the probe traveled in this box, that its calibration was sound, or that the food was safe before the probe began watching. A beautiful boolean can conceal an entire profession, and `cold_ok` is a whole career in refrigeration compressed into a single bit.
+ 
+@@ -181,9 +183,9 @@
+ 
+ ### What may disagree for a while
+ 
+-The CAP result makes one trade-off precise. During a network partition, a distributed read/write service can't guarantee both linearizable behavior, acting as though there were a single up-to-date copy, and a successful response to every request at a node that hasn't failed.[^v2-i18-cap] It's often retold as a permanent choice between a "consistent bank" and an "available shopping cart," which is tidy and wrong. Different operations inside the same business can choose differently. Recording a temperature sample needn't wait for a global quorum. Spending the last available $500 had better.
+-
+-A shared document can tolerate concurrent edits in a way a balance can't. Conflict-free replicated data types, CRDTs, use operations and merge rules designed so that replicas converge once they've received the same updates, in whatever order those arrived. A grow-only counter gives each replica its own component, merges by component-wise maximum and sums the result, so a repeated or reordered delivery can't double-count an increment. Text CRDTs extend the trick to collaborative editing and bring every copy to the same text. Whether the text makes sense remains somebody else's department.[^v2-i18-crdt]
++The CAP result makes one trade-off precise. During a network partition, a distributed read/write service can't guarantee both linearizable behavior, acting as though there were a single up-to-date copy, and a successful response to every request at a node that hasn't failed.[^v2-i18-cap] It's often retold as a permanent choice between a "consistent bank" and an "available shopping cart," which is tidy and wrong. Different operations inside the same business can choose differently. Recording a temperature sample needn't wait for a global quorum. Spending the same last $500 from either side of a partition needs more care.
++
++A shared document can tolerate concurrent edits in a way a balance can't. Conflict-free replicated data types, CRDTs, use operations and merge rules designed so that replicas converge once they've received the same updates under their delivery and merge rules. A grow-only counter gives each replica its own component, merges by component-wise maximum and sums the result, so a repeated or reordered delivery can't double-count an increment. Text CRDTs extend the trick to collaborative editing and bring every copy to the same text. Whether the text makes sense remains somebody else's department.[^v2-i18-crdt]
+ 
+ Convergence alone doesn't protect every *invariant*, a condition that must always hold. Two disconnected servers can each approve an $80 withdrawal from the same $100 and then, when the network heals, agree perfectly that the balance is minus $60. They have reached consensus on the damage.
+ 
+@@ -281,11 +283,11 @@
+ 
+ ### Agreement can be the failure
+ 
+-Agents can also agree against us. In a simulated pricing market, learning algorithms told only to maximize their own profits learned to sustain high prices by punishing price cuts, without communicating and without any instruction to collude.[^v2-i18-collusion] It was a result inside a model, not a verdict on every pricing system in the world, but its mechanism should trouble anyone who buys things. The prisoner's dilemma has been solved from the sellers' point of view, and the customers have paid for the solution.
++Agents can also agree against us. In a simulated pricing market, learning algorithms told only to maximize their own profits learned to sustain high prices by punishing price cuts, without explicit communication or any instruction to collude.[^v2-i18-collusion] It was a result inside a model, not a verdict on every pricing system in the world, but its mechanism should trouble anyone who buys things. The prisoner's dilemma has been solved from the sellers' point of view, and the customers have paid for the solution.
+ 
+ Chapter 18's objective returns at the enclosing scale. A protocol can keep every promise, its participants can agree perfectly, and the whole arrangement can still damage people who never joined it. A supplier consortium can lock out newcomers. A risk model can make access impossible for people whose circumstances it never learned. A token vote can count concentrated wealth with exquisite accuracy and call the result a community decision.
+ 
+-So the routes to challenge have to reach beyond what suits the operators. An appeal can change a decision, compensation can repair part of a loss, and a changed rule can prevent the next one. Settlement finality needn't mean that a recipient is entitled to keep money acquired wrongly: a refund or recovery can be a new obligation and a new transfer, rather than an erasure of the old settlement. The history stays, including the fact that something went wrong. Interlude 6 watched frozen procedures thaw into learned ones; here the promises themselves need a legitimate procedure for amendment, one that doesn't dissolve them whenever their issuer finds them inconvenient.
++So the routes to challenge have to reach beyond what suits the operators. An appeal can change a decision, compensation can repair part of a loss, and a changed rule can prevent the next one. Settlement finality needn't mean that a recipient is entitled to keep money acquired wrongly: a refund or recovery can be a new obligation and a new transfer, rather than an erasure of the old settlement. The history stays, including the fact that something went wrong. Interlude 6 proposed freezing the promises while thawing the procedures; here the promises themselves need a legitimate procedure for amendment, one that doesn't dissolve them whenever their issuer finds them inconvenient.
+ 
+ Volume III can ask what a richer machinery of agreement might carry: needs that prices ignore, obligations to people outside the transaction, evidence that survives a change of platform, and ways to disagree without becoming economically invisible. A ledger can preserve far more than an amount. Whether its owners will let it is a governance question, and governance questions have a habit of outliving the technology that raised them.
+ 
+@@ -310,7 +312,7 @@
+ 
+ The temptation is to turn every disagreement into a veto. That would award the whole cake to whoever complains most persistently about the knife. A workable arrangement needs commitments that can proceed, bounded powers to halt them, and ways for a minority's evidence to gain force without first winning a popularity contest. Nor should it keep every private fact forever. The memory has to retain the grounds for correction without becoming a prison of permanent visibility.
+ 
+-I suspect something wider is hiding here. Interludes 13 and 15 followed the records through which a physical event becomes available to many observers. Science tests its accounts against further observation; ledgers stabilize accounts of accepted acts. These mechanisms differ, and photons do not file appeals. Still, I wonder whether shared worlds become capable of richer action when they can stabilize some relations while keeping other possibilities alive. My earlier conjecture was that redundant, independently verifiable records build shared reality across levels. I would now ask what those records must leave unsettled for that reality to remain learnable from within.[^v2-i18-bob]
++I suspect something wider is hiding here. Chapter 11 and Interludes 13 and 15 followed the records through which a physical event becomes available to many observers. Science tests its accounts against further observation; ledgers stabilize accounts of accepted acts. These mechanisms differ, and photons do not file appeals. Still, I wonder whether shared worlds become capable of richer action when they can stabilize some relations while keeping other possibilities alive. My earlier conjecture was that redundant, independently verifiable records build shared reality across levels. I would now ask what those records must leave unsettled for that reality to remain learnable from within.[^v2-i18-bob]
+ 
+ A model makes a world usable by discarding alternatives, and Chapter Δ warned us about the remainder. An agreement might do something less final: set an alternative aside for the present action while keeping the route by which it could matter again. The cage would keep a working memory of the doorway it closed.
+ 
+@@ -321,7 +323,7 @@
+ The cake might be shared before the world has been cut to everyone's satisfaction. We should at least keep a place for the person still holding the empty dish.
+ <!-- End AI draft 2026-11-26. -->
+ 
+-![](assets/shared/separator.png)
++![](../assets/shared/separator.png)
+ 
+ > ***Mneme:** I remember when a town held its obligations in one basket, and a crowd that watched and caught no one.*
+ >
+@@ -336,6 +338,7 @@
+ <!-- End AI draft 2026-11-26. -->
+ 
+ <!-- SOURCE NOTES: verify each before print. -->
++<!-- Codex 2026-11-27: inherited note retained; the 26 November source audit is carried forward with a claim-focused follow-up and one new credit-access reference in this adoption packet. -->
+ <!-- Codex 2026-11-26: source checks and access limits are recorded in SOURCE-AUDIT.md; this inherited production marker is retained as provenance. -->
+ 
+ [^v2-i18-nash]: John F. Nash Jr., [“Equilibrium points in n-person games”](https://doi.org/10.1073/pnas.36.1.48), *PNAS* 36 (1950), 48–49. The table is a constructed prisoner's dilemma: lower sentences are preferred, betrayal strictly dominates silence, and mutual silence Pareto-dominates mutual betrayal. The repeated-interaction connection returns to Interlude 5's Axelrod passage; repetition does not guarantee cooperation.
+@@ -346,6 +349,8 @@
+ 
+ [^v2-i18-money]: Michael McLeay, Amar Radia and Ryland Thomas, [“Money creation in the modern economy”](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy), Bank of England *Quarterly Bulletin* (2014 Q1). This returns to Chapter 7's treatment rather than introducing money creation again. Liquidity concerns meeting obligations when due; solvency concerns the value of assets relative to liabilities. The shop, supplier, escrow and their accounts are a simplified constructed specimen.
+ 
++[^v2-i18-credit]: Consumer Financial Protection Bureau, [“Using alternative data to evaluate creditworthiness”](https://www.consumerfinance.gov/archive/blog/using-alternative-data-evaluate-creditworthiness/) (16 February 2017). A thin or absent history can prevent scoring; that is different from a low score, though both can restrict access. Alternative data may broaden access while introducing different errors or exclusions.
++
+ [^v2-i18-insurance]: World Bank, [*Parametric Insurance for Disaster Response*](https://www.financialprotectionforum.org/sites/default/files/02.%20Parametric%20Insurance_25May2023.pdf) (2023), on triggers and basis risk. The weather-station illustration describes the mechanism, not a reported claim dispute. Coverage, exclusions and financial capacity still matter in both parametric and indemnity insurance.
+ 
+ [^v2-i18-settlement]: CPSS–IOSCO, [*Principles for Financial Market Infrastructures*](https://www.bis.org/publications/principles-financial-market-infrastructures) (2012), especially principles 8 (settlement finality), 9 (money settlements) and 12 (exchange-of-value settlement). Clearing and settlement architectures vary; the $500/$450 netting example and the escrow journal omit fees, interest, taxes and other entries. Finality between participants and the customer's access to funds are distinct questions.

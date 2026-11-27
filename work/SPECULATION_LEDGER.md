@@ -827,7 +827,7 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 
 ## S055 Agreement that retains consequential disagreement
 
-**Location:** “Bob, Through the Looking-Glass: Agreement Isn't Truth,” working draft of 26 November 2026. Not yet adopted into canon.
+**Location:** Interlude 18, “Bob, Through the Looking-Glass: Agreement Isn't Truth,” adopted 27 November 2026 after Claude's prose pass. The wager and comparative test remain intact.
 
 **Wager:** shared systems can maintain cooperation across incompatible explanatory models and correct consequential errors more effectively when specific unresolved alternatives remain active dependencies of commitments, rather than being discarded or merely archived. A successful challenge should be able to locate decisions and exposures depending on the challenged premise. The broader question asks whether durable shared worlds stabilize some relations while leaving others available to correction or further inquiry.
 

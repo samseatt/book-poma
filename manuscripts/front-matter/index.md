@@ -181,9 +181,9 @@ ENCAPSULATION. Cryptography and security turn boundaries into working mechanisms
 
 OBJECTIVE. Collective effort can lose its purpose as incentives, authority and responsibility pull apart. The chapter follows moral fragmentation through competing objectives and asks what could make shared obligations consequential again.
 
-**Interlude 18. Agreement Among Strangers --- Consensus, Trust, Ownership and Governance**
+**Interlude 18. Agreement Among Strangers --- Consent, Commitments, and the Machinery of Trust**
 
-AGREEMENT. Game theory, mechanism design and distributed consensus explain how strangers coordinate without one trusted center. Ledgers, ownership and governance expose the gap between agreeing on a record and making the arrangement truthful, fair or worth preserving.
+AGREEMENT. Consent and incentives lead into the machinery of finance: claims, payments, settlement and shared ledgers. Distributed consensus, executable contracts and evidence show how strangers make commitments, and why an agreed record need not be true, fair or serve those outside the agreement.
 
 ## Chapter 19. The Crumbling Castle --- The Vanishing Commons
 

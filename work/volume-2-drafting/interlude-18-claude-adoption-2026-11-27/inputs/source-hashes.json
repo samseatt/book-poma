@@ -1,0 +1,27 @@
+{
+  "claude-18-interlude.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/18-interlude.md",
+    "sha256": "2334b37db47e5565aeba2c74f8ae6ad366edaeb3ba46916249c95a2e3f4c83d6"
+  },
+  "claude-brief.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/rung-18-interlude-brief-for-codex.md",
+    "sha256": "ab4ddc77f1a15dd5faf78414be599cef9924c70f78ce15a47d99e168a0c91820"
+  },
+  "codex-draft.md": {
+    "source": "/Users/samseatt/projects/book-poma/work/volume-2-drafting/interlude-18-codex-draft-2026-11-26/18-interlude.md",
+    "sha256": "15d6bcafdacafc2e4bc7ee3eb9db6c2e8851af98117cbe9e458397a673ea8d2a"
+  },
+  "canon-before.md": {
+    "source": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/18-interlude.md",
+    "sha256": "acb9fa75b41c557db066da7178ae79f10a32de7d7ca19f2266696bad0b7961b6"
+  },
+  "index-before.md": {
+    "source": "/Users/samseatt/projects/book-poma/manuscripts/front-matter/index.md",
+    "sha256": "24ed4aee9db583ba10d61f0e6c0ec9c22e73ef2f3e14eb2de4350d99184e9375"
+  },
+  "allocation-return.md": {
+    "source": "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-allocations.md",
+    "sha256": "befcbece1a9d6d41686c8f029c6d0d4c0234c9249c256c666cea55fcc8c1a2df"
+  },
+  "_repo_head": "f700886d290d381b23d80bfec09b977d96c84f4e"
+}

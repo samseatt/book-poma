@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "B",
+    "before": "a dollar arrives without an autobiography, and nobody asks where it's been. Finance gives the dollar a biography after all,",
+    "after": "a dollar arrives without an autobiography, and the amount doesn't tell you where it's been. Finance gives the promise a biography of its own,",
+    "reason": "Preserve coarse-grained money while avoiding a denial of transaction tracing or an implication that financial documents restore every dollar's history."
+  },
+  {
+    "kind": "B",
+    "before": "A score makes lending cheap enough to run at scale, and makes a person with little recorded history indistinguishable from a bad prospect.",
+    "after": "A score makes lending cheap enough to run at scale; a thin file can leave a person unscorable, which may close the same door as a bad score.[^v2-i18-credit]",
+    "reason": "Absence of score and a low score are different; both can obstruct access. Keep the exclusion critique."
+  },
+  {
+    "kind": "B",
+    "before": "where the other side keeps its own records and owes you no explanations.",
+    "after": "where the other side keeps its own records and may owe you an answer long before it can supply one.",
+    "reason": "Independent systems do not abolish contractual or legal reporting obligations; uncertainty remains the mechanism."
+  },
+  {
+    "kind": "B",
+    "before": "because floating-point money is how a ledger learns humility.",
+    "after": "because binary floating-point money is how a ledger learns humility.",
+    "reason": "The joke concerns binary representation/rounding, not every decimal floating-point or fixed-precision money representation."
+  },
+  {
+    "kind": "B",
+    "before": "Spending the last available $500 had better.",
+    "after": "Spending the same last $500 from either side of a partition needs more care.",
+    "reason": "Do not require a global quorum for every spend immediately before teaching preallocated local spending rights."
+  },
+  {
+    "kind": "B",
+    "before": "replicas converge once they've received the same updates, in whatever order those arrived.",
+    "after": "replicas converge once they've received the same updates under their delivery and merge rules.",
+    "reason": "Some operation-based CRDTs require causal delivery; arbitrary arrival order is not a blanket transport guarantee."
+  },
+  {
+    "kind": "B",
+    "before": "without communicating and without any instruction to collude.",
+    "after": "without explicit communication or any instruction to collude.",
+    "reason": "Prices still provide observations through which punishment/cooperation operate; preserve the paper's absence of an explicit coordination channel."
+  },
+  {
+    "kind": "A",
+    "before": "Interlude 6 watched frozen procedures thaw into learned ones;",
+    "after": "Interlude 6 proposed freezing the promises while thawing the procedures;",
+    "reason": "Canonical I6 explicitly says freeze the promises, thaw the procedure. Restore the specific obligation/amendment bridge."
+  },
+  {
+    "kind": "B",
+    "before": "Interludes 13 and 15 followed the records through which a physical event becomes available to many observers.",
+    "after": "Chapter 11 and Interludes 13 and 15 followed the records through which a physical event becomes available to many observers.",
+    "reason": "Claude correctly removed the I11 physics pointer; Chapter 11 owns the earlier quantum-Darwinism account and belongs in the callback."
+  }
+]

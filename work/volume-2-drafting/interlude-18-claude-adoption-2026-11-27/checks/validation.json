@@ -1,0 +1,35 @@
+{
+  "vignette_byte_identical": true,
+  "closing_dialogue_byte_identical": true,
+  "all_incoming_comments_retained": true,
+  "headings_code_tables_math_unchanged": true,
+  "all_30_returned_source_notes_unchanged": true,
+  "new_source_note": "v2-i18-credit",
+  "footnotes": 31,
+  "resolved_images": 5,
+  "svg_xml_valid": 3,
+  "printed_code_cases_passed": 11,
+  "journal_rows_balanced": 3,
+  "amm_output_Y": "909.090909090909090909090909",
+  "quorum_intersections_checked": true,
+  "prisoners_dilemma_dominance_checked": true,
+  "figure_numbers": [
+    "18.2",
+    "18.3",
+    "18.4"
+  ],
+  "draft_sha256": "c19ed110b0db9fd4d2040536f224bb7b4570428d761232d3312545dca1d99f79",
+  "body_word_count_approx": 8617,
+  "footnote_id_collisions": [],
+  "anatomical_geography_unchanged": true,
+  "bob_closing_unchanged": true,
+  "pandoc": {
+    "Table": 2,
+    "CodeBlock": 1,
+    "Math": 1,
+    "Figure": 3,
+    "Image": 5,
+    "Note": 31
+  },
+  "changed_figure_rendered_and_inspected": true
+}
