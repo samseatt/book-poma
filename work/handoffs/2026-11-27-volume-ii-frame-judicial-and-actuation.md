@@ -32,7 +32,7 @@ Neusphere is an aspiration toward collective sensing, inquiry, coordination and 
 
 1. Reveal Judicial and Knowledge by letter and name, with the eleven-lenses-as-one interpretation.
 2. Draw one regulator figure, with the collective hand dotted in as Volume III's work. Local actuation must remain visible as already present.
-3. Link that deferred hand to the Pause, Neusphere and staged, revisable release through the Gates.
+3. Name the deferred collective capacity **the Extended Hand** here; connect it to the Pause, Neusphere and staged, revisable release through the Gates. Chapter 25 gets a callback rather than ownership of the name.
 4. Gather proportion across person (13), purpose (18) and shared material (19).
 5. Carry Chapter 19's question, “Who, then, gets to say who's playing?”, toward Volume III's design of standing and correction.
 6. Close the reflection on September 11 without flattening the existing mythology or the ending “It has a hand on us now.”
@@ -41,4 +41,10 @@ Neusphere is an aspiration toward collective sensing, inquiry, coordination and 
 
 The whole design/build rail makes the collective hand: permissions, care, civic decisions, software and physical changes all count. Chapter/Interlude 28 and Neufacture are the major *material* embodiment—need, design, making, maintenance, recovery and learning—not the first or only place where actuation occurs. Interlude Θ establishes the Breadboard and release conditions; the Gates test progress rather than promise a finished civilization.
 
-“The gated hand” and “the doorkeeper's hands” remain optional working images. Keep the machinery accountable without making the reader learn another set of ceremonial labels. No new section or recurring refrain is compulsory.
+## The Extended Hand — author naming update, 27 November 2026
+
+The updated `claude/rung-19-chapter-return-note-for-codex.md`, Addendum 2, records the author's chosen name: **the Extended Hand**. “Gated” describes its release, not its name. This is the collective capacity across both rails; Neufacture is its major material expression. Introduce the name in Coda II, with a later callback in Chapter 25, “Beyond the Invisible Hand.”
+
+The image is an offer: a handshake takes two hands, and the person reached can decline. Its defining property is **answerable**—to evidence, challenge and claims for repair from those affected. An extended hand can still slap. Its deliberate double edge is **overextended**: reaching beyond what the shared substrate can bear. The Pause must carry that danger forward. The possible one-time subtitle is *Offered, Never Imposed, Always Answerable.* These are design aspirations to develop, not claims that an existing system already meets them.
+
+This update changes the future drafting queue only. The source addendum explicitly says it does not change Chapter 19. Do not re-adopt the incoming chapter over the repaired canonical version merely to carry this naming decision forward.
