@@ -1,6 +1,6 @@
 # Chapter 19 first pass — drafting handoff
 
-27 November 2026. Sam requested an advance plan for Claude using `claude/chapter-19.md`, rather than canonical adoption. He then explicitly confirmed that the Halloween addition is his own. It is protected author material, not an unsolicited Claude invention.
+27 November 2026. Sam requested an advance plan for Claude using `claude/chapter-19.md`, rather than canonical adoption. He then clarified the Halloween provenance: he wrote the rough draft and Claude supplied the current wording. Protect the personal substance, humor, emotion and chapter role; the exact phrasing is not frozen. Sam reserves the full voice rewrite for his own later pass. Useful local Claude improvements remain acceptable, but another wholesale vignette rewrite is not requested.
 
 The actionable document is [the Claude drafting brief](../../handoffs/2026-11-27-chapter-19-drafting-brief-for-claude.md). It preserves the incoming chapter as the master, dissolves the separate B4 section into relevant arguments, proposes a short “Castles for the Commons” synthesis, and develops Alice's existing croquet allocation into a testable inquiry about revisable standing across connected commons. These are drafting directions, not claims that the returned prose already exists.
 
