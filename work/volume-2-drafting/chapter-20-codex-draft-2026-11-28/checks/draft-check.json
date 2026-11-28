@@ -1,0 +1,18 @@
+{
+  "status": "working draft; not canonical adoption",
+  "passed": true,
+  "body_words_approx": 5926,
+  "notes": 18,
+  "incoming_note_ids_retained": 9,
+  "display_equations": 1,
+  "images": [
+    "assets/shared/chapter-arrow.png",
+    "assets/20-chapter/change-boundary.svg"
+  ],
+  "incoming_comments_retained": 3,
+  "amdahl_speedup": 19.62708537782139,
+  "amdahl_ceiling": 20,
+  "canonical_hashes_checked": 427,
+  "other_unit_note_collisions": [],
+  "errors": []
+}
