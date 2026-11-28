@@ -1,0 +1,36 @@
+{
+  "scope": "Planning artifact validation; not full source audit or manuscript merge",
+  "source_checks": [
+    {
+      "source": "/Users/samseatt/projects/book_poma/sam/claude/chapter-20.md",
+      "source_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "source": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/20-chapter.md",
+      "source_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "source": "/Users/samseatt/projects/book_poma/sam/claude/alice-bob-allocations.md",
+      "source_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "source": "/Users/samseatt/projects/book_poma/sam/claude/interlude-20.md",
+      "source_unchanged": true,
+      "snapshot_matches": true
+    }
+  ],
+  "canonical_files_unchanged": 427,
+  "handoff_words": 4684,
+  "handoff_sha256": "ae7593d6b87688a2b366d3ca5f37978730123c32be2efeb81ddd55764fe16ce5",
+  "amdahl": {
+    "serial_share": 0.05,
+    "parallel_workers": 1000,
+    "ideal_speedup": 19.62708537782139,
+    "limit": 20
+  },
+  "review": "Manually checked preservation, allocation, September frame, source access limits, scope, wager and drawing ownership. An initial literal-string scene check failed on wording rather than a scene mismatch; the allocated house scene is retained.",
+  "remaining": "Claude drafts; Codex completes sources, figures, preservation checks and canonical merge after return."
+}
