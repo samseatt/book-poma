@@ -510,3 +510,53 @@ The literary task is assigned: combine proposed constructions, author personaliz
 ## Overture III — soft recognition and the father's basket
 
 **15 November 2026.** Adopted the updated Fable Overture III, including the father/basket callback (checked against the current Prologue), the atheist/inheritance turn, physical-layer wording, wiring image and pause bridge. Sam explicitly wants the suspense/reveal soft. Keep the earlier personal cues and later “was me” acknowledgment; do not turn this into a withheld-identity trick or add a reveal page break. Added source notes for Camus and the traditionally Khusrau-attributed Persian couplet; the English rapture gloss remains, identified as a free rendering. All incoming comments, imagery and the exact gabion closing survive. [Adoption record](../overture-drafting/overtures-ii-iii-adoption-2026-11-15/ADOPTION_NOTES.md).
+
+## V3-PERSPECTIVES-2026-11-30 — Allocation, later refinements and parallel Claude plan
+
+**30 November 2026 — author-requested planning note; no manuscript rewrite.** Sam asks whether the allocation of Volume III perspectives changed here after about November 12, and requests a durable account. “Perspectives” here means the prospective personal openings/projections, distinct from the ceremonial Opens and the Alice/Bob inquiries.
+
+### What was done here, and when
+
+The complete pair-by-pair construction work and whole-volume reconciliation were done on **November 5–6**, not after November 12. The November 6 comprehensive handoff incorporates those constructions. Later work here refined the framing: the November 17 index/moniker reconciliation; November 18's design/Breadboard taxonomy and adoption of the separately ceremonial Opens; the November 20 Gate/ladder correction; and November 27's revised Volume II reflection window and collective-hand follow-through. None was a complete new allocation or adoption of all V3 perspective prose.
+
+On **November 30**, Sam explicitly places the Neuverse/Tiers introduction in Interlude Θ's Breadboard section and asks each numbered interlude to work through a relevant organ or piece and its technological realization. Codex proposed a full organ-to-interlude allocation in the conversation. The overall direction is the author's; individual allocations beyond the examples he named remain editorial recommendations, not newly adopted manuscript passages.
+
+### The standing perspective plan
+
+| Aspect | Chapter perspective | Interlude perspective |
+| --- | --- | --- |
+| Primary position | Sam as a person, citizen, participant and civilizational designer: what living at the Gate might mean, and what he hopes to contribute. | Sam as a builder, contributor or participant in a technological undertaking: how the relevant capability might work and develop. |
+| Field of attention | Human and planetary life, institutions, values, relationships and the consequences of possible designs. | The Breadboard: Neuverse, Tiers and the relevant organ, examined through an actual proposed arrangement or experiment. |
+| Personal contribution | A small situated intention or experience opens onto the larger collective design. | A contribution, integration, operating experience or revealing experiment opens onto the larger build. |
+| Narrative form | Prospective reflection or milestone story; a true flashback can carry personal weight. An elaborate enacted future scene is optional. | The same freedom of form. Technical progress need not become a status report, command-line transcript or safety checklist. |
+| Degree of project dependence | Neuverse/Neusphere can inspire the projection, but ordinary life, intellectual inquiry and future work outside successful named projects remain available. | The Breadboard supplies a coherent home; existing capability, possible future capability and the experiment being imagined remain distinguishable. |
+
+The earlier **B-029/B-031/B-032** remain important together: doing is prospective, contributions open into collective work, and later Gates need not be the first invention of the organ whose subject they explore. General human mentoring was not Sam's chosen future role; attracting/enabling Neuverse participants or Tiers contributors, and possibly mentoring agents, remain different possibilities. Humor, philosophical reflection, varied presentation and narrative continuity remain welcome. No fixed dramatic template is required.
+
+### Anchors and primary Breadboard homes carried forward
+
+- **Θ:** introduces the Breadboard, Neuverse and Tiers; Neusphere is the hoped-for collective capacity, not a central controller declared operational.
+- **23:** the accepted chapter rationale remains fracture-to-form: records, expertise, observations, decisions and responsibility may exist yet fail to meet. The father's care recollection supplied its human basis. The interlude turns the scrutiny on our own coordination machinery. Today's proposed home is neunet/neuronet plus Node–Edge–Mesh cooperation and an illustrative X crossing; its test is not the economic pizza accomplishment.
+- **24:** belonging and personal agency on the chapter side; Neuma and delegation on the builder side. The rejected generic mentoring story stays withdrawn.
+- **25:** values/provisioning in lived civilization; Neuconomy, Neubank, Glia and xFin on the Breadboard. The 2034 pizza is an economic threshold, not a renamed ordering app or concealed founder-funded purchase. Settlement details remain to be worked through.
+- **26–30:** the proposed builder homes are the learning/public-knowledge circuit (Nudge, Guten, BIG/BigJ), Gaia/xGaia and resource custody, Neufacture, civic federation (C4A/NGOC8 with MOxAIC), and Juris/C8/TACK. These give the perspectives different work to do; they do not assign every organ an exclusive chapter.
+- **31:** the chapter can return prospectively to South Health Campus and the true memories of taking the father there. The interlude's Med/VitalEdge/Careweave specimen supports a wider future-medicine subject; VitalEdge's exploratory role does not limit that wider subject or become autonomous treatment by assertion.
+- **32:** inherited meaning, culture and continuity; KAUSAR and living semantic/cultural memory with MOxAIC provide the proposed builder home.
+- **33:** mortality, reality-contact and release on the chapter side; PhysX/xMOS and the personal MIRROR/mental-exoskeleton inquiry on the interlude side. No actual survival, consciousness transfer or future personal outcome is asserted by the projection.
+
+### Newly inspected parallel Claude plan — distinguish from adopted decisions here
+
+The source [Volume III: Perspectives Planning (revised)](/Users/samseatt/projects/book_poma/sam/claude/volume-3-perspectives-planning.md), inspected on November 30, contains a full unit-by-unit scene allocation. It is dated only “November 2026”; its exact drafting day and which details Sam has separately approved cannot be established from that heading. It is more specific than this session's recorded allocation and has not been merged here. Source SHA-256 at inspection: `792713d06f4bc87178742ae7ffd3434021fe63eba87160fa5367292e9e519b25`.
+
+Its added distinction is **the wider/“fiat” world at a Gate in the chapters, and the Breadboard at the same Gate in the interludes**. It also proposes independent future branches, concrete locations, and where A–Z letters should appear. Record these as parallel drafting proposals. The world/Breadboard contrast can strengthen the two perspectives, but does not by itself revoke Sam's earlier permission for chapter projections involving his civilizational contributions or project participation.
+
+Reconciliation points for the next authorized V3 drafting pass:
+
+1. Its C23 desk/window opening can host the prospective-reflection ceremony, but does not silently cancel the previously accepted care/fracture rationale. Its I23 project introduction should follow Sam's latest choice to introduce the undertaking in IΘ and use I23 for coordination.
+2. X connectors and the x within MOxAIC express related crossing ideas, but are not one identical adapter implementation. A software adapter is not automatically a full civilizational connector.
+3. Its I25 line “the boring connector” is a proposed literary treatment, not evidence that external settlement or the economic threshold has been solved.
+4. New personal futures—moves, selling a house, an imagined cancer detection/cure, later locations—are proposed branches, not established autobiography or assumptions this note authorizes us to insert. The I31 scenario also needs to retain VitalEdge's agreed role.
+5. Its AGI-at-2029 and other capability statements are aggressive scenario assumptions. Its separate forecast-calibration file is research intake, not a source audit completed here. The shared Gate labels do not guarantee those outcomes.
+6. A system/agent viewpoint and “Neusphere is alive!” are candidate narrative devices in that file. They do not supersede the earlier open question of how collective cognition develops or establish consciousness by proclamation.
+
+No complete new scene allocation has been adopted by this note. No canonical manuscript, title, forecast date, incoming Claude source or publishing file was changed. The note preserves the current division of work and the discrepancies that must remain visible when the two drafting streams meet.
