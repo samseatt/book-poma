@@ -175,7 +175,7 @@ MODEL. Models make complexity manageable, then risk becoming the worlds their us
 
 **Interlude 17. Protective Boundaries --- Secrecy, Trust and the Craft of Keeping Things Safe**
 
-ENCAPSULATION. Cryptography and security turn boundaries into working mechanisms through keys, authentication, signatures and controlled access. Protecting information requires deciding what must remain private, what must be verifiable, and where a protective enclosure becomes a source of danger.
+ENCAPSULATION. A connected refrigeration fleet exposes what cryptography, identity, permissions and privacy each protect, and what they leave exposed. Automated attackers and tool-using agents test those boundaries; local control, independent evidence and recovery show why securing a system must also preserve its ability to work.
 
 ## Chapter 18. The Splintered Basket --- The Shattered Bonds of Collective Morality
 
@@ -199,7 +199,7 @@ ARCHITECTURE. Architecture determines which changes a system can accommodate and
 
 **Interlude 20. Lent Agency --- How Machines Learned to Act**
 
-AGENCY. AI agents combine models with memory, retrieval, tools, planning and orchestration to act in the world. Their machinery makes agency a delegated capacity, dependent on surrounding software, infrastructure and the terms under which action is allowed.
+AGENCY. A family's lost bearings in Paris lead into agents built from models, memory, retrieval, tools and orchestration. A coding agent shows how those parts become action, while permissions, checkpoints and failures expose its dependence on surrounding systems. Bob asks whose plan is running when agency is lent, and how it can be taken back.
 
 ## Chapter 21. The Still Mind --- Humanity's Cognitive Stasis
 
@@ -207,7 +207,7 @@ RATIONALITY. Attention, heuristics and motivated reasoning limit both individual
 
 **Interlude 21. The Engine of Mind --- From Neurons to Cognition**
 
-COGNITION. Neural signaling, plasticity, circuits and memory develop into an account of cognition. Measurement, neural interfaces and computational models reveal what we can read, influence and imitate, while preserving the distinction between mapping a brain and understanding a mind.
+COGNITION. From neurons and synapses to plasticity, memory and cooperating circuits, the interlude builds the machinery of a mind. Brain imaging and neural interfaces show how we observe and influence it. Bob asks whether models learned from a person's behavior could couple human and machine without implants, and what must remain private.
 
 ## Chapter 22. The Still Arrow's Pause --- A Reckoning Before the Leap
 
@@ -215,7 +215,7 @@ ALIGNMENT. The diagnostic volume pauses to examine alignment: whether objectives
 
 **Interlude 22. Immersion --- Worlds the Mind Builds, and Worlds We Build for It**
 
-IMMERSION. The brain's construction of experience meets technologies that construct worlds around it. Virtual, augmented and mixed reality, their instruments and their uses in rehearsal ask when immersion expands understanding and when it merely makes a convincing enclosure.
+IMMERSION. Daydreams, perception and bodily presence lead into the machinery of virtual, augmented and mixed reality. Simulation, world models and digital twins offer ways for people and agents to rehearse before acting. Bob asks what remains real within an invented world, how its layers meet, and whether its inhabitants can find their way home.
 
 ## Coda II. The Crack and the Claw
 
