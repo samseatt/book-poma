@@ -12,7 +12,7 @@ INTERLUDE 17
 
 *ENCAPSULATION*
 
-Maybe my father was away that night. Or maybe my mother was simply doing what mothers have done since the invention of children: making one final sweep through the house to ensure nobody had wandered into fever, fire or philosophy.
+Maybe my father was away that night. Or maybe my mother was simply doing what mothers have done since the invention of children: making one final sweep through the house to ensure nobody had wandered into fever, fire, or philosophy.
 
 Whatever the cause, she found me awake.
 

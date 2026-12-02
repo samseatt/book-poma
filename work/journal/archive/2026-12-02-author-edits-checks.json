@@ -1,0 +1,225 @@
+{
+  "head": "511729cf19dbf6d42af1a94033c0bb3f3d55e5c9",
+  "files": {
+    "manuscripts/volume-1/01-chapter.md": {
+      "sha256": "6f0f10726f44d49985d006d1438e986f56f82c34898090db68ed0838b1271acb",
+      "mtime": "2026-11-30T21:18:10.488250-07:00"
+    },
+    "manuscripts/volume-1/05-chapter.md": {
+      "sha256": "78c46e4ad6f668dc47afaf1fdd53736ace38d2d2d6b53981128b46855e54134b",
+      "mtime": "2026-11-30T21:46:27.269937-07:00"
+    },
+    "manuscripts/volume-1/06-chapter.md": {
+      "sha256": "1ce71041a948714f20c9dc4e3460daa35f445b9d2464ccf4a303aa14f6b0c80f",
+      "mtime": "2026-11-30T22:40:16.627595-07:00"
+    },
+    "manuscripts/volume-2/15-interlude.md": {
+      "sha256": "88a83d304fe07ba916a943c999e4be5d6830a2d0ca6026949247188a539c7f14",
+      "mtime": "2026-11-29T15:59:38.219503-07:00"
+    },
+    "manuscripts/volume-2/17-interlude.md": {
+      "sha256": "c76e075d013b513d08a629169854920cb322de6614eafcc5a4631e64839decc5",
+      "mtime": "2026-11-29T15:35:17.759511-07:00"
+    },
+    "manuscripts/volume-2/19-interlude.md": {
+      "sha256": "ff5650be31131aaa901a2b81fc31b91714fbb0fb4e669ccc6b3fd0dfc7f8ad3f",
+      "mtime": "2026-12-02T09:56:27.253581-07:00"
+    },
+    ".gitignore": {
+      "sha256": "0966e5c00f7de6dd8993972823040ce16afda031e1aeb8e0b02f2e155b0ae84a",
+      "mtime": "2026-12-02T07:28:22.512242-07:00"
+    },
+    "AGENTS.md": {
+      "sha256": "67e13d3ab52db977927a258e498706fddfd3b019468ae4fe891c923f12262e85",
+      "mtime": "2026-11-26T09:16:10.447739-07:00"
+    },
+    "work/journal/book.md": {
+      "sha256": "e204092563f6e6dafc4b3f9d1d29b4b1ce6726ad513263d7f5403938a31f7008",
+      "mtime": "2026-11-27T12:16:01.853577-07:00"
+    },
+    "work/journal/volume-1.md": {
+      "sha256": "8a28d8b7c32c03fe31fb738b89d4b6367e2f610f0b8af8a167c99ea5d18451b6",
+      "mtime": "2026-11-22T09:00:39.706295-07:00"
+    },
+    "work/journal/volume-2.md": {
+      "sha256": "bf81800457588c98a21b56c12b2dd9ca542e7eb1ec8c56b4ede12e4f4a73ef81",
+      "mtime": "2026-12-01T07:51:27.447298-07:00"
+    },
+    "work/manuscript-manifest.json": {
+      "sha256": "98ac93f12856bf193759dd78a615899dbdaea24ec203f11691cb7fd180d2131b",
+      "mtime": "2026-12-01T07:51:02.498835-07:00"
+    }
+  },
+  "claude_draft": {
+    "path": "claude/drafts/interlude-19-personalized-paragraphs-1202.md",
+    "sha256": "dfaa22a614c6fa0d8eba30e3793b5ef5b39eb6e5720d2ef83a98336880a2d1a1",
+    "mtime": "2026-12-02T09:25:45.669752-07:00"
+  },
+  "interlude_19_provenance": {
+    "requested_parallel_source": "/Users/samseatt/projects/book_poma/sam/claude/fable/interlude-19-revised/19-interlude.md",
+    "source_sha256": "fd83c36dbde21a79f9e4bfc5b9d3a5115378720a455186c42a41e6fb815dacd3",
+    "source_matches_archived_incoming": true,
+    "adoption_commit": "11bf077",
+    "adopted_snapshot_matches_adoption_commit": true,
+    "followup_commit": "221ae3b",
+    "head_matches_followup_commit": true,
+    "only_change_after_adoption_is_author_requested_two_sentences": true,
+    "five_figures_unchanged": true,
+    "interpretation": "The November 27 lively revision was selectively adopted with the recorded local repairs; it is not a verbatim copy. No later rollback or unmerged remainder was found. The older November 14 export was not reopened."
+  },
+  "final_hashes": {
+    "manuscripts/volume-1/01-chapter.md": "6f0f10726f44d49985d006d1438e986f56f82c34898090db68ed0838b1271acb",
+    "manuscripts/volume-1/05-chapter.md": "d35b8a6eb138a5b7671fdbf3f15c5ce6a1f75159df53dde943402dbd9cdcbc30",
+    "manuscripts/volume-1/06-chapter.md": "1ce71041a948714f20c9dc4e3460daa35f445b9d2464ccf4a303aa14f6b0c80f",
+    "manuscripts/volume-2/15-interlude.md": "88a83d304fe07ba916a943c999e4be5d6830a2d0ca6026949247188a539c7f14",
+    "manuscripts/volume-2/17-interlude.md": "c76e075d013b513d08a629169854920cb322de6614eafcc5a4631e64839decc5",
+    "manuscripts/volume-2/19-interlude.md": "ff5650be31131aaa901a2b81fc31b91714fbb0fb4e669ccc6b3fd0dfc7f8ad3f"
+  },
+  "personalized_packet_paragraphs_present_verbatim": [
+    true,
+    true,
+    false,
+    true,
+    true
+  ],
+  "preservation_checks": {
+    "manuscripts/volume-1/01-chapter.md": {
+      "comments": true,
+      "footnote_syntax": true,
+      "image_links": true,
+      "author_annotations": true,
+      "last_500_characters_unchanged": true,
+      "author_input_preserved_except_logged_hyphen": true
+    },
+    "manuscripts/volume-1/05-chapter.md": {
+      "comments": true,
+      "footnote_syntax": true,
+      "image_links": true,
+      "author_annotations": true,
+      "last_500_characters_unchanged": true,
+      "author_input_preserved_except_logged_hyphen": true
+    },
+    "manuscripts/volume-1/06-chapter.md": {
+      "comments": true,
+      "footnote_syntax": true,
+      "image_links": true,
+      "author_annotations": true,
+      "last_500_characters_unchanged": true,
+      "author_input_preserved_except_logged_hyphen": true
+    },
+    "manuscripts/volume-2/15-interlude.md": {
+      "comments": true,
+      "footnote_syntax": true,
+      "image_links": true,
+      "author_annotations": true,
+      "last_500_characters_unchanged": true,
+      "author_input_preserved_except_logged_hyphen": true
+    },
+    "manuscripts/volume-2/17-interlude.md": {
+      "comments": true,
+      "footnote_syntax": true,
+      "image_links": true,
+      "author_annotations": true,
+      "last_500_characters_unchanged": true,
+      "author_input_preserved_except_logged_hyphen": true
+    },
+    "manuscripts/volume-2/19-interlude.md": {
+      "comments": true,
+      "footnote_syntax": true,
+      "image_links": true,
+      "author_annotations": true,
+      "last_500_characters_unchanged": true,
+      "author_input_preserved_except_logged_hyphen": true
+    }
+  },
+  "old_heading_fragment_links": [],
+  "manuscript_checker": [
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/01-chapter.md",
+      "sha256": "6f0f10726f44d49985d006d1438e986f56f82c34898090db68ed0838b1271acb",
+      "defined_notes": 75,
+      "note_references": 76,
+      "parsed_notes": 76,
+      "html_note_backlinks": 76,
+      "display_equations": 18,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/05-chapter.md",
+      "sha256": "d35b8a6eb138a5b7671fdbf3f15c5ce6a1f75159df53dde943402dbd9cdcbc30",
+      "defined_notes": 47,
+      "note_references": 47,
+      "parsed_notes": 47,
+      "html_note_backlinks": 47,
+      "display_equations": 1,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering.",
+        "Author annotations are present and untouched; this is not the publication annotation guard."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/06-chapter.md",
+      "sha256": "1ce71041a948714f20c9dc4e3460daa35f445b9d2464ccf4a303aa14f6b0c80f",
+      "defined_notes": 39,
+      "note_references": 39,
+      "parsed_notes": 39,
+      "html_note_backlinks": 39,
+      "display_equations": 1,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/15-interlude.md",
+      "sha256": "88a83d304fe07ba916a943c999e4be5d6830a2d0ca6026949247188a539c7f14",
+      "defined_notes": 32,
+      "note_references": 32,
+      "parsed_notes": 32,
+      "html_note_backlinks": 32,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/17-interlude.md",
+      "sha256": "c76e075d013b513d08a629169854920cb322de6614eafcc5a4631e64839decc5",
+      "defined_notes": 50,
+      "note_references": 50,
+      "parsed_notes": 50,
+      "html_note_backlinks": 50,
+      "display_equations": 0,
+      "bookwide_note_collisions": [],
+      "warnings": [],
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/19-interlude.md",
+      "sha256": "ff5650be31131aaa901a2b81fc31b91714fbb0fb4e669ccc6b3fd0dfc7f8ad3f",
+      "defined_notes": 58,
+      "note_references": 58,
+      "parsed_notes": 58,
+      "html_note_backlinks": 58,
+      "display_equations": 1,
+      "bookwide_note_collisions": [],
+      "warnings": [],
+      "errors": [],
+      "passed": true
+    }
+  ]
+}

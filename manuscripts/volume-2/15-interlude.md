@@ -10,7 +10,7 @@ INTERLUDE 15
 
 *MEASUREMENT*
 
-Let me assure you, first, that I've never been slapped at work, or anywhere else in my adult life. I must come clean about one exception: I was once slapped by a cat. It was entirely my fault. I petted her the way you'd pet a dog, which is to say I called a dog's interface on a cat, and the cat, being pedantic, as cats are, returned an exception.
+Let me assure you, first, that I've never been slapped at work, or anywhere else in my adult life. I must come clean about one exception: I was once slapped by a cat named Persia. It was entirely my fault. I petted her the way you'd pet a dog, which is to say I called a dog's interface on a cat, and the cat, being pedantic, as cats are, returned an exception.
 
 I have, however, been yelled at twice in my illustrious career. Neither was fully earned, and worse, for a consultant, neither came with a billing code. Both arrived as complete surprises, and the bigger surprise was that I stayed calm, which is saying something for a man who can be kept awake by a minor logical inconsistency.
 

@@ -12,9 +12,9 @@ CHAPTER 1
 
 That bubble of Fokker memory, lodged somewhere in my hippocampus and amygdala alike, ended as abruptly as it began: like a quantum fluctuation, brief, unexplainable, and gone before anyone could take a measurement. Its context I reconstructed only later, from the particle tracks of my mother's storytelling. But the physics stayed, or so I was promised. The plane (or perhaps several parallel planes, depending on which universe you ask) landed. My oblivious toddler self was tagged, transported, washed, rinsed, repeated.
 
-The next clear frame I remember: I was happily walking and talking around a big house, fully fluent in the idea that these were my parents, the only ones I'd ever had. The world, I thought, had always been this way. Solid. Predictable. Like a classical fable masquerading as a life, Newtonian in its order, and just as uninterested in my confusion as I was in its origin story.
+The next clear frame I remember: I was happily walking and talking around a big house, fully fluent in the idea that these were my parents, the only ones I'd ever had. The world, I thought, had always been this way: solid, and more or less predictable. Like a classical fable masquerading as a life, Newtonian in its order, and just as uninterested in my confusion as I was in its origin story.
 
-But the feeling that something was fundamentally off stayed with me, like a loose screw in the fuselage of reality. I did not yet have a word for it. Still, I occasionally wondered: do others know what I do not? Is this world a magic trick, with everyone else in on the secret (my parents, the cook, the people in the shops), and I the only moron who sees nothing but shadows?
+But the feeling that something was fundamentally off stayed with me, like a loose screw in the fuselage of reality. Nobody in the house had taught me the words to describe the itch of that variety. Still, I occasionally wondered: do others know what I do not? Is this world a magic trick, with everyone else in on the secret (my parents, the cook, the people in the shops), and I the only moron who sees nothing but shadows?
 
 The thought came back again and again: perhaps I was the only one left out of the plot. Everyone else could see the wires that made the world dance, while I marveled at the puppets. I hadn't yet heard of Plato's cave (at four, they had me at Play-Doh), but I was living in it: sure there were shadows, unsure I would ever see the light behind them.
 
@@ -22,7 +22,7 @@ The thought came back again and again: perhaps I was the only one left out of th
 
 I did not know it then, but I was beginning to sense a preschooler's version of what I'll call the monster of existence: the unease underneath all experience, the question waiting at the threshold of every thought. Why is there something rather than nothing?
 
-Philosophers have called this unease *the Nothing*, *das Nichts*, *the absurd*. Usually it's life's answers that ruin your day; this is a question that threatens the whole week.
+Philosophers have called this unease *the Nothing*, *das Nichts*, *the absurd*. Usually it's life's answers that ruin your day; this is a question that threatens the weekend.
 
 Reality felt so unreal to our early ancestors that they replaced it with fiction and then promoted the fiction to truth. We drafted creation stories for everything from gods to empires to economies, from the founding of Rome to the minting of Bitcoin. We installed myths like emergency door plugs, sometimes with the bolts missing. Nothing to worry about: just a neat sleight of hand we still go along with, for lack of better instructions (and lack of refunds). Yet even after we commissioned these handiworks of Romulus and Nakamoto, after all the telescopes and particle accelerators, reality still remains, in many ways, unreal.
 

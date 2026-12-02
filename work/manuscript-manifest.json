@@ -565,7 +565,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/01-chapter.md",
-        "sha256": "c15d69c3dee2ad8663bbc11125dd5af699cce9effc89c47b8e64d21d440aeb6b"
+        "sha256": "6f0f10726f44d49985d006d1438e986f56f82c34898090db68ed0838b1271acb"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 1c The First Horizon — The Monster of Existence.docx",
       "source_sha256_at_inventory": "813c34d0173990bbecaf49a8ced3386e02f0f2c4b9c4446c48d2fb80bd0dc520",
@@ -913,7 +913,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/05-chapter.md",
-        "sha256": "dd4152226c2fef54300ecc373b66e49dc77629a96bfff14df554f341d238c311"
+        "sha256": "d35b8a6eb138a5b7671fdbf3f15c5ce6a1f75159df53dde943402dbd9cdcbc30"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 5c - The Burning City — Injustice, Rage, and the Monster We Build Together.docx",
       "source_sha256_at_inventory": "3a77bc1b28d28f5234b730bb07a8a184123035649039491d03aaf35a13d2cfeb",
@@ -1000,7 +1000,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/06-chapter.md",
-        "sha256": "74fb581928f7572faa1c3ffa5eaea79567e6181853e59c70d8247c6a6b0dac89"
+        "sha256": "1ce71041a948714f20c9dc4e3460daa35f445b9d2464ccf4a303aa14f6b0c80f"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 6c - Living on Shaking Ground — Nature’s Indifference and the Illusion of Control.docx",
       "source_sha256_at_inventory": "b07b94250ebd0c1c0c5a2aa5a5e73c53b796c35e51f1a486959301c6f080d13f",
@@ -1815,7 +1815,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/15-interlude.md",
-        "sha256": "b0ef2167479b6813bea54285b6de7bac2018c998951a71c5c221d7e2a87d54f0"
+        "sha256": "88a83d304fe07ba916a943c999e4be5d6830a2d0ca6026949247188a539c7f14"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 15i - Instrumented Worlds — Sensors, Signals, and Action.docx",
       "source_sha256_at_inventory": "bead79ea1a1dc2a712439398d1e9c66b4f0777445afec2dd5a2f32ebb0e2ca1b",
@@ -1989,7 +1989,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/17-interlude.md",
-        "sha256": "0e1458f6286a32ac7dcf300b110361d99ed0ec619ca76b347320327d0e169adc"
+        "sha256": "c76e075d013b513d08a629169854920cb322de6614eafcc5a4631e64839decc5"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 17i - Protective Boundaries — Secrecy, Trust, and Encryption.docx",
       "source_sha256_at_inventory": "e4c6ece8732abb527c032fc36aa82379e481696c412e5ee5bda99f78efd57d40",
@@ -2163,7 +2163,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/19-interlude.md",
-        "sha256": "fc9223438880b83d2264c92ad45a28cb56cfec4f75cf8938432078bd75b2cf05"
+        "sha256": "ff5650be31131aaa901a2b81fc31b91714fbb0fb4e669ccc6b3fd0dfc7f8ad3f"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 19i - Governance Within — Medicine, Mutation, and Mortality.docx",
       "source_sha256_at_inventory": "5a708ebefeb684f67f20f2237eaa54b15c3f74702429bccb8cf6d63b4e57a059",
