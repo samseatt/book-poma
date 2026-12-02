@@ -225,6 +225,10 @@ The child on the plane needed his basket. The man can explain why its disappeara
 
 For Φ, the first upheaval is already in hand. We went looking for a foundation that would settle everything of a certain kind, and found a rigorous reason why no such foundation could keep that promise. The reasoning that found the limit is still ours to use. We came away with an instrument, and with a good reason to handle it carefully.
 
+<!-- AI draft, 2026-12-02: author-requested A4 discovery sheet and riverboat journal. -->
+Call this our first A4, then: a blank sheet for discovery. Each chapter after it gets a fresh page in the riverboat journal: what we encounter, what we make of it, and what refuses to fit. The sheet can be blank; the traveler never is. Leave room in the margins for the awkward observations. We'll need them when we ask what went wrong.
+<!-- End AI draft 2026-12-02. -->
+
 The basket was there before I could account for it.
 
 Now let us see what else was.

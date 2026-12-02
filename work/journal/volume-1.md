@@ -678,3 +678,9 @@ Chapter 1 and Interlude Φ stay unchanged. Chapter 15's suggested trial callback
 ## V1-070 — Chapters 1, 5 and 6: author edits adopted
 
 **2 December 2026 — complete.** Reviewed the pending canonical edits, retaining the revised childhood unease/weekend joke, the clarification about peers and elite encounters, the Los Angeles traffic joke, and the expanded earthquake/long-dead-horses passage. Only new mechanical correction: “crawling-speed” → “crawling speed.” No scientific or chronological claim required adjustment; the inherited C5 Chilli Peppers annotation stays for Sam. No personal voice was flattened. Hashes and manuscript checks are refreshed; see the [batch record](archive/2026-12-02-author-edits.md). Per-unit receipts use the new local Claude exchange (B-076); these three units have no incoming draft to archive.
+
+## V1-071 — A4 discovery sheet introduced in Chapter Φ
+
+**2 December 2026 — complete.** Validated `claude/for-codex/phi-chapter-a4-sheet.patch` against current canon with the `manuscripts/` prefix. Adopted its intended placement before the final basket lines, with the author's authorized extension: A4 as a page in the riverboat journal, distinguishing encounter, interpretation and what refuses to fit. “Blank” follows the current request in place of the patch's “black”; the traveler is not a blank slate, and the margins feed later diagnosis. The new paragraph stands separately to preserve the existing upheaval paragraph and ending rhythm.
+
+All previous text, comments, references, figures and endings remain exact; only the Φ manifest hash is refreshed. The [adoption record](archive/2026-12-02-phi-a4.md) preserves the supplied wording and the new paragraph. B-077 records the light A4 → B4 → C4A lineage. After commit, the Φ receipt goes to the local Claude exchange and the fully handled patch moves unchanged into `for-codex/merged/`. The still-active Θ note/draft remains in place; its callback adjustment is for Claude.
