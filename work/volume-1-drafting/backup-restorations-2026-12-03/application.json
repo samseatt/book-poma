@@ -1,0 +1,776 @@
+{
+  "head": "dc97843e586423af8a9055a8903e48e7e51a0d70",
+  "notes": [
+    {
+      "path": "claude/for-codex/rung-1-backup-restorations-1203.md",
+      "mtime": "2026-12-03T09:48:27.220554-07:00",
+      "sha256": "0fd633d0af6d84649ea33b2b49b2da5e49ce97e430b8294140c5368c21dbaa81",
+      "rung": 1,
+      "item_count": 6
+    },
+    {
+      "path": "claude/for-codex/rung-2-backup-restorations-1203.md",
+      "mtime": "2026-12-02T23:12:10.882241-07:00",
+      "sha256": "20d4a1b8e8d5a572dc8daa8be41a37257ba443e3ee12c577ce0f08091c9ec878",
+      "rung": 2,
+      "item_count": 4
+    },
+    {
+      "path": "claude/for-codex/rung-3-backup-restorations-1203.md",
+      "mtime": "2026-12-03T10:27:59.370390-07:00",
+      "sha256": "122ba84c6030424dc7472f94be9f7219ea7fa32cf90e2bd7eba44ef91c74f1db",
+      "rung": 3,
+      "item_count": 1
+    },
+    {
+      "path": "claude/for-codex/rung-4-backup-restorations-1203.md",
+      "mtime": "2026-12-03T12:51:01.261131-07:00",
+      "sha256": "7e9aa9f34272a620879b94e2aa311f5b49e6eb5ef86d1d33fe02e138ff565ad0",
+      "rung": 4,
+      "item_count": 5
+    },
+    {
+      "path": "claude/for-codex/rung-5-backup-restorations-1203.md",
+      "mtime": "2026-12-03T13:02:30.713305-07:00",
+      "sha256": "74c18c3bd6d385bc9581b72462a629de26990e02f2d8ab00f027076d2dd2d167",
+      "rung": 5,
+      "item_count": 5
+    },
+    {
+      "path": "claude/for-codex/rung-6-backup-restorations-1202.md",
+      "mtime": "2026-12-02T21:09:13.539272-07:00",
+      "sha256": "cf200ba1a575465d5f1c4d355c43c406737acc229f201ba4a1aed047d918ae87",
+      "rung": 6,
+      "item_count": 9
+    },
+    {
+      "path": "claude/for-codex/rung-7-backup-restorations-1202.md",
+      "mtime": "2026-12-02T21:33:52.896334-07:00",
+      "sha256": "3a5e53ce0e1455f5fb791be6490e8b119acfb098a3ef2256e4b9c3b096814179",
+      "rung": 7,
+      "item_count": 4
+    },
+    {
+      "path": "claude/for-codex/rung-8-backup-restorations-1202.md",
+      "mtime": "2026-12-02T21:48:04.003290-07:00",
+      "sha256": "79016eb4658ed8d2a8ebe9119f0e133a15cbef4bf132f42185b85b16cbd79ac3",
+      "rung": 8,
+      "item_count": 3
+    },
+    {
+      "path": "claude/for-codex/rung-9-backup-restorations-1202.md",
+      "mtime": "2026-12-02T22:20:44.382804-07:00",
+      "sha256": "eb89c4339ebf7057017b9502022c12888eea0c2c1c11233266609dd84e42be4d",
+      "rung": 9,
+      "item_count": 2
+    },
+    {
+      "path": "claude/for-codex/rung-10-backup-restorations-1202.md",
+      "mtime": "2026-12-02T22:33:26.010076-07:00",
+      "sha256": "8a79e2e8babb1d9734ed71aeff0de1bb42086b0be1e953790435ccdf63d9cbb7",
+      "rung": 10,
+      "item_count": 8
+    },
+    {
+      "path": "claude/for-codex/rung-11-backup-restorations-1202.md",
+      "mtime": "2026-12-02T22:53:59.392570-07:00",
+      "sha256": "5d13c3179dc5a7ee34d861c138019e4ccfab0d3299972fcb8db148d19e8dfe89",
+      "rung": 11,
+      "item_count": 4
+    }
+  ],
+  "targets": {
+    "manuscripts/volume-1/01-chapter.md": {
+      "before_sha256": "6f0f10726f44d49985d006d1438e986f56f82c34898090db68ed0838b1271acb",
+      "mtime": "2026-11-30T21:18:10.488250-07:00",
+      "candidate_sha256": "b19f6e8cefe6f286c203d6caca5c5bf6544653929a5856dd18dc2e23c54736ec",
+      "reference_draft": "claude/drafts/01-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "b19f6e8cefe6f286c203d6caca5c5bf6544653929a5856dd18dc2e23c54736ec",
+      "reference_draft_mtime": "2026-12-03T09:35:21.717143-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/01-interlude.md": {
+      "before_sha256": "2a3d87a49e1685154328b55ceea70d427f4d04f8c453d2f0c9b96905927a5044",
+      "mtime": "2026-11-17T22:20:19.079310-07:00",
+      "candidate_sha256": "c708211d3a1e8d1bece18b7a6e3601b814f44102ce2183f722cef5405f587478",
+      "reference_draft": "claude/drafts/01-interlude.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "c708211d3a1e8d1bece18b7a6e3601b814f44102ce2183f722cef5405f587478",
+      "reference_draft_mtime": "2026-12-03T09:35:22.208294-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/02-chapter.md": {
+      "before_sha256": "80e241d6ae72ac00dc15e3be28718eb110e3aab619401c3a424493b3c61da51f",
+      "mtime": "2026-11-17T22:20:19.072220-07:00",
+      "candidate_sha256": "73d3842e6a815f4bb2ea085b857ac9c8f67b93d5f2ed38c2d80fafe778ef0834",
+      "reference_draft": "claude/drafts/02-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "73d3842e6a815f4bb2ea085b857ac9c8f67b93d5f2ed38c2d80fafe778ef0834",
+      "reference_draft_mtime": "2026-12-02T23:12:10.670510-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/03-chapter.md": {
+      "before_sha256": "d49474e6cab59b0ff291420f51ea2135e2505e395bdef21b4fa2db366dbaa911",
+      "mtime": "2026-12-03T10:08:39.946506-07:00",
+      "candidate_sha256": "a8d8229c7450506ee2085c499009bae97d1f9e45a6d26f923a605dbbcde1850a",
+      "reference_draft": "claude/drafts/03-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "a8d8229c7450506ee2085c499009bae97d1f9e45a6d26f923a605dbbcde1850a",
+      "reference_draft_mtime": "2026-12-03T10:27:58.696654-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/04-chapter.md": {
+      "before_sha256": "60383d9044732c6e080dec68d9c6cf320f10847f23e7336158cea022d2fd9234",
+      "mtime": "2026-11-17T22:20:19.075208-07:00",
+      "candidate_sha256": "242d3c838a55aae3b8cd74d66b97e497d944c8b5dfc9a6dc853e2c1c0e82a979",
+      "reference_draft": "claude/drafts/04-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "242d3c838a55aae3b8cd74d66b97e497d944c8b5dfc9a6dc853e2c1c0e82a979",
+      "reference_draft_mtime": "2026-12-03T12:51:00.533687-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/04-interlude.md": {
+      "before_sha256": "218c33a45a2913864c509510345bc17ff82545f222ed06e2b0d86e2c2d558dcd",
+      "mtime": "2026-11-17T22:20:19.083291-07:00",
+      "candidate_sha256": "b89837f70bf80af3e1b0259e9c2d19eeda86172699a6d378453baa915e299cf6",
+      "reference_draft": "claude/drafts/04-interlude.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "b89837f70bf80af3e1b0259e9c2d19eeda86172699a6d378453baa915e299cf6",
+      "reference_draft_mtime": "2026-12-03T12:51:01.027406-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/05-chapter.md": {
+      "before_sha256": "d35b8a6eb138a5b7671fdbf3f15c5ce6a1f75159df53dde943402dbd9cdcbc30",
+      "mtime": "2026-12-02T10:40:51.775170-07:00",
+      "candidate_sha256": "ea0503e416f891064ec01b056568858a336eb9d38e41ca00717c5f1663efcf52",
+      "reference_draft": "claude/drafts/05-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "ea0503e416f891064ec01b056568858a336eb9d38e41ca00717c5f1663efcf52",
+      "reference_draft_mtime": "2026-12-03T12:59:28.422072-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/06-chapter.md": {
+      "before_sha256": "1ce71041a948714f20c9dc4e3460daa35f445b9d2464ccf4a303aa14f6b0c80f",
+      "mtime": "2026-11-30T22:40:16.627595-07:00",
+      "candidate_sha256": "f809b3593d82ccc5cce974af3a6ea615e7435e8f58e60973da7894f28408299a",
+      "reference_draft": "claude/drafts/06-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "f809b3593d82ccc5cce974af3a6ea615e7435e8f58e60973da7894f28408299a",
+      "reference_draft_mtime": "2026-12-02T21:09:13.768653-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/06-interlude.md": {
+      "before_sha256": "6bef665011bdee6fc17c6be48d0eacad7d22b62b861d2ab97e81b662d36d8cd2",
+      "mtime": "2026-11-17T22:20:19.085506-07:00",
+      "candidate_sha256": "b0d37d3670fba4a5efbbfcd23f53f6db4a5a01225c4fd8a876af0ea467a6651a",
+      "reference_draft": "claude/drafts/06-interlude.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "b0d37d3670fba4a5efbbfcd23f53f6db4a5a01225c4fd8a876af0ea467a6651a",
+      "reference_draft_mtime": "2026-12-02T21:09:13.982508-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/07-chapter.md": {
+      "before_sha256": "77ad0473d846e84e792e92ab3c4f3a2b16db77c03544f7b9c6e354459db4b9ed",
+      "mtime": "2026-11-18T23:41:42.514521-07:00",
+      "candidate_sha256": "38f953511982539cc4afc965988ae6933681ce3174a840cd4c7ac054c3e05d3d",
+      "reference_draft": "claude/drafts/07-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "38f953511982539cc4afc965988ae6933681ce3174a840cd4c7ac054c3e05d3d",
+      "reference_draft_mtime": "2026-12-02T21:33:52.647890-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/07-interlude.md": {
+      "before_sha256": "a0448109cb40018a51b30e040b3140d2e15da2218ca3459852b93cb8b3fa6050",
+      "mtime": "2026-11-18T23:41:42.515148-07:00",
+      "candidate_sha256": "074d298a27282e0a6e5ba3ba06facf13ff246a85178957c109f457226c3d5449",
+      "reference_draft": "claude/drafts/07-interlude.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "074d298a27282e0a6e5ba3ba06facf13ff246a85178957c109f457226c3d5449",
+      "reference_draft_mtime": "2026-12-02T21:25:47.650903-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/08-interlude.md": {
+      "before_sha256": "322fe47705765dfb4182a976b7cf0b53d36bf0daa10eee329dc937d78a98beb5",
+      "mtime": "2026-11-19T07:35:48.274715-07:00",
+      "candidate_sha256": "05fe41875623443ae0d354feb8e2279c2f984b80969f43843a81b4b5ebea740f",
+      "reference_draft": "claude/drafts/08-interlude.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "05fe41875623443ae0d354feb8e2279c2f984b80969f43843a81b4b5ebea740f",
+      "reference_draft_mtime": "2026-12-02T21:40:09.921397-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/09-chapter.md": {
+      "before_sha256": "2b809cc35e790aadc68a7a62e23f153387bd00a4da7733f2c653f4c14d9d231b",
+      "mtime": "2026-11-19T12:36:01.874570-07:00",
+      "candidate_sha256": "a7f0676908b266903aa0780fa80d48fa39be1d38190b8fe3ec54b4b0e5af5b31",
+      "reference_draft": "claude/drafts/09-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "a7f0676908b266903aa0780fa80d48fa39be1d38190b8fe3ec54b4b0e5af5b31",
+      "reference_draft_mtime": "2026-12-03T12:38:30.332800-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/10-chapter.md": {
+      "before_sha256": "0aa1258b2d36aa3860a901b7f7a97f60ed388c6af48667b11695811903cdaa8a",
+      "mtime": "2026-11-20T16:48:31.543339-07:00",
+      "candidate_sha256": "9738db670e45b37f3a50a95e1774c8d790592f11ed97411173068d41e9ca4f5c",
+      "reference_draft": "claude/drafts/10-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "9738db670e45b37f3a50a95e1774c8d790592f11ed97411173068d41e9ca4f5c",
+      "reference_draft_mtime": "2026-12-02T22:33:26.266608-07:00",
+      "reference_matches_patched_canon": true
+    },
+    "manuscripts/volume-1/11-chapter.md": {
+      "before_sha256": "9b7c51afb7de73eb1a08c4243be282a4dc5c543099a07215b8d0e7aaeda4955b",
+      "mtime": "2026-11-21T09:16:06.694802-07:00",
+      "candidate_sha256": "1a2730d52a0c79e7385583aa740b227fb507227acd1767ac869f68e3715a4d62",
+      "reference_draft": "claude/drafts/11-chapter.md",
+      "reference_draft_exists": true,
+      "reference_draft_sha256": "1a2730d52a0c79e7385583aa740b227fb507227acd1767ac869f68e3715a4d62",
+      "reference_draft_mtime": "2026-12-02T22:40:22.426632-07:00",
+      "reference_matches_patched_canon": true
+    }
+  },
+  "nonmatching": [],
+  "other_inputs": {
+    "manuscripts/volume-1/prologue.md": {
+      "sha256": "8b842f420200c19697de60668f02d9c7f3b9b06f3db56d84cab05615543378b0",
+      "mtime": "2026-12-02T19:41:05.847958-07:00"
+    },
+    "AGENTS.md": {
+      "sha256": "6d362ed68391e7400211d3cb91a24d62a40782bd2d3a48e7c88f3ccf33be7dff",
+      "mtime": "2026-12-02T10:40:51.804256-07:00"
+    },
+    "work/journal/volume-1.md": {
+      "sha256": "9fd2a9cffd5706410e09229df0dabad590c60d32dbb01afb0baad670a5e5d30b",
+      "mtime": "2026-12-02T19:28:58.627236-07:00"
+    },
+    "work/manuscript-manifest.json": {
+      "sha256": "b542526c30bf9f28b84e6a1ee48b318e18765a89538d4e58ee8a639167641bcc",
+      "mtime": "2026-12-02T19:28:58.624775-07:00"
+    },
+    "claude/for-codex/backup-restorations-handoff-1203.md": {
+      "sha256": "474de970da7cfe1871404dc291638ad37f9875928a28e05492cf1891a06c34d6",
+      "mtime": "2026-12-03T13:09:04.592107-07:00"
+    },
+    "claude/TO_DELETE.md": {
+      "sha256": "518b0c4921e7577002d89411af10cc7ad7f713d808fbe151bb2a61c03f663a31",
+      "mtime": "2026-12-03T12:38:29.271747-07:00"
+    }
+  },
+  "packet": "work/volume-1-drafting/backup-restorations-2026-12-03",
+  "applied_items": [
+    {
+      "rung": 1,
+      "item": 1,
+      "target": "manuscripts/volume-1/01-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 1,
+      "item": 2,
+      "target": "manuscripts/volume-1/01-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 1,
+      "item": 3,
+      "target": "manuscripts/volume-1/01-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 1,
+      "item": 4,
+      "target": "manuscripts/volume-1/01-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 1,
+      "item": 5,
+      "target": "manuscripts/volume-1/01-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 1,
+      "item": 6,
+      "target": "manuscripts/volume-1/01-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 2,
+      "item": 1,
+      "target": "manuscripts/volume-1/02-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 2,
+      "item": 2,
+      "target": "manuscripts/volume-1/02-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 2,
+      "item": 3,
+      "target": "manuscripts/volume-1/02-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 2,
+      "item": 4,
+      "target": "manuscripts/volume-1/02-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 3,
+      "item": 1,
+      "target": "manuscripts/volume-1/03-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 4,
+      "item": 1,
+      "target": "manuscripts/volume-1/04-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 4,
+      "item": 2,
+      "target": "manuscripts/volume-1/04-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 4,
+      "item": 3,
+      "target": "manuscripts/volume-1/04-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 4,
+      "item": 4,
+      "target": "manuscripts/volume-1/04-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 4,
+      "item": 5,
+      "target": "manuscripts/volume-1/04-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 5,
+      "item": 1,
+      "target": "manuscripts/volume-1/05-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 5,
+      "item": 2,
+      "target": "manuscripts/volume-1/05-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 5,
+      "item": 3,
+      "target": "manuscripts/volume-1/05-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 5,
+      "item": 4,
+      "target": "manuscripts/volume-1/05-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 5,
+      "item": 5,
+      "target": "manuscripts/volume-1/05-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 1,
+      "target": "manuscripts/volume-1/06-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 2,
+      "target": "manuscripts/volume-1/06-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 3,
+      "target": "manuscripts/volume-1/06-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 4,
+      "target": "manuscripts/volume-1/06-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 5,
+      "target": "manuscripts/volume-1/06-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 6,
+      "target": "manuscripts/volume-1/06-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 7,
+      "target": "manuscripts/volume-1/06-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 8,
+      "target": "manuscripts/volume-1/06-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 6,
+      "item": 9,
+      "target": "manuscripts/volume-1/06-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 7,
+      "item": 1,
+      "target": "manuscripts/volume-1/07-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 7,
+      "item": 2,
+      "target": "manuscripts/volume-1/07-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 7,
+      "item": 3,
+      "target": "manuscripts/volume-1/07-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 7,
+      "item": 4,
+      "target": "manuscripts/volume-1/07-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 8,
+      "item": 1,
+      "target": "manuscripts/volume-1/08-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 8,
+      "item": 2,
+      "target": "manuscripts/volume-1/08-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 8,
+      "item": 3,
+      "target": "manuscripts/volume-1/08-interlude.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 9,
+      "item": 1,
+      "target": "manuscripts/volume-1/09-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 9,
+      "item": 2,
+      "target": "manuscripts/volume-1/09-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 10,
+      "item": 1,
+      "target": "manuscripts/volume-1/10-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 10,
+      "item": 2,
+      "target": "manuscripts/volume-1/10-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 10,
+      "item": 3,
+      "target": "manuscripts/volume-1/10-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 10,
+      "item": 4,
+      "target": "manuscripts/volume-1/10-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 10,
+      "item": 5,
+      "target": "manuscripts/volume-1/10-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 10,
+      "item": 6,
+      "target": "manuscripts/volume-1/10-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 10,
+      "item": 7,
+      "target": "manuscripts/volume-1/10-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 10,
+      "item": 8,
+      "target": "manuscripts/volume-1/10-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 11,
+      "item": 1,
+      "target": "manuscripts/volume-1/11-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 11,
+      "item": 2,
+      "target": "manuscripts/volume-1/11-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 11,
+      "item": 3,
+      "target": "manuscripts/volume-1/11-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    },
+    {
+      "rung": 11,
+      "item": 4,
+      "target": "manuscripts/volume-1/11-chapter.md",
+      "find_count": 1,
+      "disposition": "Applied verbatim"
+    }
+  ],
+  "preservation_checks": {
+    "manuscripts/volume-1/01-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/01-interlude.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/02-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/03-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/04-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/04-interlude.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/05-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/06-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/06-interlude.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/07-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/07-interlude.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/08-interlude.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/09-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/10-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    },
+    "manuscripts/volume-1/11-chapter.md": {
+      "inverse_replacements_recover_exact_base": true,
+      "reference_draft_exact": true,
+      "comments_unchanged": true,
+      "headings_unchanged": true,
+      "images_unchanged": true,
+      "old_footnote_definitions_unchanged": true,
+      "author_annotations_unchanged": true
+    }
+  },
+  "prologue_untouched": true,
+  "only_target_hashes_changed": true,
+  "source_check": {
+    "supplied_citation": "https://fortune.com/2024/05/23/googles-ai-search-terrible-advice/",
+    "exact_quotation_crosscheck": "https://news.sky.com/story/gle-cheese-opza-ans-aeat-rocks-sass-googles-new-ai-feature-as-mistake-flood-scial-media-13142528",
+    "checked_on": "2026-12-03",
+    "outcome": "Citation metadata and historical account supported; quoted wording corroborated; no edit required."
+  },
+  "date": "2026-12-03",
+  "item_count": 51,
+  "target_count": 15,
+  "changes_to_approved_replacements": [],
+  "skipped_items": [],
+  "cleanup": {
+    "path": "claude/drafts/03-interlude.md",
+    "verified_identical_to": "manuscripts/volume-1/03-interlude.md",
+    "sha256": "c93bfac6446c4a2a0606d29588c43c7a63beb5a2d370d3e4cdc1a44340c87639"
+  }
+}

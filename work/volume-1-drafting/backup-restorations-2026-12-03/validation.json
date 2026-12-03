@@ -1,0 +1,222 @@
+[
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/01-chapter.md",
+    "sha256": "b19f6e8cefe6f286c203d6caca5c5bf6544653929a5856dd18dc2e23c54736ec",
+    "defined_notes": 75,
+    "note_references": 76,
+    "parsed_notes": 76,
+    "html_note_backlinks": 76,
+    "display_equations": 18,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/01-interlude.md",
+    "sha256": "c708211d3a1e8d1bece18b7a6e3601b814f44102ce2183f722cef5405f587478",
+    "defined_notes": 30,
+    "note_references": 31,
+    "parsed_notes": 31,
+    "html_note_backlinks": 31,
+    "display_equations": 5,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/02-chapter.md",
+    "sha256": "73d3842e6a815f4bb2ea085b857ac9c8f67b93d5f2ed38c2d80fafe778ef0834",
+    "defined_notes": 65,
+    "note_references": 65,
+    "parsed_notes": 65,
+    "html_note_backlinks": 65,
+    "display_equations": 3,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/03-chapter.md",
+    "sha256": "a8d8229c7450506ee2085c499009bae97d1f9e45a6d26f923a605dbbcde1850a",
+    "defined_notes": 53,
+    "note_references": 53,
+    "parsed_notes": 53,
+    "html_note_backlinks": 53,
+    "display_equations": 2,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/04-chapter.md",
+    "sha256": "242d3c838a55aae3b8cd74d66b97e497d944c8b5dfc9a6dc853e2c1c0e82a979",
+    "defined_notes": 61,
+    "note_references": 61,
+    "parsed_notes": 61,
+    "html_note_backlinks": 61,
+    "display_equations": 1,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/04-interlude.md",
+    "sha256": "b89837f70bf80af3e1b0259e9c2d19eeda86172699a6d378453baa915e299cf6",
+    "defined_notes": 50,
+    "note_references": 50,
+    "parsed_notes": 50,
+    "html_note_backlinks": 50,
+    "display_equations": 2,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/05-chapter.md",
+    "sha256": "ea0503e416f891064ec01b056568858a336eb9d38e41ca00717c5f1663efcf52",
+    "defined_notes": 47,
+    "note_references": 47,
+    "parsed_notes": 47,
+    "html_note_backlinks": 47,
+    "display_equations": 1,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering.",
+      "Author annotations are present and untouched; this is not the publication annotation guard."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/06-chapter.md",
+    "sha256": "f809b3593d82ccc5cce974af3a6ea615e7435e8f58e60973da7894f28408299a",
+    "defined_notes": 39,
+    "note_references": 39,
+    "parsed_notes": 39,
+    "html_note_backlinks": 39,
+    "display_equations": 1,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/06-interlude.md",
+    "sha256": "b0d37d3670fba4a5efbbfcd23f53f6db4a5a01225c4fd8a876af0ea467a6651a",
+    "defined_notes": 19,
+    "note_references": 19,
+    "parsed_notes": 19,
+    "html_note_backlinks": 19,
+    "display_equations": 0,
+    "bookwide_note_collisions": [],
+    "warnings": [],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/07-chapter.md",
+    "sha256": "38f953511982539cc4afc965988ae6933681ce3174a840cd4c7ac054c3e05d3d",
+    "defined_notes": 71,
+    "note_references": 73,
+    "parsed_notes": 73,
+    "html_note_backlinks": 73,
+    "display_equations": 1,
+    "bookwide_note_collisions": [],
+    "warnings": [],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/07-interlude.md",
+    "sha256": "074d298a27282e0a6e5ba3ba06facf13ff246a85178957c109f457226c3d5449",
+    "defined_notes": 29,
+    "note_references": 30,
+    "parsed_notes": 30,
+    "html_note_backlinks": 30,
+    "display_equations": 1,
+    "bookwide_note_collisions": [],
+    "warnings": [],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/08-interlude.md",
+    "sha256": "05fe41875623443ae0d354feb8e2279c2f984b80969f43843a81b4b5ebea740f",
+    "defined_notes": 35,
+    "note_references": 35,
+    "parsed_notes": 35,
+    "html_note_backlinks": 35,
+    "display_equations": 0,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/09-chapter.md",
+    "sha256": "a7f0676908b266903aa0780fa80d48fa39be1d38190b8fe3ec54b4b0e5af5b31",
+    "defined_notes": 47,
+    "note_references": 47,
+    "parsed_notes": 47,
+    "html_note_backlinks": 47,
+    "display_equations": 0,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md",
+    "sha256": "9738db670e45b37f3a50a95e1774c8d790592f11ed97411173068d41e9ca4f5c",
+    "defined_notes": 63,
+    "note_references": 63,
+    "parsed_notes": 63,
+    "html_note_backlinks": 63,
+    "display_equations": 0,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/11-chapter.md",
+    "sha256": "1a2730d52a0c79e7385583aa740b227fb507227acd1767ac869f68e3715a4d62",
+    "defined_notes": 45,
+    "note_references": 46,
+    "parsed_notes": 46,
+    "html_note_backlinks": 46,
+    "display_equations": 4,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  }
+]

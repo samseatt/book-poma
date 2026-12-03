@@ -316,7 +316,7 @@ My mother had crossed this same ocean nineteen years earlier, through the tatter
 
 Now it was my turn.
 
-I boarded a night flight to JFK (a stormy one, because evidently our family's emigrations come bundled with weather metaphors), and from New York a morning hop to Milwaukee. The sky over Lake Michigan was a gray so Midwestern it felt Protestant. As luck would have it, I found myself in a beer can in Brew City.
+I boarded a night flight to JFK (a stormy one, because evidently our family's emigrations come bundled with weather metaphors), and from New York a morning hop to Milwaukee, as the thunderstorm had caused me to miss my evening connection. The sky over Lake Michigan was a gray so Midwestern it felt Protestant. As luck would have it, I found myself in a beer can in Brew City.
 
 I had chosen engineering as a compromise among all the futures I couldn't yet afford to pursue: neuroscience, molecular biology, artificial intelligence, physics. Engineering felt like Switzerland, neutral ground until I figured out who I wanted to be.
 

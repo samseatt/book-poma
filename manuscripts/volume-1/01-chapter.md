@@ -185,7 +185,7 @@ Each roll of film unspooled the after-image of an impact: white scratches on dar
 
 One of the rare ones had a name that would one day seem like a private joke between my parents: the **Ω⁻**, the omega-minus. A few years earlier, Murray Gell-Mann had looked at the bewildering zoo of particles pouring out of accelerators (pions, kaons, sigmas, deltas, each one announced as fundamental and each one a little embarrassing) and seen that they fell into families, neat geometric patterns of eight and of ten. He called the scheme the Eightfold Way; Yuval Ne’eman independently found the same organizing symmetry. One family of ten had a hole in it: a particle no one had seen, whose charge, strangeness and mass the pattern itself dictated. He predicted it, and at Brookhaven a bubble chamber found it, a short track that stopped and handed itself on, decay after decay, in a cascade that closely matched its predicted properties.[^v1-c1-omega] The missing tenth member was real, and so was the symmetry that had demanded it.
 
-Later runs at Brookhaven produced more of them, and more of the film that came with them. If she did circle one, she wouldn't have known it was history. To her it was simply a crisp event, a good day's work, another tick in her efficiency column. In the story I tell, though, it's hers: the first circle, the one where the universe admitted that even its chaos obeys a syntax.
+Later runs at Brookhaven produced more of them, and more of the film that came with them. If she did circle one, she wouldn't have known it was history. To her it was simply a crisp event, a good day's work, another tick in her efficiency column. In the story I tell, though, it's hers: the first circle, the one where the universe admitted that even its chaos obeys a syntax. To me, looking back, that pencil stroke feels like the first time I existed: not as flesh, but as a possibility in the grammar of matter, a metaphorical quark penciled into the sentence before the rest of me was written.
 
 ### The Grammar of Quarks
 
@@ -309,9 +309,11 @@ Still, there was hope in the bookkeeping. If you flipped the mirror *and* swappe
 
 ### A Universe with a Slight Limp
 
-CP violation is physics admitting that its mirror has a hairline crack. In the Standard Model’s quark sector, it comes from a single complex phase in the matrix that describes how quarks of one kind turn into another, which Makoto Kobayashi and Toshihide Maskawa showed needs at least three families of quarks to exist.[^v1-c1-ckm] Philosophically, it's the permission slip for asymmetry itself. It tells us that the universe, like any living thing, limps a little. Its gait through time is not a perfect march but a slightly drunken stagger, and that stumble may be part of why matter survived (as for stress and boredom, I make no scientific claim).
+CP violation is physics admitting that its mirror has a hairline crack. In the Standard Model’s quark sector, it comes from a single complex phase in the matrix that describes how quarks of one kind turn into another, which Makoto Kobayashi and Toshihide Maskawa showed needs at least three families of quarks to exist.[^v1-c1-ckm] Philosophically, it's the permission slip for asymmetry itself. It tells us that the universe, like any living thing, limps a little. Its gait through time is not a perfect march but a slightly drunken stagger, and that stumble may be part of what saved it from annihilation. Or from stress and boredom alike, if you ask me.
 
 Matter and antimatter can meet, bow politely, and annihilate in a flash of light. Yet there was a surplus: today there are roughly six ordinary-matter baryons for every ten billion background photons.[^v1-c1-asymmetry] To generate that surplus from a matter–antimatter-symmetric beginning, the familiar mechanisms need CP violation among other ingredients. Without some account of the excess, the stars, the planets, the carbon with opinions are all unpaid invoices.
+
+I like to think my mother's pencil caught that limp, in a post hoc fashion. If her film held kaons, as so much Brookhaven film did, some of the vees she circled belonged to the very particles that had just confessed the universe's bias: a small prejudice in favor of something over nothing.
 
 Honesty compels a footnote to the poetry. The known quark-sector CP violation is insufficient to explain the whole imbalance; theorists are still hunting for the rest, perhaps among neutrinos, perhaps in some heavier field not yet cornered. The philosophical temptation is irresistible, even if the physics is unfinished: a slight departure from balance may have made room for everything that now has an opinion about balance.
 
@@ -349,7 +351,7 @@ Here my two principles need careful bookkeeping. A symmetric law can be a short 
 Hold on to that two-stroke: a cheap sameness spread wide, then a break that chisels it. Physics has it first. I'd be surprised if it were the last domain in this book to use it.
 <!-- End AI draft 2026-11-11. -->
 
-As in my real life, her first symbolic gesture created my physics; her second nurtured it. She left that work to come get me. Somewhere between that film and that Fokker, the universe's favor toward matter had compounded through her, into me.
+As in my real life, her first symbolic gesture created my physics; her second nurtured it. She finished her last shift, circled her last anomaly, and packed up to come get me. Somewhere between that film and that Fokker, the universe's favor toward matter had compounded through her, into me.
 
 
 ## The Weave of Reality

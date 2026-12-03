@@ -104,6 +104,8 @@ The enterprise machine also revealed something about the companies that built it
 
 Read the other way, it's a diagnostic. The shape of an application is an X-ray of the organization that made it: its silos, its alliances, its gaps. A clumsy interface between two parts of a program can mark two groups who rarely communicated; it doesn't, by itself, tell us why. That makes software one of the most honest documents a company produces. It also explains why reorganizing a company so often means rewriting its software, and why software that has hardened into place can keep an outdated organization frozen long after everyone wants to change it. Industry and its applications mirror each other, in both directions.
 
+You don't see a Dr. House in medicine, or a Dr. House of computer networks, or of any other field. Yeah, there is always that quirky old guy, or a young savant, who seems to clear the bedrock like a whispering shaman, or a resolute Sherpa. But when it comes to the motions, it's the people following the mantra. In the end, systems build systems, and more systems in turn. Human systems or computer systems, same difference, give or take a few. How you put them together, or must I say, how they put themselves together, makes a s**t-load of difference.
+
 ## A Commons in the Open
 
 Technical debt is the software form of the lock-in Sage described in the last chapter: past decisions, once embedded, accumulating interest. But the same years produced an answer of a very different kind.

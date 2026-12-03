@@ -48,7 +48,7 @@ I learned his name, Patrick, a little later.
 
 ## Will It Float?
 
-Against the advice of my undergraduate peers, I marched into Professor Kime's lab the way any ten-year-old engineer sticks his tongue on a battery. There were five of us: three terrifyingly smart graduate students, one undergraduate with one of those faces stamped with the word *genius*, and one defiant undergraduate who still believed sleep was optional.
+Having survived Professor Tiedemann's analog zap, and against the advice of my undergraduate peers, I marched into Professor Kime's lab the way any ten-year-old engineer sticks his tongue on a 12-volt battery. There were five of us: three terrifyingly smart graduate students, one undergraduate with one of those faces stamped with the word *genius*, and one defiant undergraduate who still believed sleep was optional.
 
 If imposter syndrome were a transcript, I had it laminated, framed and hung above my lab bench. The course had a single project that semester (most students at that large university knew better than to attempt it), and the five of us spent four months building a processor on a huge breadboard. The project split in two. One half was everything a processor needs: the arithmetic unit, pipeline, registers, memory, and a custom instruction set with its own little assembler. The other half was the machine's signature feature, its floating-point unit. That was mine, shared with a graduate student who split his time between the two halves. Everything custom-wired. Everything powered by stubbornness, caffeine and the belief that youth is permanent.
 
@@ -250,7 +250,7 @@ By the end of that last Madison summer, my own operating system was due for a re
 
 "Take the boombox."
 
-As I remember it, that was the entire instruction. It traveled with me like a relic; like a loud announcement in waiting; like a single packet sent to the other side of the network, with no handshake and no guarantee of arrival. As if software, too, needed to connect and become social.
+As I remember it, that was the entire instruction. It traveled with me like a relic; like a loud announcement in waiting; like a single packet sent to the other side of the network, with no handshake and no guarantee of arrival. As if software, too, needed to connect and become social. The Corolla carried it in its trunk through every bend and roll, with the same dedication Captain Koons showed that gold watch in *Pulp Fiction*.
 
 The strange trio kept moving. We hurried past Rushmore; Yellowstone and Jackson Hole also put on a good face. Idaho stayed private for hours, which was quite decent of her. Utah, Nevada, and I'll stop here, before it starts to sound like a Beach Boys song gone inland, a tour bus taking the long way back to Southern California. Relax, Sammy: all you've got is an unplugged boombox. Yet somewhere in that emptiness, we had become the couriers of our shared past, escorting our collective soundtrack toward the next stage of our engineering futures, one hop at a time, before any of us reached our time-to-live.
 

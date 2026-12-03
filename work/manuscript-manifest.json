@@ -420,7 +420,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/10-chapter.md",
-        "sha256": "0aa1258b2d36aa3860a901b7f7a97f60ed388c6af48667b11695811903cdaa8a"
+        "sha256": "9738db670e45b37f3a50a95e1774c8d790592f11ed97411173068d41e9ca4f5c"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 10c - When Paradise Burns — The Anthropocene Monster.docx",
       "source_sha256_at_inventory": "9daead9582c0922d2bf33f310278c34dc73e27263e9eddc4a57e435f7bb446de",
@@ -507,7 +507,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/11-chapter.md",
-        "sha256": "9b7c51afb7de73eb1a08c4243be282a4dc5c543099a07215b8d0e7aaeda4955b"
+        "sha256": "1a2730d52a0c79e7385583aa740b227fb507227acd1767ac869f68e3715a4d62"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 11c - The Final Crossing — Nomads in a Purgatory of Code.docx",
       "source_sha256_at_inventory": "6545f2c6c0d6ef39d216456fa257216b5ae6b19de5c88360e8e61dff85b0746e",
@@ -565,7 +565,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/01-chapter.md",
-        "sha256": "6f0f10726f44d49985d006d1438e986f56f82c34898090db68ed0838b1271acb"
+        "sha256": "b19f6e8cefe6f286c203d6caca5c5bf6544653929a5856dd18dc2e23c54736ec"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 1c The First Horizon — The Monster of Existence.docx",
       "source_sha256_at_inventory": "813c34d0173990bbecaf49a8ced3386e02f0f2c4b9c4446c48d2fb80bd0dc520",
@@ -594,7 +594,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/01-interlude.md",
-        "sha256": "2a3d87a49e1685154328b55ceea70d427f4d04f8c453d2f0c9b96905927a5044"
+        "sha256": "c708211d3a1e8d1bece18b7a6e3601b814f44102ce2183f722cef5405f587478"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 1i - Solid-State Sparks — The Birth of Computing.docx",
       "source_sha256_at_inventory": "53ed64ea6e05183c6ba12f2903e08f431fd2795b2e31166627c120ddfebb2959",
@@ -652,7 +652,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/02-chapter.md",
-        "sha256": "80e241d6ae72ac00dc15e3be28718eb110e3aab619401c3a424493b3c61da51f"
+        "sha256": "73d3842e6a815f4bb2ea085b857ac9c8f67b93d5f2ed38c2d80fafe778ef0834"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 2c - The Inheritance of Life — The Monster of Becoming.docx",
       "source_sha256_at_inventory": "0eab23c3609a83cd4030b5b2add88ea08260f252e05f3fc2c5d575532ffb634c",
@@ -739,7 +739,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/03-chapter.md",
-        "sha256": "d49474e6cab59b0ff291420f51ea2135e2505e395bdef21b4fa2db366dbaa911"
+        "sha256": "a8d8229c7450506ee2085c499009bae97d1f9e45a6d26f923a605dbbcde1850a"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 3c - The Promethean Bargain — The Brain as Creation’s Engine.docx",
       "source_sha256_at_inventory": "dfd990117b8345e579fff259a1243eef5004f5d9d9fcfece72c08e4056df9def",
@@ -826,7 +826,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/04-chapter.md",
-        "sha256": "60383d9044732c6e080dec68d9c6cf320f10847f23e7336158cea022d2fd9234"
+        "sha256": "242d3c838a55aae3b8cd74d66b97e497d944c8b5dfc9a6dc853e2c1c0e82a979"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 4c - The Monster Within — Psychology, Morality, and the Dance of Free Will.docx",
       "source_sha256_at_inventory": "8782d7c4a9297bcc18d6cea0ae650add96dfdd4ed0c33366bfd3f419f867ec6f",
@@ -855,7 +855,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/04-interlude.md",
-        "sha256": "218c33a45a2913864c509510345bc17ff82545f222ed06e2b0d86e2c2d558dcd"
+        "sha256": "b89837f70bf80af3e1b0259e9c2d19eeda86172699a6d378453baa915e299cf6"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 4i - Soft Logic — The Art of Software.docx",
       "source_sha256_at_inventory": "35170878dae6592b508d68e3a3810282dd43d3253ffc977e41e87677135e1e03",
@@ -913,7 +913,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/05-chapter.md",
-        "sha256": "d35b8a6eb138a5b7671fdbf3f15c5ce6a1f75159df53dde943402dbd9cdcbc30"
+        "sha256": "ea0503e416f891064ec01b056568858a336eb9d38e41ca00717c5f1663efcf52"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 5c - The Burning City — Injustice, Rage, and the Monster We Build Together.docx",
       "source_sha256_at_inventory": "3a77bc1b28d28f5234b730bb07a8a184123035649039491d03aaf35a13d2cfeb",
@@ -1000,7 +1000,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/06-chapter.md",
-        "sha256": "1ce71041a948714f20c9dc4e3460daa35f445b9d2464ccf4a303aa14f6b0c80f"
+        "sha256": "f809b3593d82ccc5cce974af3a6ea615e7435e8f58e60973da7894f28408299a"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 6c - Living on Shaking Ground — Nature’s Indifference and the Illusion of Control.docx",
       "source_sha256_at_inventory": "b07b94250ebd0c1c0c5a2aa5a5e73c53b796c35e51f1a486959301c6f080d13f",
@@ -1029,7 +1029,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/06-interlude.md",
-        "sha256": "6bef665011bdee6fc17c6be48d0eacad7d22b62b861d2ab97e81b662d36d8cd2"
+        "sha256": "b0d37d3670fba4a5efbbfcd23f53f6db4a5a01225c4fd8a876af0ea467a6651a"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 6i - Systems in Concert — Computing Systems & Enterprise Software.docx",
       "source_sha256_at_inventory": "6973be2890a633b022d3a52738dfa686f04859e8cdc0e18780a4e2481a96f23a",
@@ -1087,7 +1087,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/07-chapter.md",
-        "sha256": "77ad0473d846e84e792e92ab3c4f3a2b16db77c03544f7b9c6e354459db4b9ed"
+        "sha256": "38f953511982539cc4afc965988ae6933681ce3174a840cd4c7ac054c3e05d3d"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 7c - The Engine of Prosperity — Capitalism, The Dream, and the Monster at the Gates.docx",
       "source_sha256_at_inventory": "da6fd78ec6b7e0f0854329e66bec30b79442bdd726a0e81de87c36e187684c86",
@@ -1116,7 +1116,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/07-interlude.md",
-        "sha256": "a0448109cb40018a51b30e040b3140d2e15da2218ca3459852b93cb8b3fa6050"
+        "sha256": "074d298a27282e0a6e5ba3ba06facf13ff246a85178957c109f457226c3d5449"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 7i - The E-conomy - How the Web Turned Code into Capital.docx",
       "source_sha256_at_inventory": "7907a6542b30efa79b59cbac7451640943a568fab9e4ae96520e46dc7c4aeea2",
@@ -1203,7 +1203,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/08-interlude.md",
-        "sha256": "322fe47705765dfb4182a976b7cf0b53d36bf0daa10eee329dc937d78a98beb5"
+        "sha256": "05fe41875623443ae0d354feb8e2279c2f984b80969f43843a81b4b5ebea740f"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 8i - The Borderless Machine - Decentralization, Blockchain, and Digital Borders.docx",
       "source_sha256_at_inventory": "78543a0fa7cb22e5d0eecfaab806a70ab68c3d9b1d1c48f132d4659f68976c8c",
@@ -1261,7 +1261,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/09-chapter.md",
-        "sha256": "2b809cc35e790aadc68a7a62e23f153387bd00a4da7733f2c653f4c14d9d231b"
+        "sha256": "a7f0676908b266903aa0780fa80d48fa39be1d38190b8fe3ec54b4b0e5af5b31"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 9c - The Thin Ice — Guns, Civility, and the Fragile Modern Mind.docx",
       "source_sha256_at_inventory": "3892fef7def395f491ccadc4244c90e9e1377a564206240e1b63f4f949eae3c0",

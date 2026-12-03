@@ -24,7 +24,7 @@ One half of the room was already claimed. Some neatly folded clothes, an electri
 
 I dropped my suitcases, intending to sit, but my neurons had other plans. Somewhere between jet lag and euphoria, the squirrel-on-espresso circuit kicked in. I darted out to map every hallway, every vending machine, every corkboard announcing events that sounded supernatural. The carpet crackled under my sneakers like static from a Van de Graaff generator; the air itself felt ionized. Eight hundred unparented minds, all freshly formatted, booting their operating systems in parallel.
 
-The days that followed have since blurred into a single broad memory. Like many evenings, I probably sat that first night by the window of my seventh-floor room and watched people mill around between the parking lot and the bars.
+The days that followed have since blurred into a single broad memory. Like many evenings, I probably sat that first night by the window of my seventh-floor room and watched people mill around between the parking lot and the bars. In the middle of the haze, one pub was named Murphy's Law. It seemed the universe had a sense of humor about agency, a cosmic joke that extended far beyond cheap beer and dropped luggage.
 
 But in the months, then years, that followed, I was unwittingly applying the same crystal-smashing method I had perfected as a toddler, except that this time the crystal was my psychology. No wonder they call this austere science experiment a crash course. I'll keep it simple and call it a smash course: learning the new domain quickly while, in tandem, erecting out of thin air the illusion that you had always been like this, ignoring the fact that only a handful of summers ago you were plainly a bumbling child. This is how manhood arrives in boys. One summer you see a kid running around the cul-de-sac; the next, a never-before-seen human trudges down the same sidewalk with an air of unearned confidence.
 
@@ -288,7 +288,7 @@ I spent my second year behind the bars (Murphy's Law included). Then Anees helpe
 
 It was a strange season of departures. Theology dressed as philosophy: out of Nimrod's furnace and into the Jesuit pan. At least mine was progress, unlike the proverbial route from pan to fire. I had applied to transfer to the University of Wisconsin, and been accepted. The biggest reason was that I had fallen in love with the Madison campus, and it had, then as now, strong programs in engineering and computer science. But first I had that last semester to finish, on Wells Street, before I would move to Madison.
 
-Only much later did I learn what else had been breathing nearby. On one side of me, a block away, stood the Ambassador Hotel. Elsewhere nearby was the apartment building the same man would move into a few years later. I had been living within walking distance of both. I thought the silence of that neighborhood was peaceful. It turns out it was just well insulated.
+Only much later did I learn what else had been breathing nearby. On one side of me, a block away, stood the Ambassador Hotel. On the other side, about a block away, was the apartment building the same man would move into a few years later. Mine sat in between. I thought the silence of that neighborhood was peaceful. It turns out it was just well insulated.
 
 ## Leaving the Person
 
@@ -310,7 +310,7 @@ Then I drove away.
 
 Honestly, I don't remember exactly when the arrest happened, only that I had already set foot in Los Angeles and settled in. Suddenly, it was on every station. Teams of criminal profilers and forensic psychiatrists descended on the networks, dissecting the news with the frantic energy of commentators recapping Monday Night Football. The story shook the collective psyche far beyond Milwaukee. The killer's name was Jeffrey Dahmer, and his story had morphed into a modern urban legend before its reality fully sank in for me.
 
-Some time later, Anees brought it up. "You know that guy was right next to where you lived?" He was absolutely right. During that semester, while I spent my nights asleep a block away, one of those horrors happened in a room at the Ambassador Hotel.[^v1-c4-ambassador] Only a city block and a couple of thin walls separated two psychologies that night: one of them asleep, and one of them not.
+Some time later, Anees brought it up. "You know that guy was right next to where you lived?" He was absolutely right. During that semester, while I spent my nights asleep a block away, one of those horrors happened in a room at the Ambassador Hotel.[^v1-c4-ambassador] Only a city block and a couple of thin walls separated two psychologies that night: one of them asleep, and one of them not. The Ambassador was a building I may have passed many times on my way to classes, without even flinching to notice its façade. Who knows, I may have walked past it the same day, or the morning after. Nobody knew.
 
 It wasn't the horror that stayed with me. It was the symmetry: the proximity of ordinary life to its shadow.
 
