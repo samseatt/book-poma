@@ -217,7 +217,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/prologue.md",
-        "sha256": "e84f543f59358c9be18047e161d25f104af077ef4adae4f183289eef09b7f7bc"
+        "sha256": "8b842f420200c19697de60668f02d9c7f3b9b06f3db56d84cab05615543378b0"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/4 Prologue.docx",
       "source_sha256_at_inventory": "f31da9607a93eae1159dc3e3cc83cb2b3e37f002edac33d0633de4e1168862ab",
@@ -246,7 +246,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-1/part-opening.md",
-        "sha256": "1dc2dd7aefcb28dafcdb4bc2aa1ae9dad7e676909942ed5c9bf969590f5d4880"
+        "sha256": "ca7402f59ee702c44e12aeef1f46e628de58fb693684a9e46e500d1f184b5983"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/5 -Part I - The First Archers.docx",
       "source_sha256_at_inventory": "eeb47416dd343dc87309b82235c0ed2888cec4d5a83d031e9dc6838bd8700a4e",
@@ -1380,7 +1380,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/part-opening.md",
-        "sha256": "bf252a773493c2f16e855c51b2abe9cf766c61b10991ce64ff2286f091390a02"
+        "sha256": "e88a6a3e1e78f48b20837dc794016f313e49b50d14272b35707624a07db0586e"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 -pII - Part II - The Still Arrow.docx",
       "source_sha256_at_inventory": "b716d2e3cb62cac6366c00902d59a42711bd57e8819a0b016e4487e053d3e632",
@@ -2521,7 +2521,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/part-opening.md",
-        "sha256": "3f66d2e48346f39fc7456afd515882a79a6f2486e265526aefd46821330225e2"
+        "sha256": "497550e0dfdf68c5fce85abba3b7ca92a43cd2ab3087dca10b09932ddb9aa144"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/7 -pIII - Part III - The Basket We Weave.docx",
       "source_sha256_at_inventory": "32b28e21f8e228226c1d63fba4f5fa2ebb50320209e88c33334eb5fbab037413",

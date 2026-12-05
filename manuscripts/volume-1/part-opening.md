@@ -1,4 +1,4 @@
-![](assets/part-opening/image-01.jpeg)
+![](assets/part-opening/image-01.png)
 
 ***\
 ***

@@ -8,8 +8,7 @@
 
 > --- Hölderlin, *Patmos*[^v1-prologue-patmos]
 
-A loud, groaning plane (likely a Fokker) cut a strange path through the ether.  
-The fuselage hummed and shuddered, a frail metal chamber suspended in a vast and invisible sky. Inside, a small boy sat stiff with an unrest no less vast and no less invisible. He was two and a half years old. The world he had known was gone.
+A loud, groaning plane (likely a Fokker) cut a strange path through the ether. The fuselage hummed and shuddered, a frail metal chamber suspended in a vast and invisible sky. Inside, a small boy sat stiff with an unrest no less vast and no less invisible. He was two and a half years old. The world he had known was gone.
 
 Beside him sat a man and a woman, younger than the two people he called his parents. They spoke softly and kindly, and tried to soothe him with words he barely understood. To him they were strangers, imposters in a world that no longer made sense.
 
