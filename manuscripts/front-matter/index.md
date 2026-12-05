@@ -199,7 +199,7 @@ ARCHITECTURE. Architecture determines which changes a system can accommodate and
 
 **Interlude 20. Lent Agency --- How Machines Learned to Act**
 
-AGENCY. A family's lost bearings in Paris lead into agents built from models, memory, retrieval, tools and orchestration. A coding agent shows how those parts become action, while permissions, checkpoints and failures expose its dependence on surrounding systems. Bob asks whose plan is running when agency is lent, and how it can be taken back.
+AGENCY. A family's lost bearings in Paris lead into agents built from models, memory, tools and orchestration. The Darwin Gödel Machine shows agent software revising itself inside a fixed selection process. Tests, checkpoints and failures expose what improvement depends on. Bob asks whether an undertaking that rebuilds its workers and tools can itself become the agent—and what then becomes of authorship and recall.
 
 ## Chapter 21. The Still Mind --- Humanity's Cognitive Stasis
 

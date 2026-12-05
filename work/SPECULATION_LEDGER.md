@@ -908,3 +908,20 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 **Test / defeat:** define relevant harms, response times, recovery and cost before comparing capability-only upgrades with arrangements that add effective corrective powers. Preserve hard cases and affected people's evidence. The wager weakens if the corrective arrangement merely adds ceremony or costs without better detection and recovery, or if increasing capability alone reliably produces the missing correction under comparable conditions.
 
 **Book/literary role:** the Mock Turtle's lessons that lessen turn the question toward what education and institutions have learned to leave out. Brain circuits provide mechanisms and analogies, not a certified civilizational blueprint. Applied and earned fit remain the author's organizing grammar; explicit J/K names, the whole regulator and the accountable collective Extended Hand remain for Coda II and Volume III.
+
+
+## S061 The undertaking that reconstructs its agents
+
+**Location:** Interlude 20, “Bob, Through the Looking-Glass: Who Is Borrowing Whom?”; adopted 5 December 2026.
+
+**Wager:** an executable undertaking able to reconstruct the workers, tools, records and organization through which it acts may itself become the useful functional unit of agency. The original instruction could become ancestry rather than sufficient continuing authorship. Practical recall and purpose are relationships to maintain as that organization changes.
+
+**Established footholds:** distributed and institutional agency, tool use, persistence, self-modifying programs and DGM's measured agent-software changes. The published DGM holds foundation-model weights and outer selection fixed; it does not demonstrate the larger proposal. Neither distributed agency nor institutional continuity is claimed as a new discovery.
+
+**Why speculative:** component replacement and successful task completion do not alone establish a new locus of agency, preserved purpose or moral standing. A fixed arrangement with sufficient redundancy may explain the result; human intervention may secretly supply the organization. Functional agency is distinct from consciousness.
+
+**Test / defeat:** replace a central model, remove a familiar tool or alter the evidence interface. Compare recovery against a strong fixed arrangement with matched resources, help and retries. Count costs and damage as well as success. The stronger wager loses support if ordinary redundancy or hidden human redesign accounts for the advantage. Recovery alone cannot settle the ontological boundary of an agent. Purpose drift, legitimate changes of purpose, surviving alternatives and effective recall remain open obligations.
+
+**Literary role:** the White King's memorandum locates the gap between a record's author, its tool and the invisible hand guiding it. The Paris afternoon shows capacity assembled among people and artifacts. The protected closing—agency worth lending is agency that can be taken back—states the norm against which Bob's larger possibility must answer.
+
+**Related frontier:** the compact physical-architecture bridge also leaves open the prospect of combining software reorganization with selecting/adapting physical computation. DGM does not demonstrate that combined machine; this extends I3's already stated architectural wager rather than establishing a new hardware result.

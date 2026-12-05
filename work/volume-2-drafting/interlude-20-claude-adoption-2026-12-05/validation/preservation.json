@@ -1,0 +1,11 @@
+{
+  "vignette": "byte-identical to return",
+  "Bob body": "byte-identical to return",
+  "closing": "byte-identical to return",
+  "incoming_comments_preserved": 44,
+  "five_highlighted_jokes": "exactly retained",
+  "JSON": "valid illustrative syntax; not executed",
+  "equation": 0.3584859224085419,
+  "figure": "byte-identical to rendered/inspected source; valid SVG",
+  "figure_sha256": "161b0d0a19e9813312c02b5d94882e292d2e8396c33f14f442a71b011987d56c"
+}

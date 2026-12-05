@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "B",
+    "before": "The ReAct experiments gave this alternation of reasoning and acting its best-known early form.",
+    "after": "The ReAct experiments gave this alternation of reasoning and acting an influential early form.",
+    "reason": "The source establishes the mechanism, not a ranking of public recognition."
+  },
+  {
+    "kind": "B",
+    "before": "A deliberately small example, in the shape of DGM's shell tool, with an invented command and result:",
+    "after": "For a deliberately small example, suppose a coding agent first writes a test that reproduces a reported bug, before changing the implementation. Its next move is to run the tests. Here is the request, in the shape of DGM's shell tool, with an invented command and result:",
+    "reason": "Make the illustrative test-before-fix sequence explicit, supplying Chapter 22’s callback without inventing an experimental run."
+  },
+  {
+    "kind": "B",
+    "before": "A careful coding agent writes the failing test before it touches the bug, so that its eventual \"fixed\" has something to answer to.",
+    "after": "The failing test gives the eventual \"fixed\" something to answer to.",
+    "reason": "The new preceding sentence now establishes the toy sequence; avoid implying all sound debugging must follow one method."
+  },
+  {
+    "kind": "B",
+    "before": "on its 200 selected SWE-bench tasks after 80 rounds of improvement.",
+    "after": "on its 200 selected SWE-bench Verified tasks after 80 rounds of improvement.",
+    "reason": "Name the benchmark subset as in the verified source note."
+  },
+  {
+    "kind": "B",
+    "before": "An **interrupt** stops the graph at a chosen point, saves where it was and waits for a person's decision, so the agent can pause, resume or ask without reconstructing everything from a farewell paragraph.",
+    "after": "With that persistence configured, an **interrupt** pauses the graph for outside input, such as a person's decision; supplying the answer lets it resume without reconstructing everything from a farewell paragraph.",
+    "reason": "An interrupt requires persistence/thread state and explicit resumption; it need not wait specifically for a human."
+  },
+  {
+    "kind": "A",
+    "before": "Calling four workers instead of one costs four times the model calls,",
+    "after": "Calling four workers instead of one can multiply the model calls,",
+    "reason": "Workers may perform different amounts of work; their number does not fix the call or monetary-cost ratio."
+  },
+  {
+    "kind": "B",
+    "before": "Machines can recognize and express emotion, as Interlude 9's affective computing showed.",
+    "after": "Machines can estimate emotion from its outward signs and generate emotional expression, as Interlude 9's affective computing showed.",
+    "reason": "Align with I9’s distinction between interpreting signals and reliably reading an internal emotional state; keep the tax-office joke intact."
+  },
+  {
+    "kind": "B",
+    "before": "Its 2023 assessment found no then-current system conscious, and also no obvious technical barrier to building many of the indicators.",
+    "after": "Its 2023 assessment suggested that no then-current systems were conscious, while finding no obvious technical barrier to building many of the indicators.",
+    "reason": "The report offers a theory-dependent assessment, not a decisive negative consciousness test."
+  },
+  {
+    "kind": "A/B",
+    "before": "LangGraph, [persistence documentation](https://docs.langchain.com/oss/python/langgraph/persistence), thread checkpoints and cross-thread stores; on interrupts, LangGraph's human-in-the-loop documentation. Persistence requires configuration; it does not undo external side effects.",
+    "after": "LangGraph, [persistence](https://docs.langchain.com/oss/python/langgraph/persistence) and [interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) documentation. Interrupts require a checkpointer and thread identity, followed by an explicit resume input. A resumed node restarts from its beginning, so earlier side effects must be safe to repeat or separately handled. Persistence does not undo external effects.",
+    "reason": "Resolve the requested source and note the important replay/side-effect condition without expanding the main tutorial."
+  },
+  {
+    "kind": "B",
+    "before": "The proof search and utility claims depend on the machine's formal axioms and what can be proved from them.",
+    "after": "The proof search and utility claims depend on the machine's formal axioms and what can be proved from them. Utility is its stipulated objective, not a synonym for human safety.",
+    "reason": "Keep the “safe and idle” joke while distinguishing formal utility from a general safety guarantee."
+  },
+  {
+    "kind": "A",
+    "before": "Quotations to check against the 1871 text at merge, including the whiskers line. This is the Looking-Glass scene allocated to Interlude 20.",
+    "after": "The quotations and the whiskers report match the text; the Queen also points out that the King has no whiskers. This is the Looking-Glass scene allocated to Interlude 20.",
+    "reason": "Complete Claude’s requested quotation check; preserve the comic account as the King’s report."
+  }
+]

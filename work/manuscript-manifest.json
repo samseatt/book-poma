@@ -159,7 +159,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/front-matter/index.md",
-        "sha256": "8b27d76ec39e430144f4a566e9f41afec4dda7adda235950ae2cfed824dde863"
+        "sha256": "c7c0b213de9750717a89cc4c4270a71c27875adce43e871a2064cf5f1100122e"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/2 Index.docx",
       "source_sha256_at_inventory": "3c6732b49f84d630ba0020cb5e5f60a41fd92f8fdc5cfc934aa380b4ffd8f8fe",
@@ -2250,7 +2250,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/20-interlude.md",
-        "sha256": "4616ce8bc0f6647f8976b3924b21d5df98d4353f6d6f54021f8e6d1d57c96507"
+        "sha256": "8014cbec62eaae62dc4a00b340776ee9c135f3a00c246000fd05a395749cedf4"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 20i - The Cost of Thinking — Hardware Frontiers Beyond Silicon.docx",
       "source_sha256_at_inventory": "1c5ef6ffd3134ef1841c2f34d1bba20f2eb695203edff65535212ff0e15fd5fb",
@@ -2395,7 +2395,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/22-chapter.md",
-        "sha256": "28f17964c852965871955fb1f2daa07f03d461925211b854b4e89567d0b106e4"
+        "sha256": "7fe50c4d3c9efc3c96f2c675bf05f64415b0651fdc70fce04af59ba6145f6c20"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 22c - The Still Arrow’s Pause - A Reckoning Before the Leap.docx",
       "source_sha256_at_inventory": "d07f5d4492f39719eef6b56175aec54a3efece6d3e81a6d17f6442697ed2274f",

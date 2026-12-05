@@ -385,3 +385,12 @@ Bob is now **Who Is Borrowing Whom?**, using the reserved White King's memorandu
 Drew and visually checked original grayscale Figure 20.2, **The worker and the workshop**. Verified source-grounded mechanisms, 24 resolved footnotes, the illustrative JSON, independent-step arithmetic, comment/ending preservation and Pandoc parsing. No paper artwork was copied. C01–C11 mark the new/rebuilt prose for Claude; the short handoff identifies what must survive its lively prose pass.
 
 Delivered draft, handoff and SVG in `claude/from-codex/`. **No canonical manuscript changed; no incoming draft was archived as merged and no merge status was advanced.** The next step is Claude's prose return, then Codex's adoption review. Interlude 16 remains deferred. Source access/editing date is December 5; narrative anchors remain before the September 11, 2026 cutoff.
+
+
+## V2-044 — Interlude 20 returned prose adopted (2026-12-05)
+
+Adopted Claude's `claude/drafts/20-interlude.md` and `interlude-20-prose-pass-note-1205.md` into canon, completing the DGM draft begun in V2-043. The Paris vignette, expanded White King scene, new Bob and closing exchange survive, as do all five jokes Sam highlighted. Only local factual/precision and source repairs were needed; no new drafting decision remains. Full input snapshots and A/B changes are in the [adoption packet](../volume-2-drafting/interlude-20-claude-adoption-2026-12-05/README.md).
+
+Clarified test-before-fix as an invented illustration and aligned C22's callback; completed the interrupt source and replay qualification; removed the exact four-workers/four-times assumption; kept emotion recognition and the 2023 consciousness assessment at their supported strength. Verified Carroll's quotations and preserved the humor. Installed the already drawn original Figure 20.2 and retained the JSON/result specimen and probability equation. The deprecated hardware/profiling draft is saved for recovery; its survey material is already covered or condensed in the new interlude, and its unconfirmed client scene is not spliced into the Paris recollection.
+
+Updated the descriptive I20 index paragraph and active hashes. Recorded the adopted undertaking-level agency wager as S061. Claude receives a merge receipt; the fully adopted return and note are archived unchanged, with the earlier pre-DGM input explicitly retained as superseded provenance. Interlude 16 remains deferred; I21–22 and Coda II remain separate work. No publication or deployment is implied.
