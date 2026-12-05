@@ -1,0 +1,15 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/21-interlude.md",
+  "sha256": "93952c37877ff2720fa9414a7e025b9a7c530412bf1b58dce7de1006c13fa8bd",
+  "defined_notes": 52,
+  "note_references": 54,
+  "parsed_notes": 54,
+  "html_note_backlinks": 54,
+  "display_equations": 2,
+  "bookwide_note_collisions": [],
+  "warnings": [
+    "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,37 @@
+{
+  "claude/drafts/21-interlude.md": {
+    "sha256": "4eeb93069d8aba67c5f8fba030c42c8714fcefd70a114c72ae47d92dec44c52b",
+    "mtime_ns": 1796511419153006786,
+    "snapshot": "inputs/returned-draft.md"
+  },
+  "claude/for-codex/interlude-21-prose-pass-note-1205.md": {
+    "sha256": "3458e54cc7dce13405d1c8a3a738e90e8aef5378fa6dd826d3111962386390d2",
+    "mtime_ns": 1796511419395552089,
+    "snapshot": "inputs/prose-return-note.md"
+  },
+  "claude/from-codex/2026-12-05-interlude-21-draft.md": {
+    "sha256": "07307ea1714a36f6fa40a14d7406c4aa06d16d41c1f7a0b35ed7a4ef7cc3e141",
+    "mtime_ns": 1796510359734779177,
+    "snapshot": "inputs/codex-prose-base.md"
+  },
+  "manuscripts/volume-2/21-interlude.md": {
+    "sha256": "1c616f99991ccb41cdd07f0048ddd86e4a2f9f76dce5acda3e91bae37444ec43",
+    "mtime_ns": 1790737018000000000,
+    "snapshot": "inputs/previous-canonical-21-interlude.md"
+  },
+  "claude/from-codex/2026-12-05-interlude-21-prose-handoff.md": {
+    "sha256": "f2fd1500f10925bf03a9cd20110d7ab0c53f2366df974d695ab59a94a4731110",
+    "mtime_ns": 1796510359737038962,
+    "snapshot": "inputs/codex-handoff.md"
+  },
+  "claude/for-codex/interlude-21-plan-feedback-1205.md": {
+    "sha256": "17eeb1f5dc1ab665f4e325dbf5ddcf200ac22bf7a89485716a1ebdafed88f080",
+    "mtime_ns": 1796496638998866652,
+    "snapshot": "inputs/interlude-21-plan-feedback-1205.md"
+  },
+  "claude/for-codex/interlude-21-note-for-codex-1202.md": {
+    "sha256": "efaf53a560b0479376f8c886e62c3ff45557a5ca173f47d486f16cfb0b9b5c3c",
+    "mtime_ns": 1796237129352019774,
+    "snapshot": "inputs/interlude-21-note-for-codex-1202.md"
+  }
+}

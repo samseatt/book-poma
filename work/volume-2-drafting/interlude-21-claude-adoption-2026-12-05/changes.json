@@ -1,0 +1,212 @@
+[
+  {
+    "class": "B",
+    "before": "the temperature, *z* the ion's charge",
+    "after": "the absolute temperature in kelvins, *z* the ion's charge number",
+    "reason": "Nernst units and dimensionless valence."
+  },
+  {
+    "class": "B",
+    "before": "and recorded what those same neurons did while the mouse watched movies before mapping them, linking wiring to function.",
+    "after": "and matched many reconstructed neurons to earlier recordings made while the mouse watched movies, linking wiring to function.",
+    "reason": "MICrONS matched overlapping populations, not every reconstructed neuron to a functional recording."
+  },
+  {
+    "class": "B",
+    "before": "and found the change arriving with the learning in those who qualified.",
+    "after": "and found posterior growth in those who qualified.",
+    "reason": "The longitudinal study did not find the anterior decrease; preserve the causal narrative at its supported resolution."
+  },
+  {
+    "class": "B",
+    "before": "My memory insists on Finsbury Park for the Queen. The record of her North London tour that summer includes Highbury Fields, nearby.",
+    "after": "My memory insists on Finsbury Park for the Queen. The record of her North London tour that summer includes Highbury Fields, nearby.[^v2-i21-queen]",
+    "reason": "Verified Royal Collection record, without treating it as a correction to the memoir."
+  },
+  {
+    "class": "B",
+    "before": "A millimeter-scale voxel holds anywhere from tens of thousands to a few million neurons, depending on its size and where it sits,",
+    "after": "A millimeter-scale voxel in gray matter can hold tens of thousands to millions of neurons, depending on its size and where it sits,",
+    "reason": "White-matter voxels do not have this neuronal-cell-body count; broad range retained with cited size/density assumptions."
+  },
+  {
+    "class": "B",
+    "before": "A bright patch is not a neuron thinking, nor is a dark patch an organ on holiday.",
+    "after": "A bright patch is not a neuron thinking, nor is a dark patch an organ on holiday.[^v2-i21-bold]",
+    "reason": "Place voxel/reference qualification in existing measurement note."
+  },
+  {
+    "class": "Author-directed",
+    "before": "For the rest of us it's a little like a biopsy: the most direct look available, and not something anyone volunteers for every morning.",
+    "after": "An implanted recording is a little like a biopsy: a closer look at the machinery, and not something anyone volunteers for every morning. I was thinking about brain–computer interfaces back in graduate school, and I am very much for that closer look, including the attempt to reconstruct brain function from neural signals. It could teach the mirror things that outward behavior leaves ambiguous. But the designs I offer in Volume III should ideally work without invasive BCI. I hope less invasive connections will eventually make a little cyborgization ordinary enough for many of us; the mirror should be ready to learn through them too.",
+    "reason": "Author clarification: strong support for BCI and reconstructing function; core V3 designs should ideally work without invasive BCI, with less invasive connections and modest cyborgization welcomed. Biopsy analogy scoped to implanted recording, not EEG or all BCI."
+  },
+  {
+    "class": "B",
+    "before": "The father's ammonia level and the contribution of this pathway to his symptoms were not established.",
+    "after": "My father's ammonia level and the contribution of this pathway to his symptoms were not established.",
+    "reason": "Keep source note in the author’s voice; pathway is not patient-specific proof."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path\"",
+    "after": "[“Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path”](https://pubmed.ncbi.nlm.nih.gov/4727084/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Regulation of Synaptic Efficacy by Coincidence of Postsynaptic APs and EPSPs\"",
+    "after": "[“Regulation of Synaptic Efficacy by Coincidence of Postsynaptic APs and EPSPs”](https://isn.ucsd.edu/courses/beng260/reading/Markram_stdp_Science1997.pdf)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Synaptic Modifications in Cultured Hippocampal Neurons\"",
+    "after": "[“Synaptic Modifications in Cultured Hippocampal Neurons”](https://pubmed.ncbi.nlm.nih.gov/9852584/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"The Molecular Biology of Memory Storage: A Dialogue Between Genes and Synapses\"",
+    "after": "[“The Molecular Biology of Memory Storage: A Dialogue Between Genes and Synapses”](https://pubmed.ncbi.nlm.nih.gov/11691980/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Optogenetic stimulation of a hippocampal engram activates fear memory recall\"",
+    "after": "[“Optogenetic stimulation of a hippocampal engram activates fear memory recall”](https://pmc.ncbi.nlm.nih.gov/articles/PMC3331914/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Loss of recent memory after bilateral hippocampal lesions\"",
+    "after": "[“Loss of recent memory after bilateral hippocampal lesions”](https://pubmed.ncbi.nlm.nih.gov/13406589/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval\"",
+    "after": "[“Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval”](https://doi.org/10.1038/35021052)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Über das Elektrenkephalogramm des Menschen\"",
+    "after": "[“Über das Elektrenkephalogramm des Menschen”](https://doi.org/10.1007/BF01797193)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Receptive fields of single neurones in the cat's striate cortex\"",
+    "after": "[“Receptive fields of single neurones in the cat's striate cortex”](https://doi.org/10.1113/jphysiol.1959.sp006308)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"The hippocampus as a spatial map\"",
+    "after": "[“The hippocampus as a spatial map”](https://pubmed.ncbi.nlm.nih.gov/5124915/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Microstructure of a spatial map in the entorhinal cortex\"",
+    "after": "[“Microstructure of a spatial map in the entorhinal cortex”](https://doi.org/10.1038/nature03721)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"A Neural Substrate of Prediction and Reward\"",
+    "after": "[“A Neural Substrate of Prediction and Reward”](https://pubmed.ncbi.nlm.nih.gov/9054347/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"A default mode of brain function\"",
+    "after": "[“A default mode of brain function”](https://doi.org/10.1073/pnas.98.2.676)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"The structure of the nervous system of the nematode *Caenorhabditis elegans*\"",
+    "after": "[“The structure of the nervous system of the nematode *Caenorhabditis elegans*”](https://doi.org/10.1098/rstb.1986.0056)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Collective dynamics of 'small-world' networks\"",
+    "after": "[“Collective dynamics of 'small-world' networks”](https://doi.org/10.1038/30918)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Neuronal Avalanches in Neocortical Circuits\"",
+    "after": "[“Neuronal Avalanches in Neocortical Circuits”](https://pmc.ncbi.nlm.nih.gov/articles/PMC6741045/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Neural Mechanisms of Selective Visual Attention\"",
+    "after": "[“Neural Mechanisms of Selective Visual Attention”](https://pubmed.ncbi.nlm.nih.gov/7605061/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Language is primarily a tool for communication rather than thought\"",
+    "after": "[“Language is primarily a tool for communication rather than thought”](https://doi.org/10.1038/s41586-024-07522-w)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Neural Basis of a Perceptual Decision in the Parietal Cortex (Area LIP) of the Rhesus Monkey\"",
+    "after": "[“Neural Basis of a Perceptual Decision in the Parietal Cortex (Area LIP) of the Rhesus Monkey”](https://www.cns.nyu.edu/csh/csh04/Articles/Shadlen-Newsome-01.pdf)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Brain magnetic resonance imaging with contrast dependent on blood oxygenation\"",
+    "after": "[“Brain magnetic resonance imaging with contrast dependent on blood oxygenation”](https://doi.org/10.1073/pnas.87.24.9868)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "\"Millisecond-timescale, genetically targeted optical control of neural activity\"",
+    "after": "[“Millisecond-timescale, genetically targeted optical control of neural activity”](https://pubmed.ncbi.nlm.nih.gov/16116447/)",
+    "reason": "Verified inherited bibliographic record; add primary-source access."
+  },
+  {
+    "class": "Reference",
+    "before": "D. O. Hebb, *The Organization of Behavior* (1949).",
+    "after": "D. O. Hebb, [*The Organization of Behavior*](https://www.routledge.com/The-Organization-of-Behavior-A-Neuropsychological-Theory/Hebb/p/book/9780805843002) (1949; reprinted 2002), chapter 4.",
+    "reason": "Publisher reprint and Hebbian hypothesis locator."
+  },
+  {
+    "class": "Reference",
+    "before": "*Journal of Neurology, Neurosurgery & Psychiatry* 20: 11–21.",
+    "after": "*Journal of Neurology, Neurosurgery & Psychiatry* 20: 11–21. The mirror-drawing finding followed in Milner’s later work; see her account with Larry R. Squire and Eric R. Kandel, [“Cognitive Neuroscience and the Study of Memory”](https://itb.biologie.hu-berlin.de/~kempter/Teaching/2003_SS_Seminar/Literature/milner98.pdf), *Neuron* 20 (1998): 445–468, “Multiple Memory Systems,” Figure 2A.",
+    "reason": "1957 report predates mirror-learning result; source participant’s later account rather than misattributing it."
+  },
+  {
+    "class": "Reference",
+    "before": "The mapped tissue and functional recordings overlap but are not a whole-mouse-brain map.",
+    "after": "The [full report](https://pmc.ncbi.nlm.nih.gov/articles/PMC11981939/) distinguishes reconstructed cells from the subset matched to functional recordings. The Human Connectome Project’s [1200-subject release](https://www.humanconnectome.org/study/hcp-young-adult/data-release/1200-subjects-data-release) supplies the human MRI comparison; tractography infers pathways, rather than resolving individual synapses.",
+    "reason": "Source distinctions for mouse and human maps."
+  },
+  {
+    "class": "Reference",
+    "before": "*Nature* 393: 440–442.",
+    "after": "*Nature* 393: 440–442. For the human rich-club result, see Martijn P. van den Heuvel and Olaf Sporns, [“Rich-club organization of the human connectome”](https://pubmed.ncbi.nlm.nih.gov/22049421/), *Journal of Neuroscience* 31 (2011): 15775–15786.",
+    "reason": "Support both network claims."
+  },
+  {
+    "class": "Reference",
+    "before": "the relationship depends on physiological and experimental conditions.",
+    "after": "the relationship depends on physiological and experimental conditions. For the neuron-count scale, see Logothetis, [“What we can do and what we cannot do with fMRI”](https://doi.org/10.1038/nature06976), *Nature* 453 (2008): 869–878, Figure 3 and its voxel calculation. Counts depend on voxel volume and tissue density; the voxel is not an independent neuronal compartment.",
+    "reason": "Document voxel range as scale estimate, not a universal measured count."
+  },
+  {
+    "class": "Reference",
+    "before": "Structural MRI and task-related fMRI answer different questions.",
+    "after": "The longitudinal trainees showed posterior growth, without the anterior decrease seen in the earlier cross-sectional comparison. Structural MRI and task-related fMRI answer different questions.",
+    "reason": "Precisely distinguish the two taxi results in the note."
+  }
+]

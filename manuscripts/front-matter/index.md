@@ -207,7 +207,7 @@ RATIONALITY. Attention, heuristics and motivated reasoning limit both individual
 
 **Interlude 21. The Engine of Mind --- From Neurons to Cognition**
 
-COGNITION. From neurons and synapses to plasticity, memory and cooperating circuits, the interlude builds the machinery of a mind. Brain imaging and neural interfaces show how we observe and influence it. Bob asks whether models learned from a person's behavior could couple human and machine without implants, and what must remain private.
+COGNITION. Neurons, synapses, plasticity and cooperating brain circuits give the London summer its machinery. Three imagined fMRI runs examine a fall, a route choice and recollection, showing what imaging and its models can establish. Neural interfaces connect that machinery to devices; Bob asks whether a continuously learning personal mirror can extend agency without copying the brain or depending on an invasive connection.
 
 ## Chapter 22. The Still Arrow's Pause --- A Reckoning Before the Leap
 

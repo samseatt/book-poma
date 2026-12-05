@@ -1,0 +1,40 @@
+{
+  "notes": 52,
+  "note_uses": 54,
+  "comments_preserved": 40,
+  "london_unchanged": true,
+  "closing_unchanged": true,
+  "display_equations": 2,
+  "task_ledgers": 1,
+  "assets": [
+    {
+      "name": "action-potential.svg",
+      "sha256": "4e39aeeca0ca6d2163ac793a4e9b5a7247508a24e14b06db23b1561350ae9f6c",
+      "figure": "21.2"
+    },
+    {
+      "name": "brain-landmarks.svg",
+      "sha256": "a16314a4673be13cbf4b480ef24a4487dfdc707a2279fb00a6a89dd33f546275",
+      "figure": "21.5"
+    },
+    {
+      "name": "chemical-synapse.svg",
+      "sha256": "7c0fdfbf3a3a33e9cf247811ea9c4560de89969bfc456018bb7ddc50878b0591",
+      "figure": "21.3"
+    },
+    {
+      "name": "circuit-motifs.svg",
+      "sha256": "de7a79cb9a136c05107da2025b8f20848a54bb291bb12bff4e0371d087fe3aa4",
+      "figure": "21.4"
+    },
+    {
+      "name": "event-to-inference.svg",
+      "sha256": "e52daa0798fedc24cbadb2574d3b79f17596403abf7aed30005fb3c73cba9cf7",
+      "figure": "21.6"
+    }
+  ],
+  "nernst_example_mV": -95.02257566737757,
+  "diagram_types": "original grayscale teaching schematics, no fabricated empirical data",
+  "source_audit": "SOURCE-RECHECK.md",
+  "validation_scope": "Markdown/Pandoc, preservation, labels, geometry, visual inspection; final publication layout separate"
+}

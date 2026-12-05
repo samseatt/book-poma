@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1540" viewBox="0 0 1200 1540" role="img" aria-labelledby="title desc"><title id="title">An organ of landmarks and loops</title><desc id="desc">Simplified lateral and medial orientation views identify cortical landmarks. A separate block map names deeper structures without pretending they lie in one slice. Selected reciprocal relationships are illustrative, not a complete connectome. A layer inset permits superficial and deep cortical outputs.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#333"/></marker><marker id="bar" viewBox="0 0 10 14" refX="5" refY="7" markerWidth="7" markerHeight="10" orient="auto"><path d="M5 1V13" stroke="#333" stroke-width="2"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:34px;font-weight:700}.head{font-size:27px;font-weight:700}.label{font-size:25px;font-weight:600}.small{font-size:23px}.tiny{font-size:21px}.line{fill:none;stroke:#333;stroke-width:2}.flow{fill:none;stroke:#333;stroke-width:3;marker-end:url(#arrow)}.cause{fill:none;stroke:#555;stroke-width:2;marker-end:url(#arrow)}.inhibit{fill:none;stroke:#333;stroke-width:3;marker-end:url(#bar)}</style><rect width="1200" height="1540" fill="white"/>
+<text x="50" y="55" class="title" text-anchor="start">An organ of landmarks and loops</text>
+<text x="50" y="88" class="small" text-anchor="start">Figure 21.5 · Original schematic; not a recorded experiment</text>
+<rect x="40" y="125" width="545" height="450" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<rect x="615" y="125" width="545" height="450" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<text x="60" y="166" class="head" text-anchor="start">A · Outer surface</text>
+<text x="635" y="166" class="head" text-anchor="start">B · Medial surface</text>
+<path d="M110 352C70 282 123 232 193 230C225 193 351 189 415 232C497 235 541 302 518 361C498 409 460 420 414 402C384 441 287 464 241 422C171 431 119 401 110 352Z" fill="#ddd" stroke="#444" stroke-width="2.5"/>
+<path d="M268 220C250 270 256 292 277 317M121 349C206 328 322 342 410 377M420 244L404 340" class="line" opacity=".65"/>
+<text x="76" y="216" class="tiny" text-anchor="start">Front</text>
+<text x="468" y="216" class="tiny" text-anchor="start">Back</text>
+<text x="123" y="294" class="small" text-anchor="start">Frontal</text>
+<text x="310" y="278" class="small" text-anchor="start">Parietal</text>
+<text x="435" y="331" class="tiny" text-anchor="start">Occipital</text>
+<text x="265" y="399" class="small" text-anchor="start">Temporal</text>
+<text x="60" y="491" class="small" text-anchor="start">Prefrontal: front of frontal cortex</text>
+<text x="60" y="524" class="small" text-anchor="start">Insula: hidden within the lateral fold</text>
+<path d="M686 342C665 266 730 212 813 219C885 187 998 222 1058 279C1101 320 1100 376 1043 401L953 422L880 399L808 410L732 379Z" fill="#e5e5e5" stroke="#444" stroke-width="2.5"/>
+<path d="M752 336C737 258 887 239 967 303C986 321 989 346 970 368" class="line" style="stroke-width:15;stroke:#bbb"/>
+<path d="M774 342C757 287 877 277 933 312L952 343L906 351C860 326 807 325 774 342Z" class="line" style="fill:white;stroke-width:2"/>
+<text x="805" y="253" class="small" text-anchor="start">Cingulate</text>
+<text x="793" y="386" class="tiny" text-anchor="start">Corpus callosum</text>
+<path d="M850 364V333" class="line" />
+<text x="1000" y="458" class="tiny" text-anchor="middle">Retrosplenial</text>
+<path d="M1000 430L969 365" class="line" />
+<text x="635" y="496" class="small" text-anchor="start">Approximate orientation, not a scan.</text>
+<text x="635" y="529" class="small" text-anchor="start">Many cognitive networks span both views.</text>
+<text x="50" y="622" class="head" text-anchor="start">C · Deeper structures in interacting circuits</text>
+<text x="50" y="654" class="small" text-anchor="start">Arrangement below shows relationships, not anatomical positions.</text>
+<rect x="380" y="687" width="440" height="65" rx="8" fill="#ddd" stroke="#777" stroke-width="1.6"/>
+<text x="600" y="729" class="label" text-anchor="middle">Distributed cortical areas</text>
+<rect x="50" y="803" width="320" height="105" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="210" y="841" class="label" text-anchor="middle">Thalamus</text>
+<text x="210" y="878" class="tiny" text-anchor="middle">Cortex ↔ thalamus</text>
+<rect x="440" y="803" width="320" height="105" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="600" y="841" class="label" text-anchor="middle">Basal ganglia</text>
+<text x="600" y="878" class="tiny" text-anchor="middle">Action / learning loops</text>
+<rect x="830" y="803" width="320" height="105" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="990" y="841" class="label" text-anchor="middle">Hippocampus</text>
+<text x="990" y="878" class="tiny" text-anchor="middle">Events / places</text>
+<path d="M410 733H210V795" class="cause" marker-start="url(#arrow)"/>
+<path d="M600 755V795" class="cause" marker-start="url(#arrow)"/>
+<path d="M790 733H990V795" class="cause" marker-start="url(#arrow)"/>
+<rect x="50" y="967" width="320" height="105" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="210" y="1005" class="label" text-anchor="middle">Amygdala</text>
+<text x="210" y="1042" class="tiny" text-anchor="middle">Significance / learning</text>
+<rect x="440" y="967" width="320" height="105" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="600" y="1005" class="label" text-anchor="middle">Hypothalamus</text>
+<text x="600" y="1042" class="tiny" text-anchor="middle">Bodily regulation</text>
+<rect x="830" y="967" width="320" height="105" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="990" y="1005" class="label" text-anchor="middle">Cerebellum</text>
+<text x="990" y="1042" class="tiny" text-anchor="middle">Prediction / correction</text>
+<text x="50" y="1120" class="small" text-anchor="start">Brainstem: arousal, breathing and autonomic regulation; links to body and cortex.</text>
+<text x="50" y="1152" class="tiny" text-anchor="start">Selected loops may use intermediate relays. Other connections are omitted.</text>
+<rect x="40" y="1190" width="1120" height="300" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<text x="65" y="1231" class="label" text-anchor="start">D · Six-layer neocortex (schematic)</text>
+<rect x="445" y="1255" width="240" height="32" rx="0" fill="#eee" stroke="#777" stroke-width="1.6"/>
+<text x="460" y="1279" class="tiny" text-anchor="start">I</text>
+<rect x="445" y="1287" width="240" height="32" rx="0" fill="#ddd" stroke="#777" stroke-width="1.6"/>
+<text x="460" y="1311" class="tiny" text-anchor="start">II</text>
+<rect x="445" y="1319" width="240" height="32" rx="0" fill="#eee" stroke="#777" stroke-width="1.6"/>
+<text x="460" y="1343" class="tiny" text-anchor="start">III</text>
+<rect x="445" y="1351" width="240" height="32" rx="0" fill="#ddd" stroke="#777" stroke-width="1.6"/>
+<text x="460" y="1375" class="tiny" text-anchor="start">IV</text>
+<rect x="445" y="1383" width="240" height="32" rx="0" fill="#eee" stroke="#777" stroke-width="1.6"/>
+<text x="460" y="1407" class="tiny" text-anchor="start">V</text>
+<rect x="445" y="1415" width="240" height="32" rx="0" fill="#ddd" stroke="#777" stroke-width="1.6"/>
+<text x="460" y="1439" class="tiny" text-anchor="start">VI</text>
+<text x="65" y="1363" class="small" text-anchor="start">Many sensory inputs</text>
+<path d="M293 1373H434" class="flow" />
+<path d="M686 1320H790" class="flow" />
+<text x="810" y="1328" class="small" text-anchor="start">Superficial outputs</text>
+<path d="M686 1416H790" class="flow" />
+<text x="810" y="1424" class="small" text-anchor="start">Deep outputs</text>
+<text x="65" y="1472" class="tiny" text-anchor="start">Input and output patterns differ by region; layers are interconnected.</text>
+</svg>

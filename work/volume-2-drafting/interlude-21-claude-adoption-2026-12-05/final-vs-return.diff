@@ -1,0 +1,150 @@
+--- returned-draft.md
++++ 21-interlude.md
+@@ -6,0 +7,2 @@
++
++<!-- CANON ADOPTION 2026-12-05: Claude prose return merged after source checks and local repairs. Figures 21.2–21.6 drawn and inspected. Earlier draft-status comments are retained as history. -->
+@@ -59 +61 @@
+-Here *R* is the gas constant, *T* the temperature, *z* the ion's charge and *F* Faraday's constant; the logarithm of the concentration ratio does the rest. Because the resting membrane is also permeable to other ions, its actual voltage can sit nearer minus seventy millivolts, inside relative to outside. These are typical teaching values; cells differ. One line of physical chemistry, and the cell has a voltage it can spend.
++Here *R* is the gas constant, *T* the absolute temperature in kelvins, *z* the ion's charge number and *F* Faraday's constant; the logarithm of the concentration ratio does the rest. Because the resting membrane is also permeable to other ions, its actual voltage can sit nearer minus seventy millivolts, inside relative to outside. These are typical teaching values; cells differ. One line of physical chemistry, and the cell has a voltage it can spend.
+@@ -68,0 +71,6 @@
++<!-- DIAGRAM FULFILLED 2026-12-05: Figure 21.2, original Codex SVG; source brief retained above. -->
++
++![A voltage spent and restored. A schematic spike links changing membrane voltage to sodium and potassium channel states; the voltages and times are illustrative.](assets/21-interlude/action-potential.svg)
++
++*Figure 21.2. A voltage spent and restored. A schematic spike links changing membrane voltage to sodium and potassium channel states; the voltages and times are illustrative.*
++
+@@ -85,0 +94,6 @@
++
++<!-- DIAGRAM FULFILLED 2026-12-05: Figure 21.3, original Codex SVG; source brief retained above. -->
++
++![A chemical crossing, and a coincidence gate. Presynaptic calcium triggers release; glutamate acts across the cleft. The NMDA gate also requires a co-agonist and relief of magnesium block.](assets/21-interlude/chemical-synapse.svg)
++
++*Figure 21.3. A chemical crossing, and a coincidence gate. Presynaptic calcium triggers release; glutamate acts across the cleft. The NMDA gate also requires a co-agonist and relief of magnesium block.*
+@@ -153,0 +168,6 @@
++<!-- DIAGRAM FULFILLED 2026-12-05: Figure 21.4, original Codex SVG; source brief retained above. -->
++
++![Small circuits, changing populations. Arrows excite; bars inhibit. Recurrent circuits can sustain and coordinate activity, while a population rhythm is distinct from an individual spike.](assets/21-interlude/circuit-motifs.svg)
++
++*Figure 21.4. Small circuits, changing populations. Arrows excite; bars inhibit. Recurrent circuits can sustain and coordinate activity, while a population rhythm is distinct from an individual spike.*
++
+@@ -182,0 +203,6 @@
++<!-- DIAGRAM FULFILLED 2026-12-05: Figure 21.5, original Codex SVG; source brief retained above. -->
++
++![An organ of landmarks and loops. Simplified surface views orient the reader; a separate relationship map keeps deeper structures out of a fictitious single slice. Selected loops may include relays. Neither a region nor a network owns one function.](assets/21-interlude/brain-landmarks.svg)
++
++*Figure 21.5. An organ of landmarks and loops. Simplified surface views orient the reader; a separate relationship map keeps deeper structures out of a fictitious single slice. Selected loops may include relays. Neither a region nor a network owns one function.*
++
+@@ -185 +211 @@
+-If the brain is a network, can its wiring be drawn? For a few small nervous systems, researchers have gone remarkably far. After more than a decade of slicing a tiny roundworm, *C. elegans*, into thousands of thin sections and tracing every neuron through electron micrographs, researchers published the map of its 302 neurons, assembled from several animals and revised since.[^v2-i21-white] It was the first **connectome**. In 2024, a large collaboration, using automated imaging and machine learning to trace neurons, completed the connectome of an adult fruit fly's brain: about 140,000 neurons and fifty million connections.[^v2-i21-flywire] And in 2025, another team mapped a cubic millimeter of mouse visual cortex, a speck the size of a grain of sand containing tens of thousands of neurons and hundreds of millions of synapses, and recorded what those same neurons did while the mouse watched movies before mapping them, linking wiring to function.[^v2-i21-microns] A whole human brain, roughly a million cubic millimeters of tissue, remains far out of reach at that resolution, though brain scans can trace its major cable bundles, and the Human Connectome Project has mapped them across more than a thousand people.
++If the brain is a network, can its wiring be drawn? For a few small nervous systems, researchers have gone remarkably far. After more than a decade of slicing a tiny roundworm, *C. elegans*, into thousands of thin sections and tracing every neuron through electron micrographs, researchers published the map of its 302 neurons, assembled from several animals and revised since.[^v2-i21-white] It was the first **connectome**. In 2024, a large collaboration, using automated imaging and machine learning to trace neurons, completed the connectome of an adult fruit fly's brain: about 140,000 neurons and fifty million connections.[^v2-i21-flywire] And in 2025, another team mapped a cubic millimeter of mouse visual cortex, a speck the size of a grain of sand containing tens of thousands of neurons and hundreds of millions of synapses, and matched many reconstructed neurons to earlier recordings made while the mouse watched movies, linking wiring to function.[^v2-i21-microns] A whole human brain, roughly a million cubic millimeters of tissue, remains far out of reach at that resolution, though brain scans can trace its major cable bundles, and the Human Connectome Project has mapped them across more than a thousand people.
+@@ -206 +232 @@
+-A **voxel** is one tiny volume in the reconstructed image. A millimeter-scale voxel holds anywhere from tens of thousands to a few million neurons, depending on its size and where it sits, along with glia, vessels and connections, and its signal blends activity and physiology across that volume and, through the blood supply, somewhat beyond it. A bright patch is not a neuron thinking, nor is a dark patch an organ on holiday.
++A **voxel** is one tiny volume in the reconstructed image. A millimeter-scale voxel in gray matter can hold tens of thousands to millions of neurons, depending on its size and where it sits, along with glia, vessels and connections, and its signal blends activity and physiology across that volume and, through the blood supply, somewhat beyond it. A bright patch is not a neuron thinking, nor is a dark patch an organ on holiday.[^v2-i21-bold]
+@@ -212,0 +239,6 @@
++
++<!-- DIAGRAM FULFILLED 2026-12-05: Figure 21.6, original Codex SVG; source brief retained above. -->
++
++![From an event to an inference. A fast neural event and a delayed vascular signal have different clocks. Task timing and nuisance terms enter a fitted model; a contrast earns a comparison, and decoding needs a held-out test. Curves are schematic.](assets/21-interlude/event-to-inference.svg)
++
++*Figure 21.6. From an event to an inference. A fast neural event and a delayed vascular signal have different clocks. Task timing and nuisance terms enter a fitted model; a contrast earns a comparison, and decoding needs a held-out test. Curves are schematic.*
+@@ -251 +283 @@
+-Experience can also leave a more durable mark. Structural scans of licensed London taxi drivers found more gray matter in the rear of the hippocampus than in controls, and less toward the front. One comparison couldn't say whether the job made the brain or the brain chose the job, so later work followed trainees as they studied London's streets for the famous Knowledge, and found the change arriving with the learning in those who qualified.[^v2-i21-taxi] A city learned well enough can reshape the organ doing the learning. My half-block rebellion was a less demanding qualification.
++Experience can also leave a more durable mark. Structural scans of licensed London taxi drivers found more gray matter in the rear of the hippocampus than in controls, and less toward the front. One comparison couldn't say whether the job made the brain or the brain chose the job, so later work followed trainees as they studied London's streets for the famous Knowledge, and found posterior growth in those who qualified.[^v2-i21-taxi] A city learned well enough can reshape the organ doing the learning. My half-block rebellion was a less demanding qualification.
+@@ -271 +303 @@
+-Source matters. Did I see a detail, hear it from my sister, infer it from the landscape, or pick it up in a later retelling? **Source monitoring** is the work of judging where a remembered thing came from, and content can stay familiar long after its origin has gone vague.[^v2-i21-source] My memory insists on Finsbury Park for the Queen. The record of her North London tour that summer includes Highbury Fields, nearby. That's a reason to investigate, not a verdict. An archive has a field of view too, and neither witness has yet been cross-examined.
++Source matters. Did I see a detail, hear it from my sister, infer it from the landscape, or pick it up in a later retelling? **Source monitoring** is the work of judging where a remembered thing came from, and content can stay familiar long after its origin has gone vague.[^v2-i21-source] My memory insists on Finsbury Park for the Queen. The record of her North London tour that summer includes Highbury Fields, nearby.[^v2-i21-queen] That's a reason to investigate, not a verdict. An archive has a field of view too, and neither witness has yet been cross-examined.
+@@ -392 +424 @@
+-BCI is welcome in that relationship. For someone whose intended action can't reach the world, it may be the indispensable channel, the one that hears an intention even when no movement follows. For the rest of us it's a little like a biopsy: the most direct look available, and not something anyone volunteers for every morning. Either way, a neural connection isn't what gives the other side a cognitive organization, any more than hearing my wife's voice gave me a brain. The connection lets existing capacities meet and learn. The test is what grows between them, and what each remains free to keep apart.
++BCI is welcome in that relationship. For someone whose intended action can't reach the world, it may be the indispensable channel, the one that hears an intention even when no movement follows. An implanted recording is a little like a biopsy: a closer look at the machinery, and not something anyone volunteers for every morning. I was thinking about brain–computer interfaces back in graduate school, and I am very much for that closer look, including the attempt to reconstruct brain function from neural signals. It could teach the mirror things that outward behavior leaves ambiguous. But the designs I offer in Volume III should ideally work without invasive BCI. I hope less invasive connections will eventually make a little cyborgization ordinary enough for many of us; the mirror should be ready to learn through them too. Either way, a neural connection isn't what gives the other side a cognitive organization, any more than hearing my wife's voice gave me a brain. The connection lets existing capacities meet and learn. The test is what grows between them, and what each remains free to keep apart.
+@@ -412,0 +445 @@
++<!-- MERGE SOURCE AUDIT 2026-12-05: Source records, flagged claims and quotations checked; working evidence and verification limits are in the I21 adoption packet. Final edition layout remains a publisher check. -->
+@@ -417,11 +450,11 @@
+-[^v2-i21-hebb]: D. O. Hebb, *The Organization of Behavior* (1949).
+-
+-[^v2-i21-ltp]: T. V. P. Bliss and T. Lømo, "Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path" (1973), *Journal of Physiology* 232: 331–356.
+-
+-[^v2-i21-stdp]: Henry Markram et al., "Regulation of Synaptic Efficacy by Coincidence of Postsynaptic APs and EPSPs" (1997), *Science* 275: 213–215; Guo-qiang Bi and Mu-ming Poo, "Synaptic Modifications in Cultured Hippocampal Neurons" (1998), *Journal of Neuroscience* 18: 10464–10472.
+-
+-[^v2-i21-kandel]: Eric R. Kandel, "The Molecular Biology of Memory Storage: A Dialogue Between Genes and Synapses" (2001), *Science* 294: 1030–1038; Nobel Prize in Physiology or Medicine 2000.
+-
+-[^v2-i21-engram]: Xu Liu et al., "Optogenetic stimulation of a hippocampal engram activates fear memory recall" (2012), *Nature* 484: 381–385.
+-
+-[^v2-i21-hm]: William Beecher Scoville and Brenda Milner, "Loss of recent memory after bilateral hippocampal lesions" (1957), *Journal of Neurology, Neurosurgery & Psychiatry* 20: 11–21.
++[^v2-i21-hebb]: D. O. Hebb, [*The Organization of Behavior*](https://www.routledge.com/The-Organization-of-Behavior-A-Neuropsychological-Theory/Hebb/p/book/9780805843002) (1949; reprinted 2002), chapter 4.
++
++[^v2-i21-ltp]: T. V. P. Bliss and T. Lømo, [“Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path”](https://pubmed.ncbi.nlm.nih.gov/4727084/) (1973), *Journal of Physiology* 232: 331–356.
++
++[^v2-i21-stdp]: Henry Markram et al., [“Regulation of Synaptic Efficacy by Coincidence of Postsynaptic APs and EPSPs”](https://isn.ucsd.edu/courses/beng260/reading/Markram_stdp_Science1997.pdf) (1997), *Science* 275: 213–215; Guo-qiang Bi and Mu-ming Poo, [“Synaptic Modifications in Cultured Hippocampal Neurons”](https://pubmed.ncbi.nlm.nih.gov/9852584/) (1998), *Journal of Neuroscience* 18: 10464–10472.
++
++[^v2-i21-kandel]: Eric R. Kandel, [“The Molecular Biology of Memory Storage: A Dialogue Between Genes and Synapses”](https://pubmed.ncbi.nlm.nih.gov/11691980/) (2001), *Science* 294: 1030–1038; Nobel Prize in Physiology or Medicine 2000.
++
++[^v2-i21-engram]: Xu Liu et al., [“Optogenetic stimulation of a hippocampal engram activates fear memory recall”](https://pmc.ncbi.nlm.nih.gov/articles/PMC3331914/) (2012), *Nature* 484: 381–385.
++
++[^v2-i21-hm]: William Beecher Scoville and Brenda Milner, [“Loss of recent memory after bilateral hippocampal lesions”](https://pubmed.ncbi.nlm.nih.gov/13406589/) (1957), *Journal of Neurology, Neurosurgery & Psychiatry* 20: 11–21. The mirror-drawing finding followed in Milner’s later work; see her account with Larry R. Squire and Eric R. Kandel, [“Cognitive Neuroscience and the Study of Memory”](https://itb.biologie.hu-berlin.de/~kempter/Teaching/2003_SS_Seminar/Literature/milner98.pdf), *Neuron* 20 (1998): 445–468, “Multiple Memory Systems,” Figure 2A.
+@@ -431,7 +464,7 @@
+-[^v2-i21-nader]: Karim Nader, Glenn E. Schafe and Joseph E. LeDoux, "Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval" (2000), *Nature* 406: 722–726.
+-
+-[^v2-i21-berger]: Hans Berger, "Über das Elektrenkephalogramm des Menschen" (1929), *Archiv für Psychiatrie und Nervenkrankheiten* 87: 527–570.
+-
+-[^v2-i21-hubel]: D. H. Hubel and T. N. Wiesel, "Receptive fields of single neurones in the cat's striate cortex" (1959), *Journal of Physiology* 148: 574–591; Nobel Prize in Physiology or Medicine 1981.
+-
+-[^v2-i21-grid]: J. O'Keefe and J. Dostrovsky, "The hippocampus as a spatial map" (1971), *Brain Research* 34: 171–175; Torkel Hafting et al., "Microstructure of a spatial map in the entorhinal cortex" (2005), *Nature* 436: 801–806; Nobel Prize in Physiology or Medicine 2014.
++[^v2-i21-nader]: Karim Nader, Glenn E. Schafe and Joseph E. LeDoux, [“Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval”](https://doi.org/10.1038/35021052) (2000), *Nature* 406: 722–726.
++
++[^v2-i21-berger]: Hans Berger, [“Über das Elektrenkephalogramm des Menschen”](https://doi.org/10.1007/BF01797193) (1929), *Archiv für Psychiatrie und Nervenkrankheiten* 87: 527–570.
++
++[^v2-i21-hubel]: D. H. Hubel and T. N. Wiesel, [“Receptive fields of single neurones in the cat's striate cortex”](https://doi.org/10.1113/jphysiol.1959.sp006308) (1959), *Journal of Physiology* 148: 574–591; Nobel Prize in Physiology or Medicine 1981.
++
++[^v2-i21-grid]: J. O'Keefe and J. Dostrovsky, [“The hippocampus as a spatial map”](https://pubmed.ncbi.nlm.nih.gov/5124915/) (1971), *Brain Research* 34: 171–175; Torkel Hafting et al., [“Microstructure of a spatial map in the entorhinal cortex”](https://doi.org/10.1038/nature03721) (2005), *Nature* 436: 801–806; Nobel Prize in Physiology or Medicine 2014.
+@@ -441,5 +474,5 @@
+-[^v2-i21-schultz]: Wolfram Schultz, Peter Dayan and P. Read Montague, "A Neural Substrate of Prediction and Reward" (1997), *Science* 275: 1593–1599; Richard S. Sutton and Andrew G. Barto, *Reinforcement Learning: An Introduction* (1998; Turing Award 2024).
+-
+-[^v2-i21-raichle]: Marcus E. Raichle et al., "A default mode of brain function" (2001), *PNAS* 98: 676–682.
+-
+-[^v2-i21-white]: J. G. White, E. Southgate, J. N. Thomson and S. Brenner, "The structure of the nervous system of the nematode *Caenorhabditis elegans*" (1986), *Philosophical Transactions of the Royal Society B* 314: 1–340.
++[^v2-i21-schultz]: Wolfram Schultz, Peter Dayan and P. Read Montague, [“A Neural Substrate of Prediction and Reward”](https://pubmed.ncbi.nlm.nih.gov/9054347/) (1997), *Science* 275: 1593–1599; Richard S. Sutton and Andrew G. Barto, *Reinforcement Learning: An Introduction* (1998; Turing Award 2024).
++
++[^v2-i21-raichle]: Marcus E. Raichle et al., [“A default mode of brain function”](https://doi.org/10.1073/pnas.98.2.676) (2001), *PNAS* 98: 676–682.
++
++[^v2-i21-white]: J. G. White, E. Southgate, J. N. Thomson and S. Brenner, [“The structure of the nervous system of the nematode *Caenorhabditis elegans*”](https://doi.org/10.1098/rstb.1986.0056) (1986), *Philosophical Transactions of the Royal Society B* 314: 1–340.
+@@ -449,11 +482,11 @@
+-[^v2-i21-microns]: The MICrONS Consortium, [“Functional connectomics spanning multiple areas of mouse visual cortex”](https://doi.org/10.1038/s41586-025-08790-w) (2025), *Nature* 640: 435–447. The mapped tissue and functional recordings overlap but are not a whole-mouse-brain map.
+-
+-[^v2-i21-smallworld]: Duncan J. Watts and Steven H. Strogatz, "Collective dynamics of 'small-world' networks" (1998), *Nature* 393: 440–442.
+-
+-[^v2-i21-avalanches]: John M. Beggs and Dietmar Plenz, "Neuronal Avalanches in Neocortical Circuits" (2003), *Journal of Neuroscience* 23: 11167–11177.
+-
+-[^v2-i21-desimone]: Robert Desimone and John Duncan, "Neural Mechanisms of Selective Visual Attention" (1995), *Annual Review of Neuroscience* 18: 193–222.
+-
+-[^v2-i21-fedorenko]: Evelina Fedorenko, Steven T. Piantadosi and Edward A. F. Gibson, "Language is primarily a tool for communication rather than thought" (2024), *Nature* 630: 575–586.
+-
+-[^v2-i21-shadlen]: Michael N. Shadlen and William T. Newsome, "Neural Basis of a Perceptual Decision in the Parietal Cortex (Area LIP) of the Rhesus Monkey" (2001), *Journal of Neurophysiology* 86: 1916–1936.
++[^v2-i21-microns]: The MICrONS Consortium, [“Functional connectomics spanning multiple areas of mouse visual cortex”](https://doi.org/10.1038/s41586-025-08790-w) (2025), *Nature* 640: 435–447. The [full report](https://pmc.ncbi.nlm.nih.gov/articles/PMC11981939/) distinguishes reconstructed cells from the subset matched to functional recordings. The Human Connectome Project’s [1200-subject release](https://www.humanconnectome.org/study/hcp-young-adult/data-release/1200-subjects-data-release) supplies the human MRI comparison; tractography infers pathways, rather than resolving individual synapses.
++
++[^v2-i21-smallworld]: Duncan J. Watts and Steven H. Strogatz, [“Collective dynamics of 'small-world' networks”](https://doi.org/10.1038/30918) (1998), *Nature* 393: 440–442. For the human rich-club result, see Martijn P. van den Heuvel and Olaf Sporns, [“Rich-club organization of the human connectome”](https://pubmed.ncbi.nlm.nih.gov/22049421/), *Journal of Neuroscience* 31 (2011): 15775–15786.
++
++[^v2-i21-avalanches]: John M. Beggs and Dietmar Plenz, [“Neuronal Avalanches in Neocortical Circuits”](https://pmc.ncbi.nlm.nih.gov/articles/PMC6741045/) (2003), *Journal of Neuroscience* 23: 11167–11177.
++
++[^v2-i21-desimone]: Robert Desimone and John Duncan, [“Neural Mechanisms of Selective Visual Attention”](https://pubmed.ncbi.nlm.nih.gov/7605061/) (1995), *Annual Review of Neuroscience* 18: 193–222.
++
++[^v2-i21-fedorenko]: Evelina Fedorenko, Steven T. Piantadosi and Edward A. F. Gibson, [“Language is primarily a tool for communication rather than thought”](https://doi.org/10.1038/s41586-024-07522-w) (2024), *Nature* 630: 575–586.
++
++[^v2-i21-shadlen]: Michael N. Shadlen and William T. Newsome, [“Neural Basis of a Perceptual Decision in the Parietal Cortex (Area LIP) of the Rhesus Monkey”](https://www.cns.nyu.edu/csh/csh04/Articles/Shadlen-Newsome-01.pdf) (2001), *Journal of Neurophysiology* 86: 1916–1936.
+@@ -467 +500 @@
+-[^v2-i21-ogawa]: S. Ogawa et al., "Brain magnetic resonance imaging with contrast dependent on blood oxygenation" (1990), *PNAS* 87: 9868–9872.
++[^v2-i21-ogawa]: S. Ogawa et al., [“Brain magnetic resonance imaging with contrast dependent on blood oxygenation”](https://doi.org/10.1073/pnas.87.24.9868) (1990), *PNAS* 87: 9868–9872.
+@@ -471 +504 @@
+-[^v2-i21-optogenetics]: Edward S. Boyden et al., "Millisecond-timescale, genetically targeted optical control of neural activity" (2005), *Nature Neuroscience* 8: 1263–1268.
++[^v2-i21-optogenetics]: Edward S. Boyden et al., [“Millisecond-timescale, genetically targeted optical control of neural activity”](https://pubmed.ncbi.nlm.nih.gov/16116447/) (2005), *Nature Neuroscience* 8: 1263–1268.
+@@ -477 +510 @@
+-[^v2-i21-ammonia]: [“Effect of glutamine synthetase inhibition on astrocyte swelling and altered astroglial protein expression during hyperammonemia in rats”](https://pubmed.ncbi.nlm.nih.gov/15708485/) (2005); K. V. Rama Rao et al., [“Oxidative stress and mitogen-activated protein kinase phosphorylation mediate ammonia-induced cell swelling and glutamate uptake inhibition in cultured astrocytes”](https://pubmed.ncbi.nlm.nih.gov/16672650/) (2006). These experimental pathways inform the possibilities examined in Body. The father's ammonia level and the contribution of this pathway to his symptoms were not established.
++[^v2-i21-ammonia]: [“Effect of glutamine synthetase inhibition on astrocyte swelling and altered astroglial protein expression during hyperammonemia in rats”](https://pubmed.ncbi.nlm.nih.gov/15708485/) (2005); K. V. Rama Rao et al., [“Oxidative stress and mitogen-activated protein kinase phosphorylation mediate ammonia-induced cell swelling and glutamate uptake inhibition in cultured astrocytes”](https://pubmed.ncbi.nlm.nih.gov/16672650/) (2006). These experimental pathways inform the possibilities examined in Body. My father's ammonia level and the contribution of this pathway to his symptoms were not established.
+@@ -483 +516 @@
+-[^v2-i21-bold]: Nikos K. Logothetis et al., [“Neurophysiological investigation of the basis of the fMRI signal”](https://doi.org/10.1038/35084005), *Nature* 412 (2001): 150–157. Simultaneous measurements in monkey visual cortex compared BOLD with local field potentials and spiking; the relationship depends on physiological and experimental conditions.
++[^v2-i21-bold]: Nikos K. Logothetis et al., [“Neurophysiological investigation of the basis of the fMRI signal”](https://doi.org/10.1038/35084005), *Nature* 412 (2001): 150–157. Simultaneous measurements in monkey visual cortex compared BOLD with local field potentials and spiking; the relationship depends on physiological and experimental conditions. For the neuron-count scale, see Logothetis, [“What we can do and what we cannot do with fMRI”](https://doi.org/10.1038/nature06976), *Nature* 453 (2008): 869–878, Figure 3 and its voxel calculation. Counts depend on voxel volume and tissue density; the voxel is not an independent neuronal compartment.
+@@ -493 +526 @@
+-[^v2-i21-taxi]: Eleanor A. Maguire et al., [“Navigation-related structural change in the hippocampi of taxi drivers”](https://pubmed.ncbi.nlm.nih.gov/10716738/), *PNAS* 97 (2000): 4398–4403; Katherine Woollett and Eleanor A. Maguire, [“Acquiring ‘the Knowledge’ of London's layout drives structural brain changes”](https://www.fil.ion.ucl.ac.uk/archive/wp-content/uploads/2019/11/WoollettMaguireCBDec2011.pdf), *Current Biology* 21 (2011): 2109–2114. Structural MRI and task-related fMRI answer different questions.
++[^v2-i21-taxi]: Eleanor A. Maguire et al., [“Navigation-related structural change in the hippocampi of taxi drivers”](https://pubmed.ncbi.nlm.nih.gov/10716738/), *PNAS* 97 (2000): 4398–4403; Katherine Woollett and Eleanor A. Maguire, [“Acquiring ‘the Knowledge’ of London's layout drives structural brain changes”](https://www.fil.ion.ucl.ac.uk/archive/wp-content/uploads/2019/11/WoollettMaguireCBDec2011.pdf), *Current Biology* 21 (2011): 2109–2114. The longitudinal trainees showed posterior growth, without the anterior decrease seen in the earlier cross-sectional comparison. Structural MRI and task-related fMRI answer different questions.
+@@ -515,0 +549,2 @@
++
++[^v2-i21-queen]: Royal Collection Trust, [“The Queen visiting Highbury Fields during her Silver Jubilee tour of North London”](https://www.rct.uk/collection/stories/royal-travel/the-queen-visiting-highbury-fields-during-her-silver-jubilee-tour-of-north-london), RCIN 2007269, 6 July 1977. This identifies the photographed visit, not the location of my own sighting.

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1050" viewBox="0 0 1200 1050" role="img" aria-labelledby="title desc"><title id="title">A chemical crossing, and a coincidence gate</title><desc id="desc">Presynaptic calcium triggers vesicle fusion and glutamate release. Postsynaptic AMPA currents depolarize the membrane. NMDA activation requires glutamate, a co-agonist and relief of magnesium block. Clearance resets the junction.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#333"/></marker><marker id="bar" viewBox="0 0 10 14" refX="5" refY="7" markerWidth="7" markerHeight="10" orient="auto"><path d="M5 1V13" stroke="#333" stroke-width="2"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:34px;font-weight:700}.head{font-size:27px;font-weight:700}.label{font-size:25px;font-weight:600}.small{font-size:23px}.tiny{font-size:21px}.line{fill:none;stroke:#333;stroke-width:2}.flow{fill:none;stroke:#333;stroke-width:3;marker-end:url(#arrow)}.cause{fill:none;stroke:#555;stroke-width:2;marker-end:url(#arrow)}.inhibit{fill:none;stroke:#333;stroke-width:3;marker-end:url(#bar)}</style><rect width="1200" height="1050" fill="white"/>
+<text x="50" y="55" class="title" text-anchor="start">A chemical crossing, and a coincidence gate</text>
+<text x="50" y="88" class="small" text-anchor="start">Figure 21.3 · Original schematic; not a recorded experiment</text>
+<rect x="50" y="130" width="1100" height="820" rx="8" fill="#fafafa" stroke="#777" stroke-width="1.6"/>
+<text x="75" y="170" class="head" text-anchor="start">Axon terminal</text>
+<text x="75" y="203" class="small" text-anchor="start">Inside the sending neuron</text>
+<path d="M75 400H1125" class="line" style="stroke-width:7"/>
+<text x="78" y="440" class="label" text-anchor="start">Synaptic cleft</text>
+<path d="M75 560H1125" class="line" style="stroke-width:7"/>
+<text x="75" y="913" class="label" text-anchor="start">Inside the receiving dendrite</text>
+<path d="M185 250H365" class="flow" />
+<text x="185" y="240" class="small" text-anchor="start">Arriving spike</text>
+<rect x="405" y="377" width="70" height="46" rx="0" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="440" y="288" class="small" text-anchor="middle">Voltage-gated</text>
+<text x="440" y="318" class="small" text-anchor="middle">Ca²⁺ channel</text>
+<path d="M440 455V330" class="flow" />
+<text x="455" y="466" class="tiny" text-anchor="start">Ca²⁺ enters</text>
+<circle cx="600" cy="255" r="34" fill="#e5e5e5" stroke="#333" stroke-width="2.5"/>
+<circle cx="590" cy="247" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="612" cy="250" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="600" cy="268" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="700" cy="275" r="34" fill="#e5e5e5" stroke="#333" stroke-width="2.5"/>
+<circle cx="690" cy="267" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="712" cy="270" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="700" cy="288" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="610" cy="345" r="34" fill="#e5e5e5" stroke="#333" stroke-width="2.5"/>
+<circle cx="600" cy="337" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="622" cy="340" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="610" cy="358" r="3" fill="#333" stroke="#333" stroke-width="2.5"/>
+<text x="755" y="257" class="small" text-anchor="start">Vesicles carry</text>
+<text x="755" y="287" class="small" text-anchor="start">glutamate</text>
+<path d="M475 335H520V385H657" class="cause" />
+<text x="755" y="320" class="tiny" text-anchor="start">Ca²⁺ triggers fusion</text>
+<path d="M650 400C650 350 730 350 730 400" class="line" style="stroke-width:4"/>
+<text x="770" y="371" class="small" text-anchor="start">SNAREs dock and fuse</text>
+<circle cx="665" cy="430" r="5" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="705" cy="437" r="5" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="635" cy="476" r="5" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="735" cy="488" r="5" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="600" cy="518" r="5" fill="#333" stroke="#333" stroke-width="2.5"/>
+<circle cx="845" cy="510" r="5" fill="#333" stroke="#333" stroke-width="2.5"/>
+<path d="M665 448L490 535" class="cause" />
+<path d="M735 500L800 538" class="cause" />
+<rect x="440" y="538" width="75" height="44" rx="0" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="477" y="630" class="label" text-anchor="middle">AMPA</text>
+<path d="M477 490V598" class="flow" />
+<text x="180" y="655" class="small" text-anchor="start">Net inward current;</text>
+<text x="180" y="685" class="small" text-anchor="start">membrane depolarizes</text>
+<path d="M520 683H752" class="cause" />
+<rect x="775" y="538" width="80" height="44" rx="0" fill="white" stroke="#777" stroke-width="1.6"/>
+<circle cx="815" cy="560" r="13" fill="#777" stroke="#333" stroke-width="2.5"/>
+<text x="815" y="631" class="label" text-anchor="middle">NMDA</text>
+<text x="880" y="556" class="tiny" text-anchor="start">Mg²⁺ block at rest</text>
+<text x="790" y="682" class="small" text-anchor="start">Depolarization</text>
+<text x="790" y="712" class="small" text-anchor="start">relieves the block</text>
+<rect x="145" y="735" width="455" height="123" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="165" y="772" class="label" text-anchor="start">For NMDA current:</text>
+<text x="165" y="806" class="small" text-anchor="start">glutamate + glycine or D-serine</text>
+<text x="165" y="836" class="small" text-anchor="start">+ suitable membrane voltage</text>
+<rect x="650" y="767" width="430" height="90" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="670" y="801" class="small" text-anchor="start">When available, Ca²⁺ entry</text>
+<text x="670" y="833" class="small" text-anchor="start">can start plasticity pathways.</text>
+<path d="M815 725V757" class="cause" />
+<path d="M610 475H180V508" class="flow" />
+<text x="190" y="503" class="tiny" text-anchor="start">Uptake by neurons / glia</text>
+<text x="50" y="996" class="small" text-anchor="start">Chemistry carries the message across the gap; the electrical spike does not jump it.</text>
+</svg>

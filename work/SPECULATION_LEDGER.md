@@ -925,3 +925,20 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 **Literary role:** the White King's memorandum locates the gap between a record's author, its tool and the invisible hand guiding it. The Paris afternoon shows capacity assembled among people and artifacts. The protected closing—agency worth lending is agency that can be taken back—states the norm against which Bob's larger possibility must answer.
 
 **Related frontier:** the compact physical-architecture bridge also leaves open the prospect of combining software reorganization with selecting/adapting physical computation. DGM does not demonstrate that combined machine; this extends I3's already stated architectural wager rather than establishing a new hardware result.
+
+
+## S062 Minimum sufficient functional coupling
+
+**Location:** Interlude 21, “Bob, Through the Looking-Glass: Coupling Without Wires”; adopted 5 December 2026.
+
+**Wager:** a continuously learning personal mirror could acquire enough of the relationships among a person's circumstances, purposes and revisions to extend that person's agency without reproducing the brain. The minimum useful coupling is undertaking-specific. A capable generic model, episodic records, estimates of current state, longer-lived personal models, observation and discriminating questions could cooperate across timescales. Imitation and predictability are not the desired end state.
+
+**Established footholds:** human models of one another, behavioral modeling such as Centaur, person-trained semantic decoding, neural interfaces and learning across representational levels. None establishes a durable, useful cognitive mirror of an individual life. Marr's levels are conceptual scaffolding; “domestic Phi” is a joke and analogy, not IIT's formal quantity or evidence of a joint consciousness.
+
+**Why speculative:** observations underdetermine intentions; a model may retain an obsolete self-description, confuse a temporary state with a trait, or improve prediction by shaping its subject into conformity. Better personalization need not mean better augmentation. The proposal must show useful adaptation under changed purposes and circumstances, not merely fluent agreement or recall of known preferences.
+
+**Test / defeat:** compare with a strong assistant using a static profile and searchable history, with matched access, resources and help. Introduce changes that make the old model wrong. Test whether useful questions, corrected assumptions and newly available options improve the undertaking on reflection. If static records suffice, hidden human correction supplies the advantage, or increased predictability substitutes for usefulness and freedom to change, the stronger claim loses support. No single score settles continuing authorship or dignity.
+
+**BCI direction, clarified by Sam during adoption:** strong support for BCI and reconstructing brain function from neural signals. A neural channel can add otherwise difficult evidence and may be indispensable for an individual's communication. V3 designs should ideally work without invasive BCI, while welcoming less invasive channels and the possibility of modest, broadly acceptable cyborgization. This is an architectural aspiration, not a dismissal of implants, a clinical recommendation or a forecast that any particular interface will succeed.
+
+**Carry forward:** C24 develops the danger of a personal model shaping the person; I24 develops delegation, privacy boundaries and built-in not-knowing. Neither thread is exhausted here. Rung 33 may revisit continuity without treating a functional mirror as proven preservation of a person. The right to remain partly unread survives successful modeling.

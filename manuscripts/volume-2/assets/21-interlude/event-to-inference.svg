@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1160" viewBox="0 0 1200 1160" role="img" aria-labelledby="title desc"><title id="title">From an event to an inference</title><desc id="desc">Schematic fast neural activity and slower vascular response have different time axes. Event timing convolved with an assumed response enters a model with nuisance variables. Contrasts and uncertainty require a defined comparison. Data splitting is separate from contrast estimation.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#333"/></marker><marker id="bar" viewBox="0 0 10 14" refX="5" refY="7" markerWidth="7" markerHeight="10" orient="auto"><path d="M5 1V13" stroke="#333" stroke-width="2"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:34px;font-weight:700}.head{font-size:27px;font-weight:700}.label{font-size:25px;font-weight:600}.small{font-size:23px}.tiny{font-size:21px}.line{fill:none;stroke:#333;stroke-width:2}.flow{fill:none;stroke:#333;stroke-width:3;marker-end:url(#arrow)}.cause{fill:none;stroke:#555;stroke-width:2;marker-end:url(#arrow)}.inhibit{fill:none;stroke:#333;stroke-width:3;marker-end:url(#bar)}</style><rect width="1200" height="1160" fill="white"/>
+<text x="50" y="55" class="title" text-anchor="start">From an event to an inference</text>
+<text x="50" y="88" class="small" text-anchor="start">Figure 21.6 · Original schematic; not a recorded experiment</text>
+<rect x="40" y="130" width="540" height="385" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<rect x="620" y="130" width="540" height="385" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<text x="65" y="170" class="head" text-anchor="start">Neural event</text>
+<text x="645" y="170" class="head" text-anchor="start">BOLD response</text>
+<text x="65" y="204" class="tiny" text-anchor="start">Illustrative brief population activity</text>
+<text x="645" y="204" class="tiny" text-anchor="start">Illustrative vascular signal change</text>
+<path d="M90 435H540M90 435V245" class="line" />
+<path d="M670 435H1120M670 435V245" class="line" />
+<path d="M90.0 435.0 L94.5 435.0 L99.0 435.0 L103.5 435.0 L108.0 435.0 L112.5 435.0 L117.0 435.0 L121.5 435.0 L126.0 435.0 L130.5 435.0 L135.0 435.0 L139.5 435.0 L144.0 435.0 L148.5 435.0 L153.0 435.0 L157.5 435.0 L162.0 435.0 L166.5 435.0 L171.0 435.0 L175.5 435.0 L180.0 435.0 L184.5 434.9 L189.0 434.8 L193.5 434.5 L198.0 434.1 L202.5 433.3 L207.0 431.9 L211.5 429.6 L216.0 426.0 L220.5 420.6 L225.0 412.9 L229.5 402.5 L234.0 389.0 L238.5 372.5 L243.0 353.5 L247.5 332.9 L252.0 312.4 L256.5 293.5 L261.0 278.3 L265.5 268.4 L270.0 265.0 L274.5 268.4 L279.0 278.3 L283.5 293.5 L288.0 312.4 L292.5 332.9 L297.0 353.5 L301.5 372.5 L306.0 389.0 L310.5 402.5 L315.0 412.9 L319.5 420.6 L324.0 426.0 L328.5 429.6 L333.0 431.9 L337.5 433.3 L342.0 434.1 L346.5 434.5 L351.0 434.8 L355.5 434.9 L360.0 435.0 L364.5 435.0 L369.0 435.0 L373.5 435.0 L378.0 435.0 L382.5 435.0 L387.0 435.0 L391.5 435.0 L396.0 435.0 L400.5 435.0 L405.0 435.0 L409.5 435.0 L414.0 435.0 L418.5 435.0 L423.0 435.0 L427.5 435.0 L432.0 435.0 L436.5 435.0 L441.0 435.0 L445.5 435.0 L450.0 435.0 L454.5 435.0 L459.0 435.0 L463.5 435.0 L468.0 435.0 L472.5 435.0 L477.0 435.0 L481.5 435.0 L486.0 435.0 L490.5 435.0 L495.0 435.0 L499.5 435.0 L504.0 435.0 L508.5 435.0 L513.0 435.0 L517.5 435.0 L522.0 435.0 L526.5 435.0 L531.0 435.0 L535.5 435.0 L540.0 435.0" class="line" style="stroke-width:3"/>
+<text x="90.0" y="465" class="tiny" text-anchor="middle">0</text>
+<text x="315.0" y="465" class="tiny" text-anchor="middle">50</text>
+<text x="540.0" y="465" class="tiny" text-anchor="middle">100</text>
+<text x="315" y="497" class="small" text-anchor="middle">Time (milliseconds)</text>
+<path d="M670.0 435.0 L672.2 435.0 L674.5 435.0 L676.8 435.0 L679.0 434.9 L681.2 434.9 L683.5 434.7 L685.8 434.4 L688.0 433.9 L690.2 433.2 L692.5 432.2 L694.8 431.0 L697.0 429.4 L699.2 427.4 L701.5 425.1 L703.8 422.3 L706.0 419.1 L708.2 415.5 L710.5 411.6 L712.8 407.2 L715.0 402.5 L717.2 397.5 L719.5 392.2 L721.8 386.6 L724.0 380.8 L726.2 374.9 L728.5 368.8 L730.8 362.7 L733.0 356.5 L735.2 350.4 L737.5 344.3 L739.8 338.3 L742.0 332.4 L744.2 326.7 L746.5 321.3 L748.8 316.0 L751.0 311.1 L753.2 306.4 L755.5 302.1 L757.8 298.0 L760.0 294.3 L762.2 291.0 L764.5 288.0 L766.8 285.4 L769.0 283.2 L771.2 281.3 L773.5 279.7 L775.8 278.6 L778.0 277.7 L780.2 277.3 L782.5 277.1 L784.8 277.3 L787.0 277.7 L789.2 278.5 L791.5 279.5 L793.8 280.8 L796.0 282.3 L798.2 284.1 L800.5 286.1 L802.8 288.2 L805.0 290.6 L807.2 293.1 L809.5 295.7 L811.8 298.5 L814.0 301.4 L816.2 304.4 L818.5 307.5 L820.8 310.7 L823.0 313.9 L825.2 317.2 L827.5 320.6 L829.8 323.9 L832.0 327.3 L834.2 330.7 L836.5 334.0 L838.8 337.4 L841.0 340.8 L843.2 344.1 L845.5 347.4 L847.8 350.7 L850.0 353.9 L852.2 357.1 L854.5 360.2 L856.8 363.3 L859.0 366.4 L861.2 369.3 L863.5 372.2 L865.8 375.1 L868.0 377.9 L870.2 380.6 L872.5 383.3 L874.8 385.9 L877.0 388.4 L879.2 390.8 L881.5 393.2 L883.8 395.5 L886.0 397.8 L888.2 400.0 L890.5 402.1 L892.8 404.2 L895.0 406.2 L897.2 408.1 L899.5 410.0 L901.8 411.8 L904.0 413.5 L906.2 415.2 L908.5 416.8 L910.8 418.4 L913.0 419.9 L915.2 421.4 L917.5 422.8 L919.8 424.2 L922.0 425.5 L924.2 426.8 L926.5 428.0 L928.8 429.2 L931.0 430.3 L933.2 431.4 L935.5 432.4 L937.8 433.4 L940.0 434.4 L942.2 435.3 L944.5 436.2 L946.8 437.0 L949.0 437.8 L951.2 438.6 L953.5 439.4 L955.8 440.1 L958.0 440.7 L960.2 441.4 L962.5 442.0 L964.8 442.6 L967.0 443.1 L969.2 443.6 L971.5 444.1 L973.8 444.6 L976.0 445.0 L978.2 445.4 L980.5 445.8 L982.8 446.2 L985.0 446.5 L987.2 446.8 L989.5 447.1 L991.8 447.3 L994.0 447.6 L996.2 447.8 L998.5 448.0 L1000.8 448.2 L1003.0 448.4 L1005.2 448.5 L1007.5 448.6 L1009.8 448.7 L1012.0 448.8 L1014.2 448.9 L1016.5 449.0 L1018.8 449.0 L1021.0 449.0 L1023.2 449.0 L1025.5 449.0 L1027.8 449.0 L1030.0 449.0 L1032.2 449.0 L1034.5 448.9 L1036.8 448.8 L1039.0 448.8 L1041.2 448.7 L1043.5 448.6 L1045.8 448.5 L1048.0 448.4 L1050.2 448.3 L1052.5 448.2 L1054.8 448.0 L1057.0 447.9 L1059.2 447.7 L1061.5 447.6 L1063.8 447.4 L1066.0 447.3 L1068.2 447.1 L1070.5 446.9 L1072.8 446.7 L1075.0 446.6 L1077.2 446.4 L1079.5 446.2 L1081.8 446.0 L1084.0 445.8 L1086.2 445.6 L1088.5 445.4 L1090.8 445.2 L1093.0 445.0 L1095.2 444.9 L1097.5 444.7 L1099.8 444.5 L1102.0 444.3 L1104.2 444.1 L1106.5 443.9 L1108.8 443.7 L1111.0 443.5 L1113.2 443.3 L1115.5 443.1 L1117.8 442.9 L1120.0 442.7" class="line" style="stroke-width:3"/>
+<text x="670.0" y="465" class="tiny" text-anchor="middle">0</text>
+<text x="782.5" y="465" class="tiny" text-anchor="middle">5</text>
+<text x="895.0" y="465" class="tiny" text-anchor="middle">10</text>
+<text x="1007.5" y="465" class="tiny" text-anchor="middle">15</text>
+<text x="1120.0" y="465" class="tiny" text-anchor="middle">20</text>
+<text x="895" y="497" class="small" text-anchor="middle">Time (seconds)</text>
+<text x="600" y="553" class="tiny" text-anchor="middle">Different clocks; no fixed amplitude conversion.</text>
+<rect x="40" y="600" width="325" height="130" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<text x="60" y="636" class="label" text-anchor="start">Task timings</text>
+<text x="60" y="674" class="small" text-anchor="start">Convolve with an assumed</text>
+<text x="60" y="704" class="small" text-anchor="start">vascular response shape</text>
+<rect x="438" y="600" width="325" height="130" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<text x="458" y="636" class="label" text-anchor="start">Design matrix X</text>
+<text x="458" y="674" class="small" text-anchor="start">Task columns + motion</text>
+<text x="458" y="704" class="small" text-anchor="start">and physiology terms</text>
+<rect x="835" y="600" width="325" height="130" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<text x="855" y="636" class="label" text-anchor="start">Fit voxel time series</text>
+<text x="855" y="679" class="label" text-anchor="start">y = Xβ + residual</text>
+<path d="M367 665H428" class="flow" />
+<path d="M765 665H825" class="flow" />
+<rect x="438" y="798" width="722" height="115" rx="8" fill="#eee" stroke="#777" stroke-width="1.6"/>
+<text x="458" y="837" class="label" text-anchor="start">Contrast coefficients; estimate uncertainty</text>
+<text x="458" y="879" class="small" text-anchor="start">A comparison, not a photograph of a thought.</text>
+<path d="M995 733V786" class="flow" />
+<text x="50" y="843" class="small" text-anchor="start">Task design determines</text>
+<text x="50" y="874" class="small" text-anchor="start">what can be compared.</text>
+<rect x="40" y="968" width="1120" height="142" rx="8" fill="#f4f4f4" stroke="#777" stroke-width="1.6"/>
+<text x="60" y="1005" class="small" text-anchor="start">Structural reference + motion correction / alignment → analysis</text>
+<text x="60" y="1048" class="small" text-anchor="start">Decoding adds a separate test: predict held-out runs or people.</text>
+<text x="60" y="1085" class="small" text-anchor="start">Keep that test outside fitting and model selection.</text>
+</svg>
