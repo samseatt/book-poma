@@ -1,0 +1,1 @@
+ALIGNMENT. The diagnostic volume pauses to examine alignment: whether objectives, measurements, decisions and consequences belong to the same effort. Reflection and correction turn its opportunity signals into a basis for choosing what deserves to be built.

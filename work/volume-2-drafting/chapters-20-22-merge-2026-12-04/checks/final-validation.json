@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "manuscript_reports": [
+    "20-chapter-manuscript-check.json",
+    "21-chapter-manuscript-check.json",
+    "22-chapter-manuscript-check.json",
+    "index-manuscript-check.json"
+  ],
+  "footnotes": 102,
+  "bookwide_note_collisions": 0,
+  "equations": 2,
+  "images": "Three SVGs match packet, rendered and visually inspected",
+  "preservation": "All 69 incoming HTML comments and all three closing paragraphs retained",
+  "numeric": "Amdahl, 2038 boundary and shared-error table checked",
+  "scope": "C20\u201322, three figures, C22 index paragraph, manifest hashes, ledger, journal and audit packet",
+  "not_done": "No whole-book render or publishing change; no independent medical-record reconstruction",
+  "whitespace": "Production and generated prose/code pass git diff --check. Exact incoming source snapshots retain their original whitespace; raw unified-diff context blank lines necessarily contain one space. Only those archival paths are excluded from the whitespace check; their source hashes are verified.",
+  "archive_sources_verified": 10
+}

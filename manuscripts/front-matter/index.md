@@ -211,7 +211,7 @@ COGNITION. From neurons and synapses to plasticity, memory and cooperating circu
 
 ## Chapter 22. The Still Arrow's Pause --- A Reckoning Before the Leap
 
-ALIGNMENT. The diagnostic volume pauses to examine alignment: whether objectives, measurements, decisions and consequences belong to the same effort. Reflection and correction turn its opportunity signals into a basis for choosing what deserves to be built.
+ALIGNMENT. Pause, alignment, augmentation and assurance bring the diagnostic spine to a reckoning: what deserves to proceed, how human and machine can improve one another, and what evidence would justify trusting the partnership. Its intelligence matters alongside the powers to challenge, interrupt and repair it.
 
 **Interlude 22. Immersion --- Worlds the Mind Builds, and Worlds We Build for It**
 

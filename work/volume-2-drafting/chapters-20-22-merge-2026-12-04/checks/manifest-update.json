@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "index",
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/front-matter/index.md",
+    "before": "ba202bd647cc463e842c580bf6d00908e86385a7a6c11f4f40c00eecc8b95fbb",
+    "after": "8b27d76ec39e430144f4a566e9f41afec4dda7adda235950ae2cfed824dde863"
+  },
+  {
+    "unit": "v2-20-chapter",
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/20-chapter.md",
+    "before": "dbbc643eda75a51fc1454aec07dfff6d30072845223425e20252dd8d0f378f5a",
+    "after": "a793ddea463ae08aa0f3bb2ea1212c779bfbbb994c8cbcf9048c2d6d5d9bc3cf"
+  },
+  {
+    "unit": "v2-21-chapter",
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/21-chapter.md",
+    "before": "d1ca9f23403b50b435a6b956ccc21cb8aea916ec248eeb27853360f1d22d36e2",
+    "after": "52facbda62d3a6942c35b2ccfa5ee65d5c29dff0cb4de8a39b06d893d1654ca7"
+  },
+  {
+    "unit": "v2-22-chapter",
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/22-chapter.md",
+    "before": "203919c21eabf9fb2ade870ccda9bd130184609c40ab593abe931557bdc493e8",
+    "after": "28f17964c852965871955fb1f2daa07f03d461925211b854b4e89567d0b106e4"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "chapters": {
+    "20": {
+      "incoming_comments": 34,
+      "missing_comments": 0,
+      "closing_preserved": true,
+      "footnote_definitions": 36,
+      "duplicate_definitions": 0,
+      "undefined_references": [],
+      "unreferenced_definitions": [],
+      "sha256": "a793ddea463ae08aa0f3bb2ea1212c779bfbbb994c8cbcf9048c2d6d5d9bc3cf"
+    },
+    "21": {
+      "incoming_comments": 19,
+      "missing_comments": 0,
+      "closing_preserved": true,
+      "footnote_definitions": 37,
+      "duplicate_definitions": 0,
+      "undefined_references": [],
+      "unreferenced_definitions": [],
+      "sha256": "52facbda62d3a6942c35b2ccfa5ee65d5c29dff0cb4de8a39b06d893d1654ca7"
+    },
+    "22": {
+      "incoming_comments": 16,
+      "missing_comments": 0,
+      "closing_preserved": true,
+      "footnote_definitions": 29,
+      "duplicate_definitions": 0,
+      "undefined_references": [],
+      "unreferenced_definitions": [],
+      "sha256": "28f17964c852965871955fb1f2daa07f03d461925211b854b4e89567d0b106e4"
+    }
+  },
+  "numerical": {
+    "amdahl": {
+      "serial_fraction": 0.05,
+      "workers": 1000,
+      "speedup": 19.62708537782139,
+      "limiting_speedup": 20.0
+    },
+    "signed_32_bit_seconds_overflow": "2038-01-19T03:14:08+00:00",
+    "many_shared_errors": {
+      "cases": 100,
+      "each_correct": 90,
+      "perfect_selector_correct": 92,
+      "both_wrong": 8
+    },
+    "few_shared_errors": {
+      "cases": 100,
+      "each_correct": 90,
+      "perfect_selector_correct": 99,
+      "both_wrong": 1
+    },
+    "handover": "Durations are successive stages; inequality is schematic, not measured data. Authority is a separate necessary condition."
+  },
+  "figures": {
+    "assets/22-chapter/correctable-partnership.svg": {
+      "xml_valid": true,
+      "viewBox": "0 0 1120 1240",
+      "sha256": "b27764fa49a6d95622314daeb0a2100187d4f34eb5bc509990c54a50cfecc919",
+      "visually_inspected": true,
+      "inspection": "Grayscale render inspected; labels, arrows, caption and scientific limits checked."
+    },
+    "assets/20-chapter/change-boundary.svg": {
+      "xml_valid": true,
+      "viewBox": "0 0 1000 1070",
+      "sha256": "c722bf6518e94e40ba7bae7a872e895182380002cca21b9e42266f37aa5e33ae",
+      "visually_inspected": true,
+      "inspection": "Grayscale render inspected; labels, arrows, caption and scientific limits checked."
+    },
+    "assets/21-chapter/handover-window.svg": {
+      "xml_valid": true,
+      "viewBox": "0 0 1100 715",
+      "sha256": "f221dbc593c13aaa737f38415837268bd68ac3f2f5e25107b92bedf2c49ce441",
+      "visually_inspected": true,
+      "inspection": "Grayscale render inspected; labels, arrows, caption and scientific limits checked."
+    }
+  }
+}

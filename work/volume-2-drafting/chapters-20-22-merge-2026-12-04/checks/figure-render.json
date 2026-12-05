@@ -1,0 +1,29 @@
+[
+  {
+    "figure": "assets/20-chapter/change-boundary.svg",
+    "size": [
+      1000,
+      1070
+    ],
+    "exit_code": 0,
+    "png_exists": true
+  },
+  {
+    "figure": "assets/21-chapter/handover-window.svg",
+    "size": [
+      1100,
+      715
+    ],
+    "exit_code": 0,
+    "png_exists": true
+  },
+  {
+    "figure": "assets/22-chapter/correctable-partnership.svg",
+    "size": [
+      1120,
+      1240
+    ],
+    "exit_code": 0,
+    "png_exists": true
+  }
+]

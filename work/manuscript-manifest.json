@@ -159,7 +159,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/front-matter/index.md",
-        "sha256": "ba202bd647cc463e842c580bf6d00908e86385a7a6c11f4f40c00eecc8b95fbb"
+        "sha256": "8b27d76ec39e430144f4a566e9f41afec4dda7adda235950ae2cfed824dde863"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/2 Index.docx",
       "source_sha256_at_inventory": "3c6732b49f84d630ba0020cb5e5f60a41fd92f8fdc5cfc934aa380b4ffd8f8fe",
@@ -2221,7 +2221,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/20-chapter.md",
-        "sha256": "dbbc643eda75a51fc1454aec07dfff6d30072845223425e20252dd8d0f378f5a"
+        "sha256": "a793ddea463ae08aa0f3bb2ea1212c779bfbbb994c8cbcf9048c2d6d5d9bc3cf"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 20c - The Still Machine - The Stasis of Our Tools.docx",
       "source_sha256_at_inventory": "4f2a5c95058c4b3708ed9d828c8fe80c806c4de0dccb8b2926efc63658f6d54a",
@@ -2308,7 +2308,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/21-chapter.md",
-        "sha256": "d1ca9f23403b50b435a6b956ccc21cb8aea916ec248eeb27853360f1d22d36e2"
+        "sha256": "52facbda62d3a6942c35b2ccfa5ee65d5c29dff0cb4de8a39b06d893d1654ca7"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 21c - The Still Mind — Humanity’s Cognitive Stasis.docx",
       "source_sha256_at_inventory": "f7878e83806874c1fcd73b65f6f38832ffa3b0f4dce1e9a5bfdacb6f68c4983f",
@@ -2395,7 +2395,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/22-chapter.md",
-        "sha256": "203919c21eabf9fb2ade870ccda9bd130184609c40ab593abe931557bdc493e8"
+        "sha256": "28f17964c852965871955fb1f2daa07f03d461925211b854b4e89567d0b106e4"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 22c - The Still Arrow’s Pause - A Reckoning Before the Leap.docx",
       "source_sha256_at_inventory": "d07f5d4492f39719eef6b56175aec54a3efece6d3e81a6d17f6442697ed2274f",

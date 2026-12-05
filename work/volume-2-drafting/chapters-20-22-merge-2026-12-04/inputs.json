@@ -1,0 +1,67 @@
+{
+  "head": "232ba5bca89aafdf837f1221d30210dbe1af0ee1",
+  "inputs": [
+    {
+      "unit": 20,
+      "source": "/Users/samseatt/projects/book-poma/claude/drafts/20-chapter.md",
+      "sha256": "92b152a1ff6b3cbce7df3c14bc090467e5fdf963d4e216b9c57cf8c50d20ab1c",
+      "mtime_ns": 1796426749705656439,
+      "prior_canon_sha256": "dbbc643eda75a51fc1454aec07dfff6d30072845223425e20252dd8d0f378f5a"
+    },
+    {
+      "unit": 21,
+      "source": "/Users/samseatt/projects/book-poma/claude/drafts/chapter-21.md",
+      "sha256": "a4bc0e30770d9edb70a32dec366dc8607b508bdf770fd5d05ce8676414a8beab",
+      "mtime_ns": 1796426750167910443,
+      "prior_canon_sha256": "d1ca9f23403b50b435a6b956ccc21cb8aea916ec248eeb27853360f1d22d36e2"
+    },
+    {
+      "unit": 22,
+      "source": "/Users/samseatt/projects/book-poma/claude/drafts/chapter-22.md",
+      "sha256": "547995c7e73d0d06f268045ff8184fd919f96f2efd8148c09cc8e66290b11ebd",
+      "mtime_ns": 1796426750177931654,
+      "prior_canon_sha256": "203919c21eabf9fb2ade870ccda9bd130184609c40ab593abe931557bdc493e8"
+    },
+    {
+      "source": "/Users/samseatt/projects/book-poma/claude/for-codex/chapter-21-note-for-codex-1202.md",
+      "sha256": "7762a045470b5065887c398945e47683736d31bfc82c9a322837f0d4c6b8f5f1",
+      "mtime_ns": 1796237129137825075
+    },
+    {
+      "source": "/Users/samseatt/projects/book-poma/claude/for-codex/rung-20-chapter-return-note-for-codex.md",
+      "sha256": "a64043bf96c3b49e7e13662b9eee248fff0cb4278dc019c37c7199ada82e7750",
+      "mtime_ns": 1796223033948254069
+    },
+    {
+      "source": "/Users/samseatt/projects/book-poma/claude/for-codex/rung-22-chapter-upgrade-note-for-codex.md",
+      "sha256": "8722ea1310791bd1ab61d049f38d6a5ca9f63f6db4aafa35e400042fd83e831c",
+      "mtime_ns": 1796221745654116847
+    },
+    {
+      "source": "/Users/samseatt/projects/book-poma/claude/for-codex/rung-20-chapter-relocation-note.md",
+      "sha256": "554c470b80c1097fcad86cef93d5dc52a2d43437aa0c484c304440d04f2ac97b",
+      "mtime_ns": 1796223035269428535
+    },
+    {
+      "source": "/Users/samseatt/projects/book-poma/claude/for-codex/chapters-20-22-return-note-1204.md",
+      "sha256": "58ba3de2dd0da5f9f76025ab60c7b676c19fa8b253364d82dbde865f61ef3c96",
+      "mtime_ns": 1796426750625585140
+    },
+    {
+      "source": "/Users/samseatt/projects/book-poma/claude/for-codex/rung-20-chapter-tech-restructure-note-for-codex.md",
+      "sha256": "77817969c0006d8ce8c7aa55cdecd70a2bd5182ac72fd9f2836c52107adfa4b3",
+      "mtime_ns": 1796223034747745034
+    },
+    {
+      "source": "/Users/samseatt/projects/book-poma/claude/for-codex/rung-20-chapter-prose-pass-note-for-codex.md",
+      "sha256": "d0e5a52e6e346294ce5d7083db1197a4c06d60dbfda37f78210d640d1ce923ff",
+      "mtime_ns": 1796223034223292415
+    }
+  ],
+  "supporting_files_before": {
+    "manuscripts/front-matter/index.md": "ba202bd647cc463e842c580bf6d00908e86385a7a6c11f4f40c00eecc8b95fbb",
+    "work/SPECULATION_LEDGER.md": "aaf3c965d11a4f35d0b7a6ec15b29ac660449b17d044c0c35cfdcfe1759ae542",
+    "work/journal/volume-2.md": "2ea944f5238c98be3dbd8e49530be12c321e3946f277b13570e19d6a14b464af",
+    "work/manuscript-manifest.json": "6c683a3029a57c118e3916be13e78b5075312bf94b8e51496ced6aa8fd29a253"
+  }
+}

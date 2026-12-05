@@ -1,0 +1,1 @@
+ALIGNMENT. Pause, alignment, augmentation and assurance bring the diagnostic spine to a reckoning: what deserves to proceed, how human and machine can improve one another, and what evidence would justify trusting the partnership. Its intelligence matters alongside the powers to challenge, interrupt and repair it.

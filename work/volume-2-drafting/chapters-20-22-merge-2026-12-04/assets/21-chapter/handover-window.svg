@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="715" viewBox="0 0 1100 715" role="img" aria-labelledby="title desc">
+<title id="title">The seconds the supervisor was never given</title><desc id="desc">Two illustrative, unscaled handover timelines. In the adequate case, waiting for evidence, orientation, decision, and intervention finish before a deadline. In the inadequate case orientation is still under way at the deadline. Having authority and usable controls is a separate requirement.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+<text x="50" y="50" font-size="34" font-weight="700" text-anchor="start"><tspan x="50" dy="0">The seconds the supervisor was never given</tspan></text>
+<text x="50" y="89" font-size="25" font-weight="400" text-anchor="start"><tspan x="50" dy="0">A handover needs time to become an intervention.</tspan></text>
+<text x="840" y="126" font-size="23" font-weight="700" text-anchor="middle"><tspan x="840" dy="0">Last useful moment</tspan></text>
+<text x="70" y="160" font-size="25" font-weight="700" text-anchor="start"><tspan x="70" dy="0">A. Enough time</tspan></text>
+<rect x="70" y="180" width="160" height="88" rx="0" fill="#ededed" stroke="#444" stroke-width="2"/>
+<text x="150.0" y="213" font-size="23" font-weight="400" text-anchor="middle"><tspan x="150.0" dy="0">Evidence</tspan><tspan x="150.0" dy="29">arrives</tspan></text>
+<rect x="230" y="180" width="180" height="88" rx="0" fill="#dfdfdf" stroke="#444" stroke-width="2"/>
+<text x="320.0" y="213" font-size="23" font-weight="400" text-anchor="middle"><tspan x="320.0" dy="0">Orient to</tspan><tspan x="320.0" dy="29">the situation</tspan></text>
+<rect x="410" y="180" width="130" height="88" rx="0" fill="#c9c9c9" stroke="#444" stroke-width="2"/>
+<text x="475.0" y="229" font-size="23" font-weight="400" text-anchor="middle"><tspan x="475.0" dy="0">Decide</tspan></text>
+<rect x="540" y="180" width="180" height="88" rx="0" fill="#b3b3b3" stroke="#444" stroke-width="2"/>
+<text x="630.0" y="213" font-size="23" font-weight="400" text-anchor="middle"><tspan x="630.0" dy="0">Intervene</tspan><tspan x="630.0" dy="29">effectively</tspan></text>
+<path d="M70 291 H1020" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="770" y="258" font-size="20" font-weight="400" text-anchor="middle"><tspan x="770" dy="0">margin</tspan></text>
+<text x="1020" y="320" font-size="21" font-weight="400" text-anchor="end"><tspan x="1020" dy="0">time</tspan></text>
+<text x="70" y="320" font-size="21" font-weight="400" text-anchor="start"><tspan x="70" dy="0">handover needed</tspan></text>
+<text x="70" y="360" font-size="25" font-weight="700" text-anchor="start"><tspan x="70" dy="0">B. Too little time</tspan></text>
+<rect x="70" y="380" width="320" height="88" rx="0" fill="#ededed" stroke="#444" stroke-width="2"/>
+<text x="230" y="413" font-size="23" font-weight="400" text-anchor="middle"><tspan x="230" dy="0">Waiting for usable</tspan><tspan x="230" dy="29">evidence</tspan></text>
+<rect x="390" y="380" width="620" height="88" rx="0" fill="#dfdfdf" stroke="#444" stroke-width="2"/>
+<text x="600" y="413" font-size="23" font-weight="400" text-anchor="middle"><tspan x="600" dy="0">Still reconstructing</tspan><tspan x="600" dy="29">the situation</tspan></text>
+<path d="M70 491 H1020" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M840 142 V505" fill="none" stroke="#333" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="927" y="440" font-size="23" font-weight="700" text-anchor="middle"><tspan x="927" dy="0">Too late</tspan></text>
+<text x="1020" y="520" font-size="21" font-weight="400" text-anchor="end"><tspan x="1020" dy="0">time</tspan></text>
+<text x="70" y="520" font-size="21" font-weight="400" text-anchor="start"><tspan x="70" dy="0">handover needed</tspan></text>
+<rect x="50" y="552" width="1000" height="100" rx="7" fill="#fafafa" stroke="#444" stroke-width="2"/>
+<text x="75" y="586" font-size="25" font-weight="700" text-anchor="start"><tspan x="75" dy="0">Time is only one condition.</tspan></text>
+<text x="75" y="624" font-size="24" font-weight="400" text-anchor="start"><tspan x="75" dy="0">The person must also have authority and controls that still work.</tspan></text>
+<text x="50" y="689" font-size="22" font-weight="400" text-anchor="start"><tspan x="50" dy="0">Schematic, not to scale; no measured accident response times.</tspan></text>
+</g></svg>

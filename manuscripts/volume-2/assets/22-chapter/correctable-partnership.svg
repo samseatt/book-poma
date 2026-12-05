@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1240" viewBox="0 0 1120 1240" role="img" aria-labelledby="title desc">
+<title id="title">A partnership with a way to disagree</title><desc id="desc">Human and machine propose, question, and revise. Independently obtained evidence enters comparison. An authorization gate permits a bounded action or holds and reroutes the request; essential work continues separately. Affected people can challenge the gate. Outcomes feed back to changes in model, procedures, allocation and permissions.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171717">
+<text x="55" y="48" font-size="35" font-weight="700" text-anchor="start"><tspan x="55" dy="0">A partnership with a way to disagree</tspan></text>
+<text x="55" y="85" font-size="25" font-weight="400" text-anchor="start"><tspan x="55" dy="0">An answer is not permission. A hold is not a shutdown.</tspan></text>
+<path d="M1010 1092 H1090 V111 H260 V147" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<path d="M815 111 V147" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<rect x="65" y="150" width="390" height="125" rx="7" fill="#e6e6e6" stroke="#444" stroke-width="2"/>
+<text x="260" y="190" font-size="29" font-weight="700" text-anchor="middle"><tspan x="260" dy="0">Human</tspan></text>
+<text x="260" y="232" font-size="24" font-weight="400" text-anchor="middle"><tspan x="260" dy="0">Propose · question · revise</tspan></text>
+<rect x="620" y="150" width="390" height="125" rx="7" fill="#e6e6e6" stroke="#444" stroke-width="2"/>
+<text x="815" y="190" font-size="29" font-weight="700" text-anchor="middle"><tspan x="815" dy="0">Machine</tspan></text>
+<text x="815" y="232" font-size="24" font-weight="400" text-anchor="middle"><tspan x="815" dy="0">Propose · question · revise</tspan></text>
+<path d="M260 275 V304 H565 V345" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M815 275 V345" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="65" y="345" width="265" height="175" rx="7" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="197.5" y="384" font-size="25" font-weight="700" text-anchor="middle"><tspan x="197.5" dy="0">Evidence from</tspan><tspan x="197.5" dy="30">the world</tspan></text>
+<text x="197.5" y="458" font-size="23" font-weight="400" text-anchor="middle"><tspan x="197.5" dy="0">Not supplied only</tspan><tspan x="197.5" dy="28">by the answer</tspan></text>
+<path d="M330 425 H415" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="420" y="345" width="590" height="160" rx="7" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="715" y="388" font-size="29" font-weight="700" text-anchor="middle"><tspan x="715" dy="0">Compare</tspan></text>
+<text x="715" y="431" font-size="24" font-weight="400" text-anchor="middle"><tspan x="715" dy="0">Expose agreement, disagreement</tspan><tspan x="715" dy="32">and what remains unknown.</tspan></text>
+<path d="M600 505 V605" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="615" y="558" font-size="22" font-weight="400" text-anchor="start"><tspan x="615" dy="0">proposal</tspan></text>
+<rect x="65" y="605" width="265" height="130" rx="7" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="197.5" y="646" font-size="25" font-weight="700" text-anchor="middle"><tspan x="197.5" dy="0">Affected people</tspan></text>
+<text x="197.5" y="690" font-size="23" font-weight="400" text-anchor="middle"><tspan x="197.5" dy="0">Challenge / appeal</tspan></text>
+<path d="M330 670 H415" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<rect x="420" y="605" width="360" height="130" rx="7" fill="#d9d9d9" stroke="#444" stroke-width="3"/>
+<text x="600" y="650" font-size="29" font-weight="700" text-anchor="middle"><tspan x="600" dy="0">Authorization</tspan></text>
+<text x="600" y="692" font-size="23" font-weight="400" text-anchor="middle"><tspan x="600" dy="0">Who may do what, now?</tspan></text>
+<path d="M780 670 H845" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="850" y="605" width="220" height="130" rx="7" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="960" y="646" font-size="25" font-weight="700" text-anchor="middle"><tspan x="960" dy="0">Hold / reroute</tspan></text>
+<text x="960" y="687" font-size="23" font-weight="400" text-anchor="middle"><tspan x="960" dy="0">Seek evidence</tspan><tspan x="960" dy="28">or revise</tspan></text>
+<path d="M960 605 V550 H790 V510" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<path d="M600 735 V855" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="615" y="806" font-size="22" font-weight="400" text-anchor="start"><tspan x="615" dy="0">permitted</tspan></text>
+<rect x="420" y="860" width="360" height="120" rx="7" fill="#d9d9d9" stroke="#444" stroke-width="2"/>
+<text x="600" y="906" font-size="29" font-weight="700" text-anchor="middle"><tspan x="600" dy="0">Bounded action</tspan></text>
+<text x="600" y="950" font-size="24" font-weight="400" text-anchor="middle"><tspan x="600" dy="0">Within agreed limits</tspan></text>
+<rect x="65" y="860" width="265" height="120" rx="7" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="197.5" y="901" font-size="25" font-weight="700" text-anchor="middle"><tspan x="197.5" dy="0">Essential work</tspan></text>
+<text x="197.5" y="943" font-size="23" font-weight="400" text-anchor="middle"><tspan x="197.5" dy="0">Continues separately</tspan></text>
+<path d="M197.5 980 V1092 H415" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M600 980 V1040" fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="420" y="1045" width="590" height="120" rx="7" fill="#f4f4f4" stroke="#444" stroke-width="2"/>
+<text x="715" y="1083" font-size="27" font-weight="700" text-anchor="middle"><tspan x="715" dy="0">Outcomes → review → change</tspan></text>
+<text x="715" y="1121" font-size="23" font-weight="400" text-anchor="middle"><tspan x="715" dy="0">Model · procedure · allocation · permissions</tspan></text>
+<text x="55" y="1205" font-size="22" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Solid: proposed work and its effects. Dashed: challenge, revision and learning.</tspan></text>
+</g></svg>
