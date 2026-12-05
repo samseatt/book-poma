@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "status": "draft only; canon unchanged",
+  "input_sha256": "37896a4054dc9bf377757a935813687562edc83a645dce5e1fc17cedafbd2c04",
+  "canonical_sha256": "768f0dcde994707ba3ddb5e03134e1950307fc8d7b2f0543db5c923ca9e48bdd",
+  "draft_sha256": "215cd05b718b711da423ed0583a251fe425335be6bb1e275e3e1b13c65c90eb6",
+  "vignette": "verbatim",
+  "closing": "verbatim",
+  "inherited_comments_preserved": 6,
+  "revision_markers": 11,
+  "footnote_definitions": 24,
+  "unresolved_footnotes": 0,
+  "json_example": "parsed; illustrative, not executed",
+  "independent_step_probability": 0.3584859224085419,
+  "pandoc": "parsed successfully: 2 code blocks, 1 equation, 3 images including shared decorations",
+  "figure": "SVG parsed; Chrome render visually inspected; no clipping or crossed labels",
+  "experiment": "DGM not executed; reported results checked against sources",
+  "print_layout": "deferred until canonical adoption/publisher build"
+}

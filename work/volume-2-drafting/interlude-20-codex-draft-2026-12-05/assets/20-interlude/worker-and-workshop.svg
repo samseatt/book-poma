@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1310" viewBox="0 0 1200 1310" role="img" aria-labelledby="title desc">
+<title id="title">The worker and the workshop</title>
+<desc id="desc">Two distinct loops. In the inner agent loop, context feeds a fixed-weight model, whose tool requests pass to a runtime. Tools affect a workspace and observations return to context; the model can instead finish or ask for help. In the outer DGM process, a fixed procedure selects an archived parent. A diagnostic model proposes a change, the parent implements it in agent software, and coding-task evaluations yield a candidate and records. Operationally valid candidates enter the archive, which can retain older and lower-scoring agents. The foundation weights and outer search procedure are not evolved here.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#333"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:34px;font-weight:700}.head{font-size:27px;font-weight:700}.label{font-size:25px;font-weight:600}.small{font-size:22px}.tiny{font-size:20px}.box{fill:white;stroke:#333;stroke-width:2}.flow{fill:none;stroke:#333;stroke-width:3;marker-end:url(#arrow)}.thin{fill:none;stroke:#555;stroke-width:2;marker-end:url(#arrow)}</style>
+<rect width="1200" height="1310" fill="white"/>
+<text x="56" y="57" class="title">The worker and the workshop</text>
+<text x="56" y="87" class="small">Figure 20.2 · A schematic of the Darwin Gödel Machine</text>
+<rect x="32" y="112" width="1136" height="430" rx="12" fill="#f4f4f4" stroke="#888"/>
+<text x="56" y="153" class="head">A · Working on a task</text>
+<rect x="32" y="580" width="1136" height="630" rx="12" fill="#f4f4f4" stroke="#888"/>
+<text x="56" y="622" class="head">B · Producing another version of the worker</text>
+<text x="56" y="655" class="small">Fixed outer procedure · agent software changes; model weights do not</text>
+
+<rect x="64" y="190" width="300" height="102" rx="7" class="box"/>
+<text x="214.0" y="223" class="label" text-anchor="middle">Current context</text>
+<text x="214.0" y="253" class="small" text-anchor="middle">Task + selected records</text>
+<rect x="450" y="190" width="300" height="102" rx="7" class="box"/>
+<text x="600.0" y="223" class="label" text-anchor="middle">Foundation model</text>
+<text x="600.0" y="253" class="small" text-anchor="middle">Weights stay fixed</text>
+<rect x="836" y="190" width="300" height="102" rx="7" class="box"/>
+<text x="986.0" y="223" class="label" text-anchor="middle">Runtime + tools</text>
+<text x="986.0" y="253" class="small" text-anchor="middle">Dispatch the request</text>
+<path d="M364 241 H444" class="flow"/>
+<path d="M750 241 H830" class="flow"/>
+<rect x="836" y="378" width="300" height="92" rx="7" class="box"/>
+<text x="986.0" y="411" class="label" text-anchor="middle">Workspace</text>
+<text x="986.0" y="441" class="small" text-anchor="middle">Files / processes</text>
+<rect x="450" y="378" width="300" height="92" rx="7" class="box"/>
+<text x="600.0" y="411" class="label" text-anchor="middle">Observations</text>
+<text x="600.0" y="441" class="small" text-anchor="middle">Outputs / errors</text>
+<path d="M986 292 V372" class="flow"/>
+<path d="M836 424 H756" class="flow"/>
+<path d="M450 424 H214 V298" class="flow"/>
+<text x="214" y="460" class="tiny" text-anchor="middle">Update the next context</text>
+<path d="M600 292 V328" class="thin"/>
+<text x="600" y="355" class="small" text-anchor="middle">Finish / ask / stop at limit</text>
+<text x="56" y="510" class="small" text-anchor="start">An accepted tool call can change the world. A claim that it ran cannot.</text>
+<rect x="64" y="705" width="300" height="102" rx="7" class="box"/>
+<text x="214.0" y="738" class="label" text-anchor="middle">Archive</text>
+<text x="214.0" y="768" class="small" text-anchor="middle">Agents + their records</text>
+<rect x="450" y="705" width="300" height="102" rx="7" class="box"/>
+<text x="600.0" y="738" class="label" text-anchor="middle">Select a parent</text>
+<text x="600.0" y="768" class="small" text-anchor="middle">Code chooses a version</text>
+<rect x="836" y="705" width="300" height="102" rx="7" class="box"/>
+<text x="986.0" y="738" class="label" text-anchor="middle">Diagnose</text>
+<text x="986.0" y="768" class="small" text-anchor="middle">Model proposes a change</text>
+<path d="M364 756 H444" class="flow"/>
+<path d="M750 756 H830" class="flow"/>
+<rect x="836" y="903" width="300" height="102" rx="7" class="box"/>
+<text x="986.0" y="936" class="label" text-anchor="middle">Parent edits a copy</text>
+<text x="986.0" y="966" class="small" text-anchor="middle">Modified agent software</text>
+<rect x="450" y="903" width="300" height="102" rx="7" class="box"/>
+<text x="600.0" y="936" class="label" text-anchor="middle">Evaluate candidate</text>
+<text x="600.0" y="966" class="small" text-anchor="middle">Coding tasks + records</text>
+<rect x="64" y="903" width="300" height="102" rx="7" class="box"/>
+<text x="214.0" y="936" class="label" text-anchor="middle">Admission check</text>
+<text x="214.0" y="966" class="small" text-anchor="middle">Runs / produces edits</text>
+<path d="M986 807 V897" class="flow"/>
+<path d="M836 954 H756" class="flow"/>
+<path d="M450 954 H370" class="flow"/>
+<text x="600" y="866" class="small" text-anchor="middle">Candidate uses loop A</text>
+<path d="M600 874 V897" class="thin"/>
+<path d="M214 903 V813" class="flow"/>
+<text x="230" y="860" class="tiny" text-anchor="start">Admit</text>
+<path d="M214 1005 V1040" class="thin"/>
+<text x="214" y="1067" class="tiny" text-anchor="middle">Otherwise: no admission</text>
+<text x="56" y="1121" class="small" text-anchor="start">The archive can retain older and lower-scoring agents for later exploration.</text>
+<text x="56" y="1155" class="small" text-anchor="start">A candidate’s test score is evidence for selection, not proof of general improvement.</text>
+<text x="56" y="1250" class="tiny" text-anchor="start">Original drawing from the May 2025 paper and released implementation.</text>
+<text x="56" y="1280" class="tiny" text-anchor="start">Arrows show information and work flow; no experimental lineage is reproduced.</text>
+</svg>
