@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1030" viewBox="0 0 1200 1030" role="img" aria-labelledby="title desc"><title id="title">Same court, different ways to make it</title><desc id="desc">A real participant supplies actions to two different interfaces. An explicit simulator updates exposed state and renders views. A generated-world interface accepts action and context and provides successive views, without an exposed ball-and-score ledger in the cited demonstration. A possible hybrid keeps ball and score explicit while generating surroundings; this is a proposal.</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#333"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:35px;font-weight:700}.head{font-size:29px;font-weight:700}.label{font-size:26px;font-weight:600}.small{font-size:24px}.tiny{font-size:22px}.line{fill:none;stroke:#444;stroke-width:2}.flow{fill:none;stroke:#333;stroke-width:3;marker-end:url(#arr)}.cause{fill:none;stroke:#666;stroke-width:2;marker-end:url(#arr)}.proposal{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 7;marker-end:url(#arr)}</style><rect width="1200" height="1030" fill="white"/>
+<text x="45" y="55" class="title" text-anchor="start">Same court, different ways to make it</text>
+<text x="45" y="91" class="small" text-anchor="start">Figure 22.4 · Original schematic</text>
+<rect x="365" y="130" width="470" height="88" rx="8" fill="#e8e8e8" stroke="#777" stroke-width="1.6"/>
+<text x="600" y="165" class="head" text-anchor="middle">Real participant</text>
+<text x="600" y="198" class="small" text-anchor="middle">Chooses actions; receives views</text>
+<path d="M470 218V252H300V290" class="flow" />
+<path d="M730 218V252H900V290" class="flow" />
+<rect x="45" y="300" width="520" height="450" rx="8" fill="#fafafa" stroke="#777" stroke-width="1.6"/>
+<rect x="635" y="300" width="520" height="450" rx="8" fill="#fafafa" stroke="#777" stroke-width="1.6"/>
+<text x="70" y="342" class="head" text-anchor="start">Explicit simulation</text>
+<text x="660" y="342" class="head" text-anchor="start">Generated-world interface</text>
+<rect x="80" y="375" width="450" height="80" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="305" y="408" class="label" text-anchor="middle">Exposed state</text>
+<text x="305" y="439" class="small" text-anchor="middle">Ball position, velocity, score</text>
+<path d="M305 455V485" class="flow" />
+<rect x="80" y="495" width="450" height="72" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="305" y="539" class="label" text-anchor="middle">Rules update the state</text>
+<path d="M305 567V597" class="flow" />
+<rect x="80" y="607" width="450" height="72" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="305" y="651" class="label" text-anchor="middle">Render a view of that state</text>
+<text x="70" y="721" class="small" text-anchor="start">An explicit ledger can outlast the view.</text>
+<rect x="670" y="375" width="450" height="80" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="895" y="408" class="label" text-anchor="middle">Action + visual context</text>
+<text x="895" y="439" class="small" text-anchor="middle">Supplied through the interface</text>
+<path d="M895 455V485" class="flow" />
+<rect x="670" y="495" width="450" height="72" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="895" y="539" class="label" text-anchor="middle">Generate the next view</text>
+<path d="M895 567V597" class="flow" />
+<rect x="670" y="607" width="450" height="72" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="895" y="651" class="label" text-anchor="middle">Continue the visual encounter</text>
+<text x="660" y="721" class="small" text-anchor="start">No ball-and-score ledger exposed here.</text>
+<path d="M305 750V795H600V830" class="proposal" />
+<path d="M895 750V795H600" class="line" stroke-dasharray="8 7"/>
+<rect x="175" y="840" width="850" height="115" rx="8" fill="white" stroke="#777" stroke-width="1.6"/>
+<text x="600" y="877" class="head" text-anchor="middle">Possible hybrid · proposal</text>
+<text x="600" y="916" class="small" text-anchor="middle">Explicit ball and score; generated surroundings and surprises.</text>
+<text x="45" y="1000" class="small" text-anchor="start">Right panel describes an interface, not the unpublished architecture of Genie 3.</text>
+</svg>

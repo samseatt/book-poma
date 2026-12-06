@@ -407,3 +407,16 @@ Drew and rendered original grayscale Figures 21.2–21.6: spike, chemical synaps
 Sam clarified during adoption: BCI is strongly welcomed, including reconstructing brain function from neural signals. V3 designs **should ideally work without invasive BCI**, while remaining open to less invasive interfaces and modest cyborgization acceptable to many people. Bob now says so; S062 records the functional-coupling wager and its failure conditions. The receipt carries this direction to Claude and the future Neuma work without adding the name to V2 prose.
 
 The fully adopted new draft and three I21 notes are archived unchanged after commit. The older `drafts/interlude-21.md` remains for Claude's announced TO_DELETE process and must not be re-merged. I16 remains deferred; I22 and Coda II remain separate work. Publication and final pagination are not part of this adoption.
+
+
+## V2-046 — Interlude 22 upgrade and three figures adopted (2026-12-05)
+
+Adopted Claude’s returned `interlude-22.md`, the upgrade note and the two earlier active I22 notes. Sam’s title is **The Threshold of Presence — Inner Worlds and Made Ones / IMMERSION**. The [adoption packet](../volume-2-drafting/interlude-22-claude-adoption-2026-12-05/README.md) holds all inputs, the deprecated canon, exact local changes, source audit and checks. The [previous planning/recovery packet](../volume-2-drafting/interlude-22-plan-2026-12-05/README.md) preserves simulation-theory material for Φ/1/33.
+
+The Wimbledon vignette and final exchange remain unchanged. Family/crates/Enterprise, Raiders/National Geographic, Spectrum, the actual Unity/Quest pairing and the two-way racket-press interpretation remain. The court is a proposed specimen, not a claimed implemented app. Codex’s earlier deuce-court flag was wrong; Claude and Sam were correct, and the original tennis wording stays.
+
+Local repairs keep the threshold/hysteresis image as analogy, credit the original multidimensional display taxonomy, separate body representation from the experiencing person, fix frame-loop timing and score changes, and narrow the haptic/clinical/Rubik claims. Genie 3 remains a source-attributed frontier comparison without invented internal architecture. Bob’s personalized world, transferable learning, confirmation danger and return remain ambitious; S063 records the wager and how it could fail. BCI is welcome without making invasive implantation a prerequisite.
+
+Original grayscale Figures 22.2–22.4 follow Chapter 22’s 22.1: continuum and qualitative matrix; tracking/physics/render/audio with an independent return route; explicit and generated worlds. Rendered and visually checked, with layout repairs. Updated the descriptive index and active manifest metadata/hashes. Full-source access was unavailable for Dement/Wolpert 1958, but its specific leaking-roof report was checked against the reproduced primary excerpt; the audit states this limit rather than claiming full-paper inspection.
+
+After commit, the fully adopted draft and three notes move unchanged to Claude’s merged folders and receive a receipt. Coda II is separate and I16 remains deferred. The unrelated uncommitted I3 author edit is untouched. No publication or print-pagination approval is implied.

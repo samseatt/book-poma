@@ -159,7 +159,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/front-matter/index.md",
-        "sha256": "97bd5189dc62a0e39acf9e64d8c63f11d89596e829ccf0593c79a03fcb8aa1a8"
+        "sha256": "66d824ae64cccef5bfa690aa83b72ea1bc54615bffddf9a3e676be150c1c8524"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/2 Index.docx",
       "source_sha256_at_inventory": "3c6732b49f84d630ba0020cb5e5f60a41fd92f8fdc5cfc934aa380b4ffd8f8fe",
@@ -2424,7 +2424,7 @@
       "active_source": {
         "format": "markdown",
         "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/22-interlude.md",
-        "sha256": "18cf177d5ef722c69f47102c313b2c7f1ad61b1ae2adc793d0343f0b6744baf1"
+        "sha256": "4bb8fc775ad9c7b390a0c7ccc85d0176c39af323028982d52cf25b24a6905b55"
       },
       "provenance_source": "/Users/samseatt/projects/book_poma/6 22i - Simulation and Reflection — Are We Already in the Machine.docx",
       "source_sha256_at_inventory": "23f41cb1102adc1bd534ca37c71a6bcb360a9f93782912e63903e3dfce4eb9fa",
@@ -2442,7 +2442,10 @@
         "sha256": "23f41cb1102adc1bd534ca37c71a6bcb360a9f93782912e63903e3dfce4eb9fa"
       },
       "legacy_planned_markdown_path": "draft/volume-ii/22-interlude.md",
-      "canonical_markdown_path": "manuscripts/volume-2/22-interlude.md"
+      "canonical_markdown_path": "manuscripts/volume-2/22-interlude.md",
+      "current_title": "The Threshold of Presence",
+      "current_subtitle": "Inner Worlds and Made Ones",
+      "current_moniker": "IMMERSION"
     },
     {
       "unit_id": "v2-coda",

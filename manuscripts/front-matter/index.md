@@ -213,9 +213,9 @@ COGNITION. Neurons, synapses, plasticity and cooperating brain circuits give the
 
 ALIGNMENT. Pause, alignment, augmentation and assurance bring the diagnostic spine to a reckoning: what deserves to proceed, how human and machine can improve one another, and what evidence would justify trusting the partnership. Its intelligence matters alongside the powers to challenge, interrupt and repair it.
 
-**Interlude 22. Immersion --- Worlds the Mind Builds, and Worlds We Build for It**
+**Interlude 22. The Threshold of Presence --- Inner Worlds and Made Ones**
 
-IMMERSION. Daydreams, perception and bodily presence lead into the machinery of virtual, augmented and mixed reality. Simulation, world models and digital twins offer ways for people and agents to rehearse before acting. Bob asks what remains real within an invented world, how its layers meet, and whether its inhabitants can find their way home.
+IMMERSION. A Wimbledon daydream becomes a proposed virtual court: tracking, physics, rendering, sound and touch cooperate to make a world feel present, while the room must remain within reach. Generated worlds and digital twins extend the possibilities of rehearsal. Bob asks whether a world that learns how to meet a particular mind can leave it more capable when the world is gone.
 
 ## Coda II. The Crack and the Claw
 

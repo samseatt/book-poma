@@ -942,3 +942,20 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 **BCI direction, clarified by Sam during adoption:** strong support for BCI and reconstructing brain function from neural signals. A neural channel can add otherwise difficult evidence and may be indispensable for an individual's communication. V3 designs should ideally work without invasive BCI, while welcoming less invasive channels and the possibility of modest, broadly acceptable cyborgization. This is an architectural aspiration, not a dismissal of implants, a clinical recommendation or a forecast that any particular interface will succeed.
 
 **Carry forward:** C24 develops the danger of a personal model shaping the person; I24 develops delegation, privacy boundaries and built-in not-knowing. Neither thread is exhausted here. Rung 33 may revisit continuity without treating a functional mirror as proven preservation of a person. The right to remain partly unread survives successful modeling.
+
+
+## S063 A world that learns how to meet a mind
+
+**Location:** Interlude 22, “Bob, Through the Looking-Glass: The Immersed Are Never Simulated”; adopted 5 December 2026.
+
+**Wager:** an agent coupled to a revisable model of a particular learner could change the representation of a world—scale, viewpoint, visible causal relationships, order of presentation and scaffolding—so that unfamiliar structures become graspable, then withdraw its help. The capability would temporarily reside in the person–environment relationship and leave transferable understanding in the person after the world is gone. I20 supplies the agent, I21 the personal mirror, I22 the negotiable environment.
+
+**Established footholds:** constructive perception, engineered presence, some specific simulation-to-world transfer, adaptive tutoring, immersive analytics and extended-cognition arguments. None establishes this synthesis or a general advantage over a capable screen tutor. The Wimbledon application is a proposed specimen, not a built or tested result.
+
+**Why speculative:** learner models can mistake a temporary difficulty for a fixed trait; adaptable representations can hide failure or reshape the target. Fluent performance inside a helpful world may disappear outside it. A world that flatters a belief can increase confidence while reducing understanding. Bob’s claim that immersion is the mind’s native condition is a philosophical proposal, not a settled consequence of XR research. The “immersed are real” premise does not rule out a computational being having experience.
+
+**Test / defeat:** compare with a strong adaptive screen tutor and a fixed immersive world, holding content, time and assistance roughly equal. Test unfamiliar cases outside the scene and delayed retention. Gains only in enjoyment or in-world scores, or equivalent performance from the cheaper screen tutor, defeat the claimed added value. No results are claimed. Keep representation, modeled consequences and the learner’s aims separately revisable; this design direction does not itself prove the conjecture.
+
+**BCI and continuations:** neural input is welcomed but invasive implantation is not required for the proposed route. C24 asks whether help leaves room to become different; I24 can build the delegation/mirror implementation. I33 retains questions of simulation and continuing selves. Coda II retains the main volume reckoning.
+
+**Related analogy outside Bob:** the title’s threshold and the teacher/daydream “ratchet” recall C12’s hysteresis. A single remembered entry/exit does not establish physiological hysteresis or a phase transition; the manuscript now explicitly treats this as an analogy.

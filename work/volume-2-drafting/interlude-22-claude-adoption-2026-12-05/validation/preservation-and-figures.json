@@ -1,0 +1,38 @@
+{
+  "all_incoming_comments_preserved": true,
+  "incoming_comment_count": 19,
+  "vignette_and_opening_unchanged": true,
+  "family_spectrum_quest_paragraph_unchanged": true,
+  "closing_unchanged": true,
+  "author_racket_press_reading_retained": true,
+  "pseudocode_fence_count": 2,
+  "figure_numbers": [
+    "22.2",
+    "22.3",
+    "22.4"
+  ],
+  "figure_sequence_correct": true,
+  "source_hashes_preserved": true,
+  "unrelated_i3_edit_untouched": true,
+  "svg": {
+    "worlds-and-representations.svg": {
+      "xml": true,
+      "grayscale": true,
+      "text_elements": 64,
+      "sha256": "0244a130cf9ac0edba4d153ddb92371b969aa674676402bffb128069226c2189"
+    },
+    "one-rally-two-loops.svg": {
+      "xml": true,
+      "grayscale": true,
+      "text_elements": 37,
+      "sha256": "77fa19b079275d29bc5df541331671c17a16e17397cdf0d201ebf083153c0985"
+    },
+    "ways-to-make-a-world.svg": {
+      "xml": true,
+      "grayscale": true,
+      "text_elements": 19,
+      "sha256": "64d904ad9142da1e6063dd2c02a4e008df2869992164488e3f35bb9daf2d626f"
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1120" viewBox="0 0 1200 1120" role="img" aria-labelledby="title desc"><title id="title">Which world reaches the senses?</title><desc id="desc">The reality–virtuality continuum distinguishes a real environment, augmented reality, augmented virtuality and a virtual environment. Mixed reality spans the interior. A qualitative table extends the discussion to daydreams without claiming a measured presence scale or a generated experiencing person.</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#333"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:35px;font-weight:700}.head{font-size:29px;font-weight:700}.label{font-size:26px;font-weight:600}.small{font-size:24px}.tiny{font-size:22px}.line{fill:none;stroke:#444;stroke-width:2}.flow{fill:none;stroke:#333;stroke-width:3;marker-end:url(#arr)}.cause{fill:none;stroke:#666;stroke-width:2;marker-end:url(#arr)}.proposal{fill:none;stroke:#555;stroke-width:2.5;stroke-dasharray:8 7;marker-end:url(#arr)}</style><rect width="1200" height="1120" fill="white"/>
+<text x="45" y="55" class="title" text-anchor="start">Which world reaches the senses?</text>
+<text x="45" y="91" class="small" text-anchor="start">Figure 22.2 · Original schematic</text>
+<text x="45" y="145" class="head" text-anchor="start">A · The display continuum</text>
+<path d="M125 255H1075" class="flow" />
+<circle cx="125" cy="255" r="6" fill="#333" stroke="#333" stroke-width="2"/>
+<circle cx="445" cy="255" r="6" fill="#333" stroke="#333" stroke-width="2"/>
+<circle cx="755" cy="255" r="6" fill="#333" stroke="#333" stroke-width="2"/>
+<circle cx="1075" cy="255" r="6" fill="#333" stroke="#333" stroke-width="2"/>
+<text x="125" y="190" class="label" text-anchor="middle">Real</text>
+<text x="125" y="220" class="label" text-anchor="middle">environment</text>
+<text x="445" y="190" class="label" text-anchor="middle">Augmented</text>
+<text x="445" y="220" class="label" text-anchor="middle">reality</text>
+<text x="755" y="190" class="label" text-anchor="middle">Augmented</text>
+<text x="755" y="220" class="label" text-anchor="middle">virtuality</text>
+<text x="1075" y="190" class="label" text-anchor="middle">Virtual</text>
+<text x="1075" y="220" class="label" text-anchor="middle">environment</text>
+<path d="M300 280V302H935V280" class="line" />
+<text x="617" y="338" class="label" text-anchor="middle">Mixed reality</text>
+<text x="45" y="386" class="small" text-anchor="start">XR groups augmented, mixed and virtual reality technologies.</text>
+<text x="45" y="420" class="small" text-anchor="start">The real endpoint remains a reference, not a virtual addition.</text>
+<text x="45" y="480" class="head" text-anchor="start">B · More questions than one line can answer</text>
+<rect x="45" y="515" width="1115" height="530" rx="0" fill="white" stroke="#777" stroke-width="1.6"/>
+<rect x="45" y="515" width="1115" height="85" fill="#eee"/>
+<rect x="45" y="715" width="1115" height="110" fill="#eee"/>
+<rect x="45" y="935" width="1115" height="110" fill="#eee"/>
+<path d="M45 515V1045" class="line" />
+<path d="M260 515V1045" class="line" />
+<path d="M485 515V1045" class="line" />
+<path d="M710 515V1045" class="line" />
+<path d="M935 515V1045" class="line" />
+<path d="M1160 515V1045" class="line" />
+<path d="M45 515H1160" class="line" />
+<path d="M45 600H1160" class="line" />
+<path d="M45 715H1160" class="line" />
+<path d="M45 825H1160" class="line" />
+<path d="M45 935H1160" class="line" />
+<path d="M45 1045H1160" class="line" />
+<text x="152.5" y="549" class="label" text-anchor="middle">Question</text>
+<text x="372.5" y="549" class="label" text-anchor="middle">Ordinary</text>
+<text x="372.5" y="578" class="label" text-anchor="middle">view</text>
+<text x="597.5" y="549" class="label" text-anchor="middle">Passthrough</text>
+<text x="597.5" y="578" class="label" text-anchor="middle">AR</text>
+<text x="822.5" y="549" class="label" text-anchor="middle">VR</text>
+<text x="822.5" y="578" class="label" text-anchor="middle">headset</text>
+<text x="1047.5" y="549" class="label" text-anchor="middle">Daydream</text>
+<text x="152.5" y="639" class="label" text-anchor="middle">World</text>
+<text x="152.5" y="670" class="label" text-anchor="middle">presented</text>
+<text x="372.5" y="639" class="small" text-anchor="middle">Light from</text>
+<text x="372.5" y="670" class="small" text-anchor="middle">surroundings</text>
+<text x="597.5" y="639" class="small" text-anchor="middle">Camera view +</text>
+<text x="597.5" y="670" class="small" text-anchor="middle">virtual additions</text>
+<text x="822.5" y="639" class="small" text-anchor="middle">Rendered</text>
+<text x="822.5" y="670" class="small" text-anchor="middle">scene</text>
+<text x="1047.5" y="639" class="small" text-anchor="middle">Remembered /</text>
+<text x="1047.5" y="670" class="small" text-anchor="middle">imagined scene</text>
+<text x="152.5" y="754" class="label" text-anchor="middle">Body</text>
+<text x="152.5" y="785" class="label" text-anchor="middle">represented</text>
+<text x="372.5" y="754" class="small" text-anchor="middle">Physical</text>
+<text x="372.5" y="785" class="small" text-anchor="middle">body</text>
+<text x="597.5" y="754" class="small" text-anchor="middle">Camera view /</text>
+<text x="597.5" y="785" class="small" text-anchor="middle">overlay</text>
+<text x="822.5" y="754" class="small" text-anchor="middle">Avatar or</text>
+<text x="822.5" y="785" class="small" text-anchor="middle">virtual hands</text>
+<text x="1047.5" y="754" class="small" text-anchor="middle">Imagined body</text>
+<text x="1047.5" y="785" class="small" text-anchor="middle">or role</text>
+<text x="152.5" y="864" class="label" text-anchor="middle">Other</text>
+<text x="152.5" y="895" class="label" text-anchor="middle">participants</text>
+<text x="372.5" y="864" class="small" text-anchor="middle">People</text>
+<text x="372.5" y="895" class="small" text-anchor="middle">present</text>
+<text x="597.5" y="864" class="small" text-anchor="middle">People +</text>
+<text x="597.5" y="895" class="small" text-anchor="middle">virtual figures</text>
+<text x="822.5" y="864" class="small" text-anchor="middle">People, scripts</text>
+<text x="822.5" y="895" class="small" text-anchor="middle">or learned agents</text>
+<text x="1047.5" y="864" class="small" text-anchor="middle">An imagined</text>
+<text x="1047.5" y="895" class="small" text-anchor="middle">cast</text>
+<text x="152.5" y="974" class="label" text-anchor="middle">What updates</text>
+<text x="152.5" y="1005" class="label" text-anchor="middle">the scene?</text>
+<text x="372.5" y="974" class="small" text-anchor="middle">Action and</text>
+<text x="372.5" y="1005" class="small" text-anchor="middle">sensory evidence</text>
+<text x="597.5" y="974" class="small" text-anchor="middle">Tracking +</text>
+<text x="597.5" y="1005" class="small" text-anchor="middle">scene software</text>
+<text x="822.5" y="974" class="small" text-anchor="middle">Tracking +</text>
+<text x="822.5" y="1005" class="small" text-anchor="middle">scene software</text>
+<text x="1047.5" y="974" class="small" text-anchor="middle">Internal activity;</text>
+<text x="1047.5" y="1005" class="small" text-anchor="middle">outside cues enter</text>
+<text x="45" y="1085" class="small" text-anchor="start">Daydream extends the comparison. The person is not an entry in the scene graph.</text>
+</svg>

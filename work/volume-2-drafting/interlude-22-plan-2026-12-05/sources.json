@@ -1,0 +1,48 @@
+{
+  "editorial_date": "2026-12-05",
+  "status": "plan only; no merge",
+  "sources": [
+    {
+      "source": "claude/drafts/interlude-22.md",
+      "sha256": "139bcc07ed2a005ea7051fd75571c3a56e148b1366df34639fa5311e0521c20c",
+      "bytes": 47502,
+      "mtime_America_Edmonton": "2026-12-05T19:12:55.940808-07:00"
+    },
+    {
+      "source": "claude/for-codex/interlude-22-plan-note-1205.md",
+      "sha256": "234a3abcddbd8db77c35128c59857b08fe71710bba7ebb66d299ea7d9cf3e616",
+      "bytes": 8668,
+      "mtime_America_Edmonton": "2026-12-05T19:12:56.249415-07:00"
+    },
+    {
+      "source": "claude/for-codex/interlude-22-note-for-codex-1202.md",
+      "sha256": "941b4d8c24e85ac580adde36451ae1c61d1b5c01ea1b150a9aaf37a292d7ce4a",
+      "bytes": 1881,
+      "mtime_America_Edmonton": "2026-12-02T11:45:29.597985-07:00"
+    },
+    {
+      "source": "claude/planning/parked-personal-material.md",
+      "sha256": "0faa233cba96361eb2e0072365f2c9f62fef43ff98e74142d8c2d6ca404193bd",
+      "bytes": 2327,
+      "mtime_America_Edmonton": "2026-12-04T11:35:11.460787-07:00"
+    },
+    {
+      "source": "manuscripts/volume-2/22-interlude.md",
+      "sha256": "18cf177d5ef722c69f47102c313b2c7f1ad61b1ae2adc793d0343f0b6744baf1",
+      "bytes": 74973,
+      "mtime_America_Edmonton": "2026-09-29T20:57:01-06:00"
+    },
+    {
+      "source": "manuscripts/volume-2/22-chapter.md",
+      "sha256": "7fe50c4d3c9efc3c96f2c675bf05f64415b0651fdc70fce04af59ba6145f6c20",
+      "bytes": 63755,
+      "mtime_America_Edmonton": "2026-12-05T07:26:48.093719-07:00"
+    },
+    {
+      "source": "manuscripts/volume-2/21-interlude.md",
+      "sha256": "93952c37877ff2720fa9414a7e025b9a7c530412bf1b58dce7de1006c13fa8bd",
+      "bytes": 108994,
+      "mtime_America_Edmonton": "2026-12-05T16:31:57.214410-07:00"
+    }
+  ]
+}

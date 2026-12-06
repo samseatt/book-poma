@@ -1,0 +1,2 @@
+Canonical edits and all authored records pass git diff --cached --check.
+Two byte-identical snapshots of deprecated canon retain its four pre-existing whitespace-only heading tails (lines 417, 419, 578, 580). They are excluded from the whitespace gate to preserve provenance hashes.

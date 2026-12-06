@@ -1,0 +1,260 @@
+[
+  {
+    "category": "B",
+    "reason": "Scope the predictive analogy to the daydream; a headset also supplies sensory evidence.",
+    "before": "One way to picture the threshold, borrowing the predictive account of Chapter 3 and Interlude 21, is as a matter of trust: the inner world takes over when the brain weights its own predictions above the senses' corrections, and the room comes back when the corrections grow too loud to discount.",
+    "after": "One way to picture my daydream's threshold, borrowing the predictive account of Chapter 3 and Interlude 21, is as a matter of trust: the inner world takes over when the brain weights its own predictions above the senses' corrections, and the room comes back when the corrections grow too loud to discount."
+  },
+  {
+    "category": "B",
+    "reason": "Retain threshold and ratchet as an explicit analogy, not an experimentally established hysteresis loop.",
+    "before": "Engineers call that hysteresis, and Chapter 12's phase transitions would recognize it.",
+    "after": "It reminds me of Chapter 12's hysteresis: the way back needn't retrace the way in. A schoolboy and a slap don't establish a phase transition, but they give the threshold a memorable doorbell."
+  },
+  {
+    "category": "B",
+    "reason": "Retain the specific dream report reproduced from the original p. 550; the full original scan was unavailable.",
+    "before": "Sleep researchers once sprayed water on dreamers and later heard about rain and leaking roofs.",
+    "after": "Sleep researchers once sprayed water on dreamers and later heard about water dripping through a leaking roof."
+  },
+  {
+    "category": "B",
+    "reason": "The small original experiment reports experience ratings, not a universal majority threshold.",
+    "before": "Within minutes, most people felt the strokes in the rubber hand,",
+    "after": "After several minutes, participants reported feeling the strokes in the rubber hand,"
+  },
+  {
+    "category": "B",
+    "reason": "Match the bargaining task rather than implying generalized aggression.",
+    "before": "people given taller avatars negotiated more aggressively",
+    "after": "people given taller avatars made bolder offers in negotiations"
+  },
+  {
+    "category": "B",
+    "reason": "A display taxonomy does not remove biological mediation.",
+    "before": "At one end sits the real environment, unmediated;",
+    "after": "At one end sits the real environment, with no virtual additions;"
+  },
+  {
+    "category": "B",
+    "reason": "XR is not ordinarily a label for the unaugmented real endpoint.",
+    "before": "The industry now folds the whole line, virtual, augmented and mixed, under one umbrella,",
+    "after": "The industry now folds virtual, augmented and mixed reality under one umbrella,"
+  },
+  {
+    "category": "A",
+    "reason": "The original 1994 paper already contains a multidimensional taxonomy; do not claim its authors stopped at a line.",
+    "before": "Milgram's line was right for its time, and it has one axis: how much of the world is generated. Today's immersions vary along several more, independently. **How much of the self is constructed?**",
+    "after": "The familiar line has one axis: how much of the displayed world is virtual. Milgram and Kishino's paper already proposed further dimensions, including fidelity and presence. We can ask some different questions of today's immersions. **How much of the body or role is constructed?**"
+  },
+  {
+    "category": "B",
+    "reason": "Distinguish represented body/role from the experiencing person; preserve the author’s superlative as reflective prose.",
+    "before": "a world, a self and a cast entirely constructed,",
+    "after": "an imagined world, body and cast,"
+  },
+  {
+    "category": "A",
+    "reason": "A scoreboard can have a visual mesh; its displayed score is state.",
+    "before": "The scoreboard is neither mesh nor collider but **state**:",
+    "after": "The score it displays is **state**:"
+  },
+  {
+    "category": "B",
+    "reason": "An additional sensor does not guarantee better evidence in every condition.",
+    "before": "A depth sensor only gives the estimate better evidence,",
+    "after": "A depth sensor supplies another source of evidence,"
+  },
+  {
+    "category": "A",
+    "reason": "A legal bounce does not end a tennis point.",
+    "before": "Only after the ball lands does the score change.",
+    "after": "Only when the point ends does the score change."
+  },
+  {
+    "category": "A",
+    "reason": "Frame timing precedes pose prediction; consume due fixed steps without overshooting elapsed time. This remains pseudocode, not Unity or OpenXR source.",
+    "before": "every frame:\n    read the head and controller poses\n    while simulated time lags behind real time:\n        advance ball and racket by one fixed step\n        resolve any contact; if a point ended, update the score\n    ask the runtime when this frame will be displayed\n    predict the head pose for that moment\n    draw the scene twice, once for each eye, from that pose\n    hand both images to the runtime",
+    "after": "every frame:\n    ask the runtime when the next frame will be displayed\n    sample the controller input\n    while another fixed physics step is due:\n        advance ball and racket by one fixed step\n        resolve any contact; if a point ended, update the score\n    obtain predicted eye poses for that display time\n    draw the scene from each eye\n    hand both views to the runtime"
+  },
+  {
+    "category": "B",
+    "reason": "Do not make an unsupported claim about the brain’s physical time discretization; keep the joke.",
+    "before": "My classroom rally ran without any fixed step at all, which may be why it lost track of the classroom's clock.",
+    "after": "My classroom rally had no appointment with a display clock, and apparently none with the classroom's either."
+  },
+  {
+    "category": "B",
+    "reason": "Reprojection can include depth-aware translation, not only rotation.",
+    "before": "It can only turn a slightly stale picture to face the right way.",
+    "after": "It corrects our view of a slightly stale world; it doesn't bring the world itself up to date."
+  },
+  {
+    "category": "B",
+    "reason": "Scope the claim to the controller; force-feedback devices already exist.",
+    "before": "Dad's racket had a pop nobody can yet ship in a box.",
+    "after": "Dad's racket had a pop this little box can't supply."
+  },
+  {
+    "category": "B",
+    "reason": "Incorporation occurred in some trials, not reliably on demand.",
+    "before": "The dreaming brain does this routinely, as the water-sprayed sleepers showed,",
+    "after": "The dreaming brain can do this, as the water-sprayed sleepers showed,"
+  },
+  {
+    "category": "B",
+    "reason": "Conventional engines can use procedural geometry and premade assets.",
+    "before": "The court so far has been built by hand: every triangle placed, every rule written, every bounce computed from a law.",
+    "after": "The court so far has explicit objects and rules: a ball whose bounce is computed from a law, even if a tool supplied the triangles."
+  },
+  {
+    "category": "B",
+    "reason": "Attribute vendor-demonstrated capabilities once rather than treat them as independently measured here.",
+    "before": "It holds the world consistent for a few minutes and remembers about a minute back,",
+    "after": "Its makers report consistency over several minutes and visual memory reaching about a minute back,"
+  },
+  {
+    "category": "B",
+    "reason": "Do not invent the unpublished internal architecture or memory representation of Genie 3.",
+    "before": "A generated world produces its next view from the previous ones and the player's action, and whatever state it keeps lives implicitly inside the model.",
+    "after": "The generated-world interface offers successive views in response to action; it doesn't expose the ball position and velocity our simulator keeps on its books."
+  },
+  {
+    "category": "B",
+    "reason": "Match the cited two-patient report (whose environments differed), without treating an attentional explanation as an established isolated cause.",
+    "before": "and burn patients immersed in a snowy virtual world while their wounds were dressed reported less pain, because the world competed for the attention pain demands.",
+    "after": "and two adolescent burn patients immersed in a virtual world during wound care reported less pain, with the world competing for the attention pain demands."
+  },
+  {
+    "category": "B",
+    "reason": "Distinguish learned manipulation from the classical solver that chooses the solution moves.",
+    "before": "In 2019, a robot hand trained this way, entirely in simulation, went on to solve a Rubik's Cube in the real world.",
+    "after": "In 2019, a robot hand learned its cube-handling skills in simulation, then executed a separate solver's moves to solve a Rubik's Cube in the real world."
+  },
+  {
+    "category": "B",
+    "reason": "Digital twins need not be continuously synchronized or perfect replicas.",
+    "before": "kept continuously in step with that system's sensors:",
+    "after": "updated from that system's measurements:"
+  },
+  {
+    "category": "B",
+    "reason": "Supply a NASA primary account for the Apollo 13 simulator claim.",
+    "before": "rather than an instance of today's practice.",
+    "after": "rather than an instance of today's practice.[^v2-i22-apollo]"
+  },
+  {
+    "category": "B",
+    "reason": "Hand tracking is not required for every headset experience.",
+    "before": "A headset has to track the head and hands to work at all,",
+    "after": "A headset tracks the head, and often the hands,"
+  },
+  {
+    "category": "B",
+    "reason": "Qualify the experiential generalization and supply the platform’s primary announcement.",
+    "before": "Harassment in shared worlds lands as physical because presence makes it feel physical, which is why platforms added personal boundaries around avatars.",
+    "after": "Harassment in shared worlds can land as physical because presence makes it feel physical, which is why platforms added personal boundaries around avatars.[^v2-i22-boundaries]"
+  },
+  {
+    "category": "D",
+    "reason": "Make the one-line conjecture a proposed capability, matching the transfer test, rather than a normative should.",
+    "before": "and should leave that mind more capable when the world is gone.",
+    "after": "and leave that mind more capable when the world is gone."
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: killingsworth",
+    "before": "Matthew A. Killingsworth and Daniel T. Gilbert, \"A Wandering Mind Is an Unhappy Mind\"",
+    "after": "Matthew A. Killingsworth and Daniel T. Gilbert, [\"A Wandering Mind Is an Unhappy Mind\"](https://dtg.sites.fas.harvard.edu/KILLINGSWORTH%20%26%20GILBERT%20%282010%29.pdf)"
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: dement",
+    "before": "William Dement and Edward A. Wolpert, \"The relation of eye movements, body motility, and external stimuli to dream content\" (1958), *Journal of Experimental Psychology* 55: 543–553. Verify the water-spray incorporation reports against the original before print.",
+    "after": "William Dement and Edward A. Wolpert, [\"The relation of eye movements, body motility, and external stimuli to dream content\"](https://doi.org/10.1037/h0040031) (1958), *Journal of Experimental Psychology* 55: 543–553, especially p. 550. The leaking-roof report is reproduced in Fiona Wright-Jones and Elizaveta Solomonova's [McGill research poster](https://www.mcgill.ca/cogsci/sites/cogsci/files/environmental_determinants_of_dream_content.pdf)."
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: rubberhand",
+    "before": "Matthew Botvinick and Jonathan Cohen, \"Rubber hands 'feel' touch that eyes see\" (1998), *Nature* 391: 756; H. Henrik Ehrsson, \"The Experimental Induction of Out-of-Body Experiences\" (2007), *Science* 317: 1048.",
+    "after": "Matthew Botvinick and Jonathan Cohen, [\"Rubber hands 'feel' touch that eyes see\"](https://doi.org/10.1038/35784) (1998), *Nature* 391: 756; H. Henrik Ehrsson, [\"The Experimental Induction of Out-of-Body Experiences\"](https://www.neuro.ki.se/ehrsson/pdfs/Ehrsson-Science-2007-with-SOM.pdf) (2007), *Science* 317: 1048."
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: proteus",
+    "before": "\"The Proteus Effect: The Effect of Transformed Self-Representation on Behavior\"",
+    "after": "[\"The Proteus Effect: The Effect of Transformed Self-Representation on Behavior\"](https://vhil.stanford.edu/sites/g/files/sbiybj29011/files/media/file/yee-proteus-effect.pdf)"
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: treisman",
+    "before": "\"Motion sickness: an evolutionary hypothesis\"",
+    "after": "[\"Motion sickness: an evolutionary hypothesis\"](https://pubmed.ncbi.nlm.nih.gov/301659/)"
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: milgram",
+    "before": "\"A Taxonomy of Mixed Reality Visual Displays\"",
+    "after": "[\"A Taxonomy of Mixed Reality Visual Displays\"](https://www.alice.id.tue.nl/references/milgram-kishino-1994.pdf)"
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: quest",
+    "before": "; check exact hardware claims at merge.",
+    "after": " and the [controller technology documentation](https://developers.meta.com/vr/design/controllers-technology/)."
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: emg",
+    "before": "CTRL-labs at Reality Labs,",
+    "after": "Patrick Kaifosh, Thomas R. Reardon and CTRL-labs at Reality Labs,"
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: worldmodels",
+    "before": "\"World Models\" (2018), arXiv:1803.10122.",
+    "after": "[\"World Models\"](https://worldmodels.github.io/) (2018), arXiv:1803.10122."
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: splatting",
+    "before": "\"NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis\" (2020), ECCV; Bernhard Kerbl et al., \"3D Gaussian Splatting for Real-Time Radiance Field Rendering\" (2023), *ACM Transactions on Graphics* 42(4).",
+    "after": "[\"NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis\"](https://www.matthewtancik.com/nerf) (2020), ECCV; Bernhard Kerbl et al., [\"3D Gaussian Splatting for Real-Time Radiance Field Rendering\"](https://arxiv.org/abs/2308.04079) (2023), *ACM Transactions on Graphics* 42(4), article 139."
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: seymour",
+    "before": "\"Virtual Reality Training Improves Operating Room Performance\"",
+    "after": "[\"Virtual Reality Training Improves Operating Room Performance\"](https://pmc.ncbi.nlm.nih.gov/articles/PMC1422600/)"
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: exposure",
+    "before": "\"Effectiveness of computer-generated (virtual reality) graded exposure in the treatment of acrophobia\"",
+    "after": "[\"Effectiveness of computer-generated (virtual reality) graded exposure in the treatment of acrophobia\"](https://pubmed.ncbi.nlm.nih.gov/7694917/)"
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: snowworld",
+    "before": "\"Virtual reality as an adjunctive pain control during burn wound care in adolescent patients\"",
+    "after": "[\"Virtual reality as an adjunctive pain control during burn wound care in adolescent patients\"](https://pubmed.ncbi.nlm.nih.gov/10692634/)"
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: rubik",
+    "before": "\"Solving Rubik's Cube with a Robot Hand\" (2019), arXiv:1910.07113.",
+    "after": "[\"Solving Rubik's Cube with a Robot Hand\"](https://arxiv.org/abs/1910.07113) (2019), arXiv:1910.07113. Reinforcement learning acquired the manipulation policy; Kociemba's algorithm supplied the cube-solving sequence."
+  },
+  {
+    "category": "B",
+    "reason": "Source audit: voyager",
+    "before": "\"Voyager: An Open-Ended Embodied Agent with Large Language Models\"",
+    "after": "[\"Voyager: An Open-Ended Embodied Agent with Large Language Models\"](https://arxiv.org/abs/2305.16291)"
+  },
+  {
+    "category": "B",
+    "reason": "Author line verified against the paper; remove resolved production instruction.",
+    "before": " Verify author line at merge.",
+    "after": ""
+  }
+]

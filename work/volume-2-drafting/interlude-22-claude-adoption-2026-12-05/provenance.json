@@ -1,0 +1,32 @@
+[
+  {
+    "path": "claude/drafts/interlude-22.md",
+    "sha256": "d54beafd785485aac9ef855ab713a9f3e2fb9dc15027cf7a827c4c635a9ad4b6",
+    "mtime": "2026-12-05T20:25:14.716846-07:00"
+  },
+  {
+    "path": "claude/for-codex/interlude-22-upgrade-note-1205.md",
+    "sha256": "b17ea0ab523b7aba2f3e8403d56800304a4477168a6068d3eb6a7c5d4703e5fb",
+    "mtime": "2026-12-05T20:25:15.172957-07:00"
+  },
+  {
+    "path": "claude/for-codex/interlude-22-plan-note-1205.md",
+    "sha256": "234a3abcddbd8db77c35128c59857b08fe71710bba7ebb66d299ea7d9cf3e616",
+    "mtime": "2026-12-05T19:12:56.249415-07:00"
+  },
+  {
+    "path": "claude/for-codex/interlude-22-note-for-codex-1202.md",
+    "sha256": "941b4d8c24e85ac580adde36451ae1c61d1b5c01ea1b150a9aaf37a292d7ce4a",
+    "mtime": "2026-12-02T11:45:29.597985-07:00"
+  },
+  {
+    "path": "manuscripts/volume-2/22-interlude.md",
+    "sha256": "18cf177d5ef722c69f47102c313b2c7f1ad61b1ae2adc793d0343f0b6744baf1",
+    "mtime": "2026-09-29T20:57:01-06:00"
+  },
+  {
+    "path": "manuscripts/volume-1/03-interlude.md",
+    "purpose": "unrelated author edit; must remain untouched",
+    "sha256": "cbc30d6ffa658680bde93f7db1d944a69bd01d50452a1dca802dc6715cbb05eb"
+  }
+]
