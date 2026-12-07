@@ -1,0 +1,47 @@
+{
+  "claude/for-codex/delta-interlude-body-ending-note-1202.md": {
+    "sha256": "c2ad769282ad3fadf813c46fb44bef042cb6b510f51b7e3eaacb96c4a83fdb6b",
+    "mtime": "2026-12-02T15:43:18.201495-07:00",
+    "size": 6779
+  },
+  "claude/for-codex/delta-no-hedge-fixes-1202.md": {
+    "sha256": "245ec51ab9b8b443b0e6c492ec339a303072b7218dd0bf3d1da5657e5d945340",
+    "mtime": "2026-12-02T18:32:47.264073-07:00",
+    "size": 1163
+  },
+  "claude/for-codex/delta-interlude-addendum-1206.md": {
+    "sha256": "f48a271e32a65f24250f08589667fad7ab6baa4f1815d814f9da488882055ade",
+    "mtime": "2026-12-06T22:31:19.173661-07:00",
+    "size": 1561
+  },
+  "claude/drafts/delta-interlude-body-ending-1202.md": {
+    "sha256": "50479363d42ae5b40f80c92f089139e194ba35b2cba6ae78b2df529e0d2a1285",
+    "mtime": "2026-12-02T14:22:42.644864-07:00",
+    "size": 6956
+  },
+  "claude/for-codex/coda-2-and-theta-death-move-note-1202.md": {
+    "sha256": "707b3805189ff80a57610a23836a63a7e6ada7923e6bd81c2de047f90000c559",
+    "mtime": "2026-12-02T15:45:22.725345-07:00",
+    "size": 2844
+  },
+  "claude/for-codex/hold-coda-2-and-theta-interlude-1202.md": {
+    "sha256": "0ab499f5f8bacd5e7211f23bdabafca057278f9913f61dca89223847dd0ef211",
+    "mtime": "2026-12-02T14:00:15.082861-07:00",
+    "size": 733
+  },
+  "manuscripts/volume-2/delta-interlude.md": {
+    "sha256": "989c9c0b5bb448867dbcf4bc526189602fc1756f97ada2ac89b656c0c3ebac14",
+    "mtime": "2026-11-21T20:04:19.715560-07:00",
+    "size": 143365
+  },
+  "manuscripts/volume-2/delta-chapter.md": {
+    "sha256": "1fcf18fcbfa190d5ce1034a986fa888e30b499a59c777d63330ce94df80dd055",
+    "mtime": "2026-11-21T21:12:23.690269-07:00",
+    "size": 75926
+  },
+  "manuscripts/volume-2/coda.md": {
+    "sha256": "cd0a79303737041d46e40f3dddd2427fffa271797390d54248542925d59f5c59",
+    "mtime": "2026-12-06T22:10:32.083926-07:00",
+    "size": 58003
+  }
+}

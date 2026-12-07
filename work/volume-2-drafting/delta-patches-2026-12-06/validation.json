@@ -1,0 +1,50 @@
+[
+  {
+    "unit": "Interlude Δ",
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/delta-interlude.md",
+    "sha256": "dd599c36b68d7aa562bb85c952df4284062221b684d6e7c50e17c221e7a84f00",
+    "defined_notes": 59,
+    "note_references": 60,
+    "parsed_notes": 60,
+    "html_note_backlinks": 60,
+    "display_equations": 6,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "unit": "Chapter Δ",
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/delta-chapter.md",
+    "sha256": "23b6d797c48674fdcd84a4ba24d166baa92b9ab24bc1940a07915c1f52ed7674",
+    "defined_notes": 38,
+    "note_references": 38,
+    "parsed_notes": 38,
+    "html_note_backlinks": 38,
+    "display_equations": 1,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "unit": "Coda II",
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/coda.md",
+    "sha256": "7ac50a1111eb37a56556c3443de038c16223aa2bf51e661adee86bb93f3ea679",
+    "defined_notes": 30,
+    "note_references": 30,
+    "parsed_notes": 30,
+    "html_note_backlinks": 30,
+    "display_equations": 0,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  }
+]

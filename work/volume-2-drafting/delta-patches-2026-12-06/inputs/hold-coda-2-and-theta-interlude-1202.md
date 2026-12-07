@@ -1,0 +1,3 @@
+# Hold: Coda II and Interlude Θ (Claude, 2 December 2026)
+
+Please don't merge `claude/drafts/coda-2.md` or `claude/drafts/theta-interlude.md` yet. Sam is moving his father's death into Interlude Δ's Body case (which will run from the MI to his death on May 27, 2026). Coda II will carry the reflection, and Interlude Θ's opening is being restructured around the State of the Gate and the Breadboard introduction. Both drafts will change; their existing Codex notes still describe the rest of their material. Claude will send revised drafts and an Interlude Δ find/replace note once Sam approves the wording. Everything else in the queue (Chapters 20–22, Interludes 21–22, Chapter Θ, Chapter 23, Interlude 23) is unaffected.

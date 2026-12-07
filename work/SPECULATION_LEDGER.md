@@ -658,6 +658,8 @@ The graph, Ockham/head-count and alikeness material remain intact. No speculativ
 
 **S041 clarification, before commit:** the ammonia material is an explanation of a possible biological route, not a favored retrospective diagnosis or an asserted contribution to the observed decline. No individual cause is established. Absence of cirrhosis or seizures cannot exclude hyperammonemia; high urea cannot establish it. Keep both limits. The computational-design question is whether a working triage summary can coexist with a richer retained model, rather than deleting what the summary leaves out. The value of that richer model would need testing against missed interactions, false alarms, uncertainty and decision burden.
 
+**6 December 2026 update:** the author-approved Body ending now runs through May 27, 2026. The counterfactual about preserving neurons and life is explicitly based on the author’s understanding; the “my reading” formulations become “my analysis” or “my judgment.” These edits preserve his assessment and memoir, without claiming that the optional records reconstruction has occurred. The existing mechanism/evidence distinction and conditional diagram remain.
+
 ## S042 — A world and its mathematics arising together
 
 **Recorded:** 22 November 2026, new Chapter Φ Alice, “The Rules Nobody Wrote.” **Status:** the author's ontological wager and opening research challenge. Develops S004; related to S003, S006 and S008.

@@ -1,0 +1,22 @@
+{
+  "manuscripts/volume-2/delta-interlude.md": {
+    "other_comments_preserved": true,
+    "image_links_unchanged": true,
+    "note_definitions_unchanged": true
+  },
+  "manuscripts/volume-2/delta-chapter.md": {
+    "other_comments_preserved": true,
+    "image_links_unchanged": true,
+    "note_definitions_unchanged": true
+  },
+  "manuscripts/volume-2/coda.md": {
+    "other_comments_preserved": true,
+    "image_links_unchanged": true,
+    "note_definitions_unchanged": true
+  },
+  "body_case_ends_in_may": true,
+  "old_march_cutoff_removed": true,
+  "boulevard_and_later_unchanged": true,
+  "coda_only_pointer_changed": true,
+  "new_episode_matches_reference": true
+}
