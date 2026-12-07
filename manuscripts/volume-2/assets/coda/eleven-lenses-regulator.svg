@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1180" viewBox="0 0 1200 1180" role="img" aria-labelledby="title desc">
+<title id="title">Eleven lenses, one proposed regulator</title>
+<desc id="desc">The world being regulated contains state (12), parts (13), hidden causes (14), dynamics (16), and shared substrate (19). Observation proceeds through sensing (15) to a model (17). A bounded operator (21) can revise the model and target (18). The model and target inform comparison and release, closure (22). Existing local effectors act on the world. A parallel dotted branch shows the collective Extended Hand proposed for Volume III. Wiring (20) concerns the connections throughout. All participants remain inside the larger system.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#333"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#202020}.title{font-size:35px;font-weight:700}.head{font-size:27px;font-weight:700}.label{font-size:25px;font-weight:600}.small{font-size:23px}.line{fill:none;stroke:#444;stroke-width:2}.flow{fill:none;stroke:#333;stroke-width:3;marker-end:url(#arrow)}.revise{fill:none;stroke:#555;stroke-width:2;marker-end:url(#arrow)}.future{fill:none;stroke:#555;stroke-width:3;stroke-dasharray:9 7;marker-end:url(#arrow)}</style>
+<rect width="1200" height="1180" fill="white"/>
+<text x="40" y="50" class="title" text-anchor="start">Eleven lenses, one proposed regulator</text>
+<text x="40" y="89" class="small" text-anchor="start">Figure II.1 · The book’s synthesis of Chapters 12–22</text>
+<rect x="40" y="235" width="330" height="660" rx="9" fill="#efefef" stroke="#555" stroke-width="1.6"/>
+<text x="65" y="280" class="head" text-anchor="start">THE WORLD</text>
+<text x="65" y="315" class="small" text-anchor="start">being regulated</text>
+<text x="65" y="375" class="label" text-anchor="start">12 · State</text>
+<text x="65" y="410" class="small" text-anchor="start">What condition persists?</text>
+<text x="65" y="470" class="label" text-anchor="start">13 · Parts</text>
+<text x="65" y="505" class="small" text-anchor="start">Who or what must fit?</text>
+<text x="65" y="565" class="label" text-anchor="start">14 · Hidden causes</text>
+<text x="65" y="600" class="small" text-anchor="start">What lies underneath?</text>
+<text x="65" y="660" class="label" text-anchor="start">16 · Dynamics</text>
+<text x="65" y="695" class="small" text-anchor="start">What changes what?</text>
+<text x="65" y="755" class="label" text-anchor="start">19 · Shared substrate</text>
+<text x="65" y="790" class="small" text-anchor="start">What bears the load?</text>
+<text x="65" y="853" class="small" text-anchor="start">Holons in their milieu</text>
+<rect x="470" y="180" width="260" height="120" rx="9" fill="#f5f5f5" stroke="#555" stroke-width="1.6"/>
+<text x="600" y="219" class="head" text-anchor="middle">21 · Operator</text>
+<text x="600" y="257" class="small" text-anchor="middle">A bounded mind</text>
+<rect x="830" y="180" width="300" height="120" rx="9" fill="#f5f5f5" stroke="#555" stroke-width="1.6"/>
+<text x="980" y="219" class="head" text-anchor="middle">18 · Target</text>
+<text x="980" y="257" class="small" text-anchor="middle">What should hold?</text>
+<path d="M730 240H830" class="revise"/>
+<text x="780" y="217" class="small" text-anchor="middle">revises</text>
+<path d="M600 300V355H980V430" class="revise"/>
+<text x="750" y="343" class="small" text-anchor="middle">revises the model</text>
+<rect x="470" y="430" width="260" height="140" rx="9" fill="#f5f5f5" stroke="#555" stroke-width="1.6"/>
+<text x="600" y="471" class="head" text-anchor="middle">15 · Sensing</text>
+<text x="600" y="510" class="small" text-anchor="middle">What reaches us?</text>
+<text x="600" y="543" class="small" text-anchor="middle">What is missed?</text>
+<rect x="830" y="430" width="300" height="140" rx="9" fill="#f5f5f5" stroke="#555" stroke-width="1.6"/>
+<text x="980" y="471" class="head" text-anchor="middle">17 · Model</text>
+<text x="980" y="510" class="small" text-anchor="middle">Which account fits?</text>
+<text x="980" y="543" class="small" text-anchor="middle">What would correct it?</text>
+<path d="M370 500H470" class="flow"/>
+<path d="M730 500H830" class="flow"/>
+<path d="M510 430V300" class="revise"/>
+<text x="526" y="397" class="small" text-anchor="start">evidence</text>
+<path d="M980 570V690" class="flow"/>
+<text x="1000" y="620" class="small" text-anchor="start">compare</text>
+<path d="M1130 240H1160V760H1130" class="flow"/>
+<text x="1147" y="660" class="small" text-anchor="start"></text>
+<rect x="830" y="690" width="300" height="140" rx="9" fill="#f5f5f5" stroke="#555" stroke-width="1.6"/>
+<text x="980" y="730" class="head" text-anchor="middle">22 · Closure</text>
+<text x="980" y="768" class="small" text-anchor="middle">Pause, compare,</text>
+<text x="980" y="801" class="small" text-anchor="middle">revise or release</text>
+<rect x="470" y="690" width="260" height="140" rx="9" fill="#f5f5f5" stroke="#555" stroke-width="1.6"/>
+<text x="600" y="732" class="head" text-anchor="middle">Local effectors</text>
+<text x="600" y="770" class="small" text-anchor="middle">Already present</text>
+<text x="600" y="803" class="small" text-anchor="middle">in Volume II</text>
+<path d="M830 760H730" class="flow"/>
+<path d="M470 790H370" class="flow"/>
+<text x="411" y="821" class="small" text-anchor="middle">action</text>
+<rect x="470" y="940" width="660" height="125" rx="9" fill="#fafafa" stroke="#555" stroke-width="1.6" stroke-dasharray="9 7"/>
+<text x="800" y="982" class="head" text-anchor="middle">The Extended Hand · Volume III</text>
+<text x="800" y="1020" class="small" text-anchor="middle">Collective action, offered and answerable</text>
+<path d="M980 830V940" class="future"/>
+<path d="M470 1005H205V895" class="future"/>
+<text x="370" y="975" class="small" text-anchor="middle">action</text>
+<text x="470" y="145" class="label" text-anchor="start">20 · Wiring: how these parts can work together</text>
+<text x="40" y="1118" class="small" text-anchor="start">Solid: observation and action already possible. Dotted: collective capacity to build.</text>
+<text x="40" y="1152" class="small" text-anchor="start">Observer, model and effectors are themselves parts of the larger world.</text>
+</svg>

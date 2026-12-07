@@ -1,0 +1,43 @@
+{
+  "claude/drafts/coda-2.md": {
+    "sha256": "6429982079d25ea8a0871076e7168810d1186237056835a854cddd46c6dbe28c",
+    "mtime": "2026-12-06T21:55:32.885693-07:00",
+    "size": 51137,
+    "snapshot": "inputs/claude-coda-2.md"
+  },
+  "claude/for-codex/coda-2-upgrade-note-for-codex.md": {
+    "sha256": "58ee2a13bf02d21f8f972f652f0aa4a3b76df775e9eecd3b291c2d8671186493",
+    "mtime": "2026-12-02T07:29:05.258713-07:00",
+    "size": 9747,
+    "snapshot": "inputs/coda-2-upgrade-note-for-codex.md"
+  },
+  "claude/for-codex/coda-2-and-theta-death-move-note-1202.md": {
+    "sha256": "707b3805189ff80a57610a23836a63a7e6ada7923e6bd81c2de047f90000c559",
+    "mtime": "2026-12-02T15:45:22.725345-07:00",
+    "size": 2844,
+    "snapshot": "inputs/coda-2-and-theta-death-move-note-1202.md"
+  },
+  "claude/planning/backup-gems-coda-2-1206.md": {
+    "sha256": "69654c7482a53a3bb9c40cea53674a972454f9b6bc78811c27a89cc0c03037ff",
+    "mtime": "2026-12-06T21:33:12.218994-07:00",
+    "size": 5071,
+    "snapshot": "inputs/backup-gems-coda-2-1206.md"
+  },
+  "manuscripts/volume-2/coda.md": {
+    "sha256": "a1936caca8b2c609e0ae840f202b243f390320bf1afdcd3b1f3347e408bdc2e7",
+    "mtime": "2026-11-15T15:33:05.065507-07:00",
+    "size": 18432,
+    "snapshot": "inputs/canon-before.md"
+  },
+  "manuscripts/volume-1/03-interlude.md": {
+    "sha256": "cbc30d6ffa658680bde93f7db1d944a69bd01d50452a1dca802dc6715cbb05eb",
+    "mtime": "2026-12-05T11:12:59.763059",
+    "size": 65293
+  },
+  "claude/planning/coda-2-notes-from-chapter-22.md": {
+    "sha256": "0faccfab495905e020f6d67e4662d84e6d7585ed798b351724415d742753799e",
+    "mtime": "2026-12-02T07:29:08.010863-07:00",
+    "size": 4936,
+    "snapshot": "inputs/coda-2-notes-from-chapter-22.md"
+  }
+}

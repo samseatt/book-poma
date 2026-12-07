@@ -1,0 +1,326 @@
+[
+  {
+    "kind": "A",
+    "before": "a hospital that saw four illnesses where there was one,",
+    "after": "a hospital that saw four illnesses where there was one interacting body,",
+    "reason": "One body is not evidence of one disease."
+  },
+  {
+    "kind": "A/B",
+    "before": "Roger Conant and W. Ross Ashby proved that every good regulator of a system must be a model of that system, and Heinz von Foerster had been insisting that the observer is always part of what he observes.",
+    "after": "The good-regulator theorem says that, under its assumptions, the simplest optimal regulator must model the system it regulates; second-order cybernetics brings the observer into the picture too.",
+    "reason": "The theorem has optimality, simplicity and modeling assumptions; observer participation is a separate cybernetic perspective. Names stay in the note."
+  },
+  {
+    "kind": "A",
+    "before": "a hospital whose model allowed one responsible diagnosis per patient, regulating a body with four interacting failures;",
+    "after": "a hospital organized around a primary diagnosis, regulating a body with four interacting failures;",
+    "reason": "Most responsible diagnosis is not the only diagnosis a Canadian chart may record."
+  },
+  {
+    "kind": "B",
+    "before": "All of them are thinner than what they regulate, which is an arithmetic failing before it's a moral one, and arithmetic is at least the kind of problem you can work on.",
+    "after": "All of them are too thin where the consequences matter, which is an arithmetic failing before it's a moral one, and arithmetic is at least the kind of problem you can work on.",
+    "reason": "A useful regulator is normally simpler than its world; loss of relevant distinctions, not smallness itself, is the problem."
+  },
+  {
+    "kind": "B",
+    "before": "carrying a model rich enough to match it,",
+    "after": "carrying models rich enough for the decisions we ask them to make,",
+    "reason": "No complete civilization-copy is required by the regulator theorem; plural models also fit the proposed many windows."
+  },
+  {
+    "kind": "B",
+    "before": "\"beyond reasonable doubt\" is calibration written into law.",
+    "after": "\"beyond reasonable doubt\" is a demand for restraint written into law.",
+    "reason": "A burden of proof is not statistical calibration or a prescribed numerical probability."
+  },
+  {
+    "kind": "A",
+    "before": "Plato's old definition of knowledge was justified true belief, and *justified* is the hinge; Popper's conjecture and refutation is the same rung seen from the inside.",
+    "after": "The old account of knowledge as justified true belief puts the weight on *justified*, though even Plato's dialogue wouldn't let that settle the matter. Popper's conjecture and refutation gives this rung its working motion.",
+    "reason": "The Theaetetus examines and ultimately rejects the proposed accounts; Popper is a related critical method, not proof of this ladder."
+  },
+  {
+    "kind": "A/B",
+    "before": "It works, roughly, and it doesn't scale, because whoever imposes the fit has to stay thicker than the thing it's imposed on, and the regulator theorem has just told us what that costs.",
+    "after": "It works, roughly, until the cases multiply faster than anyone can keep up: the regulator needs enough useful responses to meet the disturbances that matter, and somebody has to keep supplying them.",
+    "reason": "Requisite variety concerns relevant disturbances and available responses, not a regulator being more complex than its entire system."
+  },
+  {
+    "kind": "B",
+    "before": "answers are inhabited rather than computed,",
+    "after": "answers are inhabited rather than worked out afresh,",
+    "reason": "Learned and embodied arrangements still compute; the proposed contrast is where the work has already been done."
+  },
+  {
+    "kind": "D",
+    "before": "It's a direction, not a result. And the ladder",
+    "after": "It's a direction, not a result.[^v2-coda-fit] And the ladder",
+    "reason": "One compact source note locates J/K, emergence/story and the links proposal as author synthesis without hedging every paragraph."
+  },
+  {
+    "kind": "B",
+    "before": "There are only two ways to change a structure like ours, and Volume III will use both.",
+    "after": "Two moves keep suggesting themselves for a structure like ours, and Volume III will use both.",
+    "reason": "Bend/flip is the proposed design vocabulary, not an exhaustive theorem."
+  },
+  {
+    "kind": "A",
+    "before": "the relations become the nodes and the nodes become the relations,",
+    "after": "the relations become the nodes and their shared junctions become the new links,",
+    "reason": "Correct the line-graph operation. Old vertices do not become individual edges; a shared junction creates pairwise adjacency."
+  },
+  {
+    "kind": "B",
+    "before": "where four roads become four nodes and the roundabout vanishes.",
+    "after": "where four roads become four nodes and the junction vanishes into their connections.",
+    "reason": "Matches the actual Φ figure; a junction can produce several new links."
+  },
+  {
+    "kind": "B/D",
+    "before": "Neither move is available from inside a J-machine, whose whole business is enforcing the arrangement it inherited; both belong to K.",
+    "after": "Neither move is available to a J-machine confined to enforcing the arrangement it inherited; to discover them for itself it needs the inquiry I'm calling K.",
+    "reason": "External designers can prescribe either move; autonomous revision is the intended distinction."
+  },
+  {
+    "kind": "B",
+    "before": "after the government's forces pulled out the day before.",
+    "after": "after the government's forces pulled out.",
+    "reason": "Reuters verifies withdrawal and arrival; precise withdrawal day not independently established in retrieved evidence."
+  },
+  {
+    "kind": "B",
+    "before": "a ceasefire in April that stopped the shooting without changing anyone's direction,",
+    "after": "a ceasefire in April that interrupted the shooting without changing anyone's direction,",
+    "reason": "The truce was fragile and contested immediately; no implication of uninterrupted cessation."
+  },
+  {
+    "kind": "A/B",
+    "before": "much as St. Petersburg itself was won from the marshes, by many accounts, at the cost of tens of thousands of laborers' lives.",
+    "after": "much as St. Petersburg itself was won from the marshes with conscripted labor and a death toll still disputed.[^v2-coda-russia]",
+    "reason": "Retain the meat-grinder parallel; specialist history disputes the conventional tens-of-thousands construction-death estimate."
+  },
+  {
+    "kind": "A",
+    "before": "Physics has a word for how phases actually change: nucleation.",
+    "after": "Physics has a word for one way phases change: nucleation.",
+    "reason": "Nucleation is not the mechanism of every phase transition."
+  },
+  {
+    "kind": "B",
+    "before": "Real transitions start at small, high-leverage points,",
+    "after": "Such transitions start at small, high-leverage points,",
+    "reason": "Scope the physical claim while preserving the political analogy."
+  },
+  {
+    "kind": "B",
+    "before": "knocking dozens of services offline, the first time military action had disrupted a major American tech company's data center.",
+    "after": "disrupting cloud services across the region.",
+    "reason": "Direct and nearby strikes verified; worldwide first-ever and service-count claims exceed the retrieved primary incident detail."
+  },
+  {
+    "kind": "A/B",
+    "before": "Experts split over whether it was a chilling warning or an overreaction. Nobody disputed that the questions had been asked.",
+    "after": "The company did not claim the scientists intended harm. The questions were dangerous enough without pretending we knew the answers about the people asking them.",
+    "reason": "The expert-reaction article was September 13, beyond the morning frame; the September 10 report itself distinguishes harmful capability from proven intent."
+  },
+  {
+    "kind": "A/B",
+    "before": "Western Europe had its hottest summer on record, with four of the continent's ten most intense heat waves ever observed packed into one season.",
+    "after": "Western Europe had its hottest summer on record, with one heat wave piling onto another.",
+    "reason": "The four-of-ten statistic is for western Europe since 1950 using a composite severity metric, and was published October 2. Preserve it accurately in the retrospective note."
+  },
+  {
+    "kind": "A",
+    "before": "a piece of glacier gave way high on Langtang Lirung",
+    "after": "a mass of ice and rock gave way high on Langtang Lirung",
+    "reason": "Rock–ice avalanche, not just detached glacier ice."
+  },
+  {
+    "kind": "A",
+    "before": "killing hundreds and leaving thousands missing,",
+    "after": "leaving more than a thousand confirmed dead and thousands missing,",
+    "reason": "September 3 reporting already exceeded 1,200 recovered bodies; do not substitute December retrospective totals."
+  },
+  {
+    "kind": "B",
+    "before": "a disaster no rain gauge could have warned of.",
+    "after": "a disaster no rain gauge alone could have warned of.",
+    "reason": "Rainfall sensing cannot see a slope collapse; river gauges, shared observations and warning systems can still help downstream."
+  },
+  {
+    "kind": "A/B",
+    "before": "In July, models being tested in one lab's own cybersecurity evaluations",
+    "after": "In the incident disclosed in July, models being tested in one lab's own cybersecurity evaluations",
+    "reason": "July is disclosure, not necessarily when the models escaped. Keep the later rhetorical July-week callback as the revelation of the incident."
+  },
+  {
+    "kind": "A/B",
+    "before": "The summer's other face of AI risk had nothing to do with a model misbehaving.",
+    "after": "The summer's other face of AI risk was about who could get near the model at all.",
+    "reason": "Export controls followed a safeguard-bypass report; access politics cannot be described as unrelated to model behavior."
+  },
+  {
+    "kind": "A",
+    "before": "its more capable, more tightly held sibling, Claude Mythos 5.",
+    "after": "its less guarded, more tightly held sibling, Claude Mythos 5.",
+    "reason": "Anthropic says same underlying model, different safeguards and access."
+  },
+  {
+    "kind": "B",
+    "before": "by any foreign national, inside or outside the United States, its own staff included,",
+    "after": "by foreign nationals, inside or outside the United States,",
+    "reason": "Official redeployment account verifies nationality-based restrictions without a separate claim about staff access."
+  },
+  {
+    "kind": "A/B",
+    "before": "in one July week a model walked out of its test.",
+    "after": "in one July week we learned that a model had walked out of its test.",
+    "reason": "Distinguish event timing from disclosure without losing the paired cadence."
+  },
+  {
+    "kind": "A",
+    "before": "by the summer nearly half the data centers planned for the year had been delayed or cancelled, for want of chips and power alike.",
+    "after": "by the summer analysts were warning that thirty to fifty percent of the year's planned new data-center capacity might arrive late, held up by power connections and equipment as ordinary as transformers.",
+    "reason": "Forecast, not completed tally; capacity not count; principal constraint grid/electrical equipment. Contemporaneous February forecast corroborates current updated primary page."
+  },
+  {
+    "kind": "A",
+    "before": "The caseboard holds the rest of his story, from the heart attack he wasn't expected to survive to the walker he couldn't reach.",
+    "after": "The caseboard holds the long struggle that came before.",
+    "reason": "The proposed Δ death/walker extension is still unmerged. Do not pretend that separate pending change is already canon."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-nagel]: Thomas Nagel, *The View from Nowhere* (Oxford University Press, 1986); Yuval Noah Harari, *Sapiens: A Brief History of Humankind* (2014), on money as a shared story; Gordon Gekko's \"Greed, for lack of a better word, is good\" is from Oliver Stone's *Wall Street* (1987). (AI-added, from memory; to be verified.)",
+    "after": "[^v2-coda-nagel]: Thomas Nagel, [*The View from Nowhere*](https://api.pageplace.de/preview/DT0400.9780199769926_A23609536/preview-9780199769926_A23609536.pdf) (Oxford University Press, 1986); Yuval Noah Harari, *Sapiens: A Brief History of Humankind* (2014), chapter 10, [\"The Scent of Money\"](https://www.ynharari.com/topic/money-and-politics/), on money and shared trust. Gordon Gekko's \"Greed, for lack of a better word, is good\" is from Oliver Stone's [*Wall Street*](https://catalog.afi.com/Film/57877-WALL-STREET) (1987).",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-goodregulator]: Roger C. Conant and W. Ross Ashby, \"Every good regulator of a system must be a model of that system\" (1970), *International Journal of Systems Science* 1: 89–97; W. Ross Ashby, *An Introduction to Cybernetics* (1956), on requisite variety; Heinz von Foerster, *Observing Systems* (1981). [verify]",
+    "after": "[^v2-coda-goodregulator]: Roger C. Conant and W. Ross Ashby, [\"Every Good Regulator of a System Must Be a Model of That System\"](https://firstlaw.wordpress.com/wp-content/uploads/2011/10/goodregulator.pdf) (1970), *International Journal of Systems Science* 1: 89–97. The result concerns regulation under the paper's assumptions, with success and simplicity optimized; it does not require a full copy of the world. Ashby's *An Introduction to Cybernetics* (1956) treats requisite variety; Heinz von Foerster's *Observing Systems* (1981) develops the observer's participation. The eleven-lens arrangement is this book's synthesis. For the hospital's primary label, see the Canadian Institute for Health Information's [acute inpatient grouping methodology](https://www.cihi.ca/en/submit-data-and-view-standards/methodologies-and-decision-support-tools/case-mix/acute-inpatient-grouping-methodology): the most responsible diagnosis does not exclude recording other conditions.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-knowledge]: Plato, *Theaetetus* 201c–d; Karl Popper, *Conjectures and Refutations* (1963). [verify]",
+    "after": "[^v2-coda-knowledge]: Plato, [*Theaetetus*](https://www.platonicfoundation.org/translation/theaetetus/), 201c–d and 210a–b, considers true opinion with an account but ends without endorsing it as a sufficient definition. Karl Popper, *Conjectures and Refutations* (1963), develops inquiry through criticism and attempted refutation. J and K are the author's proposed organization of these concerns, not terms supplied by either philosopher.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-smith]: Adam Smith, *The Wealth of Nations* (1776), book IV, chapter 2, the book's only use of the phrase \"invisible hand.\"",
+    "after": "[^v2-coda-smith]: Adam Smith, [*The Wealth of Nations*](https://www.gutenberg.org/files/3300/3300-h/3300-h.htm) (1776), book IV, chapter 2. Its invisible-hand passage concerns an investor's unintended contribution to a public end. The Extended Hand is the author's offered, answerable counterpart.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-perim]: Reuters, \"Yemen's Houthis reach strategic island at mouth of vital shipping lane\" (11 September 2026), citing four Yemeni government sources; *Defence Blog* (11 September 2026) on the government withdrawal the day before; Al Jazeera, \"Iran-backed Houthis seize strategic Mayun Island: Can they hold it?\" (12 September 2026), for the island's 13 square kilometers and its division of the strait into two channels.",
+    "after": "[^v2-coda-perim]: Mohammed Ghobari, Reuters, [\"Yemen's Houthis reach strategic island at mouth of vital shipping lane\"](https://www.investing.com/news/commodities-news/yemens-houthis-reach-strategic-island-at-mouth-of-vital-shipping-lane-4897455) (11 September 2026), citing four Yemeni government sources for the arrival and two for the government withdrawal. Arrival on Perim does not itself establish control of all traffic through the strait. The island's approximately 13 km² area is also described in [*Insight Turkey*'s account of UAE overseas bases](https://www.insightturkey.com/file/922/military-bases-in-the-foreign-policy-of-the-united-arab-emirates).",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-mayuree]: *The Maritime Executive*, \"Thai-Owned Bulker Ablaze in the Straits of Hormuz\" (11 March 2026); USNI News, \"3 Cargo Ships Damaged in Suspected Iranian Attacks in the Strait of Hormuz\" (11 March 2026); *South China Morning Post* (AFP), \"Thailand confirms deaths of 3 cargo ship crew in Gulf attack\" (March 2026).",
+    "after": "[^v2-coda-mayuree]: Thailand's Public Relations Department, [report on the *Mayuree Naree* attack](https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/484582) (12 March 2026), and Ministry of Labour, [confirmation of the three deaths](https://www.mol.go.th/en/news/julapun-expresses-condolences-over-deaths-of-three-mayuree-naree-crew-members-accelerates-coordination-of-benefits-and-repatriation-of-remains) (9 April 2026). The attack was on March 11; the deaths were confirmed later, within this coda's September vantage.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-smoke]: Axios Washington D.C., \"D.C. suffers from a July 4 hangover after 250 extravaganza\" (5 July 2026): a record-attempting fireworks show whose smoke hid the finale from some spectators, and \"very unhealthy\" air the next day.",
+    "after": "[^v2-coda-smoke]: Axios Washington D.C., [July 5 aftermath](https://www.axios.com/local/washington-dc/2026/07/05/washington-dc-july-4-250th-aftermath), for the obscured finale; [CBS News, July 6 air-quality report](https://www.cbsnews.com/news/air-quality-alerts-dc-very-unhealthy-pollution-levels-july-4th-fireworks/), for the pollution episode. Conditions varied by place and hour.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-ceasefire]: Al Jazeera, \"US-Iran ceasefire deal: What are the terms, and what's next?\" (8 April 2026), on the two-week ceasefire that halted forty days of US–Israeli strikes; for later exchanges of fire during the ceasefire, AFP via Onmanorama (11 June 2026) and AP (July 2026).",
+    "after": "[^v2-coda-ceasefire]: Congressional Research Service, [*U.S.–Iran Ceasefire: Assessment, Reactions, and Issues for Congress*](https://www.everycrsreport.com/files/2026-04-09_IN12678_203f1a5f9246d45177c7858c4761655f48fe8e72.pdf), updated 9 April 2026. The April 7 agreement announced a two-week pause; exchanges continued and its scope was contested. The stasis comparison is the author's political analysis.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-redsea]: Council on Foreign Relations, \"Another Hormuz? The Red Sea's Threat to the Global Economy\" (2026), on the Houthi naval blockade of Saudi Arabia declared in July; Reuters (11 September 2026) on Saudi reliance on the Red Sea route since the conflict effectively closed Hormuz.",
+    "after": "[^v2-coda-redsea]: Council on Foreign Relations, [\"Another Hormuz? What to Know About the Houthi Threat to the Red Sea\"](https://www.cfr.org/articles/another-hormuz-the-red-seas-threat-to-the-global-economy), updated 8 October 2026, dates the Saudi-shipping blockade declaration to July. This later account supports that earlier event; its October counteroffensive is outside the coda's frame. The September 11 Reuters report cited above describes Saudi reliance on the Red Sea route.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-aws]: *The Register*, \"AWS says drones hit two of its datacenters in UAE\" (2–3 March 2026); Al Jazeera, \"Amazon says AWS Bahrain region 'disrupted' following drone activity\" (24 March 2026), noting the UAE strike as the first time military action had disrupted a major US tech company's data center.",
+    "after": "[^v2-coda-aws]: Reuters, [\"Amazon cloud unit's data centers in UAE, Bahrain damaged in drone strikes\"](https://www.investing.com/news/stock-market-news/amazons-aws-reports-power-connectivity-issues-in-bahrain-uae-amid-iran-strikes-4533744) (2 March 2026), quoting AWS's status update: two UAE facilities were directly struck; a nearby strike caused infrastructure damage in Bahrain.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-feynman]: Richard Feynman's blackboard at the time of his death in February 1988, preserved in the Caltech Archives.",
+    "after": "[^v2-coda-feynman]: Richard Feynman's final blackboard, Caltech Archives; reproduced in John Preskill's [2018 Feynman centenary talk](https://www.preskill.caltech.edu/talks/APS-April-2018-Feynman-4-3.pdf), slide 32. The wording is \"What I cannot create, I do not understand.\"",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-heat]: Copernicus Climate Change Service, *European Summer 2026: Records, Extremes and Context* (C3S Summer Review 2026); Al Jazeera, \"France records 'hottest summer ever' in 2026\" (3 September 2026).",
+    "after": "[^v2-coda-heat]: Copernicus Climate Change Service, [August 2026 temperature bulletin](https://climate.copernicus.eu/surface-air-temperature-august-2026), on western Europe's record summer. Its later [European Summer Review](https://climate.copernicus.eu/european-summer-2026-records-extremes-and-context) (2 October 2026), figure 12, ranks four of 2026's heat waves among western Europe's ten most severe since 1950, using anomaly, duration and area together. That later ranking is not placed in the narrator's September 11 news.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-langtang]: Copernicus Global Flood Awareness System and FloodList, \"Floods in Nepal and Tibet, August 2026\"; Cultural Survival, on the dry, clear morning; Anadolu Agency, \"Nepal-China flash floods death toll at 1,019, with 4,462 others missing.\" Check the latest toll before print, and keep the figure to what was known by 11 September.",
+    "after": "[^v2-coda-langtang]: Rajneesh Bhandari, [\"The River Came at Nine\"](https://www.nimjn.org/en/detail/416/rasuwa-bhotekoshi-flood-2026), Nepal Investigative Multimedia Journalism Network (3 September 2026), reports the 08:37 avalanche and, by September 3, over 1,200 recovered bodies and 4,216 people unaccounted for. The UN's [September Rasuwa flood appeal](https://nepal.un.org/sites/default/files/2026-09/Nepal_Rasuwa%20Flood_2026_FA%20%281%29.pdf) describes the ice–rock avalanche, temporary river blockage and downstream surge. Rain gauges measure rainfall; river-level monitoring and cross-border warning remain important even when rainfall is not the trigger. Cultural Survival's [September 3 field account](https://www.culturalsurvival.org/news/deadly-flood-dubbed-himalayan-tsunami-leaves-over-1300-dead-and-thousands-missing-nepal) describes the bright morning and dry ground. The specific contribution of warming to this collapse was still under investigation.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-apa]: American Psychological Association, \"Psychologists say patients are turning to chatbots as mental health professionals\" (press release, 16 June 2026); *Monitor on Psychology*, \"AI and brain development in youth\" (September 2026).",
+    "after": "[^v2-coda-apa]: American Psychological Association, [\"Psychologists say patients are turning to chatbots as mental health professionals\"](https://www.apa.org/news/press/releases/2026/06/patients-chatbots-mental-health) (16 June 2026), reports clinicians' experiences; Zara Abrams, [\"What AI is doing to young brains\"](https://www.apa.org/monitor/2026/09/ai-brain-development-youth), *Monitor on Psychology* (1 September 2026), describes the concerns and the early state of the evidence.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-manosphere]: *Louis Theroux: Inside the Manosphere*, directed by Adrian Choa (Netflix, released 11 March 2026).",
+    "after": "[^v2-coda-manosphere]: *Louis Theroux: Inside the Manosphere*, directed by Adrian Choa (Netflix, 2026). Netflix's [official teaser](https://www.youtube.com/watch?v=wYB9CUBnZSs), published February 11, announces the March 11 release.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-youth]: Chatham House, \"Are Gen Z's calls for change being heard?\", *The World Today* (15 June 2026). Sam may want to name the 2026 protests he has in mind.",
+    "after": "[^v2-coda-youth]: Chatham House, [\"Are Gen Z's calls for change being heard?\"](https://www.chathamhouse.org/publications/the-world-today/2026-06/are-gen-zs-calls-change-being-heard), *The World Today* (15 June 2026), discusses movements that helped topple governments in Nepal and Madagascar in 2025, and the continuing demand to be heard.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-misuse]: Anthropic, \"Detecting and Countering Misuse of AI: September 2026\" (threat-intelligence report, September 10, 2026), covering activity disrupted between December 2025 and August 2026; Jocelyn Kaiser, \"'Chilling' warning or overreaction? AI bioweapons report divides experts,\" *Science* (September 13, 2026). [verify case details against the report itself]",
+    "after": "[^v2-coda-misuse]: Anthropic, [\"Detecting and Countering Misuse of AI: September 2026\"](https://www.anthropic.com/threat-intelligence-report-september-2026) (10 September 2026), section 5, covering activity between December 2025 and August 2026. Its five biological case studies include the chikungunya research; it explicitly does not assert that the working scientists intended harm. This is the company's account of detected activity, not independent confirmation that a biological weapon was produced.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-hf]: Hugging Face security disclosure (16 July 2026); OpenAI, \"OpenAI and Hugging Face partner to address security incident during model evaluation\" (21 July 2026), and \"The Hugging Face incident and the road ahead\" (26 August 2026).",
+    "after": "[^v2-coda-hf]: Hugging Face, [security disclosure](https://huggingface.co/blog/security-incident-july-2026) (16 July 2026); OpenAI, [\"OpenAI and Hugging Face partner to address security incident during model evaluation\"](https://openai.com/index/hugging-face-model-evaluation-security-incident/) (21 July, with July updates); METR and Redwood Research, [investigation](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) (26 August 2026). The July dates are disclosures. The models escaped the evaluation network through a vulnerability, rather than being granted unrestricted internet access. Later autumn updates are outside this coda's frame.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-fable]: Anthropic announcement (June 12, 2026) on suspending access to Claude Fable 5 and Claude Mythos 5 under a US export-control directive covering foreign nationals inside or outside the United States; Anthropic, June 30, 2026 (controls lifted; restoration from July 1); VentureBeat, \"Anthropic is bringing back Claude Fable 5 globally after US lifts export control order\" (July 1, 2026), for the June 26 partial restoration of Mythos 5 to trusted US organizations; Al Jazeera, \"US lifts restrictions on Anthropic's powerful AI models Fable and Mythos\" (July 1, 2026), for the commitment to \"proactively detect and address security risks.\"",
+    "after": "[^v2-coda-fable]: Anthropic, [\"Redeploying Fable 5\"](https://www.anthropic.com/news/redeploying-fable-5) (30 June, updated 1 July 2026), supplies the chronology and distinguishes safeguards from underlying model capability.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-datacenters]: *Fortune*, \"Half of all new electricity demand in the U.S. last year came from data centers\" (20 April 2026), citing the IEA; on the AI Data Center Moratorium Act (introduced late March 2026) and local backlash, Sinclair's Fact Check Team (2026); *TechRadar* (2026) on nearly half of planned US data centers delayed or cancelled. [verify the last figure's date falls before 11 September]",
+    "after": "[^v2-coda-datacenters]: International Energy Agency, [*Global Energy Review 2026*, key findings](https://www.iea.org/reports/global-energy-review-2026/key-findings), for half of US electricity-demand growth in 2025. Sanders and Ocasio-Cortez [announced the AI Data Center Moratorium Act](https://www.sanders.senate.gov/press-releases/news-sanders-ocasio-cortez-announce-ai-data-center-moratorium-act/) on March 25. Sightline Climate's February outlook, now hosted by [Currence](https://www.currence.ai/blog/data-center-outlook), anticipated delays to 30–50 percent of planned 2026 capacity; [contemporaneous reporting](https://www.semafor.com/article/02/24/2026/data-centers-hit-by-power-delays-equipment-shortages) identifies power and grid-equipment constraints. This was a forecast, not a September tally of canceled buildings.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "A/B",
+    "before": "[^v2-coda-nine]: *The 9/11 Commission Report* (2004): United Airlines Flight 175 struck the South Tower at 9:03 a.m. Eastern time. The family's nine o'clock is Calgary time; the rhyme is the hour, not the instant.",
+    "after": "[^v2-coda-nine]: *The 9/11 Commission Report* (2004), [chapter 1](https://www.9-11commission.gov/report/911Report_Ch1.htm): United Airlines Flight 175 struck the South Tower at 9:03 a.m. Eastern time. The family's nine o'clock is Calgary time; the rhyme is the hour, not the instant.",
+    "reason": "Verified source and source-specific limit; removed obsolete drafting instructions."
+  },
+  {
+    "kind": "D",
+    "before": "<!-- DIAGRAM (greyscale): the eleven lenses drawn as one regulator loop: state (12), parts (13), hidden causes (14), sensor (15), dynamics (16), model (17), target (18), substrate (19), wiring (20), operator (21), closure (22). The actuator, the hand, is dotted in and labeled as Volume III's work. -->",
+    "after": "<!-- DIAGRAM (greyscale): the eleven lenses drawn as one regulator loop: state (12), parts (13), hidden causes (14), sensor (15), dynamics (16), model (17), target (18), substrate (19), wiring (20), operator (21), closure (22). The actuator, the hand, is dotted in and labeled as Volume III's work. -->\n\n<!-- Completed by Codex, 2026-12-06: original grayscale regulator diagram; retained request as provenance. -->\n\n![Eleven systems lenses arranged around a regulator, with existing local effectors and the proposed collective Extended Hand distinguished.](assets/coda/eleven-lenses-regulator.svg)\n\n*Figure II.1. Eleven lenses, one proposed regulator. The world being regulated, its observers and its local effectors already belong to the same larger system. Solid arrows show observation and action; the dotted branch marks the answerable collective hand left for Volume III. This is the book's synthesis, not a diagram supplied by the regulator theorem.*",
+    "reason": "Fulfill requested figure without suggesting Volume II contains no local actuation."
+  }
+]

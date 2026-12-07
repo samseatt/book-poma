@@ -219,7 +219,7 @@ IMMERSION. A Wimbledon daydream becomes a proposed virtual court: tracking, phys
 
 ## Coda II. The Crack and the Claw
 
-The diagnoses gather into a harder question: how to repair the stories and institutions we depend on without merely preserving their failures. A period of watching their continued unfolding tests the diagnosis and prepares the turn toward design.
+The eleven diagnoses gather into a regulator and two kinds of fit: Judicial, applied from outside, and Knowledge, earned from within. The summer of 2026 and a father's death give the reckoning its weight. The Extended Hand names the collective capacity still to build, as memory and reason yield to Noēsis and Volume III's work of design.
 
 # Part III --- Θ: The Basket We Weave --- Recipes for a Humane Future
 

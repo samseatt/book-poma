@@ -1,0 +1,15 @@
+{
+  "old_canon_comments_retained": true,
+  "incoming_comments_retained": true,
+  "ending_exact": true,
+  "nagel_paragraph_exact": true,
+  "father_final_paragraphs_exact": true,
+  "rune_path_preserved": true,
+  "i3_untouched": true,
+  "svg_valid": true,
+  "all_lenses_present": true,
+  "svg_grayscale": true,
+  "minimum_font_px_23": true,
+  "explicit_local_and_collective_effectors": true,
+  "claude_input_unchanged": true
+}
