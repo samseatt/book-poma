@@ -1,0 +1,13 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/21-chapter.md",
+  "sha256": "52facbda62d3a6942c35b2ccfa5ee65d5c29dff0cb4de8a39b06d893d1654ca7",
+  "defined_notes": 37,
+  "note_references": 37,
+  "parsed_notes": 37,
+  "html_note_backlinks": 37,
+  "display_equations": 1,
+  "bookwide_note_collisions": [],
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

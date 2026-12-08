@@ -1,0 +1,15 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/13-interlude.md",
+  "sha256": "ae3193e65f5a995ada44ee0fb9148f74936541c648424432d997647223afc71b",
+  "defined_notes": 43,
+  "note_references": 44,
+  "parsed_notes": 44,
+  "html_note_backlinks": 44,
+  "display_equations": 3,
+  "bookwide_note_collisions": [],
+  "warnings": [
+    "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+  ],
+  "errors": [],
+  "passed": true
+}

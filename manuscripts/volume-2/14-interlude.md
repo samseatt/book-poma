@@ -1,5 +1,7 @@
 ![](../assets/shared/interlude-gear.png)
 
+<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+
 <!-- AI-assisted: drafted from Sam's account of his quantum talks and the new plan; awaiting Sam's pass. Diagram requests for Codex are marked DIAGRAM. -->
 
 INTERLUDE 14
@@ -211,7 +213,7 @@ Within his five-axiom framework, Lucien Hardy showed in 2001 that quantum theory
 
 Three more results show how tightly the rules are pinned. Why *squared* amplitudes? In 1981 William Wootters asked how many states lie between two given ones that an experimenter could actually tell apart. With the best measurement and a common sampling scale, the statistical distance becomes the angle between the two pure states in Hilbert space; square roots of probabilities supply the coordinates.[^v2-i14-wootters] The geometry of quantum states is the geometry of telling things apart. Why only *pairs*? The Born rule gives pairwise interference terms, with no irreducible three-way term; a three-slit experiment in 2010 looked for a three-way term and found none, to within about a percent.[^v2-i14-tripleslit] And why *complex* numbers? One can write a version of quantum theory with real numbers alone, and for decades the choice looked like a convenience. In 2021 a team showed that the real version makes different predictions for a network of entangled sources, and experiments the following year sided with the complex one.[^v2-i14-realqt] The square root of minus one isn't bookkeeping. It's in the world.
 
-None of this says what the wave function is. But it changes the question. The rules of quantum mechanics look less like an arbitrary discovery and more like the only consistent way to do one particular job: to reason about possibilities that can be transformed smoothly into one another, that can't always be told apart, and whose parts never know more than the whole.
+None of this says what the wave function is. But it changes the question. Within these frameworks, quantum theory can be recovered from a small set of requirements about what preparations, transformations and measurements are allowed. The requirements still need defending. If I gave that second talk again, I'd ask which experiment could make us surrender one of them. Reconstructing the house from its foundations is impressive; it doesn't tell us that no other foundations can bear a house.
 <!-- End AI draft 2026-11-13. -->
 
 ### Two experiments from the second talk
@@ -274,6 +276,8 @@ Quantum computers aren't faster at everything. Most computer scientists believe 
 The obstacle is decoherence, the first talk's villain. A qubit's delicate superposition leaks into its environment within microseconds to seconds, depending on the hardware, and every gate adds a little error. The answer is **quantum error correction**, which Shor also pioneered: spreading the information of one "logical" qubit across many physical qubits, so that errors can be detected and fixed without measuring, and so destroying, the information itself.[^v2-i14-qec] Below a threshold, and with the noise and control conditions of fault tolerance satisfied, larger codes can drive the logical error rate down exponentially in their code distance. In December 2024, Google reported a superconducting chip, Willow, on which successively larger surface codes gave sustained below-threshold error suppression.[^v2-i14-willow] The target is moving too: a 2025 estimate from the same company put the job of factoring a 2048-bit RSA key at under a million noisy qubits running for less than a week, some twenty times fewer qubits than had been thought a few years earlier.[^v2-i14-rsa]
 
 The hardware is still a race among very different physical systems. Google's and IBM's qubits are superconducting circuits cooled to a hundredth of a degree above absolute zero. Others use trapped ions held in electric fields, neutral atoms arranged by laser "tweezers," photons, or the spins of single electrons in silicon. Microsoft is pursuing "topological" qubits, which would store information in a way protected by the shape of a quantum state, though its 2025 claims of progress have been disputed.[^v2-i14-majorana] Claims of "quantum advantage," a quantum computer beating any classical one at some task, have been made since 2019, and several were later matched by cleverer classical methods; broadly useful, fault-tolerant advantage remains the larger goal. A practical, error-corrected quantum computer able to break today's encryption is widely expected to take years more, perhaps a decade or longer; estimates vary and keep shifting.
+
+For my third talk, then, the useful question would be how much reliable computation reaches the answer. A qubit count leaves out the length of the calculation, the errors accumulated along it, and the repetitions needed to obtain a useful result. The classical competitor belongs in the comparison too. A machine can win the demonstration while the problem we wanted solved is still waiting outside.
 
 ## Bob, Through the Looking-Glass: Possibility, Probability and Hilbert Space
 

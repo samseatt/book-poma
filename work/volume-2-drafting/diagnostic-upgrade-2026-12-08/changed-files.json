@@ -1,0 +1,74 @@
+[
+  {
+    "file": "manuscripts/volume-2/12-interlude.md",
+    "before_sha256": "eb0ec3537d602078cd55409eba3d5a8ccd00fec184aa5ac9c1741e2882675380",
+    "after_sha256": "942a029f49eb818933d0a463c62ad6d02ebcb0308d05e6cbd43eeeddb962eedc",
+    "word_delta_excluding_comments": 71
+  },
+  {
+    "file": "manuscripts/volume-2/13-interlude.md",
+    "before_sha256": "af0a1b94849e0768c63d81eea4318a49074b9c64f7ac330bc724b9c8f5e8f75e",
+    "after_sha256": "ae3193e65f5a995ada44ee0fb9148f74936541c648424432d997647223afc71b",
+    "word_delta_excluding_comments": 147
+  },
+  {
+    "file": "manuscripts/volume-2/14-interlude.md",
+    "before_sha256": "b64e23864ec847c01307543eedac5ae113de4d1cbe65befdd78c26277a567ba4",
+    "after_sha256": "e7b2f2f3805049fbfa7ab645a135875cac26efd19ab883e85bce574b1693e3f0",
+    "word_delta_excluding_comments": 80
+  },
+  {
+    "file": "manuscripts/volume-2/15-interlude.md",
+    "before_sha256": "88a83d304fe07ba916a943c999e4be5d6830a2d0ca6026949247188a539c7f14",
+    "after_sha256": "dbd5ccc1554532a4a09f2ef3d1f36c0ca780aa680ff03b112b887489345a9c95",
+    "word_delta_excluding_comments": 138
+  },
+  {
+    "file": "manuscripts/volume-2/17-interlude.md",
+    "before_sha256": "c76e075d013b513d08a629169854920cb322de6614eafcc5a4631e64839decc5",
+    "after_sha256": "55483d8b1dd7ac8468f23c58c41014aea5b59ce40fb169a53ab4d625ad71dbe9",
+    "word_delta_excluding_comments": 102
+  },
+  {
+    "file": "manuscripts/volume-2/18-interlude.md",
+    "before_sha256": "c19ed110b0db9fd4d2040536f224bb7b4570428d761232d3312545dca1d99f79",
+    "after_sha256": "114f2ad1cdfa8892baefe6d831752a4f43b336b4da2dc703a79f6103ca35c614",
+    "word_delta_excluding_comments": 147
+  },
+  {
+    "file": "manuscripts/volume-2/19-interlude.md",
+    "before_sha256": "ff5650be31131aaa901a2b81fc31b91714fbb0fb4e669ccc6b3fd0dfc7f8ad3f",
+    "after_sha256": "dda8c7d5de48bb5c603f202eb62ad22b516e6ef855a9caffbc2f21913a7969b0",
+    "word_delta_excluding_comments": 44
+  },
+  {
+    "file": "manuscripts/volume-2/20-interlude.md",
+    "before_sha256": "8014cbec62eaae62dc4a00b340776ee9c135f3a00c246000fd05a395749cedf4",
+    "after_sha256": "536e25e407e62632999f81d46ae367c27aa047a6009374a2ffa5474aca8bc971",
+    "word_delta_excluding_comments": 66
+  },
+  {
+    "file": "manuscripts/volume-2/21-interlude.md",
+    "before_sha256": "93952c37877ff2720fa9414a7e025b9a7c530412bf1b58dce7de1006c13fa8bd",
+    "after_sha256": "de10b1293f4577d2af60fee701c3b7cd3c60786e61d75bd32d982184bab297dd",
+    "word_delta_excluding_comments": 63
+  },
+  {
+    "file": "manuscripts/volume-2/22-interlude.md",
+    "before_sha256": "4bb8fc775ad9c7b390a0c7ccc85d0176c39af323028982d52cf25b24a6905b55",
+    "after_sha256": "9653ecf70a8a57cd3b8aae30fa660170d9dc8ccd544de97d8fee1df210114edf",
+    "word_delta_excluding_comments": 91
+  },
+  {
+    "file": "manuscripts/volume-2/delta-chapter.md",
+    "before_sha256": "23b6d797c48674fdcd84a4ba24d166baa92b9ab24bc1940a07915c1f52ed7674",
+    "after_sha256": "a1dbfbeb5af16d17138803b005170a04f52331c71266a5c12a457942b9e76b8c",
+    "word_delta_excluding_comments": 111
+  },
+  {
+    "file": "manuscripts/volume-2/delta-interlude.md",
+    "before_sha256": "dd599c36b68d7aa562bb85c952df4284062221b684d6e7c50e17c221e7a84f00",
+    "after_sha256": "093c283bf1327ecf7be152287c3edd4657d93a732c0db88bf4d0b45602681ded",
+    "word_delta_excluding_comments": 281
+  }
+]

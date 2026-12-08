@@ -1,0 +1,13 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/20-chapter.md",
+  "sha256": "a793ddea463ae08aa0f3bb2ea1212c779bfbbb994c8cbcf9048c2d6d5d9bc3cf",
+  "defined_notes": 36,
+  "note_references": 36,
+  "parsed_notes": 36,
+  "html_note_backlinks": 36,
+  "display_equations": 1,
+  "bookwide_note_collisions": [],
+  "warnings": [],
+  "errors": [],
+  "passed": true
+}

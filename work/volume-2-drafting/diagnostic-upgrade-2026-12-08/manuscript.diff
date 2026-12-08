@@ -1,0 +1,137 @@
+--- a/manuscripts/volume-2/12-interlude.md
++++ b/manuscripts/volume-2/12-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -132 +134,3 @@
+-There's one more surprise. If clocks everywhere run at different rates, depending on motion and gravity, can we even speak of the age of the universe? We can, because on the largest scales, matter is spread out evenly, and the universe is expanding. Cosmologists define a **cosmic time**: the time recorded by clocks that move along with the expansion, at rest relative to the cosmic microwave background, the afterglow Chapter 1 heard as a hiss. By those clocks, the universe is about 13.8 billion years old.[^v2-i12-planck] It's a privileged time, but a practical rather than an absolute one, picked out by how the matter happens to be arranged rather than by any law that demands it.
++There's one more surprise. If clocks everywhere run at different rates, depending on motion and gravity, can we even speak of the age of the universe? We can, because on the largest scales, matter is spread out evenly, and the universe is expanding. Cosmologists define a **cosmic time**: the time recorded by clocks that move along with the expansion, at rest relative to the cosmic microwave background, the afterglow Chapter 1 heard as a hiss. Fitting the observations to the standard cosmological model gives an age, in that cosmic time, of about 13.8 billion years.[^v2-i12-planck] It's a privileged time, but a practical rather than an absolute one, picked out by how the matter happens to be arranged rather than by any law that demands it.
++
++Nobody has retrieved an Omega that was wound at the Big Bang. The age is inferred from the machinery we think governed the expansion. That machinery can be tested against other observations, and has earned considerable trust; the precision of its fitted answer still isn't a certificate that every assumption beneath it is complete. Even a cosmic clock needs its back opened.
+--- a/manuscripts/volume-2/13-interlude.md
++++ b/manuscripts/volume-2/13-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -117,0 +120,2 @@
++My mother's circles in Chapter 1 were drawn around traces. Here the missing trace matters: a failed search can rule out a candidate only where the apparatus was capable of catching it. A blank photograph and an empty universe are different propositions. The identity card needs a place for how we looked, as well as what we found.
++
+@@ -180,0 +185,2 @@
++
++At Union South I could answer back, badly. A record may speak for me in places where I am never invited into the conversation. Once two records have been wrongly joined, correcting the name in one database doesn't necessarily recall the decisions already made from the join. The useful test is what happens next: can the system undo the match, find the copies that inherited it, and give the person a way to contest its consequences? Making an identity easier to carry also makes its mistakes easier to distribute.
+--- a/manuscripts/volume-2/14-interlude.md
++++ b/manuscripts/volume-2/14-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -214 +216 @@
+-None of this says what the wave function is. But it changes the question. The rules of quantum mechanics look less like an arbitrary discovery and more like the only consistent way to do one particular job: to reason about possibilities that can be transformed smoothly into one another, that can't always be told apart, and whose parts never know more than the whole.
++None of this says what the wave function is. But it changes the question. Within these frameworks, quantum theory can be recovered from a small set of requirements about what preparations, transformations and measurements are allowed. The requirements still need defending. If I gave that second talk again, I'd ask which experiment could make us surrender one of them. Reconstructing the house from its foundations is impressive; it doesn't tell us that no other foundations can bear a house.
+@@ -276,0 +279,2 @@
++
++For my third talk, then, the useful question would be how much reliable computation reaches the answer. A qubit count leaves out the length of the calculation, the errors accumulated along it, and the repetitions needed to obtain a useful result. The classical competitor belongs in the comparison too. A machine can win the demonstration while the problem we wanted solved is still waiting outside.
+--- a/manuscripts/volume-2/15-interlude.md
++++ b/manuscripts/volume-2/15-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -76,0 +79,2 @@
++
++Persia required no improvement in my eyesight. I could see the cat perfectly well; I had supplied the wrong model of what to do with her. Better sensing wouldn't have repaired that mistake. A classifier can make the same error more efficiently, translating a perfectly sharp image into the wrong name, then handing that name to something with permission to act.
+@@ -189,0 +194,2 @@
++But suppose the old reading has already raised an alarm. Updating the dashboard may leave a technician on the road, stock marked for disposal, or a person still believing that someone failed. The correction has to reach the decisions made from the reading. My two scoldings had this in common: there was news that could have stopped them, but it hadn't reached the person about to act. Publishing the truth and repairing the consequences of an earlier account are different jobs.
++
+@@ -220 +226 @@
+-A wearable is the same architecture fastened to a body, and the body is part of the instrument. A watch reading a heart rate through the skin depends on contact, fit, skin, sweat and whether it's being worn at all; a home monitor depends on someone remembering to use it. So the commonest failure isn't a wrong number but a missing one, and the design has to decide what a missing number means. A watch that shows yesterday's resting heart rate because it spent the night on the dresser, or an app that treats "no readings" as "no problems," has turned the absence of a signal into reassurance. That's the board-and-diary error of Chapter 15 in a consumer product: a gap read as a fact. The interface, which Interlude 9 called the place where people and machines meet, here includes the strap, the skin and the act of putting the thing on.
++A wearable is the same architecture fastened to a body, and the body is part of the instrument. A watch reading a heart rate through the skin depends on contact, fit, skin, sweat and whether it's being worn at all; a home monitor depends on someone remembering to use it. A missing number is a failure of its own, and the design has to decide what that absence means. A watch that shows yesterday's resting heart rate because it spent the night on the dresser, or an app that treats "no readings" as "no problems," has turned the absence of a signal into reassurance. That's the board-and-diary error of Chapter 15 in a consumer product: a gap read as a fact. The interface, which Interlude 9 called the place where people and machines meet, here includes the strap, the skin and the act of putting the thing on.
+--- a/manuscripts/volume-2/17-interlude.md
++++ b/manuscripts/volume-2/17-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -229,0 +232,2 @@
++
++I don't work in cybersecurity. I don't perform surgery in my garage either, and familiarity with the parts is no substitute for the people who know how those parts fail. What I do know is the care that goes into building a useful system, and the deflating thought that someone else may be applying equal ingenuity to ruining it. Expertise has to remain on the payroll after the ribbon is cut. So does the authority to stop an unsafe release. My mother could retire Winkie with a fur and a shotgun. A security team has to keep finding out whether he's back.
+--- a/manuscripts/volume-2/18-interlude.md
++++ b/manuscripts/volume-2/18-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -76,0 +79,2 @@
++My own work met these promises in pieces: the fixed-income exchange and portfolio applications of my Bay Street years, then interfaces into a COBOL payment system at Toyota Financial. A trader could carry the newer applications on a handheld; older machinery still did its work behind an interface. The age of the software was less revealing than the obligation each piece was allowed to record.
++
+@@ -101,0 +106,2 @@
++
++After payment, the supplier holds a claim on its bank. It may use that balance to meet payroll, pay down a loan or buy an investment, beginning another set of promises. The bank doesn't wait for these particular dollars before it can lend: as we saw, lending creates a new deposit. It does need the funding, settlement resources and capacity to bear losses that let it honor its obligations. Following the money soon means following several promises, rather than one traveling purse.[^v2-i18-money]
+--- a/manuscripts/volume-2/19-interlude.md
++++ b/manuscripts/volume-2/19-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -187 +189 @@
+-Start with what the machine can see, which is never one thing. A pathology slide shows cells, architecture and neighborhoods at a resolution a whole-body scan does not provide. A scan, in exchange, puts lesions somewhere in a person and watches them over months. Sequencing samples the molecular differences; blood counts, symptoms and organ function report on the body all of this is happening inside; the treatment history records what has already been tried on it. Each window carries its own date, its own units and its own blind spot. Putting them in one chat window does not make them agree.
++Start with what the machine can see, which is never one thing. A pathology slide shows cells, architecture and neighborhoods at a resolution a whole-body scan does not provide. A scan, in exchange, puts lesions somewhere in a person and watches them over months. Sequencing samples the molecular differences; blood counts, symptoms and organ function report on the body all of this is happening inside; the treatment history records what has already been tried on it. Each window carries its own date, its own units and its own blind spot. Putting them in one chat window does not make them agree. A model of my mother's kind of cancer would also have to account for how little disease might show through each window. A quiet scan cannot be allowed to empty the model's abdomen of cancer by definition. The instrument's blindness belongs inside the calculation.
+--- a/manuscripts/volume-2/20-interlude.md
++++ b/manuscripts/volume-2/20-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -173,0 +176,2 @@
++
++Stopping needs an account too: which workers received the instruction, which jobs are still running, and which consequences are already beyond recall? A paused coordinator can sit quietly while its earlier orders keep spending money. Two cabs don't stop because the person who hailed them has changed his mind. Delegation distributes the work; it mustn't leave the owner of the undertaking guessing where the brakes went.
+--- a/manuscripts/volume-2/21-interlude.md
++++ b/manuscripts/volume-2/21-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -343,0 +346,2 @@
++
++A further test is to change the task. If our route decoder succeeds only with its familiar map and two familiar buttons, it has not yet explained navigation. A new street, a different way of reporting the choice, or a changed destination can help separate a proposed mechanism from a successful laboratory trick. London owes us no promise to stay inside the scanner.
+--- a/manuscripts/volume-2/22-interlude.md
++++ b/manuscripts/volume-2/22-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -205,0 +208,2 @@
++Suppose we have practiced, built something and made friends in that world. Now the supplier closes it, changes its rules, or makes staying intolerable. What can we carry out? An account export may preserve a list of purchases while losing the place where they worked and the people who made them matter. A world can be convincing enough to inhabit and still be a poor place to leave a life. Interlude 17 asked how to recover when the guard fails; here we have to ask what survives when the landlord does.
++
+--- a/manuscripts/volume-2/delta-chapter.md
++++ b/manuscripts/volume-2/delta-chapter.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -200 +202 @@
+-The interludes change too. In Volume I, they mirrored the chapters with machines. Now that carbon and silicon have begun to run as one system, each interlude examines the machinery behind the chapter's lens: the mechanisms, processes and engineered apparatus that produce, maintain or exploit what the chapter diagnoses, whether biological, physical, computational or institutional. And the closing voices change. Maggie and Alex, the human and silicon arrows of Volume I, hand the last word to two new companions: **Mneme**, memory, looking back to anchor what we are, and **Logos**, reason, looking forward to ground how we know. Where Maggie and Alex spoke as mirrors, Mneme and Logos speak as a parallax, two views of one thing, whose difference gives it depth.
++The interludes change too. In Volume I, they mirrored the chapters with machines. Now that carbon and silicon have begun to run as one system, each interlude examines the machinery behind the chapter's lens: the mechanisms, processes and engineered apparatus that produce, maintain or exploit what the chapter diagnoses, whether biological, physical, computational or institutional. We will also ask where that machinery fails, what its theory leaves unresolved, and who has to make up the difference. And the closing voices change. Maggie and Alex, the human and silicon arrows of Volume I, hand the last word to two new companions: **Mneme**, memory, looking back to anchor what we are, and **Logos**, reason, looking forward to ground how we know. Where Maggie and Alex spoke as mirrors, Mneme and Logos speak as a parallax, two views of one thing, whose difference gives it depth.
+@@ -214,0 +217,2 @@
++Each also brings its instruments of judgment: a pain score, a scale, a profile at a booth, a prophet's account of a defeat. What counts as evidence helps decide what the machine may do next. An instrument can begin by informing a judgment and end by making it, with nobody left responsible for the distance between the two. Sometimes the reading is wrong. Sometimes it is exact and the question is wrong. The caseboard will open those instruments too. Tomorrow's archaeology may include what we used to pronounce today healthy.
++
+--- a/manuscripts/volume-2/delta-interlude.md
++++ b/manuscripts/volume-2/delta-interlude.md
+@@ -1,0 +2,2 @@
++
++<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+@@ -20 +22 @@
+-Over him stood the ER doctor, a capable-looking man in his forties, alert and steady and, by all appearances, doing what he thought sensible. He wasn't a villain in the scene. He was a serious physician in a narrowing corridor, trying to decide whether it led to rescue or to a softened form of surrender. A great deal of medicine, I later learned, lives in that corridor.
++Over him stood the ER doctor, a capable-looking man in his forties, alert and steady and, by all appearances, doing what he thought sensible. He was a serious physician in a narrowing corridor, trying to decide whether it led to rescue or to a softened form of surrender. A great deal of medicine, I later learned, lives in that corridor.
+@@ -40 +42 @@
+-That night contained, in compressed form, the whole problem this interlude examines. A living system had entered an institution carrying many signals at once (age, pain, a failing rhythm, bodily indignity, uncertain cognition, missing context), and the institution, with understandable haste, had begun to collapse them into one broad conclusion. It wasn't wickedness. It was grammar: a system fluent in the nouns of decline and less practiced in the verbs of rescue.
++That night contained, in compressed form, the whole problem this interlude examines. A living system had entered an institution carrying many signals at once (age, pain, a failing rhythm, bodily indignity, uncertain cognition, missing context), and the institution, with understandable haste, had begun to collapse them into one broad conclusion. The failure had a grammar: a system fluent in the nouns of decline and less practiced in the verbs of rescue.
+@@ -48 +50 @@
+-The healthcare system is a machine of another kind, with its own truths: protocols, roles, thresholds, labels, shift changes, discharge habits and a chronic temptation to reduce a high-dimensional physiology to a few numbers and a respectable noun. My father's admissions put those two machines in the same room: a heart with a slowing rhythm, a liver episode, a glucose crisis, recurrent fluid overload, a weight on a board that disagreed with the weight in his diary, and finally the weeks that followed it. Each episode offers more than one possible account. The events I witnessed and the explanations I was given sent me looking at the biology behind them. A detailed review of his records may follow separately. <!-- OPTIONAL CASE-STUDY TODO: [COMPANION: Body — full case report, CARE format] --> Here I combine what I witnessed with my later reading of the physiology. Those mechanisms can explain how an episode could happen; they do not, by themselves, establish what happened in him.
++The healthcare system is a machine of another kind, with its own truths: protocols, roles, thresholds, labels, shift changes, discharge habits and a chronic temptation to reduce a high-dimensional physiology to a few numbers and a respectable noun. My father's admissions put those two machines in the same room: a heart with a slowing rhythm, a liver episode, a glucose crisis, recurrent fluid overload, a weight on a board that disagreed with the weight in his diary, and finally the weeks that followed it. Each episode offers more than one possible account. The events I witnessed and the explanations I was given sent me looking at the biology behind them. A detailed review of his records may follow separately. <!-- OPTIONAL CASE-STUDY TODO: [COMPANION: Body — full case report, CARE format] --> Here I combine what I witnessed with my later study of the physiology. Those mechanisms can explain how an episode could happen; they do not, by themselves, establish what happened in him.
+@@ -293,0 +296,2 @@
++
++The next diagnostic task was to examine the number itself. Who had been weighed, what had been copied, and which account should govern the infusion while the disagreement was resolved? A repeat measurement the next morning could supply another number. It could not give him back the hours during which the disputed one still had the authority to prescribe.
+@@ -422,0 +427,2 @@
++The car may have to brake before it has settled what the obstacle is. If a tidy noun is required before protective action, grammar has become a condition of survival. My father's culverts allowed for rivers that weren't there yet. A prediction ought to leave room for a person whose next step the machine hasn't learned to name.
++
+@@ -462,0 +469,2 @@
++A supervisor did recognize the mistake in my case. The machinery of correction existed; it hadn't traveled with the first decision. Checking that an officer was entitled to decide would not have discovered that he was wrong about me. Chapter 8's divided patriotism survives the distinction: I can care about the republic and still ask it to distinguish a suspicious pattern from the person standing in front of it.
++
+@@ -522,0 +531,2 @@
++History as judgment is also a diagnostic method. Defeat is the symptom; disloyalty supplies the cause. But what defeat could count against that account? If each fresh calamity merely proves that repentance was insufficient, the diagnosis has arranged never to be the thing in need of correction. The ruler, the war and the harvest may still deserve investigation. A moral verdict can bring the inquiry to an end before any of them is questioned.
++
+@@ -547 +557 @@
+-Even then, the story didn't flatten into "religion bad, unbelief good." I began my undergraduate life as an atheist at a Jesuit university, precisely because I thought openness required that kind of encounter. It was generous in some ways, evasive in others. At USC, I spent my days with Jewish buddies. And the Abrahamic family wasn't the only one I lived among: there were Taoist and Chinese communist roommates in Madison, a Hindu family in the Bay Area, a Zoroastrian coworker in Seattle, New Age baristas in Toronto, Bahá'í family friends in the BC Interior, Buddhist mindfulness meditators in Vancouver and Sikh caregivers in Calgary. Across Judaism, Christianity and Islam, I've known not caricatures but human beings: Jewish-born scholars of impeccable intellect, Christians who devote their lives to strangers they'll never profit from, Muslims who would spend themselves entirely for those they love. I've seen moral beauty, courage, discipline and genuine tenderness inside all three. I've also seen cages, daggers, deceit and gaslighting in the name of the same. A house whose doors sometimes lock from the outside never quite becomes a home. And no one lies back to look at a sky that occasionally falls in shards.
++Even then, the story didn't flatten into "religion bad, unbelief good." I began my undergraduate life as an atheist at Marquette, a Jesuit university. I had crossed an ocean out of one religious enclosure and found a theology requirement waiting on the other shore. The philosophy class felt archaic to me too; those were among my reasons for moving to Wisconsin–Madison. The encounters were generous in some ways, evasive in others. At USC, I spent my days with Jewish buddies. And the Abrahamic family wasn't the only one I lived among: there were Taoist and Chinese communist roommates in Madison, a Hindu family in the Bay Area, a Zoroastrian coworker in Seattle, New Age baristas in Toronto, Bahá'í family friends in the BC Interior, Buddhist mindfulness meditators in Vancouver and Sikh caregivers in Calgary. Across Judaism, Christianity and Islam, I've known not caricatures but human beings: Jewish-born scholars of impeccable intellect, Christians who devote their lives to strangers they'll never profit from, Muslims who would spend themselves entirely for those they love. I've seen moral beauty, courage, discipline and genuine tenderness inside all three. I've also seen cages, daggers, deceit and gaslighting in the name of the same. A house whose doors sometimes lock from the outside never quite becomes a home. And no one lies back to look at a sky that occasionally falls in shards.

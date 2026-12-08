@@ -1,5 +1,7 @@
 ![](../assets/shared/interlude-gear.png)
 
+<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+
 <!-- Bob replaced 2026-11-14 ("The Observable Cancer"); earlier Bob kept in interlude-19-superseded.md. -->
 <!-- Canonical adoption and author-approved development, 2026-11-27: biology and computational oncology, focused speculative Bob, five grayscale figures. -->
 <!-- AI-assisted: revised from Sam's draft and the medical records he supplied; awaiting Sam's pass. Diagram requests for Codex are marked DIAGRAM. -->
@@ -184,7 +186,7 @@ Two other ideas change what we watch and how we fight. **Liquid biopsies** look 
 
 A cancer diagnosis puts a name on the folder. It does not say which populations are inside it, which of them are expanding, what they have come to depend on, or where the next treatment will push them. The machinery these interludes have been assembling can help ask those questions. It also arrives with its own talent for being confidently wrong, which is the part worth watching.
 
-Start with what the machine can see, which is never one thing. A pathology slide shows cells, architecture and neighborhoods at a resolution a whole-body scan does not provide. A scan, in exchange, puts lesions somewhere in a person and watches them over months. Sequencing samples the molecular differences; blood counts, symptoms and organ function report on the body all of this is happening inside; the treatment history records what has already been tried on it. Each window carries its own date, its own units and its own blind spot. Putting them in one chat window does not make them agree.
+Start with what the machine can see, which is never one thing. A pathology slide shows cells, architecture and neighborhoods at a resolution a whole-body scan does not provide. A scan, in exchange, puts lesions somewhere in a person and watches them over months. Sequencing samples the molecular differences; blood counts, symptoms and organ function report on the body all of this is happening inside; the treatment history records what has already been tried on it. Each window carries its own date, its own units and its own blind spot. Putting them in one chat window does not make them agree. A model of my mother's kind of cancer would also have to account for how little disease might show through each window. A quiet scan cannot be allowed to empty the model's abdomen of cancer by definition. The instrument's blindness belongs inside the calculation.
 
 Interlude 11's neural networks can help read them. A **convolutional neural network** learns image features from repeated local patterns; a **graph neural network** can treat cells as nodes and their spatial relationships as edges, which is one way of saying that a tissue is a social network with consequences. In Pathomic Fusion, image and cell-graph features were combined with genomic information to predict survival in glioma and kidney-cancer datasets.[^v2-i19-pathomic] There, "multimodal" earns its keep: it relates what the tissue looks like to molecular information the picture cannot supply. But the demonstrated task was prognosis, and a model good at forecasting who fares badly has not thereby learned which intervention would make that person fare better. Prophecy and advice are different trades.
 

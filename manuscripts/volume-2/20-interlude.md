@@ -1,5 +1,7 @@
 ![](../assets/shared/interlude-gear.png)
 
+<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+
 <!-- Canonical adoption, 2026-12-05: Claude’s prose return adopted after source/mechanism checks. Earlier handoff and diagram-request comments below remain historical provenance. Figure 20.2 is installed. No DGM experiment or fictional test run is represented as performed for this book. -->
 
 <!-- AI-assisted: the vignette is Sam's own, lightly edited; the rest drafted to the agreed plan; awaiting Sam's pass. Diagram requests for Codex are marked DIAGRAM. -->
@@ -171,6 +173,8 @@ Interlude 11 introduced LangGraph's state, nodes and conditional edges. Here its
 Suppose an agent starts an expensive remote job, the service accepts it and the connection drops before the receipt comes back. Resuming from "job not confirmed" and submitting again can buy two jobs. Interlude 18 already supplied the remedy: name the operation, ask what was accepted and reconcile before retrying. The new intelligence has inherited an old distributed-systems problem rather than abolishing it.
 
 Version control offers another useful boundary. A proposed edit can be inspected as a difference between versions, a branch can be tested before adoption, and a rejected version can stay on the shelf. Reverting files still doesn't recall an email, unspill a secret or undo a physical act. I'd want any agent's account of its work to distinguish **proposed, attempted, confirmed and independently checked**. A single "done" is a very small suitcase for that much luggage.
+
+Stopping needs an account too: which workers received the instruction, which jobs are still running, and which consequences are already beyond recall? A paused coordinator can sit quietly while its earlier orders keep spending money. Two cabs don't stop because the person who hailed them has changed his mind. Delegation distributes the work; it mustn't leave the owner of the undertaking guessing where the brakes went.
 
 A person belongs in the loop where they have the information and the standing to make a consequential choice. That needn't mean being asked permission to read every file. Interlude 18's standing mandate can cover routine acts, while a changed purpose or a new kind of consequence calls for a fresh decision. Chapter 21 will show why merely parking a person at the end of a fast chain doesn't supply a useful intervention. "Approve" should arrive with something a person can actually judge.
 <!-- END CODEX C07 -->

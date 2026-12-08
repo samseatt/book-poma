@@ -1,5 +1,7 @@
 ![](../assets/shared/interlude-gear.png)
 
+<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+
 <!-- AI-assisted: rebuilt from Sam's draft and the new plan; Sam's own lines kept wherever they survived; awaiting Sam's pass. Diagram requests for Codex are marked DIAGRAM. -->
 
 INTERLUDE 13
@@ -115,6 +117,8 @@ Dark energy is odder still, since it may not be a thing at all. The simplest acc
 So the census of identity ends with an embarrassment worth stating plainly. One entry on an electron's card is measured to about a part in ten trillion, and for nineteen-twentieths of the contents, we can't read the card.
 <!-- End AI draft 2026-11-13. -->
 
+My mother's circles in Chapter 1 were drawn around traces. Here the missing trace matters: a failed search can rule out a candidate only where the apparatus was capable of catching it. A blank photograph and an empty universe are different propositions. The identity card needs a place for how we looked, as well as what we found.
+
 
 ## The Ladder of Things That Hold
 
@@ -178,6 +182,8 @@ Computing has its own theory of identity, and it's worth a short look, because i
 Object-oriented programming rests on a distinction philosophers know as **type and token**. A **class** is a type: a template defining what data an object of that kind holds and what it can do. An **instance** is a token: one particular object made from the template, with its own data. Ten thousand customer objects can share one Customer class, as every electron shares the same field. Classes can inherit from one another, a Savings Account being a kind of Account, which adds and overrides behavior, building taxonomies that look a good deal like the categories at Union South, and that can be just as clumsy when the world doesn't fit them.
 
 And computing has to decide, constantly, what makes two things the same. Most languages distinguish **identity** from **equality**. Identity asks whether these are the same object, the same instance in memory. Equality follows a rule the program chooses, perhaps comparing their contents. Two customer records can match in name and address without being the same record, or even naming the same person. Systems that confuse the two make the kinds of mistakes institutions make, merging two people who happen to share a name, or treating one person as two because their details changed.
+
+At Union South I could answer back, badly. A record may speak for me in places where I am never invited into the conversation. Once two records have been wrongly joined, correcting the name in one database doesn't necessarily recall the decisions already made from the join. The useful test is what happens next: can the system undo the match, find the copies that inherited it, and give the person a way to contest its consequences? Making an identity easier to carry also makes its mistakes easier to distribute.
 
 The deepest move came later, with **content addressing**. Most systems identify a thing by where it is: a file path, a web address, a memory location. Move it, and its identity breaks. Content-addressed systems identify a thing by a fingerprint of what it is, a cryptographic hash computed from its contents, so that a change to the content almost certainly produces a different identifier, and identical encoded content has the same one. The version-control system Git, used by most of the world's programmers, works this way: file contents, directory trees and commits are stored as objects named by hashes of their encoded contents.[^v2-i13-git] It's a precise answer to the ship of Theseus. In a location-addressed world, the ship is the same ship as long as it sits in the same berth, however many planks are replaced. In a content-addressed world, change a single plank, and it's a different ship. Git adds the links between successive versions, so the new ship can still carry its ancestry.
 

@@ -1,0 +1,15 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/delta-chapter.md",
+  "sha256": "a1dbfbeb5af16d17138803b005170a04f52331c71266a5c12a457942b9e76b8c",
+  "defined_notes": 38,
+  "note_references": 38,
+  "parsed_notes": 38,
+  "html_note_backlinks": 38,
+  "display_equations": 1,
+  "bookwide_note_collisions": [],
+  "warnings": [
+    "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-08",
+  "preservation": [
+    {
+      "file": "12-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "12-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "12-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "13-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "13-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "13-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "14-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "14-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "14-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "15-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "15-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "15-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "16-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "16-interlude.md",
+      "unchanged": true
+    },
+    {
+      "file": "16-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "17-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "17-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "17-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "18-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "18-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "18-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "19-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "19-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "19-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "20-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "20-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "20-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "21-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "21-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "21-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "22-chapter.md",
+      "unchanged": true
+    },
+    {
+      "file": "22-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "bob_and_ending_exact": true
+      }
+    },
+    {
+      "file": "22-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "coda.md",
+      "unchanged": true
+    },
+    {
+      "file": "delta-chapter.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "alice_and_ending_exact": true
+      }
+    },
+    {
+      "file": "delta-interlude.md",
+      "preservation": {
+        "headings": true,
+        "image_links": true,
+        "display_equations": true,
+        "code_blocks": true,
+        "footnote_definition_lines": true,
+        "author_annotations": true,
+        "old_comments_preserved": true,
+        "closing_and_source_notes_exact": true
+      }
+    },
+    {
+      "file": "delta-open.md",
+      "unchanged": true
+    },
+    {
+      "file": "overture.md",
+      "unchanged": true
+    },
+    {
+      "file": "part-opening.md",
+      "unchanged": true
+    }
+  ],
+  "preservation_failures": [],
+  "all_volume_ii_checks": [
+    {
+      "file": "12-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "12-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "12-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "13-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "13-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "13-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "14-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "14-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "14-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "15-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "15-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "15-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "16-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "16-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "16-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "17-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "17-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "17-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "18-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "18-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "18-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "19-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "19-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "19-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "20-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "20-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "20-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "21-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "21-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "21-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "22-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "22-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "22-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "coda.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "delta-chapter.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "delta-interlude.md",
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+      ]
+    },
+    {
+      "file": "delta-open.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "overture.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "file": "part-opening.md",
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "scope": "Structural checks and preserved-source comparison; new claims/memoir assessed separately. No visual re-review of unchanged SVG drawings.",
+  "passed": true
+}

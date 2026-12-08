@@ -1,5 +1,7 @@
 ![](../assets/shared/interlude-gear.png)
 
+<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+
 <!-- AI-assisted: the vignette is Sam's own, with grammar and spelling corrected; the rest drafted to the locked plan; awaiting Sam's pass. Diagram requests for Codex are marked DIAGRAM. -->
 
 <!-- Codex merge, 2026-11-27: Claude prose return adopted with local mechanism/callback repairs; review and source audit in work/volume-2-drafting/interlude-18-claude-adoption-2026-11-27/. -->
@@ -74,6 +76,8 @@ Voting has an arithmetic of its own. One majority can prefer A to B, a second B 
 
 Chapter 7 treated money as a shared story and a useful, coarse-grained memory: a dollar arrives without an autobiography, and the amount doesn't tell you where it's been. Finance gives the promise a biography of its own, with documents, due dates and people who send stern letters when it fails to show up.
 
+My own work met these promises in pieces: the fixed-income exchange and portfolio applications of my Bay Street years, then interfaces into a COBOL payment system at Toyota Financial. A trader could carry the newer applications on a handheld; older machinery still did its work behind an interface. The age of the software was less revealing than the obligation each piece was allowed to record.
+
 A bank deposit is a claim on a bank; a loan is a claim on a borrower. When a commercial bank makes a loan and credits the borrower's account, it creates a deposit alongside the loan, as Chapter 7 described, and the two new entries balance perfectly. Balanced books are a statement about the arithmetic, not about the borrower's future. What keeps the arrangement alive is the capacity to honor the promises as they come due, inside institutions that spell out what happens when someone can't.[^v2-i18-money]
 
 That's why liquidity and solvency are different illnesses. A bank can own loans worth more than it owes and still lack the cash for this afternoon's rush of withdrawals. If it then sells those loans in a panic, at whatever the market will pay by Friday, a shortage of time turns into a shortage of value. Chapter 7's bank run was a shared story changing faster than the machinery could settle its claims, and no push notification yet invented is encouraging enough to repair that.
@@ -99,6 +103,8 @@ The terms have to say which shipment, which currency, what evidence and who may 
 Already the $500 lives in more than one place. The escrow service keeps its own account of whose money it holds and under what obligation. Its bank keeps an account of the service's deposit. The supplier's bank keeps another, for the supplier. These are separate books, and a balance on a customer's screen is not a small bag of currency traveling intact from one screen to the next. It's an entry, and entries don't travel. Other entries are made to answer them.
 
 In a simple transfer between two commercial banks, the payer's deposit goes down, settlement balances move between the banks, and the recipient's deposit goes up. Where settlement happens in central-bank money, the banks move balances on the central bank's own books. Some systems settle each payment individually as it arrives; others first clear the obligations and settle net amounts later. If one bank owes another $500 and is owed $450 back, the net transfer may be just $50, though both customer payments still have to be accounted for in full.[^v2-i18-settlement]
+
+After payment, the supplier holds a claim on its bank. It may use that balance to meet payroll, pay down a loan or buy an investment, beginning another set of promises. The bank doesn't wait for these particular dollars before it can lend: as we saw, lending creates a new deposit. It does need the funding, settlement resources and capacity to bear losses that let it honor its obligations. Following the money soon means following several promises, rather than one traveling purse.[^v2-i18-money]
 
 Three words do most of the work. *Clearing* works out and checks the obligations to be settled. *Settlement* discharges them through the specified transfer. *Finality* marks the point after which that settlement can't be revoked under the system's rules. A message that says "accepted" may mean only that the instruction passed its first checks and joined a queue. An API can reply faster than a payment can settle, and now and then faster than anyone has agreed on what its reply means.
 

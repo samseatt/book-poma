@@ -1,5 +1,7 @@
 ![](../assets/shared/interlude-gear.png)
 
+<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+
 <!-- AI-assisted: rebuilt from Sam's two vignette drafts and the new plan; Sam's own lines kept wherever they survived; awaiting Sam's pass. Diagram requests for Codex are marked DIAGRAM. -->
 
 INTERLUDE 12
@@ -129,7 +131,9 @@ Time near a horizon behaves in ways that sharpen this interlude's theme. To a di
 
 ### The age of everything
 
-There's one more surprise. If clocks everywhere run at different rates, depending on motion and gravity, can we even speak of the age of the universe? We can, because on the largest scales, matter is spread out evenly, and the universe is expanding. Cosmologists define a **cosmic time**: the time recorded by clocks that move along with the expansion, at rest relative to the cosmic microwave background, the afterglow Chapter 1 heard as a hiss. By those clocks, the universe is about 13.8 billion years old.[^v2-i12-planck] It's a privileged time, but a practical rather than an absolute one, picked out by how the matter happens to be arranged rather than by any law that demands it.
+There's one more surprise. If clocks everywhere run at different rates, depending on motion and gravity, can we even speak of the age of the universe? We can, because on the largest scales, matter is spread out evenly, and the universe is expanding. Cosmologists define a **cosmic time**: the time recorded by clocks that move along with the expansion, at rest relative to the cosmic microwave background, the afterglow Chapter 1 heard as a hiss. Fitting the observations to the standard cosmological model gives an age, in that cosmic time, of about 13.8 billion years.[^v2-i12-planck] It's a privileged time, but a practical rather than an absolute one, picked out by how the matter happens to be arranged rather than by any law that demands it.
+
+Nobody has retrieved an Omega that was wound at the Big Bang. The age is inferred from the machinery we think governed the expansion. That machinery can be tested against other observations, and has earned considerable trust; the precision of its fitted answer still isn't a certificate that every assumption beneath it is complete. Even a cosmic clock needs its back opened.
 
 <!-- AI draft, 2026-11-22, after Codex's rung 12 brief. -->
 This is also where a debt from Chapter 1 comes due: what happens to energy in an expanding universe. Locally, energy and momentum still obey a conservation law; the field equations demand it. What general relativity does not generally supply is a conserved global total. Energy conservation, as Emmy Noether showed, is the shadow of a time symmetry. The laws can stay the same while the spacetime they describe changes. A generic expanding universe lacks the global time-translation symmetry that would give us that conserved total. So when light from a distant galaxy arrives stretched and redder, carrying less energy than it set out with, we need not assign the difference to some unseen reservoir. In general, there's no cosmic ledger in which to enter it.[^v2-i12-energy]

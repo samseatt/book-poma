@@ -1,0 +1,15 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/delta-interlude.md",
+  "sha256": "093c283bf1327ecf7be152287c3edd4657d93a732c0db88bf4d0b45602681ded",
+  "defined_notes": 59,
+  "note_references": 60,
+  "parsed_notes": 60,
+  "html_note_backlinks": 60,
+  "display_equations": 6,
+  "bookwide_note_collisions": [],
+  "warnings": [
+    "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+  ],
+  "errors": [],
+  "passed": true
+}

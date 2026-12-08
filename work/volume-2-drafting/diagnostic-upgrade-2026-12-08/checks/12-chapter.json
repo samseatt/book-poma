@@ -1,0 +1,15 @@
+{
+  "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/12-chapter.md",
+  "sha256": "e8aa90fc0ec43f1d27bf6ac29156259498d83267c6e573d20fdfb377b9121df2",
+  "defined_notes": 12,
+  "note_references": 12,
+  "parsed_notes": 12,
+  "html_note_backlinks": 12,
+  "display_equations": 4,
+  "bookwide_note_collisions": [],
+  "warnings": [
+    "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+  ],
+  "errors": [],
+  "passed": true
+}

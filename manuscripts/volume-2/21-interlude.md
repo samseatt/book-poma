@@ -1,5 +1,7 @@
 ![](../assets/shared/interlude-gear.png)
 
+<!-- Codex diagnostic and narrative pass, 2026-12-08. Local revisions recorded in work/volume-2-drafting/diagnostic-upgrade-2026-12-08/. -->
+
 <!-- AI-assisted: drafted to the agreed plan; the vignette is Sam's London summer (29 November 2026), with a bridge into "Inside the Skull"; the earlier married-couple vignette now opens the Bob. Diagram requests for Codex are marked DIAGRAM. -->
 
 <!-- CODEX DRAFT 2026-12-05: Complete proposed revision for Claude’s prose pass, not canon. C01–C12 identify new or substantially repaired passages. The London vignette is preserved verbatim. Figure briefs await Codex drawing after prose return. Earlier comments remain as provenance. -->
@@ -341,6 +343,8 @@ The machinery resembles earlier interludes' models: a representation, a fitting 
 There are other questions besides which region responds more. **Multivariate decoding** asks whether a pattern across measurements predicts a condition, report or other target. A model might distinguish our two route choices. To learn whether it has found something useful, we must test it on data held out from fitting and model selection, with entire runs or participants separated when that is the generalization claimed. Otherwise the model may learn a particular session's noise, or information accidentally carried across the split. Interlude 2's training and test boundary is still doing its unglamorous work inside the scanner.
 
 **Functional connectivity** asks how signals vary together. It can help identify interacting networks, but common input, breathing or motion can also make signals correlate. Even a genuine neural correlation does not settle which region drives which. And moving in the opposite inferential direction is hazardous: if a region participates in fear, activity there does not establish that our volunteer was afraid. It may participate in several other processes. A useful map must survive that embarrassment.[^v2-i21-inference]
+
+A further test is to change the task. If our route decoder succeeds only with its familiar map and two familiar buttons, it has not yet explained navigation. A new street, a different way of reporting the choice, or a changed destination can help separate a proposed mechanism from a successful laboratory trick. London owes us no promise to stay inside the scanner.
 
 The point of the three runs is not to distribute London among colored territories. It is to follow an explanation across levels: physical signaling, adaptive circuits, interacting regions, measured behavior, a model that could be wrong. Here we've lifted the lid far enough to see some of the machinery, and some of the difficulty of knowing what it's doing.
 
