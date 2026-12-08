@@ -4,6 +4,8 @@
 
 **Status:** active editorial direction and a close-reading plan for Chapter Δ / Interlude Δ. The candidate prose below is not installed in canon. The numbered chapters remain unchanged. This is not a completed audit or rewrite of Interludes 12–22.
 
+**Same-day comparison with Claude:** [the reconciliation and scoped canon check](2026-12-08-volume-ii-critique-reconciliation.md) retain this wider remit, adopt useful placement ideas, and reject new quotas, once-only case rules and a ban on critiquing scientific theories themselves. Many proposed gaps are already explained in canon; sharpen the remainder rather than repeat them.
+
 ## The changed rule
 
 All Volume II interludes, including Interlude Δ, can carry their own substantive critique of the mechanisms, explanations, instruments and machines they examine. Sam explicitly changes the earlier restriction that kept critique out of the B4 caseboard. Explanation remains essential; it need not postpone judgment until a numbered chapter. The diagnostic method can itself be examined and criticized.
