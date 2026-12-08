@@ -709,3 +709,9 @@ V2-030 adopts the reviewed Claude return and Figure 18.1; I18's figures should b
 ## Volume II interludes may critique their own diagnostics — 8 December 2026
 
 B-078 replaces the earlier restriction on critique inside Interlude Δ. All V2 interludes may scrutinize their mechanisms, representations, diagnostic methods and machines within the explanation. Δ remains the B4 caseboard and now makes its diagnostic operations available as objects of critique, including how a result licenses an action or how correction is blocked. Chapter Δ may gain a short Caseboard extension; numbered Chapters 12–22 remain untouched. See [the active direction and anchored Δ proposals](handoffs/2026-12-08-volume-ii-interlude-diagnostic-critique.md). These prose proposals are not yet adopted. This planning record is not a completed whole-volume pass. Preserve memoir, evidence, mechanisms and local emotional force; no mandatory critique annex or demonstration that Neuverse/Tiers already solves the exposed needs.
+
+## Interlude 16 saved plan and return to diagnostics — 8 December 2026
+
+V2-051 records the [genome and expression plan](handoffs/2026-12-08-interlude-16-genome-expression-plan.md), also copied to Claude's `from-codex/`. I16 stays deferred until actual variants and their reports support the specimen; immunity is the principal system, and Chapter 2 plus the retained older I16 provide substantial reusable explanation. Preserve Sam's changing vaccine reasoning and the distributed personal narrative. The opening and figure choices are provisional. Bob is explicitly out of scope until a separate discussion. No manuscript was changed.
+
+Sam now returns to the broader V2 diagnostics/diagnosis work under B-078 and the preceding active brief. The former prohibition on critique inside B4 remains superseded. The Δ proposals and wider interlude pass still need their own adoption; Chapters 12–22 are not reopened by this planning checkpoint.
