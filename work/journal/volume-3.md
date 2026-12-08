@@ -560,3 +560,9 @@ Reconciliation points for the next authorized V3 drafting pass:
 6. A system/agent viewpoint and “Neusphere is alive!” are candidate narrative devices in that file. They do not supersede the earlier open question of how collective cognition develops or establish consciousness by proclamation.
 
 No complete new scene allocation has been adopted by this note. No canonical manuscript, title, forecast date, incoming Claude source or publishing file was changed. The note preserves the current division of work and the discrepancies that must remain visible when the two drafting streams meet.
+
+## V3-OVERTURE-2026-12-08 — The father, the basket and the withheld hand
+
+Adopted the two author-approved additions in `overture-3-seam-and-hand-patch-1207.md`; visible Overture prose matches the latest `claude/drafts/overture-3.md`. The Architect is named as the father, the walker points backward to Coda II's basket/regret passage, and “That day it was only furniture” establishes the scene's earlier time without an invented date. Ryan's hands behind his back answer the Erlking's grasp and introduce deliberation before the Extended Hand is released gate by gate. The soft recognition, existing family scene and final gabion paragraph remain unchanged. Historical comments are retained alongside the revised markers.
+
+The [joint review](../closing-drafting/coda-ii-overture-iii-weave-2026-12-08/README.md) finds the weave effective: Prologue's offered basket, Coda's unreachable basket and regret, then the Overture's younger child and entrusted inheritance. “Pause first, then the hand” remains an explicit orientation; a possible later trim is recorded without rewriting approved prose. Interlude Θ's shared coordination note stays active; this is not its adoption. No new figures, index entry, project design or publishing change is needed.

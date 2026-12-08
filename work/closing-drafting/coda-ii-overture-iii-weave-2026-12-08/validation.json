@@ -1,0 +1,30 @@
+[
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-2/coda.md",
+    "sha256": "5960ad3b4aa02fb05acf4ffbe9afc7c9ddfd49c31216129f720dbc41f484c53c",
+    "defined_notes": 32,
+    "note_references": 32,
+    "parsed_notes": 32,
+    "html_note_backlinks": 32,
+    "display_equations": 0,
+    "bookwide_note_collisions": [],
+    "warnings": [
+      "Definitions are not in first-use order; legal Markdown, but review editorial ordering."
+    ],
+    "errors": [],
+    "passed": true
+  },
+  {
+    "path": "/Users/samseatt/projects/book-poma/manuscripts/volume-3/overture.md",
+    "sha256": "73f4b2daab83c476c33d352c5b59bc9358f23a4eefd056c62b31025f9d7391f8",
+    "defined_notes": 2,
+    "note_references": 2,
+    "parsed_notes": 2,
+    "html_note_backlinks": 2,
+    "display_equations": 0,
+    "bookwide_note_collisions": [],
+    "warnings": [],
+    "errors": [],
+    "passed": true
+  }
+]

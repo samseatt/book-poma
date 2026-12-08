@@ -1,0 +1,16 @@
+{
+  "sam_basket_passage_exact": true,
+  "overture_visible_text_matches_claude": true,
+  "coda_ending_unchanged": true,
+  "overture_gabion_ending_unchanged": true,
+  "manuscripts/volume-2/coda.md": {
+    "all_old_comments_preserved": true,
+    "images_unchanged": true,
+    "prior_notes_retained": true
+  },
+  "manuscripts/volume-3/overture.md": {
+    "all_old_comments_preserved": true,
+    "images_unchanged": true,
+    "prior_notes_retained": true
+  }
+}

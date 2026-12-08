@@ -1,6 +1,7 @@
 ![](assets/overture/image-01.png)
 
 <!-- AI-assisted: restored toward Sam's voice from a mixed draft; awaiting Sam's pass -->
+<!-- AI-assisted: restored toward Sam's voice from a mixed draft; awaiting Sam's pass. Claude, 7 December 2026: copy of canon with two proposed additions (father named and the walker stitched across the seam to Coda II's basket passage; the hands behind the back as the withheld hand). Patch: for-codex/overture-3-seam-and-hand-patch-1207.md. -->
 
 OVERTURE TO VOLUME III
 
@@ -51,11 +52,17 @@ That is the core of this volume. The future, in the shape of Ryan's uncanny bow,
 
 Whatever that moment was (saint or pose, miracle or mechanism), the bow itself embodied something we badly need: hope with posture, hope held as a discipline and used as a design constraint.
 
+<!-- AI draft, 2026-12-07. -->
+He even kept his hands where a good design review would want them. The last volume ended with a voice in the dark laying a hand on us; this one opens with a child who tucked both of his behind his back and bowed instead of grabbing. Pause first, then the hand, released gate by gate: that's the order this volume means to keep.
+<!-- End AI draft. -->
+
 In São Paulo, a phone had nearly died in my hand. This one was carrying something. The Architect's phone was a small glass basket, holding a face, a memory, an inherited glow, and the child answered it with reverence instead of consumption. Then the room full of adults did what our civilization is about to do at scale: tried to decide what the signal meant, and what to do with it.
 
 <!-- AI draft, 2026-11-15. -->
-The Architect was the same man who, a lifetime earlier, had taken a frightened boy by the hand and walked him down the aisle of a shuddering plane to see his basket. Now he was holding out a basket of his own to another child.
+<!-- AI draft, 2026-11-15; revised 2026-12-07. -->
+The Architect was my father, the same man who, a lifetime earlier, had taken a frightened boy by the hand and walked him down the aisle of a shuddering plane to see his basket. Now he was holding out a basket of his own to another child. The walker at his side would, in the end, become his basket. That day it was only furniture.
 <!-- End AI draft 2026-11-15. -->
+<!-- End AI draft. -->
 
 The man watching all this, trying to keep one foot in the sacred and one in the sane, was me.
 

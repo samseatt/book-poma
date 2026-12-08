@@ -1,0 +1,47 @@
+{
+  "claude/for-codex/coda-2-gate-of-grief-patch-1206.md": {
+    "sha256": "8989881d138cf43deff2828a3e9144a7a15bb8af3644731aaa42fd2d369d0e02",
+    "mtime": "2026-12-06T22:23:28.797916-07:00",
+    "size": 2423
+  },
+  "claude/for-codex/coda-2-basket-regret-patch-1208.md": {
+    "sha256": "32e6bd11ff33773f59c94083a754df64cb36fe753e57d6e28a31f3336965b0b8",
+    "mtime": "2026-12-07T23:14:26.695125-07:00",
+    "size": 2412
+  },
+  "claude/for-codex/overture-3-seam-and-hand-patch-1207.md": {
+    "sha256": "f1f6e52f2a62bccedf06d83a4faeb2d2afa807ffbf8e31883a99ff29322d19ec",
+    "mtime": "2026-12-07T23:14:27.219318-07:00",
+    "size": 2838
+  },
+  "claude/drafts/overture-3.md": {
+    "sha256": "7426ef3487f1bbadb41ea1b9aa28a27ff2d855630f7ca3db8f41044e991be666",
+    "mtime": "2026-12-07T23:14:27.235507-07:00",
+    "size": 10033
+  },
+  "manuscripts/volume-2/coda.md": {
+    "sha256": "7ac50a1111eb37a56556c3443de038c16223aa2bf51e661adee86bb93f3ea679",
+    "mtime": "2026-12-06T22:43:23.626211-07:00",
+    "size": 58075
+  },
+  "manuscripts/volume-3/overture.md": {
+    "sha256": "2cdfd90669edc803d330643860ce2086aed914b774ec23f76c530aea2d5262b8",
+    "mtime": "2026-11-15T15:40:37.345403-07:00",
+    "size": 9280
+  },
+  "manuscripts/volume-1/prologue.md": {
+    "sha256": "8b842f420200c19697de60668f02d9c7f3b9b06f3db56d84cab05615543378b0",
+    "mtime": "2026-12-02T19:41:05.847958-07:00",
+    "size": 4142
+  },
+  "manuscripts/volume-2/12-open.md": {
+    "sha256": "ff1095e4f63da78197770f15b84a8179aaec2f37543ee277d4690c2ac95a37a5",
+    "mtime": "2026-11-17T23:20:44.318581-07:00",
+    "size": 1206
+  },
+  "claude/for-codex/coda-2-and-theta-death-move-note-1202.md": {
+    "sha256": "707b3805189ff80a57610a23836a63a7e6ada7923e6bd81c2de047f90000c559",
+    "mtime": "2026-12-02T15:45:22.725345-07:00",
+    "size": 2844
+  }
+}

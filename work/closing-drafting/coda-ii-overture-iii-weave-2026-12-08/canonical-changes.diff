@@ -1,0 +1,32 @@
+--- manuscripts/volume-2/coda.md (before)
++++ manuscripts/volume-2/coda.md (after)
+@@ -106 +106,3 @@
+-Now the second gate. With Hormuz half shut, Saudi oil had been leaning on the Red Sea, and in July the Houthis declared a blockade of Saudi shipping; this morning's island puts their garrison in the middle of the alternative.[^v2-coda-redsea] Two gates of oil, trade and insurance, six months apart, as if the planet's circulation had decided to keep my father's calendar. And the cloud, it turned out, had an address. In the war's first days, drones struck two of Amazon's data centers in the Emirates and damaged a third in Bahrain, disrupting cloud services across the region.[^v2-coda-aws] Chapter 20 spent pages on the machine we become parts of. Here it was, with a street address and a fire sprinkler.
++Now the second gate. With Hormuz half shut, Saudi oil had been leaning on the Red Sea, and in July the Houthis declared a blockade of Saudi shipping; this morning's island puts their garrison in the middle of the alternative.[^v2-coda-redsea] Within nine days of the blockade, recorded traffic through the strait had fallen by about a quarter.[^v2-coda-transits] It's the same narrow water this volume opened on, the Gate of Grief, where we left a small band by a fire, wondering how to get across, and somehow they did; nearly everyone alive outside Africa descends from journeys like theirs.[^v2-coda-crossings] Tens of thousands of years later, their descendants have found ways to make the crossing hard again, with drones and war-risk premiums where the reeds and driftwood used to be. Two gates of oil, trade and insurance, six months apart, as if the planet's circulation had decided to keep my father's calendar.
++
++And the cloud, it turned out, had an address. In the war's first days, drones struck two of Amazon's data centers in the Emirates and damaged a third in Bahrain, disrupting cloud services across the region.[^v2-coda-aws] Chapter 20 spent pages on the machine we become parts of. Here it was, with a street address and a fire sprinkler.
+@@ -131 +133,3 @@
+-The hardest thing I have ever had to watch was my father sitting up on the side of that bed, pointing at his walker and asking, with what little voice he had left, for a chance to fight his way out, as he had fought his way out of everything else for ninety-four years. We didn't give it to him. Months have passed, and I still can't think of that moment without tearing up. I've decided it's the thing I'll carry from all of this. And today I'm launching some pledges of my own. Some of them you'll meet in the next volume, where they go by the name of the Breadboard.
++The hardest thing I have ever had to watch was my father sitting up on the side of that bed, pointing at his walker and asking, with what little voice he had left, for a chance to fight his way back, as he had fought his way out of everything else for ninety-four years. My first memory of my dad is of him holding my hand and walking me down the aisle of a shuddering plane to take me to my basket. That night his walker, ten feet away, became his basket: the only thing that appeared to be a last hope to pull himself out of a strange nothingness and return to the only thing he had known and painstakingly built for almost a century. And that night I refused to take him to his basket. I had given up all hope; he still hadn't.
++
++Months have passed, and I still can't think of that moment without tearing up. To this day, it is my greatest regret. And today I'm launching some pledges of my own. Some of them you'll meet in the next volume, where they go by the name of the Breadboard.
+@@ -180,0 +185,4 @@
++[^v2-coda-transits]: Weathernews, ["Houthi Attacks at Bab el-Mandeb: What AIS Data Reveals in the Red Sea"](https://sea.weathernews.com/resources/202607/171) (29 July 2026), reports daily averages of 42.5 recorded crossings on July 1–19 and 32.1 on July 20–28, following the July 20 blockade announcement: a fall of about 24 percent. Ships with AIS switched off are absent from these counts. [Lloyd's List Intelligence's August 6 briefing](https://www.lloydslistintelligence.com/resources/blog/red-sea-brief-6-august-2026), covering cargo vessels over 10,000 deadweight tonnes, reports 354 weekly transits falling to 269 in the week beginning July 20; it also documents expanded areas subject to additional war-risk premiums.
++
++[^v2-coda-crossings]: Open 12 reconstructs a possible crossing. The ancestry claim concerns dispersal from Africa, not a demonstrated descent through this particular strait or group. Robert M. Beyer and colleagues, ["Climatic windows for human migration out of Africa in the past 300,000 years"](https://www.nature.com/articles/s41467-021-24779-1), *Nature Communications* 12, 4889 (2021), distinguish climatically plausible northern and southern corridors from evidence that people actually used them.
++
+--- manuscripts/volume-3/overture.md (before)
++++ manuscripts/volume-3/overture.md (after)
+@@ -3,0 +4 @@
++<!-- AI-assisted: restored toward Sam's voice from a mixed draft; awaiting Sam's pass. Claude, 7 December 2026: copy of canon with two proposed additions (father named and the walker stitched across the seam to Coda II's basket passage; the hands behind the back as the withheld hand). Patch: for-codex/overture-3-seam-and-hand-patch-1207.md. -->
+@@ -53,0 +55,4 @@
++<!-- AI draft, 2026-12-07. -->
++He even kept his hands where a good design review would want them. The last volume ended with a voice in the dark laying a hand on us; this one opens with a child who tucked both of his behind his back and bowed instead of grabbing. Pause first, then the hand, released gate by gate: that's the order this volume means to keep.
++<!-- End AI draft. -->
++
+@@ -57 +62,2 @@
+-The Architect was the same man who, a lifetime earlier, had taken a frightened boy by the hand and walked him down the aisle of a shuddering plane to see his basket. Now he was holding out a basket of his own to another child.
++<!-- AI draft, 2026-11-15; revised 2026-12-07. -->
++The Architect was my father, the same man who, a lifetime earlier, had taken a frightened boy by the hand and walked him down the aisle of a shuddering plane to see his basket. Now he was holding out a basket of his own to another child. The walker at his side would, in the end, become his basket. That day it was only furniture.
+@@ -58,0 +65 @@
++<!-- End AI draft. -->

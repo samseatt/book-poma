@@ -440,3 +440,9 @@ Body now carries the broken hand, recovery on the acute geriatric unit, March-to
 Restored the original Coda II backward pointer to the heart attack and walker now present in the caseboard. The reflection and protected ending are unchanged. Updated the three active hashes and S041’s record of assessment/evidence status.
 
 After commit, archive the three fully applied patch notes, the reference Body draft and the explicitly superseded hold note unchanged; write per-unit receipts. Keep `coda-2-and-theta-death-move-note-1202.md` active for Interlude Θ. Do not merge Θ here. The separate request described an Interlude 2 edit, but the only initial author diff was Interlude 3; clarification was requested, and that edit is excluded from this Δ commit.
+
+## V2-049 — Coda II Gate of Grief and basket/regret callbacks (2026-12-08)
+
+Applied the December 6 Gate of Grief patch and Sam's December 8 basket/regret passage. The latter is verbatim, ending its first paragraph on “he still hadn't” and letting regret lead separately into the pledges. The existing contact/Goethe ending is untouched. Verified the July traffic decline, supplied direct sources and called it recorded traffic; treated the Open 12 crossing as a reconstructed narrative rather than a demonstrated migration route. A paragraph break releases the cloud example after the gate/circulation thought. The [joint review packet](../closing-drafting/coda-ii-overture-iii-weave-2026-12-08/README.md) explains the weave, exact repairs and validation.
+
+Overture III now names the father and links the walker, basket and deliberately withheld hands across the volume seam. The two units receive receipts; only their three applied notes and the Overture reference draft are archived. The shared Θ death-move note remains active. No other pending patch or publication work is included.
