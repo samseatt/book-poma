@@ -27,7 +27,7 @@ Relevant current canon: Chapter 2 and Interlude 2; Interlude Δ's Body; Chapter 
 
 ### Preferred opening to develop
 
-The editorial preference is Sam's AstraZeneca decision: a real occasion when molecular expression mattered to a personal choice. His motives included leaving the mRNA option for people he thought needed it more, and a concern about possible unintended RNA interference. The particular scene and its sequence need Sam's recollection; no clinic, conversation, date or physical detail should be invented.
+The editorial preference is Sam's AstraZeneca decision: a real occasion when molecular expression mattered to a personal choice. His motives included protecting his vulnerable father by reducing the chance of bringing COVID home, leaving the mRNA option for people he thought needed it more, and a concern about possible unintended RNA interference. His father received an mRNA vaccine. The particular scene and its sequence need Sam's recollection; no clinic, conversation, date or physical detail should be invented.
 
 Reading the genome report is a viable alternative if it provides the stronger remembered scene. The vaccine opening is not locked in.
 
@@ -44,6 +44,25 @@ Sam supplied these possible threads; their exact chronology and scene details re
 The imagined E. coli opening can become a short, explicitly illustrative encounter when natural CRISPR is explained. It need not impersonate an autobiographical recollection or claim that a particular bacterium in Sam's gut performed the described event. The bat/virus journey is another parked option, not the preferred opening; do not imply that a specific SARS-CoV-2 animal-to-human route has been established.
 
 COVID-19 is the disease; SARS-CoV-2 is a virus. Correct the rough discussion's occasional use of “bacterium” locally without making that slip a feature of the narrative.
+
+### The receding threat and the surviving bureaucracy
+
+**Author addition, 8 December 2026:** consider this as the middle thread of the opening vignette, with room to return to it later. Sam chose AstraZeneca partly to reduce the chance of acquiring COVID and bringing it to his vulnerable father, who received an mRNA vaccine. Preserve that protective intention and the different vaccines without suggesting vaccination guaranteed that he could not transmit an infection.
+
+The Sword of Damocles image joins two experiences. Sam remembers the early scarcity and urgency around vaccination, followed by a public argument increasingly directed against the precautions themselves as the sense of immediate danger receded. The comparison is with the post-SARS initiative: launched with fanfare in response to a threat, it later became entangled in its own bureaucracy. He joined a project already experiencing many problems. In his account, both process and technology had calcified, and the constraints on changing them led him, after two years, to decline renewal of his contract for a third year. This is his professional recollection and assessment; do not invent the project name, employment dates, technical stack, colleagues' intentions or a formal finding of failure.
+
+**Internal chronology, clarified by Sam:** fall 2012 to fall 2014. Keep these dates out of the book passage. The precise departure is a decision not to renew the contract for a third year. This also prevents the post-SARS origin of the initiative from being mistaken for the date when Sam joined it.
+
+The point is more particular than “bureaucracy is bad”: an organization built to prepare for change can lose the ability to change itself. Keep that diagnosis attached to what Sam encountered. It connects to Chapter 16's dynamics and Volume II's stasis without turning the vignette into a survey of pandemic politics. A possible later connection is the difference between remembering a threat and perpetuating a response; use it lightly when discussing biological regulation and immune memory, without treating an institution as literally an immune system.
+
+**Wording to resolve at drafting:** keep “ready to kill to get ahead in line” available as recognizable authorial hyperbole, not a claim of actual violence. Do not imply that the people seeking early vaccination and the later opponents were necessarily the same people. Sam's observation is of the changing public atmosphere; the extension to most other countries remains an assumption, not researched narration. Hesitancy was already recorded in Canada in September 2020, before rollout, so avoid dating its origin to after Sam's vaccination. Prefer the later backlash becoming more prominent in his experience. Likewise, “the sword went away” can describe receding perceived danger; it should not silently become a claim that COVID ceased to be lethal or that every reduction in harm came from a milder virus. The metaphor's force can remain without a paragraph of qualifications in the eventual vignette. [Statistics Canada, September 2020 vaccine intentions](https://www150.statcan.gc.ca/n1/daily-quotidien/201217/dq201217c-eng.htm)
+
+**Original author note, retained verbatim for his later prose pass:**
+
+> Maybe worth adding as the middle thread of the starting vignette:
+>
+> In the beginning when I opted for AstraZeneca (and to prevent my vulnerable dad from me getting Coved, while he got the mRNA vaccine) was the time before the vaccine denial movements. It's interesting how when the Covid the Sword of Damocles in early days people were ready to kill to get ahead in the live for the limited vaccine supply (at least in Canada, and assuming in most other countries). Once Covid became less lethal (when the sword went away) how quickly in the hindsight the Covid precautions themselves became the gripe. The same sort of thing was true with the project that had started with fanfare after the threat of SARS 1 and then as things subsided the work turned into bureaucracy of its own. I was brought to work on a project that was already running through a tons of issues and the calcification of both the process and its technology itself was so great, and the limits to do anything about it, that I decided to leave it after two years.
+
 
 ## Preserve the full vaccine reasoning
 
